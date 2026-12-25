@@ -1,0 +1,26 @@
+Y 1991
+S <a href="https://forum.railwayz.info/viewtopic.php?t=271">Odesos geležinkelio tarnybinis tvarkaraštis nuo 1991-06-02|Odesa Railway staff timetable from 2 June 1991</a>
+T Ryga – Šiauliai – Vilnius – Odesa|p. 130–132
+@ Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Jonava;Vilnius;Lyda;Naujajelnia;Baranovičiai;Hancavičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Šepetivka;Berdyčivas;Koziatynas;Vinnycia;Žmerynka;Vapniarka;Podilskas;Rozdilna;Odesa
+O Lyda=0;Naujajelnia=0;Baranovičiai=0;Hancavičiai=0;Luninecas=0;Sarny=0;Rivnė=0;Zdolbunivas=0;Šepetivka=0;Berdyčivas=0;Koziatynas=0;Vinnycia=0;Žmerynka=0;Vapniarka=0;Podilskas=0;Rozdilna=0;Odesa=0
+121 *: 6:58 7:40/7:44 8:33/8:34 9:24/9:30 9:53/9:55 11:14/11:43 13:14/13:45 15:22/15:32 16:19/16:25 17:36/17:58 18:52/18:54 19:58/20:14 22:30/22:32 23:48/23:53 0:08/0:22 1:43/1:55 3:58/4:02 4:30/4:45 5:39/5:43 6:29/6:44 8:02/8:04 10:01/10:16 12:02/12:05 13:11
+T Odesa – Vilnius – Šiauliai – Ryga|p. 130–132
+@ Odesa;Rozdilna;Podilskas;Vapniarka;Žmerynka;Vinnycia;Koziatynas;Berdyčivas;Šepetivka;Zdolbunivas;Rivnė;Sarny;Luninecas;Hancavičiai;Baranovičiai;Naujajelnia;Lyda;Vilnius;Jonava;Kėdainiai;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+O Odesa=0;Rozdilna=0;Podilskas=0;Vapniarka=0;Žmerynka=0;Vinnycia=0;Koziatynas=0;Berdyčivas=0;Šepetivka=0;Zdolbunivas=0;Rivnė=0;Sarny=0;Luninecas=0;Hancavičiai=0;Baranovičiai=0;Naujajelnia=0;Lyda=0
+122 *: 15:04 16:30/16:33 18:20/18:36 21:11/21:14 22:26/22:42 23:24/23:27 0:19/0:34 0:58/1:02 2:55/3:05 4:29/4:42 4:58/5:02 6:27/6:30 8:43/8:58 10:03/10:04 10:53/11:06 11:52/11:53 12:34/12:44 14:15/14:35 16:01/16:03 16:31/16:33 17:46/17:47 18:10/18:15 19:09/19:10 19:47/19:54 20:39
+T Ryga – Šiauliai – Vilnius – Simferopolis|p. 156–159
+@ Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Kėdainiai;Jonava;Kaišiadorys;Vilnius;Ašmena;Smurgainys;Maladečina;Minskas;Asipovičiai;Babruiskas;Žlobinas;Gomelis;Černihivas;Nižynas;Pryluky;Hrebinka;Čerkasai;Smila;Dolynska;Mykolajivas;Chersonas;Džankojus;Simferopolis
+O Ašmena=0;Smurgainys=0;Maladečina=0;Minskas=0;Asipovičiai=0;Babruiskas=0;Žlobinas=0;Gomelis=0;Černihivas=0;Nižynas=0;Pryluky=0;Hrebinka=0;Čerkasai=0;Smila=0;Dolynska=0;Mykolajivas=0;Chersonas=0;Džankojus=0;Simferopolis=0
+181: 16:22 17:10/17:15 17:59/18:00 18:43/19:00 19:24/19:30 20:29/20:30 20:58/21:00 21:33/21:34 22:37/23:03 23:58/0:00 0:18/0:20 1:04/1:10 2:32/2:55 4:44/4:50 5:31/5:40 6:48/7:02 8:57/9:18 11:46/12:01 14:13/14:25 15:35/15:48 16:59/17:14 19:07/19:15 20:16/20:36 23:17/23:37 2:27/2:52 3:48/4:18 8:40/8:58 10:24
+T Simferopolis – Vilnius – Šiauliai – Ryga|p. 156–159
+@ Simferopolis;Džankojus;Chersonas;Mykolajivas;Dolynska;Smila;Čerkasai;Hrebinka;Pryluky;Nižynas;Černihivas;Gomelis;Žlobinas;Babruiskas;Asipovičiai;Minskas;Maladečina;Smurgainys;Ašmena;Vilnius;Kaišiadorys;Jonava;Kėdainiai;Dotnuva;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+O Simferopolis=0;Džankojus=0;Chersonas=0;Mykolajivas=0;Dolynska=0;Smila=0;Čerkasai=0;Hrebinka=0;Pryluky=0;Nižynas=0;Černihivas=0;Gomelis=0;Žlobinas=0;Babruiskas=0;Asipovičiai=0;Minskas=0;Maladečina=0;Smurgainys=0;Ašmena=0
+182: 16:50 18:20/18:39 22:58/23:35 0:33/1:04 4:18/4:40 7:32/7:50 8:37/8:45 10:34/10:49 12:08/12:21 13:31/13:43 15:55/16:27 19:06/19:26 21:12/21:20 22:18/22:24 23:09/23:15 0:57/1:13 2:19/2:25 2:55/2:57 3:17/3:19 4:19/4:39 5:38/5:40 6:10/6:18 6:50/6:52 7:04/7:05 7:54/8:02 8:25/8:35 9:18/9:19 10:02/10:06 10:51
+T Ryga – Šiauliai – Vilnius – Kyjivas – Simferopolis|p. 236–239
+@ Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Kėdainiai;Jonava;Vilnius;Benekainys;Gūdai;Lyda;Naujajelnia;Baranovičiai;Hancavičiai;Luninecas;Sarny;Korostenis;Kyjivas;Myronivka;Smila;Znamjanka;Oleksandrija;Dnipro;Zaporižia;Melitopolis;Džankojus;Simferopolis
+O Benekainys=0;Gūdai=0;Lyda=0;Naujajelnia=0;Baranovičiai=0;Hancavičiai=0;Luninecas=0;Sarny=0;Korostenis=0;Kyjivas=0;Myronivka=0;Smila=0;Znamjanka=0;Oleksandrija=0;Dnipro=0;Zaporižia=0;Melitopolis=0;Džankojus=0;Simferopolis=0
+259 *: 1:01 1:46/1:50 2:28/2:29 3:11/3:18 3:41/3:44 4:46/4:48 5:20/5:24 6:54/7:15 8:23/8:41 9:13/9:14 9:26/9:36 10:22/10:23 11:21/11:38 12:44/12:49 14:02/14:25 16:32/16:47 20:21/20:45 23:30/23:51 1:44/1:48 3:57/4:12 5:50/6:03 6:55/6:57 10:34/10:47 12:54/13:04 15:03/15:17 17:19/17:24 19:06
+T Simferopolis – Kyjivas – Vilnius – Šiauliai – Ryga|p. 236–239
+@ Simferopolis;Džankojus;Melitopolis;Zaporižia;Dnipro;Oleksandrija;Znamjanka;Smila;Myronivka;Kyjivas;Korostenis;Sarny;Luninecas;Hancavičiai;Baranovičiai;Naujajelnia;Lyda;Gūdai;Bastūnai;Benekainys;Stasylos;Vilnius;Jonava;Kėdainiai;Dotnuva;Baisogala;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+O Simferopolis=0;Džankojus=0;Melitopolis=0;Zaporižia=0;Dnipro=0;Oleksandrija=0;Znamjanka=0;Smila=0;Myronivka=0;Kyjivas=0;Korostenis=0;Sarny=0;Luninecas=0;Hancavičiai=0;Baranovičiai=0;Naujajelnia=0;Lyda=0;Gūdai=0;Bastūnai=0;Benekainys=0
+260 *: 21:50 23:28/23:33 1:59/2:09 4:10/4:20 6:26/6:37 10:00/10:02 10:49/11:04 12:31/12:43 14:32/14:35 16:39/16:54 20:09/20:28 23:30/23:42 1:44/1:59 3:08/3:10 3:59/4:15 5:11/5:15 6:12/6:29 6:41/6:50 7:05/7:06 7:24/7:25 7:41/8:13 9:03/9:25 10:56/10:59 11:28/11:30 11:42/11:44 12:09/12:10 12:37/12:39 13:02/13:05 13:44/13:45 14:23/14:26 15:14

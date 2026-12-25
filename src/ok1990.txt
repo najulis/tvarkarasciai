@@ -1,0 +1,76 @@
+Y 1990
+S <a href="https://forum.railwayz.info/viewtopic.php?t=271">Spalio geležinkelio (Leningradas) tarnybinis tvarkaraštis nuo 1990-05-27|October Railway staff timetable from 27 May 1990</a>
+T Sankt Peterburgas – Panevėžys – Šiauliai – Klaipėda|p. 86
+@ Sankt Peterburgas;Luga;Pskovas;Rėzeknė;Daugpilis;Rokiškis;Kupiškis;Subačius;Panevėžys;Radviliškis;Šiauliai;Telšiai;Plungė;Kretinga;Klaipėda
+D Sankt Peterburgas;Luga;Pskovas;Rėzeknė;Daugpilis|Daugpilis;Rokiškis;Kupiškis;Subačius;Panevėžys;Radviliškis;Šiauliai;Telšiai;Plungė;Kretinga;Klaipėda
+113/101 *: 13:02 15:13/15:15 17:18/17:28 19:15/19:20 20:50/22:50 23:47/23:50 0:25/0:27 0:46/0:47 1:09/1:14 2:05/2:18 2:40/2:55 4:00/4:03 4:37/4:40 5:19/5:22 5:44
+S <a href="https://forum.railwayz.info/viewtopic.php?t=271">Spalio geležinkelio (Leningradas) tarnybinis tvarkaraštis nuo 1990-05-27|October Railway staff timetable from 27 May 1990</a>
+T Klaipėda – Šiauliai – Panevėžys – Sankt Peterburgas|p. 86
+@ Klaipėda;Kretinga;Kūlupėnai;Plungė;Telšiai;Šiauliai;Radviliškis;Panevėžys;Subačius;Kupiškis;Rokiškis;Daugpilis;Rėzeknė;Ostrovas;Pskovas;Luga;Sankt Peterburgas
+D Klaipėda;Kretinga;Kūlupėnai;Plungė;Telšiai;Šiauliai;Radviliškis;Panevėžys;Subačius;Kupiškis;Rokiškis;Daugpilis|Daugpilis;Rėzeknė;Ostrovas;Pskovas;Luga;Sankt Peterburgas
+102/114 *: 20:53 21:18/21:22 21:43/21:48 22:15/22:20 22:53/22:58 0:02/0:13 0:35/0:55 1:47/1:51 2:13/2:14 2:34/2:35 3:08/3:14 4:20/13:15 14:45/14:50 18:01/18:13 19:07/19:17 22:01/22:10 0:20
+S <a href="https://forum.railwayz.info/viewtopic.php?t=271">Spalio geležinkelio (Leningradas) tarnybinis tvarkaraštis nuo 1990-05-27|October Railway staff timetable from 27 May 1990</a>
+T Sankt Peterburgas – Vilnius – Druskininkai|p. 75
+@ Sankt Peterburgas;Luga;Pskovas;Ostrovas;Rėzeknė;Daugpilis;Visaginas;Vilnius;Paneriai;Lentvaris;Senieji Trakai;Rūdiškės;Valkininkai;Pamerkiai;Matuizos;Varėna;Zervynos;Marcinkonys;Darželiai;Margionys;Kabeliai;Senovė;Lichačiai;Porečjė;Druskininkai
+D Sankt Peterburgas;Luga;Pskovas;Ostrovas;Rėzeknė;Daugpilis;Visaginas;Vilnius|Vilnius;Paneriai;Lentvaris;Senieji Trakai;Rūdiškės;Valkininkai;Pamerkiai;Matuizos;Varėna;Zervynos;Marcinkonys;Darželiai;Margionys;Kabeliai;Senovė;Lichačiai;Porečjė;Druskininkai
+79/6335 *: 14:47 17:02/17:12 20:29/20:40 21:30/21:34 22:55/23:00 0:40/1:00 1:38/1:40 3:42/11:19 11:32/11:33 11:45/11:47 11:56/11:57 12:16/12:17 12:43/12:45 12:51/12:52 12:59/13:00 13:15/13:22 13:35/13:36 13:45/13:46 13:55/13:56 14:01/14:02 14:08/14:09 14:14/14:15 14:21/14:22 14:31/14:51 15:14
+S <a href="https://forum.railwayz.info/viewtopic.php?t=271">Spalio geležinkelio (Leningradas) tarnybinis tvarkaraštis nuo 1990-05-27|October Railway staff timetable from 27 May 1990</a>
+T Druskininkai – Vilnius – Sankt Peterburgas|p. 75
+@ Druskininkai;Porečjė;Lichačiai;Senovė;Kabeliai;Margionys;Darželiai;Marcinkonys;Zervynos;Varėna;Matuizos;Pamerkiai;Valkininkai;Kalviai;Klepočiai;Rūdiškės;Šklėriai;Miškiniai;Senieji Trakai;Lentvaris;Paneriai;Vilnius;Visaginas;Daugpilis;Rėzeknė;Ostrovas;Pskovas;Luga;Sankt Peterburgas
+D Druskininkai;Porečjė;Lichačiai;Senovė;Kabeliai;Margionys;Darželiai;Marcinkonys;Zervynos;Varėna;Matuizos;Pamerkiai;Valkininkai;Kalviai;Klepočiai;Rūdiškės;Šklėriai;Miškiniai;Senieji Trakai;Lentvaris;Paneriai;Vilnius|Vilnius;Visaginas;Daugpilis;Rėzeknė;Ostrovas;Pskovas;Luga;Sankt Peterburgas
+6338/80 *: 15:54 16:17/16:37 16:48/16:49 16:55/16:56 17:01/17:02 17:08/17:09 17:13/17:14 17:21/17:23 17:32/17:33 17:46/17:50 18:01/18:02 18:08/18:09 18:16/18:18 18:26/18:27 18:34/18:35 18:43/18:45 18:53/18:54 19:00/19:01 19:07/19:08 19:18/19:20 19:30/19:31 19:44/21:30 23:27/23:29 0:00/0:20 1:40/1:45 4:59/5:02 6:07/6:17 8:51/8:55 11:05
+S <a href="https://forum.railwayz.info/viewtopic.php?t=271">Spalio geležinkelio (Leningradas) tarnybinis tvarkaraštis nuo 1990-05-27|October Railway staff timetable from 27 May 1990</a>
+T Sankt Peterburgas – Vilnius – Lvivas – Budapeštas|p. 60
+@ Sankt Peterburgas;Pskovas;Ostrovas;Rėzeknė;Daugpilis;Vilnius;Baranovičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Lvivas;Čopas;Debrecenas;Budapeštas
+D Sankt Peterburgas;Pskovas;Ostrovas;Rėzeknė;Daugpilis;Vilnius;Baranovičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Lvivas
+53/15 *: 13:30 19:30/19:40 20:44/20:54 22:15/22:25 0:20/0:40 3:09/3:31 8:31/8:54 10:17/10:32 12:16/12:33 14:08/14:18 14:34/14:49 17:30/21:09 1:54/3:55 4:35/4:41 7:43
+S <a href="https://forum.railwayz.info/viewtopic.php?t=271">Spalio geležinkelio (Leningradas) tarnybinis tvarkaraštis nuo 1990-05-27|October Railway staff timetable from 27 May 1990</a>
+T Budapeštas – Lvivas – Vilnius – Sankt Peterburgas|p. 60
+@ Budapeštas;Debrecenas;Čopas;Lvivas;Zdolbunivas;Rivnė;Sarny;Luninecas;Baranovičiai;Vilnius;Visaginas;Turmantas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+D Lvivas;Zdolbunivas;Rivnė;Sarny;Luninecas;Baranovičiai;Vilnius;Visaginas;Turmantas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+16/54 *: 20:15 23:02/23:07 3:45/5:30 10:31/15:58 18:23/18:37 18:53/19:10 20:37/20:40 22:17/22:32 0:25/0:40 3:07/3:53 6:10/6:15 6:30/6:35 7:00/7:20 8:50/8:55 13:12/13:22 18:16
+S <a href="https://forum.railwayz.info/viewtopic.php?t=271">Spalio geležinkelio (Leningradas) tarnybinis tvarkaraštis nuo 1990-05-27|October Railway staff timetable from 27 May 1990</a>
+T Sankt Peterburgas – Vilnius – Lvivas – Praha|p. 95
+@ Sankt Peterburgas;Luga;Pskovas;Ostrovas;Rėzeknė;Daugpilis;Turmantas;Visaginas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Vilnius;Jašiūnai;Lyda;Naujajelnia;Baranovičiai;Hancavičiai;Luninecas;Sarny;Rivnė;Luckas;Lvivas;Čopas;Košicė;Olomoucas;Praha
+D Sankt Peterburgas;Luga;Pskovas;Ostrovas;Rėzeknė;Daugpilis;Turmantas;Visaginas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Vilnius;Jašiūnai;Lyda;Naujajelnia;Baranovičiai;Hancavičiai;Luninecas;Sarny;Rivnė;Luckas;Lvivas
+189/7 *: 11:15 13:31/13:33 15:58/16:08 16:57/17:01 18:35/18:40 20:10/20:30 21:02/21:06 21:20/21:22 21:36/21:38 21:59/22:01 22:24/22:26 22:51/22:53 23:37/23:56 0:25/0:31 2:26/2:31 3:14/3:19 4:04/4:17 5:09/5:11 6:19/6:34 8:36/8:41 10:02/10:14 11:56/12:05 16:05/17:16 22:12/23:59 0:00/0:20 6:48/6:52 10:05
+S <a href="https://forum.railwayz.info/viewtopic.php?t=271">Spalio geležinkelio (Leningradas) tarnybinis tvarkaraštis nuo 1990-05-27|October Railway staff timetable from 27 May 1990</a>
+T Praha – Lvivas – Vilnius – Sankt Peterburgas|p. 95
+@ Praha;Olomoucas;Košicė;Čopas;Lvivas;Brody;Dubnas;Zdolbunivas;Rivnė;Sarny;Luninecas;Hancavičiai;Baranovičiai;Naujajelnia;Lyda;Benekainys;Vilnius;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Visaginas;Turmantas;Daugpilis;Rėzeknė;Ostrovas;Pskovas;Luga;Sankt Peterburgas
+D Lvivas;Brody;Dubnas;Zdolbunivas;Rivnė;Sarny;Luninecas;Hancavičiai;Baranovičiai;Naujajelnia;Lyda;Benekainys;Vilnius;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Visaginas;Turmantas;Daugpilis;Rėzeknė;Ostrovas;Pskovas;Luga;Sankt Peterburgas
+8/184 *: 19:09 22:24/22:29 4:45/5:04 9:13/11:13 16:22/16:54 18:16/18:19 19:06/19:09 19:44/19:59 20:14/20:21 21:36/21:40 23:27/23:42 0:49/0:51 1:44/2:00 2:44/2:45 3:34/3:44 4:20/4:24 4:17/4:45 5:28/5:30 5:55/5:58 6:24/6:27 6:50/6:52 7:04/7:08 7:20/7:23 8:00/8:25 10:10/10:15 13:45/13:48 14:42/14:54 17:37/17:40 19:50
+S <a href="https://forum.railwayz.info/viewtopic.php?t=271">Spalio geležinkelio (Leningradas) tarnybinis tvarkaraštis nuo 1990-05-27|October Railway staff timetable from 27 May 1990</a>
+T Sankt Peterburgas – Vilnius – Berlynas – Hanoveris|p. 30
+@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Visaginas;Vilnius;Gardinas;Balstogė;Varšuva;Poznanė;Berlynas;Hanoveris
+D Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Visaginas;Vilnius;Gardinas;Balstogė;Varšuva;Poznanė;Berlynas
+25 *: 23:40 3:55/4:05 5:55/6:00 7:15/7:45 8:22/8:24 10:25/11:00 14:57/15:37 17:52/18:10 21:17/21:25 1:30/1:35 7:06/9:20 14:01
+S <a href="https://forum.railwayz.info/viewtopic.php?t=271">Spalio geležinkelio (Leningradas) tarnybinis tvarkaraštis nuo 1990-05-27|October Railway staff timetable from 27 May 1990</a>
+T Hanoveris – Berlynas – Vilnius – Sankt Peterburgas|p. 30
+@ Hanoveris;Berlynas;Poznanė;Varšuva;Balstogė;Gardinas;Vilnius;Visaginas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+D Berlynas;Poznanė;Varšuva;Balstogė;Gardinas;Vilnius;Visaginas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+26 *: 17:01 21:38/22:38 3:25/3:30 7:40/7:47 11:03/11:22 17:53/18:33 20:17/20:40 22:40/22:42 23:20/23:40 1:05/1:15 5:05/5:15 9:40
+S <a href="https://forum.railwayz.info/viewtopic.php?t=271">Spalio geležinkelio (Leningradas) tarnybinis tvarkaraštis nuo 1990-05-27|October Railway staff timetable from 27 May 1990</a>
+T Ryga – Šiauliai – Kaunas – Vilnius – Varšuva – Berlynas|p. 31–34
+@ Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Jonava;Kaunas;Kaišiadorys;Vievis;Lentvaris;Vilnius;Gardinas;Balstogė;Varšuva;Poznanė;Berlynas
+D Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Jonava;Kaunas;Kaišiadorys;Vievis;Lentvaris;Vilnius|Vilnius;Gardinas;Balstogė;Varšuva;Poznanė;Berlynas
+622/25 *: 22:50 23:36/23:40 0:24/0:25 1:06/1:15 1:38/1:44 2:09/2:10 2:22/2:23 2:37/2:39 2:52/2:54 3:22/3:24 4:20/4:38 5:20/5:22 5:50/5:52 6:14/6:16 6:45/11:00 14:57/15:37 17:52/18:10 21:17/21:25 1:30/1:35 7:06
+S <a href="https://forum.railwayz.info/viewtopic.php?t=271">Spalio geležinkelio (Leningradas) tarnybinis tvarkaraštis nuo 1990-05-27|October Railway staff timetable from 27 May 1990</a>
+T Berlynas – Varšuva – Vilnius – Kaunas – Šiauliai – Ryga|p. 31–34
+@ Berlynas;Poznanė;Varšuva;Balstogė;Gardinas;Vilnius;Lentvaris;Vievis;Kaišiadorys;Kaunas;Jonava;Kėdainiai;Dotnuva;Gudžiūnai;Baisogala;Gimbogala;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+D Berlynas;Poznanė;Varšuva;Balstogė;Gardinas;Vilnius|Vilnius;Lentvaris;Vievis;Kaišiadorys;Kaunas;Jonava;Kėdainiai;Dotnuva;Gudžiūnai;Baisogala;Gimbogala;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+26/621 *: 22:38 3:25/3:30 7:40/7:47 11:03/11:22 17:53/18:33 20:17/22:20 22:42/22:44 23:03/23:05 23:30/23:32 0:11/0:29 1:28/1:30 1:57/1:59 2:14/2:16 2:30/2:31 2:43/2:44 2:58/3:01 3:16/3:20 3:42/3:52 4:28/4:29 5:15/5:19 6:06
+S <a href="https://forum.railwayz.info/viewtopic.php?t=271">Odesos geležinkelio tarnybinis tvarkaraštis nuo 1990-05-27|Odesa Railway staff timetable from 27 May 1990</a>
+T Karaliaučius – Kaunas – Vilnius – Kyjivas – Simferopolis|p. 248
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilkaviškis;Pilviškiai;Kazlų Rūda;Kaunas;Kaišiadorys;Vilnius;Benekainys;Gūdai;Lyda;Naujajelnia;Baranovičiai;Hancavičiai;Luninecas;Sarny;Korostenis;Kyjivas;Myronivka;Smila;Znamjanka;Oleksandrija;Dnipro;Zaporižia;Melitopolis;Džankojus;Simferopolis
+D Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilkaviškis;Pilviškiai;Kazlų Rūda;Kaunas;Kaišiadorys;Vilnius|Vilnius;Benekainys;Gūdai;Lyda;Naujajelnia;Baranovičiai;Hancavičiai;Luninecas;Sarny;Korostenis;Kyjivas;Myronivka;Smila;Znamjanka;Oleksandrija;Dnipro;Zaporižia;Melitopolis;Džankojus;Simferopolis
+194/259 *: 22:35 0:17/0:20 0:51/0:53 1:32/1:34 1:52/1:54 2:06/2:08 2:26/2:28 3:01/3:07 3:47/3:49 4:48/6:35 8:37/8:44 9:16/9:17 9:29/9:43 10:35/10:40 11:37/12:05 12:58/13:00 14:05/14:27 16:37/16:52 20:46/21:03 23:34/23:49 1:47/1:49 3:51/4:05 5:28/5:40 6:28/6:31 9:55/10:09 12:08/12:14 13:45/14:00 16:21/16:26 18:04
+S <a href="https://forum.railwayz.info/viewtopic.php?t=271">Odesos geležinkelio tarnybinis tvarkaraštis nuo 1990-05-27|Odesa Railway staff timetable from 27 May 1990</a>
+T Simferopolis – Kyjivas – Vilnius – Kaunas – Karaliaučius|p. 248
+@ Simferopolis;Džankojus;Melitopolis;Zaporižia;Dnipro;Oleksandrija;Znamjanka;Smila;Myronivka;Kyjivas;Korostenis;Sarny;Luninecas;Hancavičiai;Baranovičiai;Naujajelnia;Lyda;Gūdai;Bastūnai;Benekainys;Stasylos;Jašiūnai;Vilnius;Kaišiadorys;Kaunas;Kazlų Rūda;Pilviškiai;Vilkaviškis;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+D Simferopolis;Džankojus;Melitopolis;Zaporižia;Dnipro;Oleksandrija;Znamjanka;Smila;Myronivka;Kyjivas;Korostenis;Sarny;Luninecas;Hancavičiai;Baranovičiai;Naujajelnia;Lyda;Gūdai;Bastūnai;Benekainys;Stasylos;Jašiūnai;Vilnius|Vilnius;Kaišiadorys;Kaunas;Kazlų Rūda;Pilviškiai;Vilkaviškis;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+260/193 *: 21:10 23:15/23:24 2:06/2:16 3:51/4:01 6:40/6:52 10:13/10:15 10:56/11:10 12:33/12:45 14:32/14:35 16:53/17:08 20:01/20:16 23:28/23:39 1:44/1:58 3:09/3:11 4:00/4:15 5:11/5:14 6:12/6:30 6:42/6:50 7:06/7:07 7:25/7:26 6:40/6:46 7:00/7:26 7:55/14:28 15:27/15:29 16:08/16:14 16:51/16:53 17:11/17:13 17:29/17:31 17:51/17:53 18:33/18:35 19:05/19:08 20:46
+S <a href="https://forum.railwayz.info/viewtopic.php?t=271">Spalio geležinkelio (Leningradas) tarnybinis tvarkaraštis nuo 1990-05-27|October Railway staff timetable from 27 May 1990</a>
+T Karaliaučius – Kaunas – Vilnius – Adleris|p. 76–77
+@ Karaliaučius;Gvardeiskas;Znamenskas;Černiachovskas;Gusevas;Nesterovas;Kybartai;Kazlų Rūda;Kaunas;Vilnius;Maladečina;Minskas;Gomelis;Charkivas;Krasnodaras;Sočis;Adleris
+D Karaliaučius;Gvardeiskas;Znamenskas;Černiachovskas;Gusevas;Nesterovas;Kybartai;Kazlų Rūda;Kaunas;Vilnius|Vilnius;Maladečina;Minskas;Gomelis;Charkivas;Krasnodaras;Sočis;Adleris
+80/137 *: 15:20 15:56/15:58 16:11/16:13 16:48/16:50 17:18/17:20 17:40/17:42 17:54/17:56 18:36/18:38 19:11/19:16 21:07/22:54 1:30/1:36 2:51/3:06 8:02/8:18 19:49/20:15 11:11/11:21 18:28/18:53 19:49
