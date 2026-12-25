@@ -17,6 +17,16 @@ for yy,y in D['Y'].items():
         elif t['og']: kept.add(yy)
 print('KEPT',sorted(kept))
 page=page.replace('{{MW}}',str(D['M']['w'])).replace('{{MH}}',str(D['M']['h']))
+# svetainė tik lietuviška: iš šaltinių aprašų išmetamas angliškas tekstas
+def lt(s): return re.sub(r'(?:LTG Link, PDF|LTG Link) timetable, valid from 13 December 2026','LTG Link tvarkaraštis nuo 2026-12-13',re.sub(r'\{\{([^|{}]*)\|[^{}]*\}\}',r'{{\1|}}',re.sub(r'(<a [^>]*>[^<|]*)\|[^<|]*<',r'\1|<',s)))
+for y in D['Y'].values():
+    for t in y:
+        t['s']=lt(t['s'])
+        for r in t['tr']:
+            for i,v in enumerate(r):
+                if isinstance(v,list) and len(v)==2 and all(isinstance(q,str) for q in v): r[i]=v[:1]
+for y in D['N'].values():
+    for g in y: g['s']=g['s'][:1]
 _L=sorted({t['s'] for y in D['Y'].values() for t in y if t['s']});_I={x:i for i,x in enumerate(_L)};D['SS']=_L
 for y in D['Y'].values():
     for t in y: t['s']=_I[t['s']] if t['s'] else ''

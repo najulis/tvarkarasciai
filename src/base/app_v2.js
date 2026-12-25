@@ -1,15 +1,15 @@
 {
 const $=i=>document.getElementById(i),A=(u,t)=>`<a href="${u}">${t}</a>`,P=n=>`https://periodika.lv/viewerOpener?id=${n}&isArticle=true`;
-const X=(a,b)=>`<x lang="lt">${a}</x><x lang="en">${b}</x>`;
-let lang='lt';try{lang=localStorage.getItem('mz-lang')||'lt'}catch(e){}
-const L=(a,b)=>lang=='lt'?a:b,esc=t=>t.replace(/</g,'&lt;');
+
+
+const esc=t=>t.replace(/</g,'&lt;');
 const mm=t=>{const[a,b]=t.split(':');return a*60+ +b},hm=m=>{m=(m+1440)%1440;return String(m/60|0).padStart(2,'0')+':'+String(m%60).padStart(2,'0')};
-const dur=m=>L(`${m/60|0} val. ${m%60} min.`,`${m/60|0} h ${m%60} min`);
-const LTN={'Riga':'Ryga','Liepāja':'Liepoja','Berlin':'Berlynas','Paris':'Paryžius','London':'Londonas','Tallinn':'Talinas','Moscow':'Maskva','Leningrad':'Leningradas','St Petersburg':'Sankt Peterburgas','Königsberg':'Karaliaučius','Danzig':'Dancigas'},nm=n=>lang=='lt'?(LTN[n]||n):n;
-const lab=t=>{let[a,b]=t.split('|');if(b&&a.includes(', ')){const c=a.indexOf(', ');b=a.slice(0,c)+', '+b}t=lang=='lt'?a:(b||a);
- if(lang=='lt'){for(const[q,r]of[['Leave train','Atostogininkų'],['Leave','Atostogininkų'],['Latvian train','Latvijos traukinys'],['Lithuanian train','Lietuvos traukinys'],['Passenger','Keleivinis'],['Pass.','Keleiv.'],['Mixed','Mišrusis'],['Fast','Greitasis'],['Local','Vietinis'],['Mail','Pašto'],['Diesel','Dyzelinis'],['Night','Naktinis'],['Day','Dieninis'],['Lith.','Lietuvos'],['No.','Nr.'],['LV ','Latvijos ']])t=t.replace(q,r)}
- else t=t.replace('Nr.','No.').replace('LV ','Latvian ');return t};
-const src=t=>{if(lang=='en')return t.replace('rusų k.','in Russian').replace('Lietuvos geležinkelių tarnybinis tvarkaraštis','Lithuanian Railways staff timetable').replace(/Lietuvos geležinkeli[ųo]+ tvarkaraštis/g,'Lithuanian Railways timetable').replace('m. vasara<','<').replace('„Kelionių vadovas“','Kelionių vadovas travel guide').replace('m. trumpas tvarkaraštis','short timetable').replace('m. vasaros tarnybinis tvarkaraštis','summer staff timetable');
+const dur=m=>`${m/60|0} val. ${m%60} min.`;
+const LTN={'Riga':'Ryga','Liepāja':'Liepoja','Berlin':'Berlynas','Paris':'Paryžius','London':'Londonas','Tallinn':'Talinas','Moscow':'Maskva','Leningrad':'Leningradas','St Petersburg':'Sankt Peterburgas','Königsberg':'Karaliaučius','Danzig':'Dancigas'},nm=n=>(LTN[n]||n);
+const lab=t=>{let[a,b]=t.split('|');if(b&&a.includes(', ')){const c=a.indexOf(', ');b=a.slice(0,c)+', '+b}t=a;
+ {for(const[q,r]of[['Leave train','Atostogininkų'],['Leave','Atostogininkų'],['Latvian train','Latvijos traukinys'],['Lithuanian train','Lietuvos traukinys'],['Passenger','Keleivinis'],['Pass.','Keleiv.'],['Mixed','Mišrusis'],['Fast','Greitasis'],['Local','Vietinis'],['Mail','Pašto'],['Diesel','Dyzelinis'],['Night','Naktinis'],['Day','Dieninis'],['Lith.','Lietuvos'],['No.','Nr.'],['LV ','Latvijos ']])t=t.replace(q,r)}
+ return t};
+const src=t=>{
  for(const[a,b]of[['Official Russian railway guide, winter 1901–02','Oficialus Rusijos geležinkelių vadovas, 1901–1902 m. žiema'],['Official guide to railway, steamer and other passenger services, issue 15','Oficialus geležinkelių ir garlaivių vadovas, Nr. 15'],['Checked against the page image.','Patikrinta pagal puslapio vaizdą.'],['Checked against the page images.','Patikrinta pagal puslapių vaizdus.'],['Machine-read text, in local Libau and Riga time. The minutes for the evening departure from Riga are unreadable.','Kompiuterio atpažintas tekstas, vietos laikas. Vakarinio išvykimo iš Rygos minutės neįskaitomos.'],['Only one time is printed for each stop here.',''],['The Klaipėda departure of 13:23 may be a misreading.',''],['Trains to Šiauliai are not listed.',''],['Only departure times are printed for this station.','Šioje stotyje nurodytas tik išvykimo laikas.'],['Machine-read text.','Kompiuterio atpažintas tekstas.'],['(Old Style)','(senuoju stiliumi)'],['from 15 October 1901','nuo 1901 m. spalio 15 d.'],['Copied from a photograph of the original; the trains shown are those at Murawjewo West.','Perrašyta iš originalo nuotraukos.'],['Photograph of the original.','Originalo nuotrauka.'],['Poster “Fahrplan vom 10. Juli 1916”, Military Railway Directorate 8, Schaulen','Plakatas „Fahrplan vom 10. Juli 1916“, 8-oji karinė geležinkelių direkcija, Šiauliai'],['printed by J. Reylaender & Sohn, Tilsit','spausdino J. Reylaender & Sohn, Tilžė'],['Baltic Railway staff timetables','Pabaltijo geležinkelio tarnybiniai tvarkaraščiai'],['Baltic Railway staff timetable','Pabaltijo geležinkelio tarnybinis tvarkaraštis'],['Lithuanian Railways passenger timetable','Lietuvos geležinkelių keleivinis tvarkaraštis'],['Lithuanian Railways timetable','Lietuvos geležinkelių tvarkaraštis'],['Latvian Railways staff timetable','Latvijos geležinkelio tarnybinis tvarkaraštis'],['Latvian Railways notice, 30 March 1940','Latvijos geležinkelio skelbimas, 1940-03-30'],['Short passenger timetable of the USSR','Trumpas SSRS keleivinių traukinių tvarkaraštis'],['Latvian press, December 1934','Latvijos spauda, 1934 m. gruodis'],['Distances follow the 1991 edition.','Atstumai pagal 1991 m. leidimą.'],['Distances are from the 1975 and 1991 timetables.','Atstumai pagal 1975 ir 1991 m. tvarkaraščius.'],['Distances are from the 1916 poster and Soviet timetables.','Atstumai pagal 1916 m. plakatą ir sovietinius tvarkaraščius.'],['Distances are from the Soviet timetables.','Atstumai pagal sovietinius tvarkaraščius.'],['Distances are from the 1976 and 1990 timetables, and the one for Sodai is estimated.','Atstumai pagal 1976 ir 1990 m. tvarkaraščius, Sodų atstumas apytikris.'],['Scans from','Skenuota:'],['Other local trains may have run.',''],['The Riga–Klaipėda trains 681 and 682 are from the','Ryga–Klaipėda traukiniai 681 ir 682 pagal'],['1991 edition','1991 m. leidimą'],['LTG Link yearly timetable from 13 December 2026','LTG Link metinis tvarkaraštis nuo 2026-12-13'],['LTG Link timetable, valid from 13 December 2026','LTG Link tvarkaraštis nuo 2026-12-13'],['the track works timetable','kelio remonto tvarkaraštis'],['Check ','Prieš kelionę pasitikrinkite '],[' before you travel.','.'],['printed page','p.'],['pages ','p. '],['PDF page','PDF p.'],['page ','p. '],['tables ','lentelės '],['table ','lentelė '],['editions ','leidimai '],['trains ','traukiniai '],['printed in Lietuva','išspausdinta „Lietuvoje“'],['no. 14','Nr. 14'],[/, 28 May 1922/,', 1922-05-28'],['28 October 1875','1875-10-28'],['21 July 1877','1877-07-21'],['27 April 1887','1887-04-27'],['13 August 1941','1941-08-13'],['Riga and Bugeniai','Ryga ir Bugeniai'],['Radviliškis and Klaipėda','Radviliškis ir Klaipėda']])t=t.split(a).join(b);
  return t.replace(/ and /g,' ir ')};
 
@@ -224,22 +224,22 @@ const now=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Vilnius',dateStyle:'
 const clip=d=>d<'2026-12-23'?'2026-12-23':d>'2027-12-11'?'2027-12-11':d;
 let city='Vilnius',back=false,day=clip(now[0]);$('day').value=day;
 const C=['Vilnius','Kaunas','Klaipėda','Riga','Panevėžys','Telšiai','Šiauliai'];
-const nice=d=>new Date(d+'T12:00Z').toLocaleDateString(lang=='lt'?'lt-LT':'en-GB',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'});
+const nice=d=>new Date(d+'T12:00Z').toLocaleDateString('lt-LT',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'});
 function planner(){$('cities').innerHTML=C.map((c,i)=>`<button id="c${i}" data-c="${c}" aria-pressed="${c==city}">${nm(c)}</button>`).join('');
- $('swap').textContent=back?L('Rodyti iš Mažeikių','Show from Mažeikiai'):L('Rodyti į Mažeikius','Show to Mažeikiai');
+ $('swap').textContent=back?'Rodyti iš Mažeikių':'Rodyti į Mažeikius';
  const f=back?nm(city):'Mažeikiai',t=back?'Mažeikiai':nm(city),r=plan(city,back,day);$('ptitle').textContent=`${f} – ${t}, ${nice(day)}`;
  $('trips').innerHTML=r.map(j=>{const T=mm(j.b)-mm(j.a),s=j.x?[mm(j.x)-mm(j.a),mm(j.y)-mm(j.x),mm(j.b)-mm(j.y)]:[T];
-  return `<div class="trip"><div><div class="ends"><div><b>${j.a}</b><span>${f}</span></div><div><b>${j.b}</b><span>${t}</span></div></div><div class="leg" aria-hidden="true">${s.map((v,i)=>`<i${i==1?' class="g"':''} style="flex:${v}"></i>`).join('')}</div><small>${j.x?L(`Šiauliuose ${j.x}, toliau ${j.y}. Persėdimui ${s[1]>=60?dur(s[1]):s[1]+' min.'}`,`Šiauliai ${j.x}, onward ${j.y}. ${s[1]>=60?dur(s[1]):s[1]+' min'} to change.`)+' ':L('Be persėdimo. ','No change. ')}${L('Traukiniai','Trains')} ${j.n.join(L(' ir ',' and '))}</small></div><div class="d"><b>${dur(T)}</b></div></div>`}).join('')||`<p>${L('Šią dieną tinkamos kelionės nėra.','There is no suitable journey on this day.')}</p>`}
+  return `<div class="trip"><div><div class="ends"><div><b>${j.a}</b><span>${f}</span></div><div><b>${j.b}</b><span>${t}</span></div></div><div class="leg" aria-hidden="true">${s.map((v,i)=>`<i${i==1?' class="g"':''} style="flex:${v}"></i>`).join('')}</div><small>${j.x?`Šiauliuose ${j.x}, toliau ${j.y}. Persėdimui ${s[1]>=60?dur(s[1]):s[1]+' min.'}`+' ':'Be persėdimo. '}${'Traukiniai'} ${j.n.join(' ir ')}</small></div><div class="d"><b>${dur(T)}</b></div></div>`}).join('')||`<p>${'Šią dieną tinkamos kelionės nėra.'}</p>`}
 $('cities').addEventListener('click',e=>{const b=e.target.closest('button');if(b){city=b.dataset.c;planner();$(b.id).focus()}});
 $('swap').addEventListener('click',()=>{back=!back;planner()});$('day').addEventListener('change',e=>{if(e.target.value){day=clip(e.target.value);e.target.value=day;planner()}});
 function next(){let d=clip(now[0]),l=[],k=0;while(l.length<3&&k<4){const p=per(d);for(const r of p.out)if(runs(p,r,d)&&(d>now[0]||r.a>now[1]))l.push([d,r]);const q=new Date(d+'T12:00Z');q.setUTCDate(q.getUTCDate()+1);d=q.toISOString().slice(0,10);k++}
- $('next').innerHTML=l.slice(0,3).map(([q,r])=>`<li><b>${r.a}</b><span>${L(`į Šiaulius, atvyksta ${r.b}`,`to Šiauliai, arrives ${r.b}`)}${q==now[0]?'':`<br>${nice(q)}`}</span></li>`).join('')}
+ $('next').innerHTML=l.slice(0,3).map(([q,r])=>`<li><b>${r.a}</b><span>${`į Šiaulius, atvyksta ${r.b}`}${q==now[0]?'':`<br>${nice(q)}`}</span></li>`).join('')}
 
 /* ---------- then and now ---------- */
 function best(c){let m=1e9,r;for(const j of plan(c,false,'2027-02-02')){const v=mm(j.b)-mm(j.a);if(v<m){m=v;r=j}}return[m,r]}
 const past=[['Vilnius',332,'1976'],['Kaunas',363,'1962'],['Klaipėda',159,'1990'],['Riga',161,'1991'],['Liepāja',146,'1959']];
 function cmp(){$('cmp').innerHTML=past.map(([c,m,y])=>{const t=c=='Liepāja'?null:best(c),w=v=>`style="width:${v/3.63}%"`;
- return `<div><strong>${nm(c)}</strong><div class="bx"><u ${w(m)}></u><span><b>${dur(m)}</b> ${L('be persėdimo','direct')}, ${y}</span></div>${t?`<div class="bx n"><u ${w(t[0])}></u><span><b>${dur(t[0])}</b> ${L('šiandien','today')}</span></div>`:`<div class="bx z"><u></u><span>${L('šiandien traukiniu nepasiekiama','no train route today')}</span></div>`}</div>`}).join('')}
+ return `<div><strong>${nm(c)}</strong><div class="bx"><u ${w(m)}></u><span><b>${dur(m)}</b> ${'be persėdimo'}, ${y}</span></div>${t?`<div class="bx n"><u ${w(t[0])}></u><span><b>${dur(t[0])}</b> ${'šiandien'}</span></div>`:`<div class="bx z"><u></u><span>${'šiandien traukiniu nepasiekiama'}</span></div>`}</div>`}).join('')}
 
 /* ---------- photos ---------- */
 const F=n=>'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(n.replace(/ /g,'_')),PD=X('viešoji nuosavybė','public domain'),B3='CC BY-SA 3.0',U3='https://creativecommons.org/licenses/by-sa/3.0/',C0='CC0';
@@ -264,7 +264,7 @@ const G=[['p1901',X('„Bahnhof Morawjewo“. Vikitekoje atvirukas datuojamas 19
 ['p2014',X('Automotrisė 620M-010, 2014 m. kovo 4 d.','Railcar 620M-010, 4 March 2014.'),'Al1, '+C0,'620М-010,_Литва,_Тельшяйский_уезд,_станция_Мажейкяй_(Trainpix_93996).jpg'],
 ['p2021',X('Atstatytas kelias į Reņģę prie Auksūdžio, 2021 m. spalis.','The rebuilt line to Reņģe at Auksūdys, October 2021.'),'Vilensija, '+A(U3,B3),'Atstatytas_geležinkelis_Mažeikiai-Rengė.JPG'],
 ['p2024',X('Automotrisė 620Mc-020 prie pirmojo perono, 2024 m. kovo 6 d.','Railcar 620Mc-020 at platform 1, 6 March 2024.'),'Phil Richards, '+A('https://creativecommons.org/licenses/by-sa/2.0/','CC BY-SA 2.0'),'06.03.24_Mažeikiai_620Mc-020_(53583632843).jpg']];
-const cap=g=>`${g[1]}<small>${g[2]}. ${A(F(g[3]),'Wikimedia Commons')}</small>`,plain=h=>{const d=document.createElement('div');d.innerHTML=h;const q=d.querySelectorAll('x');return q.length?q[lang=='lt'?0:1].textContent:d.textContent};
+const cap=g=>`${g[1]}<small>${g[2]}. ${A(F(g[3]),'Wikimedia Commons')}</small>`,plain=h=>{const d=document.createElement('div');d.innerHTML=h;const q=d.querySelectorAll('x');return q.length?q[0].textContent:d.textContent};
 const SZ={p1901:[1144,709],p1905:[1144,875],p1915:[610,947],pgerm:[800,507],pcard2:[562,358],p1919:[562,353],pyard:[799,498],pinter:[1144,861],psod:[563,344],p1896:[1144,763],ppapile:[1001,610],pdabik:[562,368],plaiz:[562,375],pluse:[518,385],p2005:[1144,855],p2008:[1144,855],p2011:[562,368],p2012:[563,416],p2014:[1102,824],p2021:[563,416],p2024:[1144,758]};
 $('gal').innerHTML=G.map((g,i)=>`<figure><button data-i="${i}"><img src="${g[0]}.jpg" width="${SZ[g[0]][0]}" height="${SZ[g[0]][1]}" loading="lazy" alt=""></button><figcaption>${cap(g)}</figcaption></figure>`).join('');
 const pf=document.querySelectorAll('.pair figure');[[X('„Муравьево. Вокзалъ“, spalvintas XX a. pradžios atvirukas.','“Muravyovo. Station”, a tinted postcard from the early 20th century.'),PD,'Muravjovo_GS.jpg'],[X('Mažeikių stotis, 2006 m. rugsėjo 14 d.','Mažeikiai station, 14 September 2006.'),'Algirdas, '+A(U3,B3),'Mazeikiu_gelezinkelio_stotis,_2006-09-14.jpg']].forEach((g,i)=>pf[i].insertAdjacentHTML('beforeend',`<figcaption>${cap(['',...g])}</figcaption>`));
@@ -294,23 +294,23 @@ let bto=false;
 const wait=m=>m>=60?dur(m):m+' min.';
 /* total minutes along a chain of clock times, each later than the one before */
 const chain=l=>{let t=mm(l[0]),s=t;for(const x of l.slice(1)){let v=mm(x);v+=1440*Math.ceil((t-v)/1440);t=v}return[t-s,Math.floor(t/1440)]};
-const line=(a,b,d,plus,note)=>`<li><b>${a} – ${b}${plus?`<sup>+${plus} ${L('d.',plus>1?'days':'day')}</sup>`:''}</b><strong>${d}</strong>${note?`<small>${note}</small>`:''}</li>`;
+const line=(a,b,d,plus,note)=>`<li><b>${a} – ${b}${plus?`<sup>+${plus} ${'d.'}</sup>`:''}</b><strong>${d}</strong>${note?`<small>${note}</small>`:''}</li>`;
 const groups=l=>{const g=new Map();l.forEach(([c,h])=>g.set(c,(g.get(c)||'')+h));return[...g].map(([c,h])=>`<div class="grp"><h4>${nm(c)}</h4><ul>${h}</ul></div>`).join('')};
 function board(){const b=B[yr],x=J[yr]||{},dir=bto?'a':'d',k=bto?'i':'o';
  $('years').innerHTML=Object.keys(B).map(y=>`<button id="y${y}" data-y="${y}" aria-pressed="${y==yr}">${y}</button>`).join('');
  $('bfrom').setAttribute('aria-pressed',!bto);$('bto').setAttribute('aria-pressed',bto);
- $('bnote').textContent=L(...b.n);
+ $('bnote').textContent=b.n[0];
  const rows=b[dir].concat((E[yr]||{})[dir]||[]).sort((p,q)=>rank(p[2])-rank(q[2])||mm(p[0])-mm(q[0]));
  $('direct').innerHTML=groups(rows.map(r=>{const ap=r[3].startsWith('about'),o=r[3].replace('about ',''),l=bto?[o,r[0]]:[r[0],o],[m,p]=chain(l),of=(OFF[yr]||{})[r[2]]||0,t=m+(bto?of:-of),bad=yr=='1934'&&r[2]=='Klaipėda'&&bto;
-  return[r[2],line((ap?'~':'')+l[0],l[1],bad?L('trukmė neaiški','duration unclear'):(ap?'~':'')+dur(t),p,lab(r[4]||''))]}));
- let far;if(yr=='2026')far=C.filter(c=>c!='Šiauliai').flatMap(c=>plan(c,bto,'2027-02-02').map(j=>[c,line(j.a,j.b,dur(mm(j.b)-mm(j.a)),0,`Šiauliai ${j.x} – ${j.y}, ${L('laukti','wait')} ${wait(mm(j.y)-mm(j.x))}`)]));
+  return[r[2],line((ap?'~':'')+l[0],l[1],bad?'trukmė neaiški':(ap?'~':'')+dur(t),p,lab(r[4]||''))]}));
+ let far;if(yr=='2026')far=C.filter(c=>c!='Šiauliai').flatMap(c=>plan(c,bto,'2027-02-02').map(j=>[c,line(j.a,j.b,dur(mm(j.b)-mm(j.a)),0,`Šiauliai ${j.x} – ${j.y}, ${'laukti'} ${wait(mm(j.y)-mm(j.x))}`)]));
  else far=(x[k]||[]).map(([c,a,v,z,of])=>{const[m,p]=chain([a,...v.flatMap(q=>q[2]?[q[1],q[2]]:[q[1]]),z]),t=m+(bto?of:-of);
-  return[c,line(a,z,dur(t),p,v.map(q=>`${nm(q[0])} ${q[1]}${q[2]?` – ${q[2]}, ${L('laukti','wait')} ${wait(chain([q[1],q[2]])[0])}`:''}`).join('<br>'))]});
- $('far').innerHTML=groups(far)||`<p>${L('Šių metų šaltiniuose tolesnių traukinių laikų nerasta.','No onward train times were found in the sources for this year.')}</p>`;
- $('farn').textContent=far.length&&yr!='2026'?L('Tai rasti galimi variantai, nebūtinai visi ir ne visada greičiausi.','These are the connections found, not necessarily all of them or the fastest.'):'';
- $('clock').textContent=TN[yr]?L(...TN[yr]):'';
- const pages=x.p?L(`; persėdimai: p. ${x.p}`,`; onward trains: p. ${x.p}`):x.s?L('; persėdimai: ','; onward trains: ')+x.s:'';
- $('bsrc').innerHTML=L('Šaltinis: ','Source: ')+src(b.s).replace(/\.\s*$/,'')+pages+'.'}
+  return[c,line(a,z,dur(t),p,v.map(q=>`${nm(q[0])} ${q[1]}${q[2]?` – ${q[2]}, ${'laukti'} ${wait(chain([q[1],q[2]])[0])}`:''}`).join('<br>'))]});
+ $('far').innerHTML=groups(far)||`<p>${'Šių metų šaltiniuose tolesnių traukinių laikų nerasta.'}</p>`;
+ $('farn').textContent=far.length&&yr!='2026'?'Tai rasti galimi variantai, nebūtinai visi ir ne visada greičiausi.':'';
+ $('clock').textContent=TN[yr]?TN[yr][0]:'';
+ const pages=x.p?`; persėdimai: p. ${x.p}`:x.s?'; persėdimai: '+x.s:'';
+ $('bsrc').innerHTML='Šaltinis: '+src(b.s).replace(/\.\s*$/,'')+pages+'.'}
 $('bfrom').addEventListener('click',()=>{bto=false;board()});$('bto').addEventListener('click',()=>{bto=true;board()});
 $('years').addEventListener('click',e=>{const t=e.target.closest('button');if(t){yr=t.dataset.y;board();$(t.id).focus()}});
 
@@ -327,11 +327,11 @@ function graph(el,st,trains,H){const W=el.clientWidth||340,sm=W<560,l=sm?88:120,
 const cell=v=>v?v.replace('/','<br>'):'';
 $('tsel').addEventListener('change',e=>{tab=e.target.value;table()});
 function table(){const x=T[tab],n=x.st.length,a=x.st[0][0],z=x.st[n-1][0],km=x.st.map(q=>q[2]);
- $('tsel').innerHTML=Object.entries(T).map(([k,v])=>`<option value="${k}"${k==tab?' selected':''}>${v.y}: ${L(...v.b)}</option>`).join('');
- $('ttitle').textContent=L(...x.t);$('tnote').textContent=L(...x.n);$('tsrc').innerHTML=L('Šaltinis: ','Source: ')+src(x.s);
- $('tgraph').setAttribute('aria-label',L('Traukinių grafikas: ','Train graph: ')+L(...x.t));$('tdet').hidden=!x.i.length;$('tscan').innerHTML=x.i.map(i=>`<img src="${i[0]}" alt="${L('Originalaus tvarkaraščio vaizdas','Scan of the original timetable')}" loading="lazy">`).join('');
+ $('tsel').innerHTML=Object.entries(T).map(([k,v])=>`<option value="${k}"${k==tab?' selected':''}>${v.y}: ${v.b[0]}</option>`).join('');
+ $('ttitle').textContent=x.t[0];$('tnote').textContent=x.n[0];$('tsrc').innerHTML='Šaltinis: '+src(x.s);
+ $('tgraph').setAttribute('aria-label','Traukinių grafikas: '+x.t[0]);$('tdet').hidden=!x.i.length;$('tscan').innerHTML=x.i.map(i=>`<img src="${i[0]}" alt="${'Originalaus tvarkaraščio vaizdas'}" loading="lazy">`).join('');
  const hd=(m,g,s)=>`<th colspan="${m}" style="text-align:center;border-bottom-width:1px">→ ${nm(g)}${s}</th>`;
- $('ttable').innerHTML=`<table><thead><tr><th rowspan="2">${L('Stotis','Station')}</th><th rowspan="2">${x.u=='versts'?L('varstai','versts'):'km'}</th>${hd(x.dn.length,z,L(', skaityti žemyn',', read down'))}${hd(x.up.length,a,L(', skaityti aukštyn',', read up'))}</tr><tr>${x.dn.concat(x.up).map(k=>`<th>${lab(k[0])}</th>`).join('')}</tr></thead><tbody>${x.st.map((q,i)=>`<tr${q[3]?' class="m"':''}><td>${nm(q[0])}${q[1]?`<small>${q[1]}</small>`:''}</td><td>${q[2]}</td>${x.dn.map(k=>`<td>${cell(k[1][i])}</td>`).join('')}${x.up.map(k=>`<td>${cell(k[1][n-1-i]).split('<br>').reverse().join('<br>')}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+ $('ttable').innerHTML=`<table><thead><tr><th rowspan="2">${'Stotis'}</th><th rowspan="2">${x.u=='versts'?'varstai':'km'}</th>${hd(x.dn.length,z,', skaityti žemyn')}${hd(x.up.length,a,', skaityti aukštyn')}</tr><tr>${x.dn.concat(x.up).map(k=>`<th>${lab(k[0])}</th>`).join('')}</tr></thead><tbody>${x.st.map((q,i)=>`<tr${q[3]?' class="m"':''}><td>${nm(q[0])}${q[1]?`<small>${q[1]}</small>`:''}</td><td>${q[2]}</td>${x.dn.map(k=>`<td>${cell(k[1][i])}</td>`).join('')}${x.up.map(k=>`<td>${cell(k[1][n-1-i]).split('<br>').reverse().join('<br>')}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
  graph($('tgraph'),x.st,x.dn.map(k=>({n:k[0],t:k[1],d:km})).concat(x.up.map(k=>({n:k[0],t:k[1],d:[...km].reverse(),up:1}))),innerWidth<560?300:380)}
 
 /* ---------- map ---------- */
