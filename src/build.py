@@ -160,7 +160,7 @@ for k,t in T.items():
             add(y,' – '.join(ends),t['s'],'',st,trs)
 # timetables still in force in the next calendar year: Vilnius-Kaunas trains only
 import copy
-CAR=[('1985','1986','1985-06-02','1986-05-31',0),('1988','1989','1988-05-29','1989-05-27',-60),('1990','1991','1990-05-27','1991-05-25',0),('1992','1993','1992-05-31','1993-05-22',0),('1994','1995','1994-05-29','1995-05-27',0),('1996','1997','1996-06-02','1997-05-31',0),('2008','2009','2008-05-25','2009-05-30',0),('2010','2011','2010-05-30','2011-05-28',0),('2013','2014','2013-05-26','2014-05-31',0),('2016','2015','2015-12-13','',0)]
+CAR=[('1985','1986','1985-06-02','1986-05-31',0),('1988','1989','1988-05-29','1989-05-27',-60),('1990','1991','1990-05-27','1991-05-25',0),('1991','1992','1991-06-02','1992-05-30',0),('1992','1993','1992-05-31','1993-05-22',0),('1994','1995','1994-05-29','1995-05-27',0),('1996','1997','1996-06-02','1997-05-31',0),('2008','2009','2008-05-25','2009-05-30',0),('2010','2011','2010-05-30','2011-05-28',0),('2013','2014','2013-05-26','2014-05-31',0),('2016','2015','2015-12-13','',0)]
 def sh(x,d):
     if not d or not x: return x
     r=[]
@@ -173,8 +173,8 @@ for a,b,f,u,d in CAR:
     n=0
     for t in list(Y[a]):
         st=t['st']
-        if 'Vilnius' not in st or 'Kaunas' not in st: continue
-        if a!='1990' and not(st[0] in OK and st[-1] in OK): continue
+        if a=='1991' and t.get('cy') or 'Vilnius' not in st or 'Kaunas' not in st: continue
+        if a not in('1990','1991') and not(st[0] in OK and st[-1] in OK): continue
         i,j=st.index('Vilnius'),st.index('Kaunas')
         c=copy.deepcopy(t);c['tr']=[r for r in c['tr'] if max(i,j)<len(r[2]) and r[2][i] and r[2][j]]
         have={r[0] for q in Y.get(b,[]) if 'Vilnius' in q['st'] and 'Kaunas' in q['st'] for r in q['tr']}-{x[0] for x in c['tr']}|{r[0] for q in Y.get(b,[]) if not q.get('cy') and 'Vilnius' in q['st'] and 'Kaunas' in q['st'] for r in q['tr']}
@@ -221,7 +221,7 @@ for a,b,f,u,d in CAR2:
     for t in list(Y[a]):
         if t.get('cy'): continue
         st=t['st'];c=copy.deepcopy(t)
-        if any(s in bad for s in st) or (b=='1979' and st[0] in FOR and st[-1] in FOR and (st[0],st[-1]) in pairs) or ((st[0] in B or st[-1] in B) and (st[0],st[-1]) in pairs): sk+=len(t['tr']);continue
+        if any(s in bad and not(a=='1991' and s in (t.get('of') or {})) for s in st) or (b=='1979' and st[0] in FOR and st[-1] in FOR and (st[0],st[-1]) in pairs) or ((st[0] in B or st[-1] in B) and (st[0],st[-1]) in pairs): sk+=len(t['tr']);continue
         # the year's own short book leaves out Panevėžys: keep the detailed row, only for journeys the short one cannot answer
         if ('Panevėžys' in st or b=='1975') and int(b)<1990:
             for r in c['tr']:
