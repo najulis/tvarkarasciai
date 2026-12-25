@@ -24,7 +24,7 @@ for y in D['Y'].values():
         t['s']=lt(t['s'])
         for r in t['tr']:
             for i,v in enumerate(r):
-                if isinstance(v,list) and len(v)==2 and all(isinstance(q,str) for q in v): r[i]=v[:1]
+                if i!=2 and isinstance(v,list) and len(v)==2 and all(isinstance(q,str) for q in v): r[i]=v[:1]
 for y in D['N'].values():
     for g in y: g['s']=g['s'][:1]
 _L=sorted({t['s'] for y in D['Y'].values() for t in y if t['s']});_I={x:i for i,x in enumerate(_L)};D['SS']=_L

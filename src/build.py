@@ -161,7 +161,7 @@ def add(y,t,src,p,st,tr,of=None,dp=None):
     for r,o in zip(tr,out):
         if o[3]: r.append([u.index(k) for k in o[3]])
     Y.setdefault(y,[]).append({'t':t,'s':src,'p':p,'st':[names[k] for k in u],'o':[old[k] for k in u] if any(old[k] for k in u) else 0,'tr':tr,**({'of':of} if of else {}),**({'dp':dp} if dp else {})})
-for f in ['1861','1862','1863','1864','1865','1866','1868','1869','1870','1871','1872','1873','1874','1875','1876','1877','1878','1879','1880','1881','1882','1883','1884','1885','1886','1887','1888','1889','1890','1891','1892','1893','1894','1895','1896','1897','1898','1899','1900','1902','1903','1904','1905','1906','1907','1908','1909','1910','1911','1912','1913','1914','1917','1919p','1920','1920p','1921','1922','1922p','1923','1923p','1924','1924p','1925','1925p','1926','1926p','1927','1927p','1928','1928p','1929','1929p','1930','1930p','1931','1931p','1932','1932p','1933','1933p','1934','1934p','1935','1935p','1936','1936p','1937','1937p','1938','1938p','1939','1939k','1939p','1940','1941','lv1941','1941k','1942','1943','1944','1945','1946','1947','1948','1949','1950','1957','1958','1959','1960','1961','1962','1963','1964','1965','uk1966','1967','1969','1971p','uzn1971','1972','uk1972','1973','uk1973','1974','1975','1976','1977','1978','1979','1980','1981','1982','1983','1984','1985','1986','1987','1988','1989','lv1989','1990','ok1990','pl1991','od1991','mb1991','okt1991','lv1986u','pd1979','pd1982','1992','f1992','f2014','f2020','pl1992','pl1993','rc1993','1994','1995','rc1995','1996','by1994','by1996','rc1996','1997','rc1997','pl1998','rc1998','pl1999','rc1999','pl2000','rc2000','2001','by2001','2002','by2002','2003','lv2003','2004','lv2004','2005','lv2005','2006','lv2006','2007','2008','2009','by2009','rc2009','2010','rc2010','2011','by2011','rc2011','2012','by2012','rc2012','2013','by2013','rc2013','2014','by2014','rc2014','2015','rc2015','2016','2017','2018','2019','2020','lt2020','by2016','by2017','by2018','by2019','by2020','2021','lt2021','2022','2023','2024l','2025l','2026h','2026l','2026t','kgd1996']:
+for f in ['1861','1862','1863','1864','1865','1866','1868','1869','1870','1871','1872','1873','1874','1875','1876','1877','1878','1879','1880','1881','1882','1883','1884','1885','1886','1887','1888','1889','1890','1891','1892','1893','1894','1895','1896','1897','1898','1899','1900','1902','1903','1904','1905','1906','1907','1908','1909','1910','1911','1912','1913','1914','1917','1919p','1920','1920p','1921','1922','1922p','1923','1923p','1924','1924p','1925','1925p','1926','1926p','1927','1927p','1928','1928p','1929','1929p','1930','1930p','1931','1931p','1932','1932p','1933','1933p','1934','1934p','1935','1935p','1936','1936p','1937','1937p','1938','1938p','1939','1939k','1939p','1940','1941','lv1941','1941k','1942','1943','1944','1945','1946','1947','1948','1949','1950','1957','1958','1959','1960','1961','1962','1963','1964','1965','uk1966','1967','1969','1971p','uzn1971','1972','uk1972','1973','uk1973','1974','1975','1976','1977','1978','1979','1980','1981','1982','1983','1984','1985','1986','1987','1988','1989','lv1989','1990','ok1990','pl1991','od1991','mb1991','okt1991','lv1986u','pd1979','pd1982','1992','f1992','f2014','f2012','f2013','f2020','pl1992','pl1993','rc1993','1994','1995','rc1995','1996','by1994','by1996','rc1996','1997','rc1997','pl1998','rc1998','pl1999','rc1999','pl2000','rc2000','2001','by2001','2002','by2002','2003','lv2003','2004','lv2004','2005','lv2005','2006','lv2006','2007','2008','2009','by2009','rc2009','2010','rc2010','2011','by2011','rc2011','2012','by2012','rc2012','2013','by2013','rc2013','2014','by2014','rc2014','2015','rc2015','2016','2017','2018','2019','2020','lt2020','by2016','by2017','by2018','by2019','by2020','2021','lt2021','2022','2023','2024l','2025l','2026h','2026l','2026t','kgd1996']:
     cur=None
     def flush():
         if cur: add(*cur)
@@ -241,6 +241,7 @@ def sh(x,d):
     return '/'.join(r)
 nz=lambda x:re.sub(r'^[A-Z]*0*','',x).strip('*')
 OK={'Vilnius','Kaunas','Naujoji Vilnia','Elektrodepas','Kena','Kybartai'}
+DP14=[]
 for a,b,f,u,d in CAR:
     n=0
     for t in list(Y[a]):
@@ -250,7 +251,10 @@ for a,b,f,u,d in CAR:
         i,j=st.index('Vilnius'),st.index('Kaunas')
         c=copy.deepcopy(t);c['tr']=[r for r in c['tr'] if max(i,j)<len(r[2]) and r[2][i] and r[2][j]]
         have={r[0] for q in Y.get(b,[]) if 'Vilnius' in q['st'] and 'Kaunas' in q['st'] for r in q['tr']}-{x[0] for x in c['tr']}|{r[0] for q in Y.get(b,[]) if not q.get('cy') and 'Vilnius' in q['st'] and 'Kaunas' in q['st'] for r in q['tr']}
-        c['tr']=[r for r in c['tr'] if nz(r[0]) not in {nz(h) for h in have}]
+        if b=='2014':  # the 2014 list gives end times only: keep the 2013 stops for the stations between
+            w=copy.deepcopy(c);w['tr']=[r for r in w['tr'] if i<j or nz(r[0]) in {nz(h) for h in have}]
+            if w['tr']: w['cy']=[f,u];w['dp']=['Kaunas','Vilnius'];DP14.append(w)
+        c['tr']=[r for r in c['tr'] if nz(r[0]) not in {nz(h) for h in have} and not(b=='2014' and i<j)]
         if not c['tr']: continue
         for r in c['tr']: r[2]=[sh(x,d) for x in r[2]]
         c['cy']=[f,u];n+=len(c['tr']);Y.setdefault(b,[]).append(c)
@@ -293,6 +297,13 @@ for a,b,f,u,d in CAR2:
     for t in list(Y[a]):
         if t.get('cy'): continue
         st=t['st'];c=copy.deepcopy(t)
+        if b=='2014':
+            if t.get('p')=='s' or 'Šeštokai' in st: continue  # ran only until 2013-09-30
+            if {'Vilnius','Kaunas'}<=set(st): continue  # already carried above
+            for r in c['tr']:
+                m=[(q,x) for q in own+prev for x in q['tr'] if same(st,r,q,x)]
+                k=[s for i,s in enumerate(st) if i<len(r[2]) and r[2][i]];dp=[s for q,x in m for s in q['st']]
+                if len(m)==1 and len(k)>len(dp) and not{'Vilnius','Kaunas'}<=set(k): w=copy.deepcopy(c);w['tr']=[copy.deepcopy(r)];w['cy']=[f,u];w['dp']=dp;DP14.append(w);print('dp14',r[0])
         if any(s in bad and not(a=='1991' and s in (t.get('of') or {})) for s in st) or (b=='1979' and st[0] in FOR and st[-1] in FOR and (st[0],st[-1]) in pairs) or ((st[0] in B or st[-1] in B) and (st[0],st[-1]) in pairs): sk+=len(t['tr']);continue
         # the year's own short book leaves out Panevėžys: keep the detailed row, only for journeys the short one cannot answer
         if ('Panevėžys' in st or b=='1975') and int(b)<1990:
@@ -312,7 +323,7 @@ for a,b,f,u,d in CAR2:
         for r in c['tr']: r[2]=[x if s in B and B[s]==-60 and d else sh(x,d) for s,x in zip(st,r[2])]
         c['cy']=[f,u];n+=len(c['tr']);Y.setdefault(b,[]).append(c)
     print('carry2',a,b,n,'skipped',sk,'bad',bad)
-for b,w in DPX: Y[b].append(w)
+for b,w in DPX+[('2014',w) for w in DP14]: Y[b].append(w)
 print('no split',[(y,n) for y in SPL for n in SPL[y] if (y,n) not in DONE])
 J={y:Y[y] for y in sorted(Y)}
 J['1935']=[t for t in J['1935'] if '1935-05' not in t['s']]

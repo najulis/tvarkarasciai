@@ -1,5 +1,46 @@
 Y 2014
-S <a href="https://www.miestai.net/forumas/forum/bendrosios-diskusijos/infrastrukt%C5%ABra-ir-pramon%C4%97/b%C4%97ginis-transportas/15686-naujas-2014-2015-m-keleivini%C5%B3-traukini%C5%B3-tvarkara%C5%A1tis">miestai.net</a>
+S <a href="https://www.miestai.net/forumas/forum/bendrosios-diskusijos/infrastrukt%C5%ABra-ir-pramon%C4%97/b%C4%97ginis-transportas/14405-naujas-2013-2014-m-keleivini%C5%B3-traukini%C5%B3-tvarkara%C5%A1tis">miestai.net forumas, 2013–2014 m. tvarkaraštis</a>
+T Vilnius – Klaipėda|
+@ Vilnius;Šiauliai;Klaipėda
+781: 11:30 13:34/13:39 15:10
+T Klaipėda – Vilnius|
+@ Klaipėda;Šiauliai;Vilnius
+782: 12:15 13:47/13:52 15:55
+S <a href="http://stotis.lt/traukiniu/tvarkarasciai/?dstation=Vilnius&astation=Klaipeda">stotis.lt, 2014-07-24</a>
 T Vilnius – Klaipėda|
 @ Vilnius;Klaipėda
-781: 11:30 15:10
+17: 6:45 11:25
+21: 17:40 22:20
+S <a href="http://stotis.lt/traukiniu/tvarkarasciai/?dstation=Vilnius&astation=Kaunas">stotis.lt, 2014-07-25</a>
+T Vilnius – Kaunas|
+@ Vilnius;Kaunas
+751 12345: 4:48 5:55
+871: 4:56 6:38
+821: 6:20 7:37
+823: 7:30 8:49
+873: 8:47 10:25
+753: 9:45 10:50
+825: 10:25 11:38
+827: 11:13 12:29
+875: 11:40 13:16
+755: 12:25 13:30
+829: 14:05 15:20
+877: 14:50 16:27
+757: 15:57 17:04
+759: 16:30 17:35
+879: 16:45 18:27
+761: 17:30 18:39
+831: 17:52 19:20
+881: 18:30 20:12
+833: 19:52 21:09
+835 123457: 20:57 22:26
+S <a href="https://www.miestai.net/forumas/forum/bendrosios-diskusijos/infrastrukt%C5%ABra-ir-pramon%C4%97/b%C4%97ginis-transportas/15686-naujas-2014-2015-m-keleivini%C5%B3-traukini%C5%B3-tvarkara%C5%A1tis">miestai.net forumas, 2014–2015 m. tvarkaraštis</a>
+T Rokiškis – Panevėžys|
+@ Rokiškis;Panevėžys
+619: 5:33 6:57
+T Rokiškis – Panevėžys – Šiauliai|
+@ Rokiškis;Panevėžys;Šiauliai
+629: 16:25 17:49/17:50 19:20
+T Varėna – Vilnius|
+@ Varėna;Vilnius
+–: 19:00 20:40

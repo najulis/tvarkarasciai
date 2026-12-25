@@ -1,0 +1,37 @@
+Y 2012
+S <a href="http://www.zemaiciolaikrastis.lt/lt/keliajantiems/traukiniu-tvarkarastis.html">Laikraštis „Žemaitis“, Plungės tvarkaraštis nuo 2011-05-29</a> <a href="http://www.kedainiai.lt/go.php/lit/Traukiniu_tvarkarastis/618">Kėdainių savivaldybė, 2012-02-15</a>
+T Vilnius – Klaipėda|
+@ Vilnius;Kėdainiai;Plungė;Klaipėda
+17: 6:45 8:16/8:18 10:29/10:31 11:18
+19: 9:44 11:20/11:22 13:44/13:46 14:37
+21: 17:30 19:01/19:03 21:14/21:16 22:03
+T Klaipėda – Vilnius|
+@ Klaipėda;Plungė;Kėdainiai;Vilnius
+18: 6:50 7:38/7:40 9:56/9:58 11:33
+20: 11:48 12:35/12:37 14:50/14:52 16:27
+22: 17:15 18:06/18:08 20:21/20:23 22:02
+S <a href="http://www.zemaiciolaikrastis.lt/lt/keliajantiems/traukiniu-tvarkarastis.html">Laikraštis „Žemaitis“, Plungės tvarkaraštis nuo 2011-05-29</a>
+T Radviliškis – Klaipėda|
+@ Radviliškis;Plungė;Klaipėda
+623: 6:10 8:12/8:14 9:25
+625: 15:16 17:22/17:24 18:39
+T Klaipėda – Radviliškis|
+@ Klaipėda;Plungė;Radviliškis
+624: 8:15 9:31/9:33 11:42
+626: 15:10 16:20/16:22 18:28
+S <a href="https://www.miestai.net/forumas/forum/bendrosios-diskusijos/infrastrukt%C5%ABra-ir-pramon%C4%97/b%C4%97ginis-transportas/11423-naujas-2011-met%C5%B3-keleivini%C5%B3-traukini%C5%B3-eismo-tvarkara%C5%A1tis">miestai.net forumas, 2011–2012 m. tvarkaraštis</a>
+T Marijampolė – Kaunas|
+@ Marijampolė;Kazlų Rūda;Kaunas
+–: 5:31 6:01 6:46
+T Kybartai – Kaunas|
+@ Kybartai;Kaunas
+694: 10:00 11:30
+T Kaunas – Vilnius|
+@ Kaunas;Vilnius
+814: 8:08 9:21
+878: 9:09 10:39
+880: 10:56 12:41
+T Vilnius – Vilniaus oro uostas|
+@ Vilnius;Vilniaus oro uostas
+907: 9:17 9:24
+909: 10:38 10:45
