@@ -1,5 +1,8 @@
 # Laikraščių žinutės, kuriose nurodytas tik išvykimo arba tik atvykimo laikas
 # S nuoroda|LT|EN|nuotrauka;  numeris[*]: stotis atvykimas/išvykimas; ...  (* – ne kasdien, S – sekmadieniais)
+Y 1860
+S https://periodika.lv/viewerOpener?id=61458660&isArticle=true|„Libausche Zeitung“, 1860 m. spalio 13 d.: pirmasis žinomas traukinys į Vilnių, vienkartinis caro traukinys 1860 m. spalio 1 d. (iš Carskoje Selo išvyko rugsėjo 30 d. 18:30)|Libausche Zeitung, 13 October 1860|n1860
+–*: Daugpilis -/10:40; Vilnius 16:00/-
 Y 1867
 S https://periodika.lv/viewerOpener?id=54691719&isArticle=true|„Rigasche Zeitung“, 1867 m. sausio 16 d.: nuo 1866 m. lapkričio pakeistas tvarkaraštis; nurodyti tik Sankt Peterburgo laikai|Rigasche Zeitung, 16 January 1867|n1867
 –: Sankt Peterburgas -/13:00; Daugpilis -/-; Vilnius -/-; Kaunas -/-; Eitkūnai -/-
@@ -17,6 +20,29 @@ S https://periodika.lv/viewerOpener?id=81548102&isArticle=true|„Baltische Post
 –: Ryga -/23:05; Mažeikiai -/-; Kaišiadorys -/-; Kaunas -/-; Eitkūnai -/-
 –: Ryga -/15:19; Mažeikiai -/-
 –: Daugpilis -/22:23; Vilnius -/-; Kaunas -/-; Eitkūnai -/-
+Y 1885
+S https://www.epaveldas.lt/preview?id=C1B0004271858-1885-Birz.11|„Виленский вестник“ (Vilnius), 1885 m. birželio 11 d.: tvarkaraštis nuo gegužės 2 d.; tik Vilniaus stoties laikai, vietinis laikas|Vilensky Vestnik, 11 June 1885|n1885
+2: Vilnius -/5:15; Švenčionėliai -/-; Daugpilis -/-; Pskovas -/-; Sankt Peterburgas -/-
+6: Vilnius -/13:45; Švenčionėliai -/-; Daugpilis -/-; Pskovas -/-; Sankt Peterburgas -/-
+4: Vilnius -/23:22; Švenčionėliai -/-; Daugpilis -/-; Pskovas -/-; Sankt Peterburgas -/-
+3: Vilnius -/8:31; Lentvaris -/-; Gardinas -/-; Balstogė -/-; Varšuva -/-
+5: Vilnius -/14:50; Lentvaris -/-; Gardinas -/-; Balstogė -/-; Varšuva -/-
+1: Vilnius -/2:10; Kaišiadorys -/-; Kaunas -/-
+3: Vilnius -/7:56; Kaišiadorys -/-; Kaunas -/-
+5: Vilnius -/14:13; Kaišiadorys -/-; Kaunas -/-
+5: Vilnius -/0:10; Minskas -/-
+3: Vilnius -/15:20; Lyda -/-
+1: Sankt Peterburgas -/-; Pskovas -/-; Daugpilis -/-; Švenčionėliai -/-; Vilnius 2:00/-
+3: Sankt Peterburgas -/-; Pskovas -/-; Daugpilis -/-; Švenčionėliai -/-; Vilnius 7:31/-
+5: Sankt Peterburgas -/-; Pskovas -/-; Daugpilis -/-; Švenčionėliai -/-; Vilnius 13:53/-
+6: Varšuva -/-; Balstogė -/-; Gardinas -/-; Lentvaris -/-; Vilnius 12:35/-
+4: Varšuva -/-; Balstogė -/-; Gardinas -/-; Lentvaris -/-; Vilnius 22:33/-
+2: Kaunas -/-; Kaišiadorys -/-; Vilnius 5:05/-
+6: Kaunas -/-; Kaišiadorys -/-; Vilnius 13:15/-
+4: Kaunas -/-; Kaišiadorys -/-; Vilnius 23:02/-
+6: Minskas -/-; Vilnius 22:10/-
+4: Lyda -/-; Vilnius 12:15/-
+7: Daugpilis -/-; Vilnius 19:42/-
 Y 1911
 S https://periodika.lv/viewerOpener?id=85583255&isArticle=true|„Baltische Post“, 1911 m. vasario 23 d.: vasaros tvarkaraštis nuo balandžio 18 d.; Sankt Peterburgo laikas|Baltische Post, 23 February 1911|n1911
 –: Ryga -/20:00; Daugpilis -/-; Vilnius -/-; Kaunas -/-; Kybartai -/-
@@ -28,6 +54,10 @@ S https://periodika.lv/viewerOpener?id=85583255&isArticle=true|„Baltische Post
 5: Ryga -/21:35; Mažeikiai -/-; Liepoja -/-
 4: Liepoja -/-; Mažeikiai -/-; Ryga 8:35/-
 6: Liepoja -/-; Mažeikiai -/-; Ryga 18:24/-
+Y 1919
+S https://www.epaveldas.lt/preview?id=C1B0004636275-1919-Nr51|„Nasz Kraj“ (Vilnius), 1919 m. birželio 24 d.: traukinys nuo birželio 18 d.; dėl suardyto tilto į Vilnių reikėjo persėsti Lentvaryje|Nasz Kraj, 24 June 1919|n1919v
+–: Varšuva -/15:55; Balstogė 22:15/-; Gardinas -/-; Lentvaris 7:45/-
+–: Lentvaris -/11:15; Gardinas -/-; Balstogė 19:50/-; Varšuva 0:40/-
 Y 1920
 S https://www.epaveldas.lt/preview?id=C1B0004637807-1920-42|„Głos Litwy“, 1920 m. Nr. 42|Głos Litwy, 1920 No. 42|n1920
 Y 1942
