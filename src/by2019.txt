@@ -1,0 +1,74 @@
+Y 2019
+S <a href="https://railwayz.info/filez/tt/pass/by2018.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Maskva|
+@ Karaliaučius;Černiachovskas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Maskva
+O Karaliaučius=-60;Černiachovskas=-60;Gudagojis=-60;Maladečina=-60;Minskas=-60;Smolenskas=-60;Maskva=-60
+30: 14:03 15:01/15:04 15:31/16:31 18:53/18:58 19:30/20:30 21:47/22:27 23:18/23:20 00:23/00:36 04:33/04:38 09:09
+T Maskva – Karaliaučius|
+@ Maskva;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Černiachovskas;Karaliaučius
+O Maskva=-60;Smolenskas=-60;Minskas=-60;Maladečina=-60;Gudagojis=-60;Černiachovskas=-60;Karaliaučius=-60
+29: 17:24 22:27/22:32 02:45/02:59 03:58/04:00 04:53/05:33 04:52/05:52 06:24/06:29 08:45/09:45 12:22/12:25 13:33
+T Karaliaučius – Maskva|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Maskva
+O Karaliaučius=-60;Černiachovskas=-60;Gusevas=-60;Gudagojis=-60;Maladečina=-60;Minskas=-60;Smolenskas=-60;Maskva=-60
+148 *: 17:03 18:15/18:19 18:41/18:43 19:04/20:04 22:24/22:29 22:59/23:59 01:19/01:59 03:00/03:02 04:08/04:32 09:04/09:09 15:30
+T Maskva – Karaliaučius|
+@ Maskva;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+O Maskva=-60;Smolenskas=-60;Minskas=-60;Maladečina=-60;Gudagojis=-60;Gusevas=-60;Černiachovskas=-60;Karaliaučius=-60
+147 *: 23:10 04:20/04:25 08:36/08:58 10:01/10:03 10:57/11:37 10:56/11:46 12:17/12:22 14:38/15:24 17:55/17:57 18:17/18:21 19:39
+T Karaliaučius – Sankt Peterburgas|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Polockas;Vitebskas;Sankt Peterburgas
+O Karaliaučius=-60;Černiachovskas=-60;Gusevas=-60;Gudagojis=-60;Maladečina=-60;Polockas=-60;Vitebskas=-60;Sankt Peterburgas=-60
+80 *: 10:13 11:22/11:25 11:44/11:46 12:10/13:10 15:33/15:38 16:10/17:10 18:28/19:08 20:14/20:44 23:29/23:56 01:26/01:57 14:48
+T Sankt Peterburgas – Karaliaučius|
+@ Sankt Peterburgas;Vitebskas;Polockas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+O Sankt Peterburgas=-60;Vitebskas=-60;Polockas=-60;Maladečina=-60;Gudagojis=-60;Gusevas=-60;Černiachovskas=-60;Karaliaučius=-60
+79 *: 12:26 00:29/00:54 02:15/02:42 05:11/05:42 06:52/07:32 06:51/07:51 08:23/08:29 10:56/11:56 14:26/14:28 14:47/14:50 16:07
+T Kyjivas – Minskas – Vilnius – Ryga|
+@ Kyjivas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Šiauliai;Jelgava;Ryga
+O Minskas=-60;Maladečina=-60;Gudagojis=-60
+31 *: 13:15 23:35/00:02 01:05/01:07 02:06/02:46 02:05/02:55 03:25/03:30 05:52/05:55 07:07/07:32 08:08
+T Ryga – Vilnius – Minskas – Kyjivas|
+@ Ryga;Jelgava;Šiauliai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Kyjivas
+O Gudagojis=-60;Maladečina=-60;Minskas=-60
+32 *: 10:10 10:50/11:10 12:24/12:27 14:48/14:53 15:20/16:05 17:25/18:05 19:08/19:13 20:16/20:47 05:20
+T Karaliaučius – Adleris|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Brianskas;Kurskas;Voronežas;Krasnodaras;Sočis;Adleris
+O Karaliaučius=-60;Černiachovskas=-60;Gusevas=-60;Gudagojis=-60;Maladečina=-60;Minskas=-60;Smolenskas=-60;Brianskas=-60;Kurskas=-60;Voronežas=-60;Krasnodaras=-60;Sočis=-60;Adleris=-60
+360 *: 19:07 20:19/20:23 20:44/20:46 21:07/22:07 00:26/00:31 01:03/02:03 03:22/04:02 05:02/05:04 06:10/06:34 10:59/11:47 16:00/16:49 22:34/23:05 03:23/04:10 21:01/21:47 04:12/04:20 04:51
+T Adleris – Karaliaučius|
+@ Adleris;Sočis;Krasnodaras;Voronežas;Kurskas;Brianskas;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+O Adleris=-60;Sočis=-60;Krasnodaras=-60;Voronežas=-60;Kurskas=-60;Brianskas=-60;Smolenskas=-60;Minskas=-60;Maladečina=-60;Gudagojis=-60;Gusevas=-60;Černiachovskas=-60;Karaliaučius=-60
+359 *: 21:29 22:02/22:08 04:40/05:36 22:57/23:50 04:00/04:44 - 16:13/17:00 21:27/21:50 22:53/22:55 00:02/00:42 00:01/01:01 01:33/01:38 03:55/04:55 07:24/07:26 07:46/07:50 09:08
+T Karaliaučius – Čeliabinskas|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Suchiničiai;Tula;Penza;Samara;Ufa;Čeliabinskas
+O Karaliaučius=-60;Černiachovskas=-60;Gusevas=-60;Gudagojis=-60;Maladečina=-60;Minskas=-60;Smolenskas=-60;Suchiničiai=-60;Tula=-60;Penza=-60;Samara=-60;Ufa=-60;Čeliabinskas=-60
+426 *: 10:13 11:22/11:25 11:44/11:46 12:10/13:10 15:33/15:38 16:10/17:10 18:28/19:08 20:14/20:22 21:30/21:55 02:53/03:36 08:12/08:58 13:08/13:33 02:00/02:40 08:57/09:33 18:49/19:25 04:15
+T Čeliabinskas – Karaliaučius|
+@ Čeliabinskas;Ufa;Samara;Penza;Tula;Suchiničiai;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+O Čeliabinskas=-60;Ufa=-60;Samara=-60;Penza=-60;Tula=-60;Suchiničiai=-60;Smolenskas=-60;Minskas=-60;Maladečina=-60;Gudagojis=-60;Gusevas=-60;Černiachovskas=-60;Karaliaučius=-60
+425 *: 20:56 06:00/06:43 15:17/16:03 23:04/00:08 13:13/13:42 18:08/18:38 23:09/23:44 03:48/04:12 05:31/05:42 06:52/07:32 06:51/07:51 08:23/08:29 10:56/11:56 14:26/14:28 14:47/14:50 16:07
+T Minskas – Vilnius|
+@ Minskas;Maladečina;Gudagojis;Kena;Vilnius
+O Minskas=-60;Maladečina=-60;Gudagojis=-60
+801 67: 08:13 09:10/09:11 10:05/10:35 09:49/10:29 10:50
+T Vilnius – Minskas|
+@ Vilnius;Kena;Gudagojis;Maladečina;Minskas
+O Gudagojis=-60;Maladečina=-60;Minskas=-60
+802 67: 20:15 20:37/21:17 22:32/23:02 23:51/23:52 00:49
+T Minskas – Vilnius|
+@ Minskas;Maladečina;Gudagojis;Kena;Vilnius
+O Minskas=-60;Maladečina=-60;Gudagojis=-60
+805: 07:35 08:26/08:27 09:07/09:32 - 09:05
+T Vilnius – Minskas|
+@ Vilnius;Kena;Gudagojis;Maladečina;Minskas
+O Gudagojis=-60;Maladečina=-60;Minskas=-60
+806: 18:30 - 20:01/20:26 21:10/21:11 22:00
+T Minskas – Vilnius|
+@ Minskas;Maladečina;Gudagojis;Kena;Vilnius
+O Minskas=-60;Maladečina=-60;Gudagojis=-60
+809 *: 13:50 14:51/14:53 15:45/16:25 - 16:00
+T Vilnius – Minskas|
+@ Vilnius;Kena;Gudagojis;Maladečina;Minskas
+O Gudagojis=-60;Maladečina=-60;Minskas=-60
+810 *: 11:40 - 13:12/13:52 14:45/14:47 15:50

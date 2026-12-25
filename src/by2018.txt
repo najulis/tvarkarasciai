@@ -1,0 +1,18 @@
+Y 2018
+S <a href="https://railwayz.info/filez/tt/pass/by2017.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Adleris|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Brianskas;Kurskas;Voronežas;Krasnodaras;Sočis;Adleris
+O Karaliaučius=-60;Černiachovskas=-60;Gusevas=-60;Gudagojis=-60;Maladečina=-60;Minskas=-60;Smolenskas=-60;Brianskas=-60;Kurskas=-60;Voronežas=-60;Krasnodaras=-60;Sočis=-60;Adleris=-60
+360 *: 19:30 20:42/20:46 21:07/21:09 21:30/22:15 00:34/00:51 01:23/02:03 03:22/04:02 05:02/05:04 06:11/06:34 10:56/11:40 16:00/16:49 22:34/23:05 03:35/04:20 23:21/00:44 07:08/07:15 07:46
+T Adleris – Karaliaučius|
+@ Adleris;Sočis;Krasnodaras;Voronežas;Kurskas;Brianskas;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+O Adleris=-60;Sočis=-60;Krasnodaras=-60;Voronežas=-60;Kurskas=-60;Brianskas=-60;Smolenskas=-60;Minskas=-60;Maladečina=-60;Gudagojis=-60;Gusevas=-60;Černiachovskas=-60;Karaliaučius=-60
+359 *: 21:01 21:34/21:39 05:03/05:48 22:57/23:50 04:00/04:44 10:29/11:17 16:13/16:58 21:23/21:47 22:53/22:55 00:02/00:42 00:01/00:41 01:14/01:31 03:46/04:26 06:55/06:57 07:17/07:21 08:39
+T Karaliaučius – Čeliabinskas|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Suchiničiai;Tula;Penza;Samara;Ufa;Čeliabinskas
+O Karaliaučius=-60;Černiachovskas=-60;Gusevas=-60;Gudagojis=-60;Maladečina=-60;Minskas=-60;Smolenskas=-60;Suchiničiai=-60;Tula=-60;Penza=-60;Samara=-60;Ufa=-60;Čeliabinskas=-60
+426 *: 10:39 11:48/11:51 12:10/12:12 12:36/13:21 15:37/15:54 16:30/17:10 18:28/19:08 20:13/20:16 21:27/21:53 02:50/03:22 08:12/08:58 13:08/13:33 02:23/02:59 09:30/09:58 18:47/19:33 05:10
+T Čeliabinskas – Karaliaučius|
+@ Čeliabinskas;Ufa;Samara;Penza;Tula;Suchiničiai;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+O Čeliabinskas=-60;Ufa=-60;Samara=-60;Penza=-60;Tula=-60;Suchiničiai=-60;Smolenskas=-60;Minskas=-60;Maladečina=-60;Gudagojis=-60;Gusevas=-60;Černiachovskas=-60;Karaliaučius=-60
+425 *: 21:15 06:07/06:43 15:21/16:05 22:57/23:55 13:13/13:42 18:08/18:38 23:10/23:45 03:49/04:16 05:31/05:35 06:38/07:18 06:37/07:17 07:50/08:07 10:23/11:03 13:33/13:35 13:54/13:57 15:14

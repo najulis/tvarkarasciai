@@ -180,3 +180,47 @@
 1983|*445/446 446/445 669 670|tik atskiru nurodymu|by special order only
 1983|*673 674|kas antrą dieną: iš Rygos nelyginėmis, iš Kaliningrado lyginėmis dienomis|every other day: from Riga on odd dates, from Kaliningrad on even dates
 1983|*683 684|kas antrą dieną: iš Rygos lyginėmis, iš Kaliningrado nelyginėmis dienomis|every other day: from Riga on even dates, from Kaliningrad on odd dates
+# 2015
+2015|29 30|kasdien, išskyrus gruodžio 31 d.|daily except 31 December
+2015 2016|80|antradieniais, ketvirtadieniais ir šeštadieniais, nuo gegužės 29 d. iki rugsėjo 4 d. ir sekmadieniais|on Tuesdays, Thursdays and Saturdays, from 29 May to 4 September also on Sundays
+2015 2016|79|trečiadieniais, penktadieniais ir sekmadieniais, vasarą ir pirmadieniais|on Wednesdays, Fridays and Sundays, in summer also on Mondays
+2015 2016|148|kasdien sausio 1–9 d., per šventes, nuo gegužės 27 d. iki rugpjūčio 30 d. antradieniais, ketvirtadieniais, penktadieniais ir sekmadieniais|daily 1–9 January, on holidays, from 27 May to 30 August on Tuesdays, Thursdays, Fridays and Sundays
+2015 2016|147|per Naujuosius ir šventes, vasarą pirmadieniais, trečiadieniais, penktadieniais ir šeštadieniais|around New Year and on holidays, in summer on Mondays, Wednesdays, Fridays and Saturdays
+2015 2016|360|antradieniais ir penktadieniais, nuo birželio 2 d. iki rugsėjo 20 d. lyginėmis dienomis|on Tuesdays and Fridays, from 2 June to 20 September on even dates
+2015 2016|359|pirmadieniais ir penktadieniais, nuo birželio 3 d. iki rugsėjo 23 d. nelyginėmis dienomis|on Mondays and Fridays, from 3 June to 23 September on odd dates
+2015 2016|426|pirmadieniais nuo gegužės 30 d. iki rugpjūčio 29 d.|on Mondays from 30 May to 29 August
+2015 2016|425|ketvirtadieniais nuo birželio 2 d. iki rugsėjo 1 d.|on Thursdays from 2 June to 1 September
+2016|801 802|šeštadieniais ir sekmadieniais|on Saturdays and Sundays
+2016|815 816|tik atskiru nurodymu|by special order only
+2016 2017 2018 2019|29 30|kasdien, išskyrus gruodžio 31 d.|daily except 31 December
+# 2017
+2017|80|antradieniais, ketvirtadieniais ir šeštadieniais, nuo gegužės 28 d. iki rugsėjo 3 d. ir sekmadieniais|on Tuesdays, Thursdays and Saturdays, from 28 May to 3 September also on Sundays
+2017|79|trečiadieniais, penktadieniais ir sekmadieniais, vasarą ir pirmadieniais|on Wednesdays, Fridays and Sundays, in summer also on Mondays
+2017|148|kasdien sausio 1–9 d., per šventes, nuo gegužės 26 d. iki rugpjūčio 31 d. antradieniais, ketvirtadieniais, penktadieniais ir sekmadieniais|daily 1–9 January, on holidays, from 26 May to 31 August on Tuesdays, Thursdays, Fridays and Sundays
+2017|147|per Naujuosius ir šventes, vasarą pirmadieniais, trečiadieniais, penktadieniais ir šeštadieniais|around New Year and on holidays, in summer on Mondays, Wednesdays, Fridays and Saturdays
+2017|360|antradieniais ir penktadieniais, nuo birželio 2 d. iki rugsėjo 20 d. lyginėmis dienomis|on Tuesdays and Fridays, from 2 June to 20 September on even dates
+2017|359|pirmadieniais ir penktadieniais, nuo birželio 1 d. iki rugsėjo 23 d. nelyginėmis dienomis|on Mondays and Fridays, from 1 June to 23 September on odd dates
+2017|426|pirmadieniais nuo gegužės 29 d. iki rugpjūčio 28 d.|on Mondays from 29 May to 28 August
+2017|425|ketvirtadieniais nuo birželio 1 d. iki rugpjūčio 31 d.|on Thursdays from 1 June to 31 August
+2017|801 802|šeštadieniais ir sekmadieniais|on Saturdays and Sundays
+2017 2018 2019|809 810|tik atskiru nurodymu, kai daugiau keleivių|by special order only, when there are more passengers
+# 2018
+2018|80|antradieniais, ketvirtadieniais ir šeštadieniais, nuo gegužės 27 d. ir sekmadieniais|on Tuesdays, Thursdays and Saturdays, from 27 May also on Sundays
+2018|79|trečiadieniais, penktadieniais ir sekmadieniais, vasarą ir pirmadieniais|on Wednesdays, Fridays and Sundays, in summer also on Mondays
+2018|148|per Naujuosius ir šventes, nuo gegužės 24 d. iki rugsėjo 9 d. ketvirtadieniais ir sekmadieniais|around New Year and on holidays, from 24 May to 9 September on Thursdays and Sundays
+2018|147|per Naujuosius ir šventes, vasarą pirmadieniais ir penktadieniais|around New Year and on holidays, in summer on Mondays and Fridays
+2018|360|lyginėmis dienomis|on even dates
+2018|359|nelyginėmis dienomis|on odd dates
+2018|426|pirmadieniais nuo gegužės 28 d. iki rugsėjo 24 d.|on Mondays from 28 May to 24 September
+2018|425|ketvirtadieniais nuo gegužės 31 d. iki rugsėjo 27 d.|on Thursdays from 31 May to 27 September
+2018 2019|801 802|šeštadieniais ir sekmadieniais, kitomis dienomis atskiru nurodymu|on Saturdays and Sundays, on other days by special order
+# 2019
+2019|80|antradieniais, ketvirtadieniais ir šeštadieniais, nuo gegužės 26 d. iki rugpjūčio 31 d. ir sekmadieniais|on Tuesdays, Thursdays and Saturdays, from 26 May to 31 August also on Sundays
+2019|79|trečiadieniais, penktadieniais ir sekmadieniais, vasarą ir pirmadieniais|on Wednesdays, Fridays and Sundays, in summer also on Mondays
+2019|148|per šventes, nuo gegužės 23 d. iki rugsėjo 8 d. ketvirtadieniais ir sekmadieniais, birželio 3 d. – rugpjūčio 26 d. ir pirmadieniais|on holidays, from 23 May to 8 September on Thursdays and Sundays, from 3 June to 26 August also on Mondays
+2019|147|per šventes, vasarą pirmadieniais ir penktadieniais, birželį–rugpjūtį ir antradieniais|on holidays, in summer on Mondays and Fridays, from June to August also on Tuesdays
+2019|360|lyginėmis dienomis|on even dates
+2019|359|nelyginėmis dienomis|on odd dates
+2019|426|pirmadieniais nuo gegužės 27 d. iki rugsėjo 23 d.|on Mondays from 27 May to 23 September
+2019|425|ketvirtadieniais nuo gegužės 30 d. iki rugsėjo 26 d.|on Thursdays from 30 May to 26 September
+2019|31 32|tik tam tikromis datomis|on set dates only
