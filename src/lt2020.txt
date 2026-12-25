@@ -24,3 +24,38 @@ T Šiauliai – Panevėžys – Rokiškis|1
 T Rokiškis – Panevėžys – Šiauliai|1
 @ Rokiškis;Kupiškis;Panevėžys;Šiauliai
 –: 4:57 5:36/5:37 6:16/6:17 7:36
+S <a href="https://www.kaisiadorieciams.lt/keiciasi-traukiniu-tvarkarasciai/">LTG Link tvarkaraštis nuo 2020-08-01 (paskelbti tik pasikeitę reisai, kiti nenurodyti)|LTG Link timetable from 1 August 2020 (only the changed trains were published, not the others)</a>
+T Vilnius – Trakai|2
+@ Vilnius;Trakai
+– 12345: 6:05 6:38
+–: 6:53 7:26
+–: 11:30 12:03
+– 567: 16:38 17:11
+– 567: 18:30 19:03
+T Trakai – Vilnius|2
+@ Trakai;Vilnius
+– 12345: 6:50 7:26
+–: 8:00 8:37
+–: 12:33 13:09
+– 567: 17:30 18:07
+– 567: 22:08 22:44
+T Klaipėda – Šilutė|3
+@ Klaipėda;Šilutė
+–: 8:45 9:40
+– 567: 19:50 20:45
+T Šilutė – Klaipėda|3
+@ Šilutė;Klaipėda
+–: 10:05 10:59
+T Kaunas – Marijampolė|4
+@ Kaunas;Marijampolė
+–: 21:50 22:55
+T Marijampolė – Kaunas|4
+@ Marijampolė;Kaunas
+–: 19:00 20:06
+T Šiauliai – Radviliškis|5
+@ Šiauliai;Radviliškis
+–: 19:15 19:49
+S <a href="https://www.santaka.info/index.php/2019/12/11/nuo-gruodzio-8-d-isigaliojo-atnaujinti-traukiniu-tvarkarasciai/">LG Keleiviams tvarkaraštis nuo 2019-12-08 (paskelbtas vienas iš penkių reisų, važiavęs iki Kybartų)|LG Keleiviams timetable from 8 December 2019 (one of five trains was published; it ran on to Kybartai)</a>
+T Kaunas – Vilkaviškis|6
+@ Kaunas;Vilkaviškis
+–: 17:51 19:00
