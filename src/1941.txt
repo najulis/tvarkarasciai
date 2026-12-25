@@ -234,9 +234,6 @@ T Naujoji Vilnia – Vilnius|p. 19
 T Naujoji Vilnia – Vilnius|p. 19
 @ Naujoji Vilnia;Pavilnys;Vilnius
 184: 23:30 23:39 23:48
-T Mažeikiai – Priekulė (Latvija)|p. 20, 21
-@ Mažeikiai;Lūšė;Vaiņode;Priekulė (Latvija)
-429: 4:05 4:49 5:40 6:11
 T Mažeikiai – Lūšė|p. 20, 21
 @ Mažeikiai;Venta;Naujadvaris;Lūšė
 321: 5:48 6:02 6:13 6:20
@@ -279,9 +276,6 @@ T Lūšė – Mažeikiai|p. 22
 T Lūšė – Mažeikiai|p. 22
 @ Lūšė;Naujadvaris;Venta;Mažeikiai
 326: 20:10 20:20 20:31 20:44
-T Priekulė (Latvija) – Ryga|p. 22, 24
-@ Priekulė (Latvija);Vaiņode;Lūšė;Venta;Mažeikiai;Laižuva;Ryga
-430: 0:55 2:19 2:52 3:14 3:33/3:48 4:20/4:24 8:25
 T Mažeikiai – Laižuva|p. 24
 @ Mažeikiai;Auksodė;Laižuva
 332: 7:35 7:49 7:57

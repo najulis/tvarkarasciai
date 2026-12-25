@@ -1,0 +1,8 @@
+Y 1989
+S <a href="https://www.railwaymuseum.lv/sites/muzejs.ldz.lv/files/Muzeja%20eksponati/111.pdf">Pabaltijo geležinkelio keleivinių traukinių tvarkaraštis nuo 1989-05-28 (PDF)|Baltic Railway passenger timetable from 28 May 1989 (PDF)</a>
+T Ryga – Mažeikiai – Klaipėda|p. 36
+@ Ryga;Jelgava;Glūda;Krimūnas;Auri;Apgulde;Bēne;Auce;Reņģe;Laižuva;Mažeikiai;Venta;Lūšė;Vaiņode;Elkuzeme;Priekulė (Latvija);Purmsāti;Kalēti;Skuodas;Kretinga;Klaipėda
+681: 22:00 22:39/22:46 23:10/23:13 23:21/23:22 23:29/23:30 23:36/23:38 23:55/23:57 0:10/0:13 0:33/0:36 0:43/0:44 0:58/1:18 1:28/1:38 1:50/1:52 2:05/2:07 2:15/2:16 2:27/2:29 2:37/2:38 2:46/2:47 2:56/3:01 3:50/3:58 4:30
+T Klaipėda – Mažeikiai – Ryga|p. 36
+@ Klaipėda;Kretinga;Skuodas;Kalēti;Purmsāti;Priekulė (Latvija);Vaiņode;Lūšė;Venta;Mažeikiai;Laižuva;Reņģe;Auce;Bēne;Apgulde;Auri;Krimūnas;Glūda;Jelgava;Ryga
+682: 11:10 11:42/11:47 12:37/12:41 12:49/12:50 13:00/13:01 13:10/13:12 13:30/13:32 13:43/13:44 13:55/13:56 14:06/14:11 14:27/14:28 14:34/14:35 14:56/14:57 15:08/15:09 15:21/15:22 15:27/15:28 15:34/15:35 15:43/15:44 16:00/16:20 17:00

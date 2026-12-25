@@ -21,7 +21,7 @@ def trim(shot,name):
 for y,ts in D['Y'].items():
     for t in ts:
         og=[]
-        if y in V and 'Kursbuch' not in t['s'] and 'Polish State' not in t['s']:
+        if y in V and 'Kursbuch' not in t['s'] and 'Polish State' not in t['s'] and not t['s'].startswith('<a href="https://www.railwaymuseum'):
             b,rows=V[y];p=t['p'] if t['p'] else OWN.get((y,t['t'][:3])) if '1962' in t['s'] and '1959' in t['s'] else re.search(r'p\. ([\d, –]+)',re.sub('<.*?>','',t['s'])).group(1)
             pg=[]
             for q in p.replace('p.','').strip(' ,').split(','):
