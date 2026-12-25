@@ -108,24 +108,24 @@ T Ryga – Daugpilis|p. 90
 T Ryga – Daugpilis|p. 90
 @ Ryga;Daugpilis
 6: 20:10 1:25
-T Vilnius – Gomelis|p. 88
-@ Vilnius;Naujoji Vilnia;Kena;Gudagojis;Solai;Smurgainys;Maladečina;Minskas;Gomelis
-6: 18:50 19:15 19:42 20:03 20:24 20:52 21:43 23:28/23:43 7:15
-T Gomelis – Šiauliai – Liepoja|p. 88, 89
-@ Gomelis;Minskas;Maladečina;Smurgainys;Solai;Gudagojis;Kena;Naujoji Vilnia;Vilnius;Lentvaris;Vievis;Žasliai;Kaišiadorys;Gaižiūnai;Jonava;Žeimiai;Kėdainiai;Dotnuva;Gudžiūnai;Baisogala;Radviliškis;Šilėnai;Šiauliai;Amaliai (Šiauliai);Kuršėnai;Papilė;Dabikinė;Viekšniai;Mažeikiai;Lūšė;Vaiņode;Priekulė (Latvija);Gavieze;Liepoja
-1: 6:12 13:40/13:58 15:49 16:46 17:20 17:40 18:00 18:40 18:55 19:41 20:10 20:32 21:06 21:34 21:49 22:05 22:39 22:59 23:20 23:39 0:21 0:37 0:56 1:14 1:34 1:56 2:09 2:26 3:25 4:11 4:46 5:19 6:00 6:30
-T Gomelis – Šiauliai – Liepoja|p. 88, 89
-@ Gomelis;Minskas;Maladečina;Smurgainys;Solai;Gudagojis;Kena;Naujoji Vilnia;Vilnius;Lentvaris;Vievis;Žasliai;Kaišiadorys;Gaižiūnai;Jonava;Žeimiai;Kėdainiai;Dotnuva;Gudžiūnai;Baisogala;Radviliškis;Šilėnai;Šiauliai;Amaliai (Šiauliai);Kuršėnai;Papilė;Dabikinė;Viekšniai;Mažeikiai;Lūšė;Vaiņode;Priekulė (Latvija);Gavieze;Liepoja
-3: 12:47 21:02/22:42 2:01 3:08 3:43 4:04 4:30 5:18 5:33 6:25 6:52 7:12 7:42 8:09 8:22 8:36 9:07 9:25 9:44 10:04 10:44 10:58 11:16 11:33 11:51 12:11 12:23 12:40 13:25 13:58 14:20 14:45 15:15 15:40
-T Gomelis – Šiauliai – Liepoja|p. 88, 89
-@ Gomelis;Minskas;Maladečina;Smurgainys;Solai;Gudagojis;Kena;Naujoji Vilnia;Vilnius;Lentvaris;Vievis;Žasliai;Kaišiadorys;Gaižiūnai;Jonava;Žeimiai;Kėdainiai;Dotnuva;Gudžiūnai;Baisogala;Radviliškis;Šilėnai;Šiauliai;Amaliai (Šiauliai);Kuršėnai;Papilė;Dabikinė;Viekšniai;Mažeikiai;Lūšė;Vaiņode;Priekulė (Latvija);Gavieze;Liepoja
-5: 23:16 7:04/7:25 9:23 10:20 10:55 11:16 11:39 12:20 12:34 13:18 13:45 14:04 14:30 14:56 15:11 15:25 15:56 16:14 16:33 16:50 17:30 17:44 18:02 18:20 18:38 18:59 19:11 19:28 20:10 20:46 21:10 21:36 22:07 22:32
-T Liepoja – Šiauliai – Gomelis|p. 88, 89
-@ Liepoja;Gavieze;Priekulė (Latvija);Vaiņode;Lūšė;Mažeikiai;Viekšniai;Dabikinė;Papilė;Kuršėnai;Amaliai (Šiauliai);Šiauliai;Šilėnai;Radviliškis;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Žeimiai;Jonava;Gaižiūnai;Kaišiadorys;Žasliai;Vievis;Lentvaris;Vilnius;Naujoji Vilnia;Kena;Gudagojis;Solai;Smurgainys;Maladečina;Minskas;Gomelis
-2: 23:50 0:21 1:04 1:37 1:58 2:45 3:02 3:21 3:35 4:01 4:15 4:42 4:55 5:28 6:00 6:17 6:36 7:00 7:32 7:51 8:12 8:50 9:07 9:32 10:04 11:00 11:44 12:12 12:32 12:54 13:22 14:14 16:00/16:16 23:34
-T Liepoja – Šiauliai – Gomelis|p. 88, 89
-@ Liepoja;Gavieze;Priekulė (Latvija);Vaiņode;Lūšė;Mažeikiai;Viekšniai;Dabikinė;Papilė;Kuršėnai;Amaliai (Šiauliai);Šiauliai;Šilėnai;Radviliškis;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Žeimiai;Jonava;Gaižiūnai;Kaišiadorys;Žasliai;Vievis;Lentvaris;Vilnius;Naujoji Vilnia;Kena;Gudagojis;Solai;Smurgainys;Maladečina;Minskas;Gomelis
-4: 11:15 11:44 12:26 13:01 13:21 14:13 14:32 14:52 15:09 15:37 15:53 16:21 16:36 17:40 18:14 18:44 19:06 19:32 20:03 20:22 20:37 21:30 21:47 22:12 22:44 0:14 0:55 1:28 1:55 2:21 3:00 4:36 7:00/9:10 17:40
+T Vilnius – Romnai|p. 88, 90
+@ Vilnius;Naujoji Vilnia;Kena;Gudagojis;Solai;Smurgainys;Maladečina;Minskas;Gomelis;Snovskas;Bachmačas;Romnai
+6: 18:50 19:15 19:42 20:03 20:24 20:52 21:43 23:28/23:43 7:15 9:50 12:20 15:15
+T Romnai – Šiauliai – Liepoja|p. 88, 89, 90
+@ Romnai;Bachmačas;Snovskas;Gomelis;Minskas;Maladečina;Smurgainys;Solai;Gudagojis;Kena;Naujoji Vilnia;Vilnius;Lentvaris;Vievis;Žasliai;Kaišiadorys;Gaižiūnai;Jonava;Žeimiai;Kėdainiai;Dotnuva;Gudžiūnai;Baisogala;Radviliškis;Šilėnai;Šiauliai;Amaliai (Šiauliai);Kuršėnai;Papilė;Dabikinė;Viekšniai;Mažeikiai;Lūšė;Vaiņode;Priekulė (Latvija);Gavieze;Liepoja
+1: 20:08 23:17 3:52 6:12 13:40/13:58 15:49 16:46 17:20 17:40 18:00 18:40 18:55 19:41 20:10 20:32 21:06 21:34 21:49 22:05 22:39 22:59 23:20 23:39 0:21 0:37 0:56 1:14 1:34 1:56 2:09 2:26 3:25 4:11 4:46 5:19 6:00 6:30
+T Romnai – Šiauliai – Liepoja|p. 88, 89, 90
+@ Romnai;Bachmačas;Snovskas;Gomelis;Minskas;Maladečina;Smurgainys;Solai;Gudagojis;Kena;Naujoji Vilnia;Vilnius;Lentvaris;Vievis;Žasliai;Kaišiadorys;Gaižiūnai;Jonava;Žeimiai;Kėdainiai;Dotnuva;Gudžiūnai;Baisogala;Radviliškis;Šilėnai;Šiauliai;Amaliai (Šiauliai);Kuršėnai;Papilė;Dabikinė;Viekšniai;Mažeikiai;Lūšė;Vaiņode;Priekulė (Latvija);Gavieze;Liepoja
+3: 2:27 4:30 9:21 12:47 21:02/22:42 2:01 3:08 3:43 4:04 4:30 5:18 5:33 6:25 6:52 7:12 7:42 8:09 8:22 8:36 9:07 9:25 9:44 10:04 10:44 10:58 11:16 11:33 11:51 12:11 12:23 12:40 13:25 13:58 14:20 14:45 15:15 15:40
+T Romnai – Šiauliai – Liepoja|p. 88, 89, 90
+@ Romnai;Bachmačas;Snovskas;Gomelis;Minskas;Maladečina;Smurgainys;Solai;Gudagojis;Kena;Naujoji Vilnia;Vilnius;Lentvaris;Vievis;Žasliai;Kaišiadorys;Gaižiūnai;Jonava;Žeimiai;Kėdainiai;Dotnuva;Gudžiūnai;Baisogala;Radviliškis;Šilėnai;Šiauliai;Amaliai (Šiauliai);Kuršėnai;Papilė;Dabikinė;Viekšniai;Mažeikiai;Lūšė;Vaiņode;Priekulė (Latvija);Gavieze;Liepoja
+5: 14:39 17:35 20:17 23:16 7:04/7:25 9:23 10:20 10:55 11:16 11:39 12:20 12:34 13:18 13:45 14:04 14:30 14:56 15:11 15:25 15:56 16:14 16:33 16:50 17:30 17:44 18:02 18:20 18:38 18:59 19:11 19:28 20:10 20:46 21:10 21:36 22:07 22:32
+T Liepoja – Šiauliai – Romnai|p. 88, 89, 90
+@ Liepoja;Gavieze;Priekulė (Latvija);Vaiņode;Lūšė;Mažeikiai;Viekšniai;Dabikinė;Papilė;Kuršėnai;Amaliai (Šiauliai);Šiauliai;Šilėnai;Radviliškis;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Žeimiai;Jonava;Gaižiūnai;Kaišiadorys;Žasliai;Vievis;Lentvaris;Vilnius;Naujoji Vilnia;Kena;Gudagojis;Solai;Smurgainys;Maladečina;Minskas;Gomelis;Snovskas;Bachmačas;Romnai
+2: 23:50 0:21 1:04 1:37 1:58 2:45 3:02 3:21 3:35 4:01 4:15 4:42 4:55 5:28 6:00 6:17 6:36 7:00 7:32 7:51 8:12 8:50 9:07 9:32 10:04 11:00 11:44 12:12 12:32 12:54 13:22 14:14 16:00/16:16 23:34 1:55 4:30 8:47
+T Liepoja – Šiauliai – Romnai|p. 88, 89, 90
+@ Liepoja;Gavieze;Priekulė (Latvija);Vaiņode;Lūšė;Mažeikiai;Viekšniai;Dabikinė;Papilė;Kuršėnai;Amaliai (Šiauliai);Šiauliai;Šilėnai;Radviliškis;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Žeimiai;Jonava;Gaižiūnai;Kaišiadorys;Žasliai;Vievis;Lentvaris;Vilnius;Naujoji Vilnia;Kena;Gudagojis;Solai;Smurgainys;Maladečina;Minskas;Gomelis;Snovskas;Bachmačas;Romnai
+4: 11:15 11:44 12:26 13:01 13:21 14:13 14:32 14:52 15:09 15:37 15:53 16:21 16:36 17:40 18:14 18:44 19:06 19:32 20:03 20:22 20:37 21:30 21:47 22:12 22:44 0:14 0:55 1:28 1:55 2:21 3:00 4:36 7:00/9:10 17:40 20:32 1:17 3:04
 T Liepoja – Šiauliai – Lentvaris|p. 88
 @ Liepoja;Gavieze;Priekulė (Latvija);Vaiņode;Lūšė;Mažeikiai;Viekšniai;Dabikinė;Papilė;Kuršėnai;Amaliai (Šiauliai);Šiauliai;Šilėnai;Radviliškis;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Žeimiai;Jonava;Gaižiūnai;Kaišiadorys;Žasliai;Vievis;Lentvaris
 8: 17:05 17:33 18:15 18:48 19:07 20:13 20:32 20:53 21:10 21:39 21:54 22:22 22:36 23:02 23:38 23:59 0:17 0:39 1:10 1:28 1:42 3:37 3:54 4:19 4:51

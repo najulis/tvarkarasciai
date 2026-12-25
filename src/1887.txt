@@ -32,13 +32,15 @@ T Liepoja – Mažeikiai|p. 287
 T Mažeikiai – Liepoja|p. 287
 @ Mažeikiai;Liepoja
 –: 3:00 7:04
-T Vilnius – Minskas – Gomelis|p. 287
-@ Vilnius;Naujoji Vilnia;Minskas;Gomelis
+T Vilnius – Minskas – Romnai|p. 287
+@ Vilnius;Naujoji Vilnia;Minskas;Gomelis;Snovskas;Bachmačas;Romnai
 –: 0:30 1:17 7:30 –
-–: 13:38 14:50 20:40/0:15 10:15
+–: 13:38 14:50 20:40/0:15 10:15 – 16:30/17:30 21:25
+T Romnai – Minskas – Vilnius|p. 287
+@ Romnai;Bachmačas;Gomelis;Minskas;Naujoji Vilnia;Vilnius
+–: 2:00 4:30/6:40 12:47 21:20/0:30 6:50 8:58
 T Minskas – Vilnius|p. 287
 @ Minskas;Naujoji Vilnia;Vilnius
-–: 0:30 6:50 8:58
 –: 16:00 21:55 22:30
 T Radviliškis – Kalkūnai|p. 287
 @ Radviliškis;Kalkūnai

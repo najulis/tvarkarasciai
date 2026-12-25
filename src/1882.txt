@@ -1,8 +1,8 @@
 Y 1882
 S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">V. P. Landcerto „Keliautojo palydovas po Rusiją“ (Спутник по России), 1882 m. vasara; Rygos linijoje vietos laikas, kitur Sankt Peterburgo (+25 min.)|V. P. Landzert’s Coursbuch for Russia, summer 1882; Riga line in local time, others St Petersburg time (+25 min)</a>
-T Liepoja – Šiauliai – Gomelis|p. 94, 100
-@ Liepoja;Gavieze;Priekulė (Latvija);Vaiņode;Lūšė;Mažeikiai;Viekšniai;Dabikinė;Papilė;Kuršėnai;Šiauliai;Radviliškis;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Žeimiai;Jonava;Gaižiūnai;Kaišiadorys;Žasliai;Vievis;Lentvaris;Vilnius;Naujoji Vilnia;Kena;Gudagojis;Solai;Smurgainys;Maladečina;Minskas;Gomelis
-3л: 20:50 21:23/21:26 22:14/22:30 23:15/23:19 23:41/23:46 0:25/0:55 1:17/1:21 1:43/1:47 2:05/2:09 2:40/2:49 3:42/3:56 4:31/5:11 5:52/5:56 6:14/6:17 6:39/6:43 7:02/7:11 7:53/7:57 8:14/8:18 8:33/8:37 9:20/10:30 10:44/10:48 11:15/11:19 11:57/12:01 12:30/14:15 14:30/15:00 15:37/15:41 16:11/16:16 16:42/16:52 17:27/17:34 18:52/18:57 21:40/23:45 8:03
+T Liepoja – Šiauliai – Romnai|p. 94, 100
+@ Liepoja;Gavieze;Priekulė (Latvija);Vaiņode;Lūšė;Mažeikiai;Viekšniai;Dabikinė;Papilė;Kuršėnai;Šiauliai;Radviliškis;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Žeimiai;Jonava;Gaižiūnai;Kaišiadorys;Žasliai;Vievis;Lentvaris;Vilnius;Naujoji Vilnia;Kena;Gudagojis;Solai;Smurgainys;Maladečina;Minskas;Gomelis;Snovskas;Bachmačas;Romnai
+3л: 20:50 21:23/21:26 22:14/22:30 23:15/23:19 23:41/23:46 0:25/0:55 1:17/1:21 1:43/1:47 2:05/2:09 2:40/2:49 3:42/3:56 4:31/5:11 5:52/5:56 6:14/6:17 6:39/6:43 7:02/7:11 7:53/7:57 8:14/8:18 8:33/8:37 9:20/10:30 10:44/10:48 11:15/11:19 11:57/12:01 12:30/14:15 14:30/15:00 15:37/15:41 16:11/16:16 16:42/16:52 17:27/17:34 18:52/18:57 21:40/23:45 10:03/10:28 13:54/14:08 17:15/19:25 21:55
 T Radviliškis – Kalkūnai|p. 98
 @ Radviliškis;Šeduva;Laba;Panevėžys;Subačius;Kupiškis;Panemunėlis;Rokiškis;Obeliai;Eglainė;Kalkūnai
 3к: 6:00 6:29/6:37 6:52/6:57 7:42/7:54 8:34/8:39 9:14/9:21 10:07/10:29 10:56/10:59 11:27/11:35 12:17/12:20 13:05
@@ -21,9 +21,9 @@ T Kalkūnai – Radviliškis|p. 99
 T Mažeikiai – Liepoja|p. 99, 101
 @ Mažeikiai;Lūšė;Vaiņode;Priekulė (Latvija);Gavieze;Liepoja
 6л: 2:15 3:15/3:28 4:08/4:18 4:57/5:12 6:09/6:19 7:00
-T Gomelis – Šiauliai – Liepoja|p. 96, 101
-@ Gomelis;Minskas;Maladečina;Smurgainys;Solai;Gudagojis;Kena;Naujoji Vilnia;Vilnius;Lentvaris;Vievis;Žasliai;Kaišiadorys;Gaižiūnai;Jonava;Žeimiai;Kėdainiai;Dotnuva;Gudžiūnai;Baisogala;Radviliškis;Šiauliai;Kuršėnai;Papilė;Dabikinė;Viekšniai;Mažeikiai;Lūšė;Vaiņode;Priekulė (Latvija);Gavieze;Liepoja
-4л: 13:30 23:43/0:40 3:19/3:24 4:40/4:47 5:25/5:35 6:03/6:08 6:37/6:41 7:13/8:17 8:32/9:30 9:59/10:03 10:41/10:45 11:12/11:16 11:30/12:20 12:57/13:00 13:12/13:16 13:32/13:35 14:08/14:16 14:40/14:43 15:11/15:13 15:33/15:36 16:21/16:50 17:25/17:37 18:20/18:28 18:55/18:58 19:13/19:16 19:37/19:40 20:01/20:26 21:09/21:12 21:39/21:41 22:07/22:17 22:56/22:58 23:25
+T Romnai – Šiauliai – Liepoja|p. 96, 101
+@ Romnai;Bachmačas;Snovskas;Gomelis;Minskas;Maladečina;Smurgainys;Solai;Gudagojis;Kena;Naujoji Vilnia;Vilnius;Lentvaris;Vievis;Žasliai;Kaišiadorys;Gaižiūnai;Jonava;Žeimiai;Kėdainiai;Dotnuva;Gudžiūnai;Baisogala;Radviliškis;Šiauliai;Kuršėnai;Papilė;Dabikinė;Viekšniai;Mažeikiai;Lūšė;Vaiņode;Priekulė (Latvija);Gavieze;Liepoja
+4л: 1:25 4:00/6:45 9:42/9:52 13:15/13:30 23:43/0:40 3:19/3:24 4:40/4:47 5:25/5:35 6:03/6:08 6:37/6:41 7:13/8:17 8:32/9:30 9:59/10:03 10:41/10:45 11:12/11:16 11:30/12:20 12:57/13:00 13:12/13:16 13:32/13:35 14:08/14:16 14:40/14:43 15:11/15:13 15:33/15:36 16:21/16:50 17:25/17:37 18:20/18:28 18:55/18:58 19:13/19:16 19:37/19:40 20:01/20:26 21:09/21:12 21:39/21:41 22:07/22:17 22:56/22:58 23:25
 T Vilnius – Minskas|p. 94
 @ Vilnius;Naujoji Vilnia;Kena;Gudagojis;Solai;Smurgainys;Maladečina;Minskas
 1л: 0:30 0:45/1:05 1:40/1:43 2:12/2:16 2:42/2:50 3:23/3:29 4:46/4:53 7:25

@@ -20,15 +20,15 @@ T Varšuva – Vilnius|p. 287
 –: 9:30 15:10 17:31 18:46 22:00
 –: 18:43 0:47 3:21 4:27 8:18
 –: 23:20 4:53 7:44 9:07 12:40
-T Liepoja – Šiauliai – Gomelis|p. 287
-@ Liepoja;Mažeikiai;Radviliškis;Kaišiadorys;Vilnius;Naujoji Vilnia;Minskas;Gomelis
-–: 20:13 23:53/0:23 4:44 8:56/10:06 13:55 14:40 21:29/23:34 10:31
+T Liepoja – Šiauliai – Romnai|p. 287
+@ Liepoja;Mažeikiai;Radviliškis;Kaišiadorys;Vilnius;Naujoji Vilnia;Minskas;Gomelis;Snovskas;Bachmačas;Romnai
+–: 20:13 23:53/0:23 4:44 8:56/10:06 13:55 14:40 21:29/23:34 10:31 – 17:25/19:35 22:08
 T Liepoja – Mažeikiai|p. 287
 @ Liepoja;Mažeikiai
 –: 14:13 18:58
-T Gomelis – Šiauliai – Liepoja|p. 287
-@ Gomelis;Minskas;Naujoji Vilnia;Vilnius;Kaišiadorys;Radviliškis;Mažeikiai;Liepoja
-–: 13:33 23:32/0:29 7:57 8:12/9:10 11:06/11:56 16:23 19:29/19:54 22:48
+T Romnai – Šiauliai – Liepoja|p. 287
+@ Romnai;Bachmačas;Snovskas;Gomelis;Minskas;Naujoji Vilnia;Vilnius;Kaišiadorys;Radviliškis;Mažeikiai;Liepoja
+–: 1:38 4:10/6:55 – 13:33 23:32/0:29 7:57 8:12/9:10 11:06/11:56 16:23 19:29/19:54 22:48
 T Mažeikiai – Liepoja|p. 287
 @ Mažeikiai;Liepoja
 –: 1:43 6:23

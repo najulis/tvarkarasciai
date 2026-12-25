@@ -7,8 +7,9 @@ app=open('app.js').read().replace('/*HEAD*/',head).replace('/*SRC*/',src).replac
 root=re.search(r':root\{.*?\n(?=\*\{)',h,re.S).group(0)
 page=open('page.html').read()
 page=page.replace('{{ROOT}}',root)
-import json
+import json,os
 D=json.load(open('data2.json'));D['M']=json.load(open('map.json'))
+if os.path.exists('pre.json'): D['PRE']=json.load(open('pre.json'))
 _sn=[l for l in open('app.js') if l.startswith('const SN=')][0];kept=set()
 for yy,y in D['Y'].items():
     for t in y:

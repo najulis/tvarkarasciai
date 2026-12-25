@@ -8,10 +8,10 @@ T Mažeikiai – Liepoja|p. 3
 –: 3:00 7:04
 T Liepoja – Mažeikiai – Romnai|p. 3
 @ Liepoja;Mažeikiai;Radviliškis;Vilnius;Romnai
-–: 23:10 – – – 21:25
+–: 23:10 ? ? ? 21:25
 T Romnai – Vilnius – Liepoja|p. 3
 @ Romnai;Vilnius;Radviliškis;Mažeikiai;Liepoja
-–: 2:00 – – – 22:05
+–: 2:00 ? ? ? 22:05
 T Radviliškis – Kalkūnai|p. 3
 @ Radviliškis;Kalkūnai
 –: 7:00 13:50
