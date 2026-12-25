@@ -1,0 +1,14 @@
+Y 1996
+S <a href="https://railwayz.info/filez/tt/pass/kgd-1996.djvu">Kaliningrado geležinkelio tarnybinis tvarkaraštis nuo 1996-06-02|Kaliningrad Railway staff timetable from 2 June 1996</a>
+T Vilnius – Kaunas – Karaliaučius|p. 21
+@ Vilnius;Lentvaris;Vievis;Kaišiadorys;Kaunas;Jūrė;Kazlų Rūda;Pilviškiai;Vilkaviškis;Kybartai;Nesterovas;Gusevas;Černiachovskas;Znamenskas;Gvardeiskas;Karaliaučius
+205: 15:16 15:36/15:38 15:57/15:59 16:20/16:22 16:58/17:03 17:30/17:31 17:41/17:43 18:00/18:01 18:12/18:13 18:34/18:49 19:02/19:42 20:04/20:06 20:34/20:39 21:36/21:38 21:48/21:50 22:36
+T Karaliaučius – Kaunas – Vilnius|p. 21
+@ Karaliaučius;Gvardeiskas;Znamenskas;Černiachovskas;Gusevas;Nesterovas;Kybartai;Vilkaviškis;Pilviškiai;Kazlų Rūda;Kaunas;Kaišiadorys;Vievis;Lentvaris;Vilnius
+206: 23:30 0:06/0:08 0:18/0:20 1:12/1:15 1:45/1:47 2:08/2:48 3:03/3:23 3:42/3:43 3:54/3:55 4:15/4:16 4:51/4:55 5:27/5:29 5:50/5:52 6:11/6:13 6:32
+T Vilnius – Dnipro – Simferopolis|p. 54–56
+@ Vilnius;Asipovičiai;Babruiskas;Žlobinas;Gomelis;Černihivas;Nižynas;Smila;Dnipro;Zaporižia;Melitopolis;Džankojus;Simferopolis
+30/182 *: 16:57 2:30/2:37 3:22/3:27 4:41/4:51 6:15/6:44 9:55/10:14 12:51/13:06 18:44/18:46 2:59/3:28 5:48/6:00 8:03/8:22 10:50/11:05 13:09
+T Simferopolis – Dnipro – Vilnius|p. 54–56
+@ Simferopolis;Džankojus;Melitopolis;Zaporižia;Dnipro;Smila;Nižynas;Černihivas;Gomelis;Žlobinas;Babruiskas;Asipovičiai;Vilnius
+181/29 *: 10:24 12:12/12:18 14:47/15:05 17:05/17:10 19:41/19:59 3:11/3:13 9:32/9:47 11:48/12:20 16:10/16:40 18:09/18:20 19:18/19:25 20:15/20:20 4:32
