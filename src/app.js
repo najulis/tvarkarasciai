@@ -12,12 +12,14 @@ const nts=(a,b,y)=>(PN[y]||[]).map(g=>[g,g.r.map(r=>{const i=r[2].findIndex(s=>s
 const ntH=(a,b,y)=>nts(a,b,y).map(([g,l])=>`<div class="nw"><h3>${L('Iš laikraščio: žinomas tik vienas laikas','From a newspaper: only one time is known')}</h3><ul>${l.map(r=>`<li><b>${r[0]||'?'}</b> → <b>${r[1]||'?'}</b> <span>${[r[2]=='–'?'':L('Nr. ','No. ')+r[2],r[3]=='S'?L('sekmadieniais','Sundays'):r[3]?L('ne kasdien','not daily'):''].filter(Boolean).join(', ')}</span></li>`).join('')}</ul><div class="og">${btn([g.i,'',g.u])}<p class="note">${A(g.u,L(...g.s))}</p></div></div>`).join('');
 /* trains with absolute minutes */
 const TR={};
-for(const y of YRS){TR[y]=[];const oy=O[y]||{};
+const mkTR=y=>{const R=[],oy=O[y]||{};
  Y[y].forEach((t,ti)=>{const of=t.of?{...oy,...t.of}:oy;t.tr.forEach((r,ri)=>{let p=null;const st=[];
   const pl=new Set;r[2].forEach((c,i)=>{if(!c)return;const s=t.st[i],q=c.split('/').map(v=>{let m=mm(v)+(of[s]||0);if(p==null)p=m;while(m<p)m+=1440;if(r[3]&&!pl.has(i)&&r[3].includes(i)){pl.add(i);m+=1440*r[3].filter(k=>k==i).length}p=m;return m});st.push([s,q[0],q[q.length-1],c,0,of[s]||0])});
   /* trains timed only at Naujoji Vilnia also answer a search for Vilnius */
   if(st.length>1&&st.some(s=>s[0]=='Kaunas')&&!st.some(s=>s[0]=='Vilnius')){const z=st.length-1,g=i=>['Vilnius',st[i][1],st[i][2],st[i][3],1,st[i][5]];if(st[0][0]=='Naujoji Vilnia')st.splice(1,0,g(0));else if(st[z][0]=='Naujoji Vilnia')st.splice(z,0,g(z))}
-  const sp=r[1].includes('*');TR[y].push({no:r[0],sp,d:r[1].replace('*','')||'1234567',st,ti,ri,dp:t.dp,nt:r[4]})})})}
+  const sp=r[1].includes('*');R.push({no:r[0],n0:r[0].split('/')[0],sp,d:r[1].replace('*','')||'1234567',st,ti,ri,dp:t.dp,nt:r[4]})})});return R};
+/* a year is unpacked only when it is needed */
+for(const y of YRS)Object.defineProperty(TR,y,{enumerable:true,configurable:true,get(){const v=mkTR(y);Object.defineProperty(TR,y,{value:v,enumerable:true});return v}});
 /* a row from an older book of the same train: only for journeys the year's own book leaves out */
 const dup=(t,i,j)=>t.dp&&(Array.isArray(t.dp[0])?t.dp:[t.dp]).some(g=>g.includes(t.st[i][0])&&g.includes(t.st[j][0]));
 /* o = clock difference of the stop, already counted into its minutes */
@@ -40,38 +42,46 @@ const dyo=(o,m)=>Math.floor((m-o)/1440),shd=(d,k)=>k%7?[...d].map(c=>((+c-1+k)%7
 /* all journeys from a to b in year y */
 const SIX={};
 /* station -> [train, stop index, train order], so a search does not scan the whole year */
+const FST={},fst=y=>{if(FST[y])return FST[y];const m=new Map();for(const u of TR[y])u.st.forEach((s,i)=>{let g=m.get(s[0]);if(!g)m.set(s[0],g=new Map());if(!g.has(u))g.set(u,i)});return FST[y]=m};
+/* stops from which b can still be reached with 0, 1, 2 or 3 more trains, and the last such stop of every train */
+/* trains that another train of the same number, or a listed carriage, can carry on; only these matter once the changes are used up */
+const MUL={},mul=y=>{if(MUL[y])return MUL[y];const c={},S=new Set(),q=new Set(TC[y]?[...TC[y]].flatMap(p=>p.split('|')):[]);for(const t of TR[y])if(!t.sp)c[t.n0]=(c[t.n0]||0)+1;for(const t of TR[y])if(t.no!='–'&&c[t.n0]>1||q.has(t.no))S.add(t);return MUL[y]=S};
+const RCH={},rch=(b,y)=>{const k=b+'|'+y;if(RCH[k])return RCH[k];const reg=TR[y].filter(t=>!t.sp),v=[];let S=new Set([b]);for(let m=0;m<4;m++){const L=new Map(),N=new Set(S);for(const t of reg){let j=t.st.length-1;while(j>=0&&!S.has(t.st[j][0]))j--;if(j>0){L.set(t,j);for(let i=0;i<j;i++)N.add(t.st[i][0])}}v.push([S,L]);S=N}return RCH[k]=v};
 const six=y=>{if(SIX[y])return SIX[y];const m=new Map();let n=0;for(const u of TR[y]){if(u.sp)continue;const k=n++;for(let i=0;i<u.st.length-1;i++){const s=u.st[i][0];m.has(s)?m.get(s).push([u,i,k]):m.set(s,[[u,i,k]])}}return SIX[y]=m};
 /* no changes inside Germany on journeys within Lithuania */
 const DE=new Set(['Berlynas','Karaliaučius','Černiachovskas','Eitkūnai','Tilžė','Sovietskas']);
 /* carriages passed from one train to another, as listed in the books of the time: no change needed */
 const TC={1913:new Set('3л|8,8|1в,2в|7,7|18,11|12,12|19,20|3,3|12,9|3,12|10,13|7,8|14,11|9,4|12,11|19,2в|4,17|3'.split(',')),1917:new Set('3009|3011,3012|3010,1005|1005a,1024a|1024'.split(',')),1922:new Set(''.split(',')),1923:new Set(''.split(',')),1924:new Set('4|9,10|3,12|13,14|11,3|53,54|4'.split(',')),1925:new Set('3|49,50|6'.split(',')),1926:new Set('5|49,50|6,6|51,52|5,31|32,6|14,13|5'.split(',')),1927:new Set('23|109,110|24,118|156,153|117,119|118,117|120,110|119,120|111,24|106,105|23,24|3,4|23'.split(',')),1928:new Set('23|109,110|24,62|162,162|151,16|161,161|61,119|118,127|120,114|23,24|113,24|106,105|23,1|121,122|2,21|128,127|2'.split(',')),1930:new Set('105|23,24|106,23|109,110|24,23|73,74|24,6|62,61|5,1|121,122|34,1|118,127|34,129|118,117|130,114|23,24|113'.split(',')),1931:new Set('105|23,24|106,23|109,110|24,1|141,144|34,1|130,127|34,129|130,131|132,114|23,24|113'.split(',')),1932:new Set('3|35,36|4,23|109,110|24,1|141,144|2,33|128,114|23,24|113,22|104,103|21'.split(',')),1933:new Set('3|35,36|4,33|109,110|24,1|41,42|2,33|128,127|24'.split(',')),1934:new Set('3|35,36|4,123|23,24|124,1|29,30|2,1|131,134|24,23|128,127|2,134|23,24|131,24|113,114|23'.split(',')),1935:new Set('13|35,36|14,223|23,24|224,11|29,30|12,11|231,231|25,26|232,232|24,23|228,227|24'.split(',')),1936:new Set('13|35,36|14,223|23,24|224,11|29,30|12,11|231,231|25,26|232,232|24,23|228,227|24,35|43,44|46'.split(',')),1937:new Set('13|35,36|14,26a|232,235|25a,223|23,24|224,11|29,30|24,41|231,232|24,23|228,227|24,35|43,44|46,30|23,24|213'.split(',')),1938:new Set('13|17,18|14,26|232,235|25,41|29,30|24,35|235,236|36,223|23,24|224,41|231,232|24,23|228,227|24,30|23,24|213'.split(',')),1940:new Set('43|53,56|44'.split(','))};
 /*TCP*/for(const[y,s]of Object.entries({"1934": "1714|1416,1718|1412,741|551,554|738,711|753,553|1551,1552|554,742|252,211|741,735|737", "1935": "1712|1412,1413|1713", "1937": "513|729,730|552", "1938": "711|20,19|712", "1939": "711|20,19|712", "1933": "1714|1416,1418|1418,1718|1412,551|754,753|511,512|754,738|252,211|737,753|551,753|3451,756|754,711|755", "1932": "1712A|1411A,1714|1413,1412A|1713A,1414|1717,1416|1721,1418|1725,551|752,751|511,512|752,738|212,211|737,751|551,751|3451", "1931": "1712A|1411A,1714|1413,1412A|1713A,1414|1717,1416|1721,1418|1725,735|551,552|736,734|733,738|734,733|737", "1930": "1712A|1411A,1714|1413,1716|1415,1412A|1713A,1414A|1719A,1412|1713", "1929": "1712A|1411A,1714|1413,1716|1415,1712|1411,1412|1713,1412A|1713A,1414|1719,1418|1721,1414A|1719A,817|313,314|818,811|312,311|812", "1928": "1712|1412,1712|1712~1,1713~0|1713,1413|1713,1415|1715,1419|1719,1423|1723,1425|1725,1714|1414,1718|1418,817|313,314|818,811|312,311|812", "1927": "713|754,711|755,714|755,817|313,314|818,811|312,311|812,315|313,316|314", "1926": "817|351,352|818,811|312,311|812,243|242,241|244,711|734,733|712", "1925": "731|734,733|732,311|1623,1624|312,313|313~1,314~1|314,811|312,311|812", "1924": "311|1623,1624|312,811|312,311|812,311|817,714|755", "1923": "311|1621,313|1623,1624|314,1622|312,811|817,818|812,731|256", "1922": "1601|1604,1601|1605,1604|1605,1615|1618,1611|1614,1711|1715,1716|1712,1603|1602,1613|1612,1617|1616,1606|1603,1606|1602", "1914": "3\u043b|10,10|1\u043b,2\u043b|13bis,2\u043b|13,13|14,13bis|14,9|14,14|19,3|10,20|3,7|3,14|8,10|3,4|13,11|15,6|9,18|17,1\u0432|14", "1907": "1\u043c|5\u043c,5\u043c|5\u043b,6\u043b|6\u043c,1\u043b|4\u043c,12|1\u043b,1\u043c|4\u043b,4\u043b|43,3\u043c|3\u043b,7|1\u0441,2\u0441|8", "1898": "1\u043c|4\u043b,4\u043b|3\u0432,4\u0432|1\u043b,9|1\u043f,3|1\u043f,2\u043f|10,2\u043f|4", "1882": "3|3\u0432,4\u0432|4,3\u043b|3\u043a,8\u043b|4\u043b", "1877": "3|3\u0432,5|5\u0432,4\u0432|4,6\u0432|6,3\u043b|33\u043b,1\u043b|31\u043b,2\u0440|2\u043b"}))TC[y]=new Set([...(TC[y]||[]),...s.split(",")]);
-function find(a,b,y){const k=[a,b,y,MX,MX?MW:0].join('|');if(cache[k])return cache[k];
- const all=TR[y],dir=[],seen=new Set(),noDE=!FO.has(a)&&!FO.has(b);
- for(const t of all){const i=t.st.findIndex(s=>s[0]==a),j=t.st.findIndex(s=>s[0]==b);if(i<0||j<=i||dup(t,i,j))continue;const dd=t.sp?t.d:shd(t.d,dyo(t.st[i][5],t.st[i][2]));
+/* labels of one stop whose wait for a departure at minute m is at most w, in their first order */
+const win3=(v,m,w)=>{if(v.length<6)return v;let o=v.o;if(!o){o=v.o=v.map((h,i)=>[h.T%1440,i,h]).sort((p,q)=>p[0]-q[0])}
+ const at=x=>{let l=0,r=o.length;while(l<r){const k=l+r>>1;o[k][0]<x?l=k+1:r=k}return l},f=m-w;let g=f>=0?o.slice(at(f),at(m+1)):[...o.slice(0,at(m+1)),...o.slice(at(f+1440))];return g.length>1?g.sort((p,q)=>p[1]-q[1]).map(p=>p[2]):g.map(p=>p[2])};
+function find(a,b,y,mx=MX){const k=[a,b,y,mx,mx?MW:0].join('|');if(cache[k])return cache[k];
+ const all=TR[y],dir=[],seen=new Set(),noDE=!FO.has(a)&&!FO.has(b),none=new Map(),PA=fst(y).get(a)||none,PB=fst(y).get(b)||none;
+ for(const[t,i]of PA){const j=PB.has(t)?PB.get(t):-1;if(j<=i||dup(t,i,j))continue;const dd=t.sp?t.d:shd(t.d,dyo(t.st[i][5],t.st[i][2]));
   const q=[t.no.split('/')[0],t.st[i][2]%1440].join(),e=t.no=='–'||t.sp?0:dir.find(x=>x.q==q&&!x.sp&&x.arr-x.dep==t.st[j][1]-t.st[i][2]);if(e){e.d=[...new Set(e.d+dd)].sort().join('');continue}if(seen.has(q+dd))continue;seen.add(q+dd);
   dir.push({q,d:dd,sp:t.sp,dep:t.st[i][2],arr:t.st[j][1],l:[[t,i,j]]})}
- const reg=all.filter(t=>!t.sp),out=new Map(),ix=six(y),days=reg.every(t=>t.d.length==7)?[1]:[1,2,3,4,5,6,7];
+ const reg=all.filter(t=>!t.sp),out=new Map(),ix=six(y),RB=PA.size&&PB.size?rch(b,y):0,MU=mul(y),days=!RB?[]:reg.every(t=>t.d.length==7)?[1]:[1,2,3,4,5,6,7];
  for(const w of days){const c=[];
-  for(const t of reg){const i=t.st.findIndex(s=>s[0]==a);if(i<0||i==t.st.length-1)continue;
+  for(const[t,i]of PA){if(t.sp||i==t.st.length-1||!(RB[3][1].get(t)>i))continue;
    const D0=t.st[i][2],k0=dyo(t.st[i][5],D0);if(!shd(t.d,k0).includes(w))continue;let base=(w-k0)*1440;
    /* labels: arrival T, waiting W, changes n; at most 3 h of waiting in all */
    let fr=[];const best=new Map([[a,[{T:-1,W:0,n:0}]]]);let win=null;
    const add=(s,e,to)=>{const v=best.get(s)||[];if(v.some(o=>o.T<=e.T&&o.W<=e.W&&o.n<=e.n)||(win&&e.T+10*e.n>=win.T+10*win.n))return;best.set(s,[...v,e]);to.push([s,e]);if(s==b)win=e};
-   for(let j=i+1;j<t.st.length;j++)dup(t,i,j)||add(t.st[j][0],{T:t.st[j][1],W:0,n:0,l:[[t,i,j]]},fr);
-   for(let r=0;r<3&&fr.length;r++){const nf=[],F=new Map();for(const[s,e]of fr)F.has(s)?F.get(s).push(e):F.set(s,[e]);
-    const hits=[];for(const s of F.keys())if(s!=b)hits.push(...ix.get(s)||[]);hits.sort((p,q)=>p[2]-q[2]||p[1]-q[1]);
-    for(const[u,i2]of hits)for(const h of F.get(u.st[i2][0])){const g=h.l.at(-1)[0];if(g==u||u.st[i2][0]==b||(noDE&&DE.has(u.st[i2][0])))continue;
-      const same=g.no!='–'&&g.no.split('/')[0]==u.no.split('/')[0]&&u.st[i2][0]==g.st.at(-1)[0]||!!TC[y]&&TC[y].has(g.no+'|'+u.no);
-      if(h.n>=MX&&!same)continue;
-      const wait=((u.st[i2][2]-h.T)%1440+1440)%1440;if(wait>(same?360:MW)||(!same&&wait<5&&!(wait==0&&(g.no=='–')!=(u.no=='–'))))continue;
+   const[U0,L0]=RB[3];for(let j=i+1,z=L0.get(t);j<=z;j++)U0.has(t.st[j][0])&&(dup(t,i,j)||add(t.st[j][0],{T:t.st[j][1],W:0,n:0,l:[[t,i,j]]},fr));
+   for(let r=0;r<3&&fr.length;r++){const nf=[],F=new Map(),[U,LU]=RB[2-r];for(const[s,e]of fr)F.has(s)?F.get(s).push(e):F.set(s,[e]);
+    const hits=[];let lo=9;for(const[,e]of fr)if(e.n<lo)lo=e.n;const LB=RB[0][1];for(const s of F.keys()){if(s==b||noDE&&DE.has(s))continue;for(const p of ix.get(s)||[]){const u=p[0],i=p[1];if(LU.get(u)>i&&(MU.has(u)||lo+1<mx||lo+1==mx&&LB.get(u)>i))hits.push(p)}}hits.sort((p,q)=>p[2]-q[2]||p[1]-q[1]);
+    for(const[u,i2]of hits){const z=LU.get(u),mu=MU.has(u),us=u.st[i2],s0=us[0],u2=us[2]%1440,lb=LB.get(u)>i2;for(const h of win3(F.get(s0),u2,mu?360:MW)){if(!mu&&(h.n>=mx||h.n+1==mx&&!lb))continue;let wait=(u2-h.T%1440)%1440;if(wait<0)wait+=1440;if(wait>360||wait>MW&&!mu)continue;const g=h.l[h.l.length-1][0];if(g==u)continue;
+      const same=mu&&(g.no!='–'&&g.n0==u.n0&&s0==g.st[g.st.length-1][0]||!!TC[y]&&TC[y].has(g.no+'|'+u.no)),end=!mu&&h.n+1==mx;
+      if(h.n>=mx&&!same)continue;
+      if(wait>(same?360:MW)||(!same&&wait<5&&!(wait==0&&(g.no=='–')!=(u.no=='–'))))continue;
       const W=h.W+(same?0:wait),n=h.n+(same?0:1);if(W>180)continue;
       const dep=h.T+wait,sh=dep-u.st[i2][2],uh=u.st[i2][5],wd=((dyo(uh,base+dep)-dyo(uh,u.st[i2][2])-1)%7+7)%7+1;if(!u.d.includes(wd))continue;
-      const bk=h.l.map(q=>q[0].st[q[1]][0]);for(let j=i2+1;j<u.st.length&&!bk.includes(u.st[j][0]);j++)dup(u,i2,j)||add(u.st[j][0],{T:u.st[j][1]+sh,W,n,l:[...h.l,[u,i2,j,same]]},nf)}
+      const bk=h.l.map(q=>q[0].st[q[1]][0]);for(let j=i2+1;j<=z&&!bk.includes(u.st[j][0]);j++)(end?u.st[j][0]==b:U.has(u.st[j][0]))&&(dup(u,i2,j)||add(u.st[j][0],{T:u.st[j][1]+sh,W,n,l:[...h.l,[u,i2,j,same]]},nf))}}
     fr=nf}
    if(win)c.push({dep:D0%1440,T:win.T-(D0-D0%1440),l:win.l,n:win.n,D0,arr:win.T})}
-  for(const x of c){if(x.n==0&&x.l.length==1)continue;
-   if(c.some(z=>z!=x&&((z.dep>=x.dep&&z.T<=x.T&&(z.dep>x.dep||z.T<x.T||z.n<x.n||(z.n==x.n&&c.indexOf(z)<c.indexOf(x))))||(z.dep<x.dep&&z.T+1440<=x.T))))continue;
+  for(let q=0;q<c.length;q++){const x=c[q];if(x.n==0&&x.l.length==1)continue;let bad=0;
+   for(let p=0;p<c.length&&!bad;p++){if(p==q)continue;const z=c[p];bad=z.dep>=x.dep?z.T<=x.T&&(z.dep>x.dep||z.T<x.T||z.n<x.n||z.n==x.n&&p<q):z.T+1440<=x.T}if(bad)continue;
    const id=x.l.map(q=>q[0].ti+'.'+q[0].ri+'.'+q[1]).join();const o=out.get(id);if(o)o.d+=w;else out.set(id,{d:days.length==1?'1234567':''+w,dep:x.D0,arr:x.arr,l:x.l,n:x.n})}}
  const back=l=>{const S=new Set();return l.some((q,k)=>{const v=q[0].st.slice(q[1]+(k?1:0),q[2]+1).map(z=>z[0]);if(v.some(z=>S.has(z)))return true;v.forEach(z=>S.add(z))})};
  const reached=[...out.values()].filter(x=>{if(!x.n)return true;x.l0=x.l;x.l=big(x.l);return !back(x.l)});
@@ -86,6 +96,8 @@ function find(a,b,y){const k=[a,b,y,MX,MX?MW:0].join('|');if(cache[k])return cac
  /* journeys with a change that beat the next direct train of the same day join the main list, but not the train count */
  const near=x=>{const l=D.filter(z=>!z.sp&&[...x.d].some(w=>z.d.includes(w)));return l.find(z=>z.dep%1440>=x.dep%1440)||l.at(-1)},G=D.length?C.filter(x=>{const z=near(x);return z&&x.arr-x.dep<z.arr-z.dep}):[];
  return cache[k]={D,C:C.filter(x=>!G.includes(x)),G,LS:[...D,...G].sort(s),cd:cnt(D),cc:cnt(C),fast:Math.min(...[...D,...(D.length?[]:C)].map(x=>x.arr-x.dep))}}
+/* the table of years needs the journeys with a change only where no direct train ran */
+const find0=(a,b,y)=>{const r=find(a,b,y,0);return r.D.length||!MX?r:find(a,b,y)};
 const rng=c=>c.lo==c.hi?''+c.hi:c.lo+'–'+c.hi;
 const du=m=>m<60?m+' min.':L(`${m/60|0} val.${m%60?` ${m%60} min.`:''}`,`${m/60|0} h${m%60?` ${m%60} min`:''}`);
 const duE=m=>lang=='lt'?du(m):du(m).replace('min.','min');
@@ -135,7 +147,7 @@ function result(){const r=find(a,b,y),el=$('out'),has=s=>TR[y].some(t=>t.st.some
  el.innerHTML=h;$('sum').innerHTML=sm||(a==b||nts(a,b,y).length?'':`<span><b>0</b> ${L('traukinių per dieną','trains a day')}</span>`);$('ttl').textContent=`${N(a)} – ${N(b)}, ${yl(y)}`+L(' m.','')}
 let YT=0;
 /* the year table is worked out in short slices, so the chosen year shows at once */
-function years(){clearTimeout(YT);const ks=[...YRS].reverse(),rs=[];const step=()=>{const t0=performance.now();while(rs.length<ks.length&&performance.now()-t0<30)rs.push(a==b?{D:[],C:[]}:find(a,b,ks[rs.length]));
+function years(){clearTimeout(YT);const ks=[...YRS].reverse(),rs=[];const step=()=>{const t0=performance.now();while(rs.length<ks.length&&performance.now()-t0<30)rs.push(a==b?{D:[],C:[]}:find0(a,b,ks[rs.length]));
  $('ys').innerHTML=rs.map((r,i)=>({k:ks[i],r})).filter(q=>q.r.D.length||q.r.C.length||a!=b&&nts(a,b,q.k).length).map(({k,r})=>{if(!r.D.length&&!r.C.length)return`<tr${k==y?' aria-current="true"':''}><th scope="row"><button data-y="${k}">${yl(k)}</button></th><td colspan="2"><small>${L('tik laikraščio žinutė','newspaper notice only')}</small></td></tr>`;const d=r.D.length,c=d?r.cd:r.cc;return`<tr${k==y?' aria-current="true"':''}><th scope="row"><button data-y="${k}">${yl(k)}</button>${FULL.includes(k)?'':`<small> ${L('dalis linijų','some lines')}</small>`}</th><td>${d?'':`<small>${L('su persėdimu','with a change')}</small> `}${c.hi?rng(c):'—'}</td><td>${duE(r.fast)}</td></tr>`}).join('');
  if(rs.length<ks.length)YT=setTimeout(step,0);else fuller(ks,rs)};step()}
 /* a thin year points to the nearest years with many more trains */
