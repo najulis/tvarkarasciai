@@ -11,9 +11,9 @@ T Vilnius – Daugpilis – Sankt Peterburgas|p. 62
 T Varšuva – Vilnius – Sankt Peterburgas|p. 62
 @ Varšuva;Balstogė;Gardinas;Porečjė;Lentvaris;Vilnius;Naujoji Vilnia;Kalkūnai;Daugpilis;Pskovas;Sankt Peterburgas
 –: 10:50 16:15 18:28 19:20 22:04/22:07 22:30/23:10 23:24/23:32 3:26/3:30 3:40/4:00 10:45 18:15
-T Varšuva – Vilnius|p. 62
-@ Varšuva;Balstogė;Gardinas;Porečjė;Lentvaris;Vilnius
-–: 0:05 5:51 8:03 8:59 12:13/12:21 12:46
+T Varšuva – Vilnius – Sankt Peterburgas|p. 62
+@ Varšuva;Balstogė;Gardinas;Porečjė;Lentvaris;Vilnius;Naujoji Vilnia;Kalkūnai;Daugpilis;Pskovas;Sankt Peterburgas
+–: 0:05 5:51 8:03 8:59 12:13/12:21 12:46/13:37 13:52/13:59 18:07/18:11 18:21/18:41 2:54 11:35
 T Sankt Peterburgas – Vilnius – Virbalis|p. 62
 @ Sankt Peterburgas;Pskovas;Daugpilis;Kalkūnai;Naujoji Vilnia;Vilnius;Lentvaris;Kaišiadorys;Kaunas;Virbalis
 –: 22:30 7:38 15:20/15:45 15:57/16:02 20:43/20:51 21:05 – – – –

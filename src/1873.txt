@@ -9,12 +9,9 @@ T Sankt Peterburgas – Varšuva|p. 94, 95
 T Sankt Peterburgas – Vilnius|p. 94, 95
 @ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Ignalina;Švenčionėliai;Pabradė;Bezdonys;Vilnius
 –: 23:00 8:18/8:53 14:06 16:40/17:30 19:56 20:41/21:01 21:53 22:51 23:38
-T Varšuva – Lentvaris|p. 96, 97
-@ Varšuva;Balstogė;Gardinas;Porečjė;Marcinkonys;Varėna;Valkininkai;Rūdiškės;Lentvaris
-–: 22:30 3:59 6:29 7:22/7:37 8:21 9:01 9:37 10:11 10:46
-T Vilnius – Sankt Peterburgas|p. 96, 97
-@ Vilnius;Bezdonys;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Turmantas;Kalkūnai;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
-–: 15:17 16:01 16:46 17:29/17:35 18:18 19:03 19:42 20:15 20:34/21:04 23:50 5:14/5:34 15:00
+T Varšuva – Vilnius – Sankt Peterburgas|p. 96, 97
+@ Varšuva;Balstogė;Gardinas;Porečjė;Marcinkonys;Varėna;Valkininkai;Rūdiškės;Lentvaris;Vilnius;Bezdonys;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Turmantas;Kalkūnai;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+–: 22:30 3:59 6:29 7:22/7:37 8:21 9:01 9:37 10:11 10:46 15:17 16:01 16:46 17:29/17:35 18:18 19:03 19:42 20:15 20:34/21:04 23:50 5:14/5:34 15:00
 T Varšuva – Sankt Peterburgas|p. 96, 97
 @ Varšuva;Balstogė;Gardinas;Porečjė;Marcinkonys;Varėna;Rūdiškės;Lentvaris;Vilnius;Švenčionėliai;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
 –: 10:30 15:16 17:28 18:12/18:27 19:04 19:36 20:35 21:04 21:30/22:16 23:57/0:02 2:24/2:44 4:49 8:51/9:11 16:30

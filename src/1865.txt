@@ -24,9 +24,9 @@ T Virbalis – Sankt Peterburgas|p. 311
 T Virbalis – Sankt Peterburgas|p. 311
 @ Virbalis;Vilnius;Daugpilis;Pskovas;Sankt Peterburgas
 –: 19:00 0:13 4:57 11:30 19:00
-T Vilnius – Varšuva|p. 311
-@ Vilnius;Varšuva
-–: 6:00 18:10
-T Varšuva – Vilnius|p. 311
-@ Varšuva;Vilnius
-–: 9:30 23:10
+T Sankt Peterburgas – Vilnius – Varšuva|p. 310, 311
+@ Sankt Peterburgas;Pskovas;Daugpilis;Vilnius;Varšuva
+–: 11:00 17:46 0:20 4:57/6:00 18:10
+T Varšuva – Vilnius – Sankt Peterburgas|p. 311
+@ Varšuva;Vilnius;Daugpilis;Pskovas;Sankt Peterburgas
+–: 9:30 23:10/0:13 4:57 11:30 19:00

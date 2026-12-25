@@ -171,9 +171,9 @@ T Ryga – Mažeikiai|p. 12
 T Ryga – Liepoja|p. 12
 @ Ryga;Olaine;Jelgava;Glūda;Apgulde;Bēne;Auce;Reņģe;Laižuva;Mažeikiai;Lūšė;Vaiņode;Priekulė (Latvija);Gavieze;Liepoja
 3л: 20:50 21:29 21:55/22:10 22:52 23:13 23:46 0:09 0:40 0:52 1:15/2:05 3:26 4:36 5:27 6:42 7:25
-T Ryga – Mažeikiai|p. 12
-@ Ryga;Olaine;Jelgava;Glūda;Apgulde;Bēne;Auce;Reņģe;Laižuva;Mažeikiai
-9: 9:31 10:06 10:31/10:38 11:14 11:32 11:58 12:17 12:40 12:49 13:10
+T Sankt Peterburgas – Ryga – Mažeikiai|p. 12
+@ Sankt Peterburgas;Ryga;Olaine;Jelgava;Glūda;Apgulde;Bēne;Auce;Reņģe;Laižuva;Mažeikiai
+9: 20:25 9:31 10:06 10:31/10:38 11:14 11:32 11:58 12:17 12:40 12:49 13:10
 T Ryga – Mažeikiai|p. 12
 @ Ryga;Olaine;Jelgava;Glūda;Apgulde;Bēne;Auce;Reņģe;Laižuva;Mažeikiai
 11: 15:36 16:15 16:40/16:52 17:28 17:46 18:10 18:30 18:55 19:04 19:25
@@ -183,9 +183,9 @@ T Mažeikiai – Ryga|p. 12
 T Mažeikiai – Ryga|p. 12
 @ Mažeikiai;Laižuva;Reņģe;Auce;Bēne;Apgulde;Glūda;Jelgava;Olaine;Ryga
 12: 14:16 14:42 14:55 15:26 15:46 16:03 16:18 16:47/16:58 17:24 18:00
-T Mažeikiai – Ryga|p. 12
-@ Mažeikiai;Laižuva;Reņģe;Auce;Bēne;Apgulde;Glūda;Jelgava;Olaine;Ryga
-10: 19:35 19:59 20:08 20:35 20:54 21:10 21:23 21:52/21:59 22:25 23:00
+T Mažeikiai – Ryga – Sankt Peterburgas|p. 12
+@ Mažeikiai;Laižuva;Reņģe;Auce;Bēne;Apgulde;Glūda;Jelgava;Olaine;Ryga;Sankt Peterburgas
+10: 19:35 19:59 20:08 20:35 20:54 21:10 21:23 21:52/21:59 22:25 23:00 10:12
 T Radviliškis – Kalkūnai|p. 71
 @ Radviliškis;Šeduva;Laba;Panevėžys;Subačius;Kupiškis;Skapiškis;Panemunėlis;Rokiškis;Obeliai;Eglainė;Kalkūnai
 14: 6:30 7:05 7:24 8:00/8:22 9:01 9:42 10:00 10:20/10:30 11:08 11:38 12:14 13:00

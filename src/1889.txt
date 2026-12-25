@@ -1,5 +1,5 @@
 Y 1889
-S <a href="https://periodika.lv/viewerOpener?id=55817141&isArticle=true">Laikraštis „Libausche Zeitung“ (Liepoja), 1889 m. balandžio 15 d.; Sankt Peterburgo laikas; didžiosios stotys, tarpinių laikų laikraštyje nėra|Libausche Zeitung newspaper (Libau), 15 April 1889 (O.S.); St Petersburg time; main stations only, no intermediate times printed</a>
+S <a href="https://periodika.lv/viewerOpener?id=55817141&isArticle=true">Laikraštis „Libausche Zeitung“ (Liepoja), 1889 m. balandžio 15 d.; Sankt Peterburgo laikas; didžiosios stotys, tarpinių laikų laikraštyje nėra; Kaišiadorių, Kalkūnų ir Romnų maršrutai surašyti kaip laikraštyje; ar pakeliui reikėjo persėsti, jis nenurodo|Libausche Zeitung newspaper (Libau), 15 April 1889 (O.S.); St Petersburg time; main stations only, no intermediate times printed; routes via Kaišiadorys, Kalkūnai and Romny are given as printed; the newspaper does not say whether passengers had to change on the way</a>
 T Liepoja – Mažeikiai|p. 3
 @ Liepoja;Mažeikiai
 –: 15:25 19:42
@@ -16,36 +16,24 @@ T Mažeikiai – Liepoja|p. 3
 @ Mažeikiai;Liepoja
 –: 20:20 23:10
 –: 2:50 7:00
-T Liepoja – Mažeikiai – Radviliškis|p. 3
-@ Liepoja;Mažeikiai;Radviliškis
-–: 22:10 – 5:08
-T Radviliškis – Kalkūnai|p. 3
-@ Radviliškis;Kalkūnai
-–: 6:35 13:40
-T Kalkūnai – Sankt Peterburgas|p. 3
-@ Kalkūnai;Sankt Peterburgas
-–: 14:45 7:55
-T Sankt Peterburgas – Kalkūnai|p. 3
-@ Sankt Peterburgas;Kalkūnai
-–: 17:30 8:57
-T Kalkūnai – Radviliškis|p. 3
-@ Kalkūnai;Radviliškis
-–: 9:20 16:05
-T Radviliškis – Mažeikiai – Liepoja|p. 3
-@ Radviliškis;Mažeikiai;Liepoja
-–: 16:50 – 23:10
-T Liepoja – Mažeikiai – Kaišiadorys|p. 3
-@ Liepoja;Mažeikiai;Radviliškis;Kaišiadorys
-–: 22:10 – – 9:35
-T Kaišiadorys – Virbalis|p. 3
-@ Kaišiadorys;Virbalis
-–: 10:22 13:14
-T Virbalis – Berlynas|p. 3
-@ Virbalis;Berlynas
-–: 13:42 7:19
-T Virbalis – Kaišiadorys|p. 3
-@ Virbalis;Kaišiadorys
-–: 8:05 11:15
-T Kaišiadorys – Radviliškis – Liepoja|p. 3
-@ Kaišiadorys;Radviliškis;Mažeikiai;Liepoja
-–: 12:15 – – 23:10
+T Liepoja – Kaišiadorys – Virbalis|p. 3
+@ Liepoja;Mažeikiai;Radviliškis;Kaišiadorys;Virbalis;Berlynas
+–: 22:10 1:19 5:08 9:35/10:22 13:14/13:42 7:19
+T Berlynas – Virbalis|p. 3
+@ Berlynas;Virbalis
+–: 7:56 18:59
+T Virbalis – Kaišiadorys – Liepoja|p. 3
+@ Virbalis;Kaišiadorys;Radviliškis;Mažeikiai;Liepoja
+–: 8:05 11:15/12:15 16:50 20:20 23:10
+T Liepoja – Vilnius – Romnai|p. 3
+@ Liepoja;Mažeikiai;Radviliškis;Kaišiadorys;Vilnius;Minskas;Romnai
+–: 22:10 1:19 5:08 9:35 ? ? +21:25
+T Romnai – Vilnius – Liepoja|p. 3
+@ Romnai;Minskas;Vilnius;Kaišiadorys;Radviliškis;Mažeikiai;Liepoja
+–: 2:00 ? ? +12:15 16:50 20:20 23:10
+T Liepoja – Radviliškis – Sankt Peterburgas|p. 3
+@ Liepoja;Mažeikiai;Radviliškis;Kalkūnai;Sankt Peterburgas
+–: 22:10 1:19 5:08/6:35 13:40/14:45 7:55
+T Sankt Peterburgas – Radviliškis – Liepoja|p. 3
+@ Sankt Peterburgas;Kalkūnai;Radviliškis;Mažeikiai;Liepoja
+–: 17:30 8:57/9:20 16:05/16:50 20:20 23:10

@@ -1,9 +1,8 @@
 Y 1876
-S <a href="https://periodika.lv/viewerOpener?id=57986205&isArticle=true">Laikraštis „Rigasche Zeitung“ (Ryga), 1876 m. rugpjūčio 13 d.; vietos laikas; didžiosios stotys, tarpinių laikų laikraštyje nėra|Rigasche Zeitung newspaper (Riga), 13 August 1876 (O.S.); local times; main stations only, no intermediate times printed</a>
+S <a href="https://periodika.lv/viewerOpener?id=57986205&isArticle=true">Laikraštis „Rigasche Zeitung“ (Ryga), 1876 m. rugpjūčio 13 d.; vietos laikas; didžiosios stotys, tarpinių laikų laikraštyje nėra; Virbalio maršrutas surašytas kaip laikraštyje; ar pakeliui reikėjo persėsti, jis nenurodo; Eitkūnų laikas yra vokiško traukinio išvykimas|Rigasche Zeitung newspaper (Riga), 13 August 1876 (O.S.); local times; main stations only, no intermediate times printed; the route to Wirballen is given as printed; the newspaper does not say whether passengers had to change on the way; the Eydtkuhnen time is the departure of the German train</a>
 T Ryga – Jelgava – Mažeikiai|p. 6
 @ Ryga;Jelgava;Mažeikiai
 –: 14:10 15:22/15:41 18:50
-–: 19:55 21:02/21:18 0:07
 T Mažeikiai – Liepoja|p. 6
 @ Mažeikiai;Liepoja
 –: 20:17 23:03
@@ -13,26 +12,13 @@ T Liepoja – Mažeikiai|p. 6
 T Mažeikiai – Jelgava – Ryga|p. 6
 @ Mažeikiai;Jelgava;Ryga
 –: 4:37 7:43/8:03 9:17
-–: 21:11 0:04/0:20 1:30
-T Mažeikiai – Kaišiadorys|p. 6
-@ Mažeikiai;Kaišiadorys
-–: 1:19 8:52
-T Kaišiadorys – Virbalis|p. 6
-@ Kaišiadorys;Virbalis
-–: 9:59 12:56
 T Eitkūnai – Berlynas|p. 6
 @ Eitkūnai;Berlynas
-–: 14:22 6:10
 –: 6:48 20:40
+–: 21:18 18:10
 T Berlynas – Eitkūnai|p. 6
 @ Berlynas;Eitkūnai
 –: 9:00 6:09
-T Virbalis – Kaišiadorys|p. 6
-@ Virbalis;Kaišiadorys
-–: 8:10 11:46
-T Kaišiadorys – Mažeikiai|p. 6
-@ Kaišiadorys;Mažeikiai
-–: 12:42 19:59
 T Daugpilis – Vilnius – Virbalis|p. 6
 @ Daugpilis;Vilnius;Virbalis
 –: 21:51 – 5:36
@@ -52,3 +38,9 @@ T Daugpilis – Ryga|p. 6
 –: 5:30 11:23
 –: 15:00 22:00
 –: 20:40 2:23
+T Ryga – Mažeikiai – Kaišiadorys – Virbalis – Berlynas|p. 6
+@ Ryga;Jelgava;Mažeikiai;Kaišiadorys;Virbalis;Eitkūnai;Berlynas
+–: 19:55 21:02/21:18 0:07/1:19 8:52/9:59 12:56 14:22 6:10
+T Virbalis – Kaišiadorys – Mažeikiai – Ryga|p. 6
+@ Virbalis;Kaišiadorys;Mažeikiai;Jelgava;Ryga
+–: 8:10 11:46/12:42 19:59/21:03 0:04/0:20 1:30

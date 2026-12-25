@@ -1,47 +1,41 @@
 Y 1900
-S <a href="https://periodika.lv/viewerOpener?id=56459425&isArticle=true">Laikraštis „Libausche Zeitung“ (Liepoja), 1900 m. liepos 13 d.; vasaros tvarkaraštis nuo gegužės 6 d.; Eitkūnuose ir Berlyne Vidurio Europos laikas, kitur Sankt Peterburgo; didžiosios stotys, tarpinių laikų laikraštyje nėra|Libausche Zeitung newspaper (Libau), 13 July 1900 (O.S.), summer timetable from 6 May; Eydtkuhnen and Berlin in Central European Time, others St Petersburg time; main stations only, no intermediate times printed</a>
-T Liepoja – Mažeikiai – Ryga|p. 5
-@ Liepoja;Mažeikiai;Ryga
-–: 9:25 12:05/12:38 17:12
-–: 23:20 2:48/5:42 9:50
+S <a href="https://periodika.lv/viewerOpener?id=56459425&isArticle=true">Laikraštis „Libausche Zeitung“ (Liepoja), 1900 m. liepos 13 d.; vasaros tvarkaraštis nuo gegužės 6 d.; Eitkūnuose ir Berlyne Vidurio Europos laikas, kitur Sankt Peterburgo; didžiosios stotys, tarpinių laikų laikraštyje nėra; Kaišiadorių, Kalkūnų ir Romnų maršrutai surašyti kaip laikraštyje; ar pakeliui reikėjo persėsti, jis nenurodo; Eitkūnų laikas į Berlyną yra vokiško traukinio išvykimas|Libausche Zeitung newspaper (Libau), 13 July 1900 (O.S.), summer timetable from 6 May; Eydtkuhnen and Berlin in Central European Time, others St Petersburg time; main stations only, no intermediate times printed; routes via Kaišiadorys, Kalkūnai and Romny are given as printed; the newspaper does not say whether passengers had to change on the way; the Eydtkuhnen time towards Berlin is the departure of the German train</a>
+T Liepoja – Mažeikiai – Ryga – Sankt Peterburgas|p. 5
+@ Liepoja;Mažeikiai;Ryga;Sankt Peterburgas
+–: 9:25 12:05/12:38 17:12/18:45 10:45
+–: 23:20 2:48/5:42 9:50/10:35 8:20
 T Liepoja – Mažeikiai|p. 5
 @ Liepoja;Mažeikiai
 –: 17:00 19:40
 T Mažeikiai – Ryga|p. 5
 @ Mažeikiai;Ryga
 –: 20:45 1:36
-T Ryga – Mažeikiai – Liepoja|p. 5
-@ Ryga;Mažeikiai;Liepoja
-–: 11:15 15:50/16:10 19:32
-–: 22:40 2:55/4:50 7:40
+T Sankt Peterburgas – Ryga – Mažeikiai – Liepoja|p. 5
+@ Sankt Peterburgas;Ryga;Mažeikiai;Liepoja
+–: 19:00 10:25/11:15 15:50/16:10 19:32
+–: – 22:40 2:55/4:50 7:40
 T Ryga – Mažeikiai|p. 5
 @ Ryga;Mažeikiai
 –: 14:40 19:11
 T Mažeikiai – Liepoja|p. 5
 @ Mažeikiai;Liepoja
 –: 20:20 23:15
-T Liepoja – Mažeikiai – Kaišiadorys|p. 5
-@ Liepoja;Mažeikiai;Radviliškis;Kaišiadorys
-–: 23:20 – – 11:00
-–: 17:00 – – 2:20
+T Liepoja – Kaišiadorys – Virbalis – Berlynas|p. 5
+@ Liepoja;Mažeikiai;Radviliškis;Kaišiadorys;Virbalis;Eitkūnai;Berlynas
+–: 23:20 2:48 ? 11:00/12:17 15:30 17:31 5:54
+–: 17:00 19:40 ? 2:20/3:00 5:15 6:26 19:33
 T Kaišiadorys – Virbalis|p. 5
 @ Kaišiadorys;Virbalis
-–: 12:17 15:30
 –: 14:06 16:30
-–: 3:00 5:15
-T Eitkūnai – Berlynas|p. 5
-@ Eitkūnai;Berlynas
-–: 17:31 5:54
-–: 6:26 19:33
-T Berlynas – Eitkūnai|p. 5
-@ Berlynas;Eitkūnai
-–: 23:03 11:03
-–: 11:37 6:13
-T Virbalis – Kaišiadorys|p. 5
-@ Virbalis;Kaišiadorys
-–: 15:15 18:35
-–: 8:45 12:11
-T Kaišiadorys – Radviliškis – Liepoja|p. 5
-@ Kaišiadorys;Radviliškis;Mažeikiai;Liepoja
-–: 21:30 – – 7:40
-–: 12:30 – – 23:15
+T Berlynas – Virbalis – Kaišiadorys – Liepoja|p. 5
+@ Berlynas;Eitkūnai;Virbalis;Kaišiadorys;Radviliškis;Mažeikiai;Liepoja
+–: 23:03 11:03 15:15 18:35/21:30 ? 4:50 7:40
+–: 11:37 6:13 8:45 12:11/12:30 ? 20:20 23:15
+T Liepoja – Romnai – Kremenčukas|p. 5
+@ Liepoja;Mažeikiai;Radviliškis;Kaišiadorys;Vilnius;Minskas;Romnai;Kremenčukas
+–: 17:00 19:40 ? 2:20 ? ? +9:07/10:10 17:05
+–: 9:25 12:05 ? ? ? ? +2:44/3:15 10:00
+T Kremenčukas – Romnai – Liepoja|p. 5
+@ Kremenčukas;Romnai;Minskas;Vilnius;Kaišiadorys;Radviliškis;Mažeikiai;Liepoja
+–: 11:30 20:15/21:10 ? ? +21:30 ? 4:50 7:40
+–: 20:00 2:20/2:50 ? ? +12:30 ? 20:20 23:15
