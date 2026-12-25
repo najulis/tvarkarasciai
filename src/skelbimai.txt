@@ -1,5 +1,7 @@
 # Laikraščių žinutės, kuriose nurodytas tik išvykimo arba tik atvykimo laikas
 # S nuoroda|LT|EN|nuotrauka;  numeris[*]: stotis atvykimas/išvykimas; ...  (* – ne kasdien, S – sekmadieniais)
+Y 1920
+S https://www.epaveldas.lt/preview?id=C1B0004637807-1920-42|„Głos Litwy“, 1920 m. Nr. 42|Głos Litwy, 1920 No. 42|n1920
 Y 1948
 S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1948-Nr63|„Lietuvos geležinkelietis“, 1948 m. Nr. 63, vasara nuo gegužės 21 d.|Lietuvos geležinkelietis, 1948 No. 63, summer from 21 May|n1948
 –: Maskva -/-; Vilnius 5:00/5:35; Kaunas -/-; Karaliaučius -/-

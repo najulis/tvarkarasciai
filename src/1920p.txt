@@ -1,0 +1,20 @@
+Y 1920
+S <a href="https://www.epaveldas.lt/preview?id=C1B0004637807-1920-42">„Głos Litwy“, 1920 m. Nr. 42 (gruodis)|Głos Litwy, 1920 No. 42 (December)</a>
+T Vilnius – Lyda|p. 4
+@ Vilnius;Kirtimai;Jašiūnai;Benekainys;Bastūnai;Lyda
+1011: 10:00 10:10/10:15 11:00/11:04 11:56/12:40 13:20/13:45 14:30
+T Lyda – Vilnius|p. 4
+@ Lyda;Bastūnai;Benekainys;Jašiūnai;Kirtimai;Vilnius
+1012: 14:30 15:35/16:00 16:40/17:25 18:15/18:20 19:05/19:10 19:20
+T Vilnius – Dūkštas|p. 4
+@ Vilnius;Naujoji Vilnia;Bezdonys;Pabradė;Švenčionėliai;Ignalina;Dūkštas
+251 257: 20:00 20:18/20:23 20:55/20:56 21:48/22:00 22:54/23:54 0:40/0:52 1:42
+T Dūkštas – Vilnius|p. 4
+@ Dūkštas;Ignalina;Švenčionėliai;Pabradė;Bezdonys;Naujoji Vilnia;Vilnius
+252 136: 3:40 4:30/4:42 5:28/6:20 7:14/7:26 8:18/8:20 8:52/8:57 9:15
+T Vilnius – Maladečina|p. 4
+@ Vilnius;Naujoji Vilnia;Kena;Gudagojis;Solai;Smurgainys;Maladečina
+453 257: 21:00 21:22/21:27 22:13/22:23 23:01/23:10 23:47/0:47 1:40/1:45 3:39/5:50
+T Maladečina – Vilnius|p. 4
+@ Maladečina;Smurgainys;Solai;Gudagojis;Kena;Naujoji Vilnia;Vilnius
+454 136: 9:13/11:10 13:04/13:09 14:02/15:00 15:36/15:46 16:24/16:34 17:20/17:25 17:50
