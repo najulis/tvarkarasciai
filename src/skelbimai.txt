@@ -75,3 +75,15 @@ S https://rail-club.ru/forum/viewtopic.php?f=7&t=16269|Latvijos traukinių tvark
 288*: Gomelis -/19:11; Vilnius -/-; Šiauliai -/-; Ryga 10:10/-
 187: Talinas -/6:50; Ryga 14:24/14:42; Šiauliai -/-; Vilnius -/-; Minskas 0:33/-
 188: Minskas -/6:23; Vilnius -/-; Šiauliai -/-; Ryga 15:57/16:14; Talinas 23:45/-
+Y 1999
+S https://rail-club.ru/forum/viewtopic.php?f=7&t=16269|Latvijos traukinių tvarkaraštis nuo 1999 m. gegužės 30 d., p. 40–42. Knygoje tik Latvijos stočių laikai|Latvian train timetable from 30 May 1999, p. 40–42|n1999
+221: Ryga -/23:35; Jelgava 0:16/-; Šiauliai -/-; Vilnius -/-
+222: Vilnius -/-; Šiauliai -/-; Jelgava -/5:35; Ryga 6:15/-
+257*: Ryga -/16:47; Jelgava 17:28/-; Šiauliai -/-; Vilnius -/-; Lvivas -/-
+258*: Lvivas -/-; Vilnius -/-; Šiauliai -/-; Jelgava -/17:39; Ryga 18:20/-
+259*: Ryga -/22:15; Jelgava 22:56/-; Šiauliai -/-; Vilnius -/-; Simferopolis -/-
+260*: Simferopolis -/-; Vilnius -/-; Šiauliai -/-; Jelgava -/16:02; Ryga 16:40/-
+Y 2001
+S https://rail-club.ru/forum/viewtopic.php?f=7&t=16269|Latvijos traukinių tvarkaraštis nuo 2001 m. birželio 14 d., p. 43–44. Knygoje tik Latvijos stočių laikai|Latvian train timetable from 14 June 2001, p. 43–44|n2001
+221: Ryga -/22:36; Jelgava 23:17/-; Šiauliai -/-; Vilnius -/-
+222: Vilnius -/-; Šiauliai -/-; Jelgava -/5:43; Ryga 6:22/-

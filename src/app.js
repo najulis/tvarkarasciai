@@ -88,7 +88,7 @@ function find(a,b,y,mx=MX){const k=[a,b,y,mx,mx?MW:0].join('|');if(cache[k])retu
    for(let p=0;p<c.length&&!bad;p++){if(p==q)continue;const z=c[p];bad=z.dep>=x.dep?z.T<=x.T&&(z.dep>x.dep||z.T<x.T||z.n<x.n||z.n==x.n&&p<q):z.T+1440<=x.T}if(bad)continue;
    const id=x.l.map(q=>q[0].ti+'.'+q[0].ri+'.'+q[1]).join();const o=out.get(id);if(o)o.d+=w;else out.set(id,{d:days.length==1?'1234567':''+w,dep:x.D0,arr:x.arr,l:x.l,n:x.n})}}
  const back=l=>{const S=new Set();return l.some((q,k)=>{const v=q[0].st.slice(q[1]+(k?1:0),q[2]+1).map(z=>z[0]);if(v.some(z=>S.has(z)))return true;v.forEach(z=>S.add(z))})};
- const reached=[...out.values()].filter(x=>{if(!x.n)return true;x.l0=x.l;x.l=big(x.l);return !back(x.l)});
+ const reached=[...out.values()].filter(x=>{if(!x.n)return true;x.l0=x.l;x.l=big(x.l);return !back(x.l)&&!x.l.some((q,k)=>via(...q).some(v=>k&&v[1]==a||k<x.l.length-1&&v[1]==b))});
  dir.forEach(x=>x.n=0);
  const D=[...dir,...reached.filter(x=>x.n==0)],q=D.length?Math.min(...D.map(x=>x.arr-x.dep)):1e9;
  /* no big detours: a way over 1.35 times the shortest one stays only when it is about as fast as the best journey */

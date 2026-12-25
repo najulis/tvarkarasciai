@@ -404,7 +404,7 @@
 1998 1999 2000|*149 150|knygoje pažymėta tik „ne kasdien“. 1997 ir 2001 m. vasarą važiavo kasdien, kitu metu kas antrą dieną: iš Karaliaučiaus lyginėmis, iš Maskvos nelyginėmis dienomis|the book only marks it “not daily”. In 1997 and 2001 it ran daily in summer, otherwise every other day: from Kaliningrad on even dates, from Moscow on odd dates
 1998 1999 2000|*285 286|knygoje pažymėta tik „ne kasdien“. 1997 ir 2001 m. važiavo kas antrą dieną: iš Gomelio lyginėmis, iš Karaliaučiaus nelyginėmis dienomis|the book only marks it “not daily”. In 1997 and 2001 it ran every other day: from Gomel on even dates, from Kaliningrad on odd dates
 1998 1999 2000|*191 192|knygoje pažymėta tik „ne kasdien“. 1997 ir 2003 m. važiavo kas antrą dieną: iš Vilniaus lyginėmis, iš Sankt Peterburgo nelyginėmis dienomis|the book only marks it “not daily”. In 1997 and 2003 it ran every other day: from Vilnius on even dates, from St Petersburg on odd dates
-1998 1999 2000|*183 184|knygoje pažymėta tik „ne kasdien“. 1997 m. važiavo kas antrą dieną: iš Sankt Peterburgo nelyginėmis dienomis|the book only marks it “not daily”. In 1997 it ran every other day: from St Petersburg on odd dates
+1999 2000|*183 184|knygoje pažymėta tik „ne kasdien“. 1997 m. važiavo kas antrą dieną: iš Sankt Peterburgo nelyginėmis dienomis|the book only marks it “not daily”. In 1997 it ran every other day: from St Petersburg on odd dates
 1998 1999 2000|*525 526|knygoje pažymėta tik „ne kasdien“. 2001 m. važiavo tik vasarą, tam tikromis dienomis|the book only marks it “not daily”. In 2001 it ran in summer only, on set dates
 1998 1999|*87 88|knygoje pažymėta tik „ne kasdien“. 1997 m. važiavo tik atskiru nurodymu|the book only marks it “not daily”. In 1997 it ran by special order only
 1999 2000|*211 212|knygoje pažymėta tik „ne kasdien“. 1997 ir 2001 m. važiavo kas antrą dieną|the book only marks it “not daily”. In 1997 and 2001 it ran every other day
@@ -429,3 +429,6 @@
 2007|*27 28|ne kasdien. 2005 m. važiavo tik atskiru nurodymu|not daily. In 2005 it ran by special order only
 2008|*7 8|tik atskiru „Lietuvos geležinkelių“ nurodymu|by special order of Lithuanian Railways only
 2018|*31 32|tik tam tikromis dienomis|on set dates only
+1998|*259 260|vasarą kas antrą dieną: iš Rygos birželio 2 – rugsėjo 28 d., iš Simferopolio birželio 4 – rugsėjo 30 d. lyginėmis dienomis|every other day in summer
+1998|*183 184|kas antrą dieną: iš Sankt Peterburgo lyginėmis, iš Lvivo nelyginėmis dienomis|every other day
+1998|*211 212|kas antrą dieną|every other day

@@ -1,0 +1,33 @@
+Y 1998
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Ukrainos geležinkelių tarnybinis tvarkaraštis nuo 1998-05-24|Ukrainian Railways staff timetable from 24 May 1998</a>
+T Ryga – Šiauliai – Vilnius – Kyjivas – Simferopolis|p. 457, 458
+@ Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Kėdainiai;Jonava;Vilnius;Valčiūnai;Stasylos;Benekainys;Bastūnai;Lyda;Naujajelnia;Baranovičiai;Hancavičiai;Luninecas;Sarny;Korostenis;Kyjivas;Myronivka;Dolynska;Mykolajivas;Chersonas;Džankojus;Simferopolis
+259 *: 21:55 22:33/22:35 22:53/23:13 23:53/23:58 0:18/0:21 1:11/1:13 1:40/1:42 3:14/3:44 4:07/4:09 4:40/5:12 6:27/7:02 7:22/7:26 7:53/8:08 9:09/9:14 10:13/10:34 11:25/11:27 12:20/12:35 15:39/16:03 19:36/19:58 22:50/23:15 1:14/1:16 7:00/7:20 10:08/10:24 11:37/11:44 15:20/15:40 17:22
+T Simferopolis – Kyjivas – Vilnius – Šiauliai – Ryga|p. 457, 458
+@ Simferopolis;Džankojus;Chersonas;Mykolajivas;Dolynska;Myronivka;Kyjivas;Korostenis;Sarny;Luninecas;Hancavičiai;Baranovičiai;Naujajelnia;Lyda;Bastūnai;Benekainys;Stasylos;Valčiūnai;Vilnius;Jonava;Kėdainiai;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+260 *: 20:20 22:02/22:23 2:07/2:13 3:18/3:46 7:18/7:38 12:57/13:00 15:44/16:16 18:48/19:05 22:52/23:13 2:28/2:45 3:50/3:52 4:49/5:01 5:58/6:00 6:46/7:00 7:25 7:44/8:24 7:39/8:09 8:40/8:42 9:01/9:32 11:03/11:05 11:29/11:31 12:22/12:24 12:48/12:50 13:24/13:44 16:07/16:09 16:45
+T Karaliaučius – Vilnius – Minskas – Charkivas|p. 372, 373
+@ Karaliaučius;Gvardeiskas;Znamenskas;Černiachovskas;Gusevas;Nesterovas;Kybartai;Vilnius;Kena;Gudagojis;Ašmena;Smurgainys;Maladečina;Minskas;Asipovičiai;Žlobinas;Gomelis;Snovskas;Bachmačas;Konotopas;Vorožba;Sumai;Charkivas
+212 *: 16:20 17:12/17:14 17:26/17:28 18:09/18:12 18:44/18:46 19:10/20:00 19:18/19:43 22:24/22:55 23:28/23:33 0:50/1:30 1:46/1:48 2:05/2:07 2:40/2:44 4:03/4:20 5:58/6:03 8:04/8:15 9:50/10:10 13:00/13:15 15:40/15:55 16:24/16:34 18:05/18:20 19:20/19:30 23:33
+T Charkivas – Minskas – Vilnius – Karaliaučius|p. 372, 373
+@ Charkivas;Sumai;Vorožba;Konotopas;Bachmačas;Snovskas;Gomelis;Žlobinas;Asipovičiai;Minskas;Maladečina;Smurgainys;Ašmena;Gudagojis;Kena;Vilnius;Kybartai;Nesterovas;Gusevas;Černiachovskas;Znamenskas;Gvardeiskas;Karaliaučius
+211 *: 23:58 4:25/4:35 6:09/6:24 8:14/8:24 8:53/8:58 11:09/11:24 14:15/14:40 16:10/16:18 18:05/18:10 20:00/20:17 21:46/21:50 22:27/22:29 22:50/22:52 23:11/23:51 23:08/23:33 0:05/0:30 3:25/3:30 4:46/5:36 6:01/6:03 6:33/6:38 7:20/7:22 7:34/7:36 8:25
+T Sankt Peterburgas – Vilnius – Lvivas|p. 328, 329
+@ Sankt Peterburgas;Luga;Pskovas;Ostrovas;Rėzeknė;Daugpilis;Turmantas;Vilnius;Stasylos;Benekainys;Lyda;Naujajelnia;Baranovičiai;Hancavičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Dubnas;Brody;Lvivas
+183 *: 0:08 2:13/2:15 4:55/5:07 5:56/6:00 8:07/8:12 9:40/10:00 9:23/9:43 12:00/12:20 13:05/13:10 14:25/15:00 15:42/15:57 16:42/16:45 17:45/18:05 19:02/19:04 20:00/20:15 23:12/23:15 1:15/1:26 1:43/2:08 2:45/2:47 3:49/3:52 5:34
+T Lvivas – Vilnius – Sankt Peterburgas|p. 328, 329
+@ Lvivas;Brody;Dubnas;Zdolbunivas;Rivnė;Sarny;Luninecas;Hancavičiai;Baranovičiai;Naujajelnia;Lyda;Benekainys;Stasylos;Vilnius;Turmantas;Daugpilis;Rėzeknė;Ostrovas;Pskovas;Luga;Sankt Peterburgas
+184 *: 15:02 16:36/16:38 17:33/17:35 18:13/18:33 18:50/18:56 20:58/21:10 0:06/0:24 1:30/1:32 2:30/2:45 3:50/3:52 4:42/5:04 5:48/6:30 5:48/6:12 6:54/7:14 9:25/9:30 10:51/11:11 12:41/12:46 16:27/16:30 17:18/17:30 20:09/20:12 22:12
+T Sankt Peterburgas – Vilnius – Lvivas – Černivcai|p. 125, 126
+@ Sankt Peterburgas;Luga;Pskovas;Ostrovas;Rėzeknė;Daugpilis;Turmantas;Vilnius;Stasylos;Benekainys;Lyda;Naujajelnia;Baranovičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Dubnas;Brody;Lvivas;Ivano-Frankivskas;Černivcai
+53 1246: 16:02 18:12/18:14 20:18/20:30 21:19/21:22 23:10/23:14 0:40/1:00 0:24/0:44 2:48/3:08 3:50/3:59 5:14/5:50 6:34/6:49 7:45/7:53 8:55/9:15 10:47/11:02 14:04/14:10 16:10/16:20 16:37/17:02 17:42/17:45 18:48/18:51 20:30/21:02 23:44/23:57 3:05
+T Černivcai – Lvivas – Vilnius – Sankt Peterburgas|p. 125, 126
+@ Černivcai;Ivano-Frankivskas;Lvivas;Brody;Dubnas;Zdolbunivas;Rivnė;Sarny;Luninecas;Baranovičiai;Naujajelnia;Lyda;Benekainys;Stasylos;Vilnius;Turmantas;Daugpilis;Rėzeknė;Ostrovas;Pskovas;Luga;Sankt Peterburgas
+54 2467: 1:15 4:05/4:17 7:30/8:00 9:31/9:33 10:32/10:34 11:14/11:34 11:51/12:02 14:02/14:06 17:05/17:25 19:27/19:47 20:47/20:50 21:47/22:01 22:44/23:24 22:38/22:58 23:37/23:57 2:09/2:14 3:36/3:56 5:26/5:30 9:31/9:36 10:28/10:40 13:03/13:09 15:03
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Rygos stoties skelbimas nuo 1998-05-24: žinomi tik Rygos, Jelgavos ir Vilniaus laikai|Riga station notice from 24 May 1998</a>
+T Ryga – Kaunas – Vilnius|p. 1
+@ Ryga;Jelgava;Kaunas;Vilnius
+221: 23:35 0:16 ? 5:48
+T Vilnius – Kaunas – Ryga|p. 1
+@ Vilnius;Kaunas;Jelgava;Ryga
+222: 21:43 ? 5:45 6:25
