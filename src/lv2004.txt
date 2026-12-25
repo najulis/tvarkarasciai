@@ -1,0 +1,17 @@
+Y 2004
+S <a href="https://railwayz.info/filez/tt/pass/lv2004.djvu">Latvijos geležinkelis (railwayz.info)</a>
+T Ryga – Šiauliai – Vilnius – Lvivas|48–50
+@ Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Kėdainiai;Jonava;Kaišiadorys;Vilnius;Stasylos;Benekainys;Lyda;Baranovičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Brody;Lvivas
+357/358 *: 17:02 17:41/17:43 18:41/19:01 19:35/19:37 19:55/19:57 20:43/20:45 21:08/21:10 21:35/21:37 22:33/22:58 23:39/23:59 0:17/0:57 1:38/1:53 3:36/5:12 6:45/7:03 10:12/10:22 12:14/12:24 12:42/13:04 14:47/14:50 16:26
+S <a href="https://railwayz.info/filez/tt/pass/lv2004.djvu">Latvijos geležinkelis (railwayz.info)</a>
+T Lvivas – Vilnius – Šiauliai – Ryga|48–50
+@ Lvivas;Brody;Zdolbunivas;Rivnė;Sarny;Luninecas;Baranovičiai;Lyda;Benekainys;Stasylos;Vilnius;Kaišiadorys;Jonava;Kėdainiai;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+358/357 *: 22:21 23:52/23:54 1:31/1:53 2:10/2:22 4:22/4:27 7:37/8:02 9:59/11:02 12:43/13:04 13:51/14:21 14:38/15:18 15:55/16:15 17:07/17:09 17:36/17:38 17:59/18:01 18:45/18:47 19:05/19:07 20:00/20:20 21:23/21:25 22:05
+S <a href="https://railwayz.info/filez/tt/pass/lv2004.djvu">Latvijos geležinkelis (railwayz.info)</a>
+T Ryga – Šiauliai – Vilnius – Simferopolis|67–70
+@ Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Kėdainiai;Jonava;Kaišiadorys;Vilnius;Stasylos;Benekainys;Lyda;Baranovičiai;Luninecas;Sarny;Kyjivas;Poltava;Zaporižia;Simferopolis
+459/460 *: 17:02 17:41/17:43 18:41/19:01 19:35/19:37 19:55/19:57 20:43/20:45 21:08/21:10 21:35/21:37 22:33/22:58 23:39/23:59 0:17/0:57 1:38/1:53 3:36/3:51 5:30/5:55 9:34/9:51 15:58/16:13 22:05/22:25 6:45/6:50 12:09
+S <a href="https://railwayz.info/filez/tt/pass/lv2004.djvu">Latvijos geležinkelis (railwayz.info)</a>
+T Simferopolis – Vilnius – Šiauliai – Ryga|67–70
+@ Simferopolis;Zaporižia;Poltava;Kyjivas;Sarny;Luninecas;Baranovičiai;Lyda;Benekainys;Stasylos;Vilnius;Kaišiadorys;Jonava;Kėdainiai;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+460/459 *: 17:53 23:00/23:05 6:34/6:54 13:32/13:48 19:36/19:56 22:56/23:20 1:20/1:40 3:28/3:43 4:28/5:08 5:25/6:05 6:44/7:09 8:00/8:02 8:32/8:34 8:59/9:01 9:50/9:52 10:10/10:12 10:45/11:05 12:08/12:10 12:50

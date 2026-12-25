@@ -156,12 +156,6 @@ T Karaliaučius – Gomelis|1
 T Charkivas – Karaliaučius|1
 @ Charkivas;Gomelis;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kaunas;Kybartai;Gusevas;Černiachovskas;Karaliaučius
 311*: 0:38 13:39/14:02 19:17/19:37 21:12/21:17 22:40/23:20 23:39/0:19 0:48/1:08 2:24/2:26 3:29/4:04 6:25/6:27 6:51/6:56 8:22
-T Vilnius – Sankt Peterburgas|1
-@ Vilnius;Sankt Peterburgas
-392*: 17:55 8:33
-T Sankt Peterburgas – Vilnius|1
-@ Sankt Peterburgas;Vilnius
-391*: 19:45 8:52
 T Vilnius – Varšuva|1
 @ Vilnius;Lentvaris;Kaišiadorys;Kaunas;Jūrė;Kazlų Rūda;Marijampolė;Kalvarija;Šeštokai;Mockava;Suvalkai;Balstogė;Varšuva
 193/91002: 11:45 12:01/12:02 12:31/12:32 12:59/13:01 13:22/13:23 13:30/13:31 13:55/13:56 14:11/14:12 14:30/15:18 15:28/15:31 15:33/16:27 18:48/19:05 21:30

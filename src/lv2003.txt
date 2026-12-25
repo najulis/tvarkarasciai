@@ -1,0 +1,39 @@
+Y 2003
+S <a href="https://railwayz.info/filez/tt/pass/lv2003.djvu">Latvijos geležinkelis (railwayz.info)</a>
+T Ryga – Šiauliai – Vilnius – Lvivas|69–71
+@ Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Kėdainiai;Jonava;Kaišiadorys;Vilnius;Kena;Gudagojis;Smurgainys;Maladečina;Minskas;Baranovičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Brody;Lvivas
+257/258 *: 16:00 16:41/16:43 17:37/18:02 18:36/18:39 18:57/18:59 19:44/19:46 20:10/20:12 20:37/20:39 21:35/22:00 22:28/23:03 23:20/0:00 0:35/0:37 1:12/1:17 2:35/3:01 4:50/5:07 6:45/7:03 10:10/10:20 12:05/12:15 12:33/12:55 14:38/14:41 16:13
+S <a href="https://railwayz.info/filez/tt/pass/lv2003.djvu">Latvijos geležinkelis (railwayz.info)</a>
+T Lvivas – Minskas – Vilnius – Ryga|69–71
+@ Lvivas;Brody;Zdolbunivas;Rivnė;Sarny;Luninecas;Baranovičiai;Minskas;Maladečina;Smurgainys;Gudagojis;Kena;Vilnius;Kaišiadorys;Jonava;Kėdainiai;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+258/257 *: 18:56 20:35/20:37 22:22/22:44 23:02/23:07 1:00/1:03 4:05/4:23 6:32/6:56 9:00/9:30 10:56/10:57 11:33/11:35 12:13/12:53 13:10/13:50 14:17/14:37 15:30/15:32 15:55/15:57 16:18/16:20 17:01/17:03 17:20/17:24 17:57/18:17 19:17/19:19 20:00
+S <a href="https://railwayz.info/filez/tt/pass/lv2003.djvu">Latvijos geležinkelis (railwayz.info)</a>
+T Ryga – Šiauliai – Vilnius – Simferopolis|90–93
+@ Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Kėdainiai;Jonava;Kaišiadorys;Vilnius;Kena;Gudagojis;Smurgainys;Maladečina;Minskas;Žlobinas;Kyjivas;Poltava;Zaporižia;Simferopolis
+359/360 *: 16:00 16:41/16:43 17:37/18:02 18:36/18:39 18:57/18:59 19:44/19:46 20:10/20:12 20:37/20:39 21:35/22:00 22:28/23:03 23:20/0:00 0:35/0:37 1:12/1:17 2:35/2:54 6:19/6:43 15:20/15:50 22:00/22:20 6:51/6:56 13:04
+S <a href="https://railwayz.info/filez/tt/pass/lv2003.djvu">Latvijos geležinkelis (railwayz.info)</a>
+T Simferopolis – Minskas – Vilnius – Ryga|90–93
+@ Simferopolis;Zaporižia;Poltava;Kyjivas;Žlobinas;Minskas;Maladečina;Smurgainys;Gudagojis;Kena;Vilnius;Kaišiadorys;Jonava;Kėdainiai;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+360/359 *: 16:30 21:48/21:53 5:15/5:35 11:29/11:44 20:41/21:03 0:37/0:54 2:14/2:17 2:47/2:49 3:25/4:05 4:24/5:04 5:35/6:00 6:52/6:54 7:20/7:22 7:45/7:47 8:28/8:30 8:48/8:50 9:22/9:42 10:42/10:44 11:25
+S <a href="https://railwayz.info/filez/by2003.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Vilnius – Kyjivas|248, 249
+@ Vilnius;Stasylos;Benekainys;Lyda;Baranovičiai;Luninecas;Kyjivas
+291 *: 21:10 21:54/22:14 22:31/23:01 23:40/23:55 1:27/1:37 3:10/3:50 15:20
+S <a href="https://railwayz.info/filez/by2003.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Kyjivas – Vilnius|248, 249
+@ Kyjivas;Luninecas;Baranovičiai;Lyda;Benekainys;Stasylos;Vilnius
+292 *: 17:31 4:15/4:46 6:42/6:52 8:47/9:02 9:47/10:17 10:34/11:14 11:54
+S <a href="https://railwayz.info/filez/by2003.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Krasnodaras – Minskas – Vilnius – Karaliaučius|223–226
+@ Krasnodaras;Charkivas;Gomelis;Žlobinas;Minskas;Maladečina;Smurgainys;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+259 *: 21:59/22:13 13:06/13:36 1:22/1:43 3:04/3:09 6:46/7:01 8:28/8:30 9:02/9:04 9:42/10:22 10:44/11:24 11:55/12:15 14:55/15:30 16:51/16:53 17:23/17:28 18:59
+S <a href="https://railwayz.info/filez/by2003.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Vilnius – Minskas – Čeliabinskas|296–298
+O Suchiničiai=-60
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Smurgainys;Maladečina;Minskas;Smolenskas;Suchiničiai;Tula;Penza;Samara;Ufa;Čeliabinskas
+526 *: 7:35 9:03/9:11 9:42/9:44 11:15/11:55 14:35/14:55 15:26/16:01 16:18/16:58 17:29/17:31 18:01/18:06 19:34/19:53 1:23/1:53 7:05/7:33 12:54/13:10 3:00/3:37 11:31/11:57 20:06/20:42 5:48
+S <a href="https://railwayz.info/filez/by2003.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Čeliabinskas – Minskas – Vilnius – Karaliaučius|296–298
+O Suchiničiai=-60
+@ Čeliabinskas;Ufa;Samara;Penza;Tula;Suchiničiai;Smolenskas;Minskas;Maladečina;Smurgainys;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+525 *: 22:00 6:54/7:22 15:10/15:36 23:00/23:40 13:07/13:20 18:15/18:43 0:10/0:35 4:12/4:29 5:45/5:49 6:23/6:25 7:04/7:44 8:05/8:45 9:15/9:35 12:10/12:45 14:06/14:08 14:38/14:43 16:14

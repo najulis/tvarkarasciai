@@ -1,0 +1,51 @@
+Y 2002
+S <a href="https://railwayz.info/filez/by2002.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Ryga – Šiauliai – Vilnius – Lvivas|210, 211
+D Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Kėdainiai;Jonava;Kaišiadorys;Vilnius;Stasylos;Lyda
+@ Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Kėdainiai;Jonava;Kaišiadorys;Vilnius;Stasylos;Lyda;Baranovičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Brody;Lvivas
+257/258 *: 14:30 15:10/15:12 16:04/16:24 17:02/17:04 17:22/17:24 18:23/18:35 18:58/19:00 19:23/19:25 20:13/20:35 21:15/21:35 23:03/23:23 1:02/1:07 2:49/3:06 5:52/5:57 7:45/7:50 8:08/8:28 10:19/10:23 11:55
+S <a href="https://railwayz.info/filez/by2002.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Lvivas – Vilnius – Šiauliai – Ryga|210, 211
+D Lyda;Stasylos;Vilnius;Kaišiadorys;Jonava;Kėdainiai;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+@ Lvivas;Brody;Zdolbunivas;Rivnė;Sarny;Luninecas;Baranovičiai;Lyda;Stasylos;Vilnius;Kaišiadorys;Jonava;Kėdainiai;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+258/257 *: 17:57 19:33/19:35 21:16/21:38 21:56/22:04 0:07/0:09 2:51/3:09 4:58/5:03 6:36/6:54 8:23/9:03 9:45/10:05 11:04/11:06 11:37/11:41 12:02/12:04 12:47/12:50 13:10/13:12 13:44/14:04 15:05/15:07 15:47
+S <a href="https://railwayz.info/filez/by2002.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Charkivas – Minskas – Vilnius – Karaliaučius|184–186
+D Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Černiachovskas;Karaliaučius
+@ Charkivas;Gomelis;Žlobinas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Černiachovskas;Karaliaučius
+211 *: 0:30 13:31/13:50 15:31/15:49 19:17/19:35 21:12/21:17 22:40/23:20 23:40/0:20 0:55/1:15 3:50/4:15 6:07/6:12 7:40
+S <a href="https://railwayz.info/filez/by2002.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Vilnius – Minskas – Charkivas|184–186
+D Karaliaučius;Černiachovskas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas
+@ Karaliaučius;Černiachovskas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Žlobinas;Gomelis;Charkivas
+212 *: 13:02 14:30/14:35 16:40/17:10 19:55/20:15 20:53/21:03 21:20/22:00 23:11/23:16 0:32/0:48 4:24/4:29 5:56/6:18 19:36
+S <a href="https://railwayz.info/filez/by2002.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Gomelis – Minskas – Vilnius – Karaliaučius|228, 229
+D Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Černiachovskas;Karaliaučius
+@ Gomelis;Žlobinas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Černiachovskas;Karaliaučius
+285 *: 16:43 18:11/18:19 22:06/22:26 23:41/23:46 1:06/1:46 2:05/2:40 3:15/3:35 6:15/6:25 8:17/8:22 9:50
+S <a href="https://railwayz.info/filez/by2002.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Vilnius – Minskas – Gomelis|228, 229
+D Karaliaučius;Černiachovskas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas
+@ Karaliaučius;Černiachovskas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Žlobinas;Gomelis
+286 *: 18:42 20:10/20:15 22:20/22:40 1:25/1:45 2:20/2:30 2:47/3:22 4:24/4:27 5:40/5:55 9:33/9:42 11:14
+S <a href="https://railwayz.info/filez/by2002.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Ryga – Šiauliai – Vilnius – Simferopolis|249, 250
+O Ryga=-60;Jelgava=-60;Benekainys=-60;Lyda=-60;Baranovičiai=-60;Luninecas=-60;Sarny=-60;Kyjivas=-60;Dnipro=-60;Zaporižia=-60;Simferopolis=-60
+@ Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Kėdainiai;Jonava;Kaišiadorys;Vilnius;Stasylos;Benekainys;Lyda;Baranovičiai;Luninecas;Sarny;Kyjivas;Dnipro;Zaporižia;Simferopolis
+359 *: 0:20 1:00/1:02 0:56/1:21 2:00/2:04 2:22/2:24 3:16/3:18 3:46/3:48 4:18/4:20 5:20/5:40 6:20/6:45 8:00/8:40 9:19/9:34 11:05/11:10 12:49/13:14 16:10/16:40 22:35/22:55 8:49/9:08 11:08/11:13 16:24
+S <a href="https://railwayz.info/filez/by2002.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Simferopolis – Vilnius – Šiauliai – Ryga|249, 250
+O Simferopolis=-60;Zaporižia=-60;Dnipro=-60;Kyjivas=-60;Sarny=-60;Luninecas=-60;Baranovičiai=-60;Lyda=-60;Benekainys=-60;Jelgava=-60;Ryga=-60
+@ Simferopolis;Zaporižia;Dnipro;Kyjivas;Sarny;Luninecas;Baranovičiai;Lyda;Benekainys;Stasylos;Vilnius;Kaišiadorys;Jonava;Kėdainiai;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+360 *: 20:56 1:54/1:59 3:55/4:15 13:53/14:13 21:24/21:47 0:46/1:04 2:55/3:00 4:35/4:50 5:33/6:13 5:30/6:22 7:05/7:25 8:27/8:29 8:54/8:56 9:20/9:22 10:09/10:11 10:30/10:33 11:10/11:30 13:32/13:34 14:14
+S <a href="https://railwayz.info/filez/by2002.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Vilnius – Minskas – Čeliabinskas|282–285
+O Karaliaučius=-60;Černiachovskas=-60;Gusevas=-60;Gudagojis=-60;Smurgainys=-60;Maladečina=-60;Minskas=-60;Smolenskas=-120;Suchiničiai=-120;Tula=-120;Penza=-120;Samara=-120;Ufa=-120;Čeliabinskas=-120
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Smurgainys;Maladečina;Minskas;Smolenskas;Suchiničiai;Tula;Penza;Samara;Ufa;Čeliabinskas
+526 *: 7:57 9:25/9:30 10:02/10:04 10:35/11:00 13:55/14:15 14:50/15:00 16:18/16:58 17:28/17:30 18:01/18:06 19:34/19:53 1:24/1:54 7:05/7:40 12:54/13:10 3:00/3:37 11:25/11:51 19:57/20:24 5:48
+S <a href="https://railwayz.info/filez/by2002.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Čeliabinskas – Minskas – Vilnius – Karaliaučius|282–285
+O Čeliabinskas=-120;Ufa=-120;Samara=-120;Penza=-120;Tula=-120;Suchiničiai=-120;Smolenskas=-120;Minskas=-60;Maladečina=-60;Smurgainys=-60;Gudagojis=-60;Gusevas=-60;Černiachovskas=-60;Karaliaučius=-60
+@ Čeliabinskas;Ufa;Samara;Penza;Tula;Suchiničiai;Smolenskas;Minskas;Maladečina;Smurgainys;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+525 *: 22:15 7:02/7:23 15:19/15:48 23:10/23:40 13:07/13:20 18:16/18:43 0:05/0:35 4:08/4:24 5:45/5:49 6:23/6:25 7:04/7:44 7:04/7:39 8:15/8:50 11:33/11:43 14:01/14:03 14:32/14:36 16:05

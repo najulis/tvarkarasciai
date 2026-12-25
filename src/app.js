@@ -12,15 +12,16 @@ const nts=(a,b,y)=>(PN[y]||[]).map(g=>[g,g.r.map(r=>{const i=r[2].findIndex(s=>s
 const ntH=(a,b,y)=>nts(a,b,y).map(([g,l])=>`<div class="nw"><h3>${L('Iš laikraščio: žinomas tik vienas laikas','From a newspaper: only one time is known')}</h3><ul>${l.map(r=>`<li><b>${r[0]||'?'}</b> → <b>${r[1]||'?'}</b> <span>${[r[2]=='–'?'':L('Nr. ','No. ')+r[2],r[3]=='S'?L('sekmadieniais','Sundays'):r[3]?L('ne kasdien','not daily'):''].filter(Boolean).join(', ')}</span></li>`).join('')}</ul><div class="og">${btn([g.i,'',g.u])}<p class="note">${A(g.u,L(...g.s))}</p></div></div>`).join('');
 /* trains with absolute minutes */
 const TR={};
-for(const y of YRS){TR[y]=[];const of=O[y]||{};
- Y[y].forEach((t,ti)=>t.tr.forEach((r,ri)=>{let p=null;const st=[];
-  const pl=new Set;r[2].forEach((c,i)=>{if(!c)return;const s=t.st[i],q=c.split('/').map(v=>{let m=mm(v)+(of[s]||0);if(p==null)p=m;while(m<p)m+=1440;if(r[3]&&!pl.has(i)&&r[3].includes(i)){pl.add(i);m+=1440}p=m;return m});st.push([s,q[0],q[q.length-1],c])});
+for(const y of YRS){TR[y]=[];const oy=O[y]||{};
+ Y[y].forEach((t,ti)=>{const of=t.of?{...oy,...t.of}:oy;t.tr.forEach((r,ri)=>{let p=null;const st=[];
+  const pl=new Set;r[2].forEach((c,i)=>{if(!c)return;const s=t.st[i],q=c.split('/').map(v=>{let m=mm(v)+(of[s]||0);if(p==null)p=m;while(m<p)m+=1440;if(r[3]&&!pl.has(i)&&r[3].includes(i)){pl.add(i);m+=1440}p=m;return m});st.push([s,q[0],q[q.length-1],c,0,of[s]||0])});
   /* trains timed only at Naujoji Vilnia also answer a search for Vilnius */
-  if(st.length>1&&st.some(s=>s[0]=='Kaunas')&&!st.some(s=>s[0]=='Vilnius')){const z=st.length-1,g=i=>['Vilnius',st[i][1],st[i][2],st[i][3],1];if(st[0][0]=='Naujoji Vilnia')st.splice(1,0,g(0));else if(st[z][0]=='Naujoji Vilnia')st.splice(z,0,g(z))}
-  const sp=r[1].includes('*');TR[y].push({no:r[0],sp,d:r[1].replace('*','')||'1234567',st,ti,ri,dp:t.dp})}))}
+  if(st.length>1&&st.some(s=>s[0]=='Kaunas')&&!st.some(s=>s[0]=='Vilnius')){const z=st.length-1,g=i=>['Vilnius',st[i][1],st[i][2],st[i][3],1,st[i][5]];if(st[0][0]=='Naujoji Vilnia')st.splice(1,0,g(0));else if(st[z][0]=='Naujoji Vilnia')st.splice(z,0,g(z))}
+  const sp=r[1].includes('*');TR[y].push({no:r[0],sp,d:r[1].replace('*','')||'1234567',st,ti,ri,dp:t.dp})})})}
 /* a row from an older book of the same train: only for journeys the year's own book leaves out */
 const dup=(t,i,j)=>t.dp&&t.dp.includes(t.st[i][0])&&t.dp.includes(t.st[j][0]);
-const at=(s,m,y)=>hm(m-((O[y]||{})[s]||0));
+/* o = clock difference of the stop, already counted into its minutes */
+const at=(o,m)=>hm(m-o),o0=x=>{const g=x.l[0];return g[0].st[g[1]][5]},o1=x=>{const g=x.l.at(-1);return g[0].st[g[2]][5]};
 /* chosen limits: number of changes, minutes of waiting at one change */
 let MX=2,MW=180;
 const cache={};
@@ -35,7 +36,7 @@ function big(l){l=l.map(q=>[...q]);const tot=()=>l.slice(1).reduce((s,q,k)=>s+(q
   p[2]=bt[1];q[1]=bt[2]}
  return l}
 /* day of the week is given for the first station; at a later stop the calendar day may have moved on */
-const dyo=(y,s,m)=>Math.floor((m-((O[y]||{})[s]||0))/1440),shd=(d,k)=>k%7?[...d].map(c=>((+c-1+k)%7+7)%7+1).sort().join(''):d;
+const dyo=(o,m)=>Math.floor((m-o)/1440),shd=(d,k)=>k%7?[...d].map(c=>((+c-1+k)%7+7)%7+1).sort().join(''):d;
 /* all journeys from a to b in year y */
 const SIX={};
 /* station -> [train, stop index, train order], so a search does not scan the whole year */
@@ -47,13 +48,13 @@ const TC={1913:new Set('3л|8,8|1в,2в|7,7|18,11|12,12|19,20|3,3|12,9|3,12|10,1
 /*TCP*/for(const[y,s]of Object.entries({"1934": "1714|1416,1718|1412,741|551,554|738,711|753,553|1551,1552|554,742|252,211|741,735|737", "1935": "1712|1412,1413|1713", "1937": "513|729,730|552", "1938": "711|20,19|712", "1939": "711|20,19|712", "1933": "1714|1416,1418|1418,1718|1412,551|754,753|511,512|754,738|252,211|737,753|551,753|3451,756|754,711|755", "1932": "1712A|1411A,1714|1413,1412A|1713A,1414|1717,1416|1721,1418|1725,551|752,751|511,512|752,738|212,211|737,751|551,751|3451", "1931": "1712A|1411A,1714|1413,1412A|1713A,1414|1717,1416|1721,1418|1725,735|551,552|736,734|733,738|734,733|737", "1930": "1712A|1411A,1714|1413,1716|1415,1412A|1713A,1414A|1719A,1412|1713", "1929": "1712A|1411A,1714|1413,1716|1415,1712|1411,1412|1713,1412A|1713A,1414|1719,1418|1721,1414A|1719A,817|313,314|818,811|312,311|812", "1928": "1712|1412,1712|1712~1,1713~0|1713,1413|1713,1415|1715,1419|1719,1423|1723,1425|1725,1714|1414,1718|1418,817|313,314|818,811|312,311|812", "1927": "713|754,711|755,714|755,817|313,314|818,811|312,311|812,315|313,316|314", "1926": "817|351,352|818,811|312,311|812,243|242,241|244,711|734,733|712", "1925": "731|734,733|732,311|1623,1624|312,313|313~1,314~1|314,811|312,311|812", "1924": "311|1623,1624|312,811|312,311|812,311|817,714|755", "1923": "311|1621,313|1623,1624|314,1622|312,811|817,818|812,731|256", "1922": "1601|1604,1601|1605,1604|1605,1615|1618,1611|1614,1711|1715,1716|1712,1603|1602,1613|1612,1617|1616,1606|1603,1606|1602", "1914": "3\u043b|10,10|1\u043b,2\u043b|13bis,2\u043b|13,13|14,13bis|14,9|14,14|19,3|10,20|3,7|3,14|8,10|3,4|13,11|15,6|9,18|17,1\u0432|14", "1907": "1\u043c|5\u043c,5\u043c|5\u043b,6\u043b|6\u043c,1\u043b|4\u043c,12|1\u043b,1\u043c|4\u043b,4\u043b|43,3\u043c|3\u043b,7|1\u0441,2\u0441|8", "1898": "1\u043c|4\u043b,4\u043b|3\u0432,4\u0432|1\u043b,9|1\u043f,3|1\u043f,2\u043f|10,2\u043f|4", "1882": "3|3\u0432,4\u0432|4,3\u043b|3\u043a,8\u043b|4\u043b", "1877": "3|3\u0432,5|5\u0432,4\u0432|4,6\u0432|6,3\u043b|33\u043b,1\u043b|31\u043b,2\u0440|2\u043b"}))TC[y]=new Set([...(TC[y]||[]),...s.split(",")]);
 function find(a,b,y){const k=[a,b,y,MX,MX?MW:0].join('|');if(cache[k])return cache[k];
  const all=TR[y],dir=[],seen=new Set(),noDE=!FO.has(a)&&!FO.has(b);
- for(const t of all){const i=t.st.findIndex(s=>s[0]==a),j=t.st.findIndex(s=>s[0]==b);if(i<0||j<=i||dup(t,i,j))continue;const dd=t.sp?t.d:shd(t.d,dyo(y,a,t.st[i][2]));
+ for(const t of all){const i=t.st.findIndex(s=>s[0]==a),j=t.st.findIndex(s=>s[0]==b);if(i<0||j<=i||dup(t,i,j))continue;const dd=t.sp?t.d:shd(t.d,dyo(t.st[i][5],t.st[i][2]));
   const q=[t.no.split('/')[0],t.st[i][2]%1440].join(),e=t.no=='–'||t.sp?0:dir.find(x=>x.q==q&&!x.sp&&x.arr-x.dep==t.st[j][1]-t.st[i][2]);if(e){e.d=[...new Set(e.d+dd)].sort().join('');continue}if(seen.has(q+dd))continue;seen.add(q+dd);
   dir.push({q,d:dd,sp:t.sp,dep:t.st[i][2],arr:t.st[j][1],l:[[t,i,j]]})}
  const reg=all.filter(t=>!t.sp),out=new Map(),ix=six(y),days=reg.every(t=>t.d.length==7)?[1]:[1,2,3,4,5,6,7];
  for(const w of days){const c=[];
   for(const t of reg){const i=t.st.findIndex(s=>s[0]==a);if(i<0||i==t.st.length-1)continue;
-   const D0=t.st[i][2],k0=dyo(y,a,D0);if(!shd(t.d,k0).includes(w))continue;let base=(w-k0)*1440;
+   const D0=t.st[i][2],k0=dyo(t.st[i][5],D0);if(!shd(t.d,k0).includes(w))continue;let base=(w-k0)*1440;
    /* labels: arrival T, waiting W, changes n; at most 3 h of waiting in all */
    let fr=[];const best=new Map([[a,[{T:-1,W:0,n:0}]]]);let win=null;
    const add=(s,e,to)=>{const v=best.get(s)||[];if(v.some(o=>o.T<=e.T&&o.W<=e.W&&o.n<=e.n)||(win&&e.T+10*e.n>=win.T+10*win.n))return;best.set(s,[...v,e]);to.push([s,e]);if(s==b)win=e};
@@ -65,7 +66,7 @@ function find(a,b,y){const k=[a,b,y,MX,MX?MW:0].join('|');if(cache[k])return cac
       if(h.n>=MX&&!same)continue;
       const wait=((u.st[i2][2]-h.T)%1440+1440)%1440;if(wait>(same?360:MW)||(!same&&wait<5&&!(wait==0&&(g.no=='–')!=(u.no=='–'))))continue;
       const W=h.W+(same?0:wait),n=h.n+(same?0:1);if(W>180)continue;
-      const dep=h.T+wait,sh=dep-u.st[i2][2],uh=u.st[i2][0],wd=((dyo(y,uh,base+dep)-dyo(y,uh,u.st[i2][2])-1)%7+7)%7+1;if(!u.d.includes(wd))continue;
+      const dep=h.T+wait,sh=dep-u.st[i2][2],uh=u.st[i2][5],wd=((dyo(uh,base+dep)-dyo(uh,u.st[i2][2])-1)%7+7)%7+1;if(!u.d.includes(wd))continue;
       const bk=h.l.map(q=>q[0].st[q[1]][0]);for(let j=i2+1;j<u.st.length&&!bk.includes(u.st[j][0]);j++)dup(u,i2,j)||add(u.st[j][0],{T:u.st[j][1]+sh,W,n,l:[...h.l,[u,i2,j,same]]},nf)}
     fr=nf}
    if(win)c.push({dep:D0%1440,T:win.T-(D0-D0%1440),l:win.l,n:win.n,D0,arr:win.T})}
@@ -105,20 +106,20 @@ function opts(){const set=new Set();for(const k of YRS)for(const t of Y[k])t.st.
  $('sw').innerHTML=[15,30,60,90,120,180].map(m=>`<option value="${m}">${L('Iki ','Up to ')}${m==90?L('1,5 val.','1.5 h'):duE(m)}</option>`).join('');
  $('sy').innerHTML=`<optgroup label="${L('Visa Lietuva','All of Lithuania')}">${r.filter(k=>FULL.includes(k)).map(o).join('')}</optgroup><optgroup label="${L('Tik dalis linijų','Some lines only')}">${r.filter(k=>!FULL.includes(k)).map(o).join('')}</optgroup>`}
 const yl=k=>k;
-const ch=x=>{const v=[];x.l.forEach((g,i)=>{if(i&&!g[3]){const p=x.l[i-1],s=g[0].st[g[1]];const w=((s[2]-p[0].st[p[2]][1])%1440+1440)%1440;v.push(`<b>${N(s[0])}</b> ${at(s[0],p[0].st[p[2]][1],y)}–${at(s[0],s[2],y)} <i>(${w?duE(w):L('laukimas nenurodytas','wait not given')})</i>`)}});return v};
-const row=x=>{const l=x.l.at(-1),m=x.arr-x.dep,c=ch(x),df=s=>(O[y]||{})[s]||0,dd=Math.floor((x.arr-df(b))/1440)-Math.floor((x.dep-df(a))/1440);
+const ch=x=>{const v=[];x.l.forEach((g,i)=>{if(i&&!g[3]){const p=x.l[i-1],s=g[0].st[g[1]];const w=((s[2]-p[0].st[p[2]][1])%1440+1440)%1440;v.push(`<b>${N(s[0])}</b> ${at(p[0].st[p[2]][5],p[0].st[p[2]][1])}–${at(s[5],s[2])} <i>(${w?duE(w):L('laukimas nenurodytas','wait not given')})</i>`)}});return v};
+const row=x=>{const l=x.l.at(-1),m=x.arr-x.dep,c=ch(x),dd=Math.floor((x.arr-o1(x))/1440)-Math.floor((x.dep-o0(x))/1440);
  const no=g=>g[0].no=='–'?'':L('Nr. ','No. ')+g[0].no,legs=x.l.map((g,i)=>{const st=g[0].st.slice(g[1],g[2]+1).filter((s,k,v)=>!s[4]||v.length>1&&(k==0||k==v.length-1)),q=x.l[i-1],w=i&&!g[3]?((g[0].st[g[1]][2]-q[0].st[q[2]][1])%1440+1440)%1440:0;
   const hd=x.l.length<2?'':[no(g),i&&!g[3]?L('persėdimas ','change ')+(w?duE(w):L('(laukimas nenurodytas)','(wait not given)')):''].filter(Boolean).join(', ');
   return(i&&!g[3]?'</ol><ol class="st">':'')+(hd||c.length?`<li class="k">${hd?hd[0].toUpperCase()+hd.slice(1):'&nbsp;'}</li>`:'')+st.map((s,k)=>{const v=s[3].split('/');return`<li${k==0||k==st.length-1?' class="e"':''}><span>${k==0?v.at(-1):k==st.length-1?v[0]:[...new Set(v)].join('–')}</span><span>${N(s[4]?'Naujoji Vilnia':s[0])}</span></li>`}).join('')}).join('');
  const dl=x.d.length==7&&!x.sp,dy=DK(y)?dn(x.d,x.sp).replace('darbo dienomis','darbo d.').replace('savaitgaliais','savaitg.').replace('tam tikromis dienomis','ne kasdien'):'';
- return`<li><details><summary><span class="tm"><b>${at(a,x.dep,y)}</b><span aria-hidden="true">→</span><b>${at(b,x.arr,y)}</b>${dd>0?`<sup title="${L('kitą dieną','next day')}">+${dd}</sup>`:''}</span><span class="du">${duE(m)}</span><span class="de">${c.length?x.l.slice(1).filter(g=>!g[3]).map(g=>'<b>'+N(g[0].st[g[1]][0])+'</b>').join(', '):no(x.l[0])}${dy&&!dl?(c.length||no(x.l[0])?', ':'')+dy:''}${x.l.some(g=>nt(Y[y][g[0].ti]))?', '+L('laikai nesutampa','times disagree'):''}${x.l[0][0].st[x.l[0][1]][4]?', '+L('iš Naujosios Vilnios','from Naujoji Vilnia'):l[0].st[l[2]][4]?', '+L('iki Naujosios Vilnios','to Naujoji Vilnia'):''}</span></summary>${dy?`<p class="dy">${dy[0].toUpperCase()+dy.slice(1)}</p>`:''}<div class="${c.length?'lg':''}"><ol class="st">${legs}</ol></div>${orr(x)}</details></li>`};
+ return`<li><details><summary><span class="tm"><b>${at(o0(x),x.dep)}</b><span aria-hidden="true">→</span><b>${at(o1(x),x.arr)}</b>${dd>0?`<sup title="${L('kitą dieną','next day')}">+${dd}</sup>`:''}</span><span class="du">${duE(m)}</span><span class="de">${c.length?x.l.slice(1).filter(g=>!g[3]).map(g=>'<b>'+N(g[0].st[g[1]][0])+'</b>').join(', '):no(x.l[0])}${dy&&!dl?(c.length||no(x.l[0])?', ':'')+dy:''}${x.l.some(g=>nt(Y[y][g[0].ti]))?', '+L('laikai nesutampa','times disagree'):''}${x.l[0][0].st[x.l[0][1]][4]?', '+L('iš Naujosios Vilnios','from Naujoji Vilnia'):l[0].st[l[2]][4]?', '+L('iki Naujosios Vilnios','to Naujoji Vilnia'):''}</span></summary>${dy?`<p class="dy">${dy[0].toUpperCase()+dy.slice(1)}</p>`:''}<div class="${c.length?'lg':''}"><ol class="st">${legs}</ol></div>${orr(x)}</details></li>`};
 const cols=l=>`<ol class="tr">${l.map(row).join('')}</ol>`;
 function result(){const r=find(a,b,y),el=$('out'),has=s=>TR[y].some(t=>t.st.some(q=>q[0]==s));let h='',sm='';
  const med=l=>{const v=l.map(x=>x.arr-x.dep).sort((p,q)=>p-q);return v[v.length>>1]};
  if(a==b)h=`<p class="msg">${L('Pasirinkite dvi skirtingas stotis.','Choose two different stations.')}</p>`;
  else if(!r.D.length&&!r.C.length){const no=[a,b].filter(s=>!has(s));
   h=`<div class="msg"><h2>${L(`${yl(y)} m. tokios kelionės tvarkaraščiuose nėra`,`No such journey in the ${yl(y)} timetables`)}</h2><p>${+y>1919&&+y<1940&&[a,b].includes('Vilnius')?L('Vilnius tuo metu priklausė Lenkijai, o Lietuvos ir Lenkijos geležinkeliai nebuvo sujungti.','Vilnius then belonged to Poland, and no trains crossed between Lithuania and Poland.'):no.length?L(`Šių metų duomenyse nėra stoties: ${no.map(N).join(', ')}.`,`Not in this year’s data: ${no.map(N).join(', ')}.`):!MX?L('Tiesioginio traukinio nėra. Pabandykite leisti persėdimus.','There is no direct train. Try allowing changes.'):L(`Nėra kelionės, kurioje būtų ne daugiau kaip ${MX} ${MX==1?'persėdimas':'persėdimai'} ir vienam reikėtų laukti iki ${du(MW)}${MX>1&&MW>90?' (iš viso iki 3 val.)':''}`,`No journey with at most ${MX} ${MX==1?'change':'changes'} and up to ${du(MW).replace('min.','min')} of waiting at each${MX>1&&MW>90?' (3 h in total)':''}.`)}</p></div>`}
- else{const D=r.D,m=D.length?D:r.C,cn=D.length?r.cd:r.cc,reg=m.filter(x=>!x.sp),M=reg.length?reg:m,n=cn.hi,F=x=>at(a,x.dep,y),mn=Math.min(...m.map(x=>x.n));
+ else{const D=r.D,m=D.length?D:r.C,cn=D.length?r.cd:r.cc,reg=m.filter(x=>!x.sp),M=reg.length?reg:m,n=cn.hi,mn=Math.min(...m.map(x=>x.n));
   const zero=n==0?m.length:0,gf=Math.min(1e9,...r.G.map(x=>x.arr-x.dep));
   const it=(v,t)=>`<span><b>${v}</b> ${t}</span>`;
   sm=(zero?'':it(rng(cn),D.length?(cn.lo==cn.hi||lang=='en'?L(pl(n,'traukinys','traukiniai','traukinių'),n==1?'train':'trains'):'traukinių')+' '+L('per dieną','a day'):L(pl(n,'kelionė','kelionės','kelionių')+' per dieną',(n==1?'journey':'journeys')+' a day')))+it(duE(r.fast),L('greičiausiai','fastest'))+(D.length?'':`<span>${L('su persėdimu','with a change')}</span>`)+(gf<r.fast?it(duE(gf),L('su persėdimu','with a change')):'');
@@ -127,7 +128,7 @@ function result(){const r=find(a,b,y),el=$('out'),has=s=>TR[y].some(t=>t.st.some
   const nt=[];
   if(y=='2027')nt.push(L('Iki sausio 31 d. dalis laikų kitokie: <a href="https://ltglink.lt">ltglink.lt</a>','Some times differ until 31 January: <a href="https://ltglink.lt">ltglink.lt</a>'));
   if(!FULL.includes(y))nt.push(L('Rasta tik dalis šių metų linijų.','Only some lines were found for this year.'));
-  if(((O[y]||{})[a]||0)!=((O[y]||{})[b]||0))nt.push(L('Laikai vietiniai, trukmė paskaičiuota su laiko skirtumu.','Times are local; the duration allows for the time difference.'));
+  if([...r.LS,...r.C].some(x=>o0(x)!=o1(x)))nt.push(L('Laikai vietiniai, trukmė paskaičiuota su laiko skirtumu.','Times are local; the duration allows for the time difference.'));
   if(nt.length)h+=`<p class="note">${nt.join(' ')}</p>`;h+='<p class="note" id="fy"></p>'}
  {const q=a==b?'':ntH(a,b,y);if(q){if(!r.D.length&&!r.C.length)h='';h+=q}}
  el.innerHTML=h;$('sum').innerHTML=sm||(a==b||nts(a,b,y).length?'':`<span><b>0</b> ${L('traukinių per dieną','trains a day')}</span>`);$('ttl').textContent=`${N(a)} – ${N(b)}, ${yl(y)}`+L(' m.','')}
@@ -154,10 +155,10 @@ const orr=x=>{const T=[...new Set(x.l.map(g=>Y[y][g[0].ti]))],im=[...new Map(T.f
 /* page photos; the pages of newer books come several to one file: Z = [width, height, top, height of the file] */
 const src=o=>{const z=Z[o];return 'img/'+o.split('#')[0]+(z[3]?'.webp':'.jpg')},pos=(o,k)=>{const z=Z[o];return`background:#fff url(${src(o)}) 0 ${-z[2]*k}px/${z[0]*k}px ${z[3]*k}px no-repeat`};
 const btn=o=>{const z=Z[o[0]];return`<button data-o="${o[0]}" data-h="${o[2]}" aria-label="${L('Rodyti originalą','Show the original')} ${o[1]}">${z[3]?`<span style="display:block;height:56px;width:${(z[0]*56/z[1]).toFixed(1)}px;${pos(o[0],56/z[1])}"></span>`:`<img src="img/${o[0]}.jpg" alt="" loading="lazy" width="${z[0]}" height="${z[1]}">`}</button>`};
-const org=t=>{if(nt(t))return`<div class="og">${nb(t)}</div>`;const nb0=t.s.match(/^<a href=.https:..railwayz.info.filez.(lv|by)\d+/),rc=t.s.match(/<a [^>]*>([^<|]*)\|([^<|]*)</),n=rc?L(rc[1],rc[2]):/bazakolejowa/.test(t.s)?L('Lenkijos geležinkelių tvarkaraštis','Polish State Railways timetable'):nb0?nb0[1]=='lv'?L('Latvijos geležinkelių tarnybinis tvarkaraštis','Latvian Railways staff timetable'):L('Baltarusijos geležinkelių tarnybinis tvarkaraštis','Belarusian Railways staff timetable'):t.s.includes('seat61.com')?L('Seat61 kelionių vadovas','Seat61 travel guide'):/^<a href=.https:..elron/.test(t.s)?L('Elron (Estijos geležinkeliai)','Elron (Estonia)'):L(...(SN[sy(t)]||LG)),im=t.og;let k;
+const org=t=>{if(nt(t))return`<div class="og">${nb(t)}</div>`;const nb0=t.s.match(/^<a href=.https:..railwayz.info.filez.(?:tt.pass.)?(lv|by)\d+/),rc=t.s.match(/<a [^>]*>([^<|]*)\|([^<|]*)</),n=rc?L(rc[1],rc[2]):/bazakolejowa/.test(t.s)?L('Lenkijos geležinkelių tvarkaraštis','Polish State Railways timetable'):nb0?nb0[1]=='lv'?L('Latvijos geležinkelių tarnybinis tvarkaraštis','Latvian Railways staff timetable'):L('Baltarusijos geležinkelių tarnybinis tvarkaraštis','Belarusian Railways staff timetable'):t.s.includes('seat61.com')?L('Seat61 kelionių vadovas','Seat61 travel guide'):/^<a href=.https:..elron/.test(t.s)?L('Elron (Estijos geležinkeliai)','Elron (Estonia)'):L(...(SN[sy(t)]||LG)),im=t.og;let k;
  if(im.length){const seen=new Set();k=im.filter(o=>o[2]&&!seen.has(o[1])&&seen.add(o[1])).map(o=>A(o[2],o[1]||L('šaltinis','source')))}
  else if(y=='2027'&&P26[t.p]!=null&&!t.s.includes('.pdf'))k=[A(B26+P26[t.p]+'.pdf','PDF')];
- else{k=[...t.s.matchAll(/<a href="([^"]+)">(.*?)<\/a>/g)].map(m=>A(m[1],/railwayz.info.filez.(lv|by)/.test(m[1])?y+' ('+m[1].split('.').pop().replace('djvu','DjVu').replace('pdf','PDF').replace('zip','ZIP')+')':m[2].replace(/^.*\|.*$/,/miestai/.test(m[1])?'miestai.net':'Rail-Club').replace(/^(LTG Link|Elron)/,'PDF').replace(/^(PDF )?pages? /,'p. ').replace('table 14',L('14 lentelė','table 14')).replace(/^Latvian Railways notice, 30 March 1940$/,'1940-03-30').replace('Kurzemes Vārds, 13 August 1941','Kurzemes Vārds, 1941-08-13').replace(/^Lietuvos geležinkelių keleivinių.*$/,'1996–1997')));const q=['1980','1982'].indexOf(y);if(q>=0)k=[k[q]]
+ else{k=[...t.s.matchAll(/<a href="([^"]+)">(.*?)<\/a>/g)].map(m=>A(m[1],/railwayz.info.filez.(tt.pass.)?(lv|by)/.test(m[1])?y+' ('+m[1].split('.').pop().replace('djvu','DjVu').replace('pdf','PDF').replace('zip','ZIP')+')':m[2].replace(/^.*\|.*$/,/miestai/.test(m[1])?'miestai.net':'Rail-Club').replace(/^(LTG Link|Elron)/,'PDF').replace(/^(PDF )?pages? /,'p. ').replace('table 14',L('14 lentelė','table 14')).replace(/^Latvian Railways notice, 30 March 1940$/,'1940-03-30').replace('Kurzemes Vārds, 13 August 1941','Kurzemes Vārds, 1941-08-13').replace(/^Lietuvos geležinkelių keleivinių.*$/,'1996–1997')));const q=['1980','1982'].indexOf(y);if(q>=0)k=[k[q]]
   if(sy(t)=='1996'&&t.p)k[k.length-1]+=', '+L(t.p+' lentelė','table '+t.p)}
  return`<div class="og">${im.map(btn).join('')}<p class="note">${L('Originalas: ','Original: ')}${n}${k.length?', '+k.join(', '):''}</p>${cy(t)}</div>`};
 document.addEventListener('click',e=>{const q=e.target.closest('[data-o]');if(!q)return;ro=0;zf=1;cu=q.dataset.o;{const m=!!Z[cu][3];$('di').hidden=m;$('dj').hidden=!m;if(!m)$('di').src='img/'+cu+'.jpg'}$('di').alt=L('Originalus tvarkaraštis','Original timetable');$('dj').setAttribute('aria-label',$('di').alt);$('dh').hidden=!q.dataset.h;$('dh').href=q.dataset.h||'#';sz=Z[q.dataset.o];$('dlg').showModal();zd(1);$('dw').scrollTo(0,0)});

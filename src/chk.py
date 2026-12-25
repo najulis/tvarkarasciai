@@ -5,7 +5,7 @@ for y in sys.argv[1:]:
     of=D['O'].get(y,{});miss=set();n=0
     for t in D['Y'][y]:
         for no,dy,v,*_ in t['tr']:
-            n+=1;pr=None
+            n+=1;pr=None;of={**D['O'].get(y,{}),**t.get('of',{})}
             for s,x in zip(t['st'],v):
                 if not x: continue
                 q=[int(z[:2])*60+int(z[3:])+of.get(s,0) for z in x.split('/')]
