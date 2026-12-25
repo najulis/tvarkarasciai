@@ -49,3 +49,29 @@ S https://www.epaveldas.lt/preview?id=C150000481257-1971-Nr.65|„Komunizmo švy
 102: Karaliaučius -/-; Telšiai -/21:06; Maskva -/-
 144*: Karaliaučius -/-; Telšiai 13:11/13:24; Maskva -/-
 143*: Maskva -/-; Telšiai 22:07/22:21; Karaliaučius -/-
+Y 1992
+S https://rail-club.ru/forum/viewtopic.php?f=7&t=16269|Latvijos traukinių tvarkaraštis nuo 1992 m. gegužės 31 d., p. 3. Knygoje nurodyti tik laikai Rygoje ir galinėje stotyje|Latvian train timetable from 31 May 1992, p. 3|n1992
+75: Ryga -/15:05; Šiauliai -/-; Vilnius -/-; Kyjivas 12:41/-
+76: Kyjivas -/12:41; Vilnius -/-; Šiauliai -/-; Ryga 9:25/-
+137*: Ryga -/17:25; Šiauliai -/-; Vilnius -/-; Charkivas 19:49/-; Adleris 21:15/-
+138*: Adleris -/23:07; Charkivas -/22:18; Vilnius -/-; Šiauliai -/-; Ryga 22:20/-
+257: Ryga -/21:05; Šiauliai -/-; Vilnius -/-; Lvivas 17:06/-
+258: Lvivas -/19:16; Vilnius -/-; Šiauliai -/-; Ryga 15:31/-
+287*: Ryga -/21:42; Šiauliai -/-; Vilnius -/-; Gomelis 13:02/-
+288*: Gomelis -/19:11; Vilnius -/-; Šiauliai -/-; Ryga 10:10/-
+351*: Ryga -/22:25; Šiauliai -/-; Vilnius -/-; Novorosijskas 22:52/-
+352*: Novorosijskas -/1:48; Vilnius -/-; Šiauliai -/-; Ryga 23:09/-
+187: Talinas -/6:50; Ryga 14:24/14:42; Šiauliai -/-; Vilnius -/-; Minskas 0:33/-
+188: Minskas -/6:23; Vilnius -/-; Šiauliai -/-; Ryga 15:57/16:14; Talinas 23:45/-
+673: Ryga -/23:00; Šiauliai -/-; Tauragė -/-; Karaliaučius 7:56/-
+674: Karaliaučius -/22:40; Tauragė -/-; Šiauliai -/-; Ryga 7:55/-
+Y 1993
+S https://rail-club.ru/forum/viewtopic.php?f=7&t=16269|Latvijos traukinių tvarkaraštis nuo 1992 m. gegužės 31 d., p. 3. Knygoje nurodyti tik laikai Rygoje ir galinėje stotyje|Latvian train timetable from 31 May 1992, p. 3|n1992
+75: Ryga -/15:05; Šiauliai -/-; Vilnius -/-; Kyjivas 12:41/-
+76: Kyjivas -/12:41; Vilnius -/-; Šiauliai -/-; Ryga 9:25/-
+257: Ryga -/21:05; Šiauliai -/-; Vilnius -/-; Lvivas 17:06/-
+258: Lvivas -/19:16; Vilnius -/-; Šiauliai -/-; Ryga 15:31/-
+287*: Ryga -/21:42; Šiauliai -/-; Vilnius -/-; Gomelis 13:02/-
+288*: Gomelis -/19:11; Vilnius -/-; Šiauliai -/-; Ryga 10:10/-
+187: Talinas -/6:50; Ryga 14:24/14:42; Šiauliai -/-; Vilnius -/-; Minskas 0:33/-
+188: Minskas -/6:23; Vilnius -/-; Šiauliai -/-; Ryga 15:57/16:14; Talinas 23:45/-

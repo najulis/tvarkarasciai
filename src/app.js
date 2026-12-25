@@ -9,7 +9,7 @@ const NLT={'Karaliaučius':'Karaliaučius (Kaliningradas)','Sovietskas':'Tilžė
 const N=s=>NLT[s]||s;
 /* newspaper notices that give only the departure or only the arrival */
 const nts=(a,b,y)=>(PN[y]||[]).map(g=>[g,g.r.map(r=>{const i=r[2].findIndex(s=>s[0]==a),j=r[2].findIndex(s=>s[0]==b);return i>=0&&j>i&&(r[2][i][2]||r[2][j][1])?[r[2][i][2],r[2][j][1],r[0],r[1]]:0}).filter(Boolean)]).filter(g=>g[1].length);
-const ntH=(a,b,y)=>nts(a,b,y).map(([g,l])=>`<div class="nw"><h3>${'Iš laikraščio: žinomas tik vienas laikas'}</h3><ul>${l.map(r=>`<li><b>${r[0]||'?'}</b> → <b>${r[1]||'?'}</b> <span>${[r[2]=='–'?'':'Nr. '+r[2],r[3]=='S'?'sekmadieniais':r[3]?'ne kasdien':''].filter(Boolean).join(', ')}</span></li>`).join('')}</ul><div class="og">${btn([g.i,'',g.u])}<p class="note">${A(g.u,g.s[0])}</p></div></div>`).join('');
+const ntH=(a,b,y)=>nts(a,b,y).map(([g,l])=>`<div class="nw"><h3>${'Žinoma tik dalis laikų'}</h3><ul>${l.map(r=>`<li><b>${r[0]||'?'}</b> → <b>${r[1]||'?'}</b> <span>${[r[2]=='–'?'':'Nr. '+r[2],r[3]=='S'?'sekmadieniais':r[3]?'ne kasdien':''].filter(Boolean).join(', ')}</span></li>`).join('')}</ul><div class="og">${btn([g.i,'',g.u])}<p class="note">${A(g.u,g.s[0])}</p></div></div>`).join('');
 /* trains with absolute minutes */
 const TR={};
 const mkTR=y=>{const R=[],oy=O[y]||{};
