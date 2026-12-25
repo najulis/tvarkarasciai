@@ -58,11 +58,11 @@ T Maskva – Karaliaučius|
 S <a href="https://railwayz.info/filez/by2013.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
 T Minskas – Vilnius|
 @ Minskas;Maladečina;Gudagojis;Kena;Vilnius
-201 *: 08:45 09:50/09:52 10:51/11:10 11:28/12:03 12:33
+201 67: 08:45 09:50/09:52 10:51/11:10 11:28/12:03 12:33
 S <a href="https://railwayz.info/filez/by2013.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
 T Vilnius – Minskas|
 @ Vilnius;Kena;Gudagojis;Maladečina;Minskas
-202 *: 20:54 21:25/22:00 22:20/22:39 23:38/23:40 00:45
+202 67: 20:54 21:25/22:00 22:20/22:39 23:38/23:40 00:45
 S <a href="https://railwayz.info/filez/by2013.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
 T Karaliaučius – Adleris|
 @ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Brianskas;Kurskas;Sočis;Adleris

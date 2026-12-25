@@ -20,6 +20,7 @@ Pasirenki išvykimo ir atvykimo stotis bei metus ir matai, kiek traukinių per d
 - `T` – lentelės pavadinimas ir puslapis.
 - `@` – stotys iš eilės, atskirtos `;`.
 - toliau po eilutę traukiniui: numeris, važiavimo dienos ir laikai (`atvykimas/išvykimas`, jei žinomas stovėjimas). `*` reiškia, kad važiavo ne kasdien.
+- `src/dienos.txt` – tikslios traukinių važiavimo dienos ir sezonas: `metai | numeriai | lietuviškai | English`.
 
 ## Surinkimas
 

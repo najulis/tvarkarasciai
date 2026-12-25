@@ -158,6 +158,24 @@ for k,t in T.items():
             nm=lambda s:{'Riga':'Ryga','Liepāja':'Liepoja','Virbalis':'Kybartai'}.get(s,s)
             ends=[nm(e) for i,e in enumerate(ends) if e not in ends[:i]]
             add(y,' – '.join(ends),t['s'],'',st,trs)
+# on which days a train ran, in words (dienos.txt)
+NT={}
+for l in open('dienos.txt',encoding='utf8'):
+    if l[0]=='#' or not l.strip(): continue
+    y_,n_,lt_,en_=l.rstrip('\n').split('|');sp_=n_[0]=='*'
+    for y in y_.split():
+        for n in n_.strip('*').split(): NT[y,n]=[lt_,en_,sp_]
+used=set()
+for y in Y:
+    for t in Y[y]:
+        for r in t['tr']:
+            q=NT.get((y,re.sub(r'^[A-Z]*0*','',r[0])))
+            if not q: continue
+            used.add((y,re.sub(r'^[A-Z]*0*','',r[0])))
+            if q[2] and (r[1] or '1234567')=='1234567': r[1]='*'
+            while len(r)<4: r.append([])
+            r.append(q[:2])
+print('NOTES unused',sorted(set(NT)-used))
 # timetables still in force in the next calendar year: Vilnius-Kaunas trains only
 import copy
 CAR=[('1985','1986','1985-06-02','1986-05-31',0),('1988','1989','1988-05-29','1989-05-27',-60),('1990','1991','1990-05-27','1991-05-25',0),('1991','1992','1991-06-02','1992-05-30',0),('1992','1993','1992-05-31','1993-05-22',0),('1994','1995','1994-05-29','1995-05-27',0),('1996','1997','1996-06-02','1997-05-31',0),('2008','2009','2008-05-25','2009-05-30',0),('2010','2011','2010-05-30','2011-05-28',0),('2013','2014','2013-05-26','2014-05-31',0),('2016','2015','2015-12-13','',0)]
