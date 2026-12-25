@@ -366,3 +366,66 @@
 1988|*445 446 6607 6608 6611 6612|tik atskiru nurodymu|by special order only
 1988|*674|iš Kaliningrado lyginėmis dienomis|from Kaliningrad on even dates
 1988|*673|iš Rygos nelyginėmis dienomis|from Riga on odd dates
+# 1980, 1982, 1987: USSR passenger books, footnotes 1) June-August, 2) July-August, and the route list with odd/even dates
+1980|*23 24 349 350 55 56 189 190 591 592|vasarą (birželį–rugpjūtį) kasdien, vėliau pagal keleivių srautą|daily in summer (June to August), later depending on demand
+1980|*57/58|vasarą (birželį–rugpjūtį): iš Rygos į Sočį nelyginėmis dienomis, į Charkivą lyginėmis|in summer (June to August): from Riga to Sochi on odd dates, to Kharkiv on even dates
+1980|*58/57|vasarą (birželį–rugpjūtį), iš Sočio nelyginėmis dienomis|in summer (June to August), from Sochi on odd dates
+1980|*345/346|vasarą (birželį–rugpjūtį), vėliau pagal keleivių srautą|in summer (June to August), later depending on demand
+1980|*351/352 352/351|vasarą, daugiausia liepą–rugpjūtį|in summer, mainly July and August
+1980|*525/526 526/525|tik liepą–rugpjūtį|July and August only
+1982|*349 350 24 55 56 189 190 591 592 27/28 28/27|vasarą (birželį–rugpjūtį) kasdien, vėliau pagal keleivių srautą|daily in summer (June to August), later depending on demand
+1982|*57/58|vasarą (birželį–rugpjūtį): iš Rygos į Sočį nelyginėmis dienomis, į Charkivą lyginėmis|in summer (June to August): from Riga to Sochi on odd dates, to Kharkiv on even dates
+1982|*58/57|vasarą (birželį–rugpjūtį), iš Sočio nelyginėmis dienomis|in summer (June to August), from Sochi on odd dates
+1982|*555/556 556/555 194/555 556/193|tik liepą–rugpjūtį, kasdien|July and August only, daily
+1982|*343/344 344/343 345/346 346/345 351/352 352/351 525/526 526/525|tik liepą–rugpjūtį|July and August only
+1987|*349 350 101 102 33 34 113 114 189 190 191 192 259 260|vasarą (birželį–rugpjūtį) kasdien, vėliau pagal keleivių srautą|daily in summer (June to August), later depending on demand
+1987|*525 526|tik liepą–rugpjūtį|July and August only
+1987|*343|tik liepą–rugpjūtį, iš Gomelio nelyginėmis dienomis|July and August only, from Gomel on odd dates
+1987|*344|tik liepą–rugpjūtį, iš Kaliningrado lyginėmis dienomis|July and August only, from Kaliningrad on even dates
+1987|*345|tik liepą–rugpjūtį, iš Rygos nelyginėmis dienomis|July and August only, from Riga on odd dates
+1987|*346|tik liepą–rugpjūtį, iš Gomelio lyginėmis dienomis|July and August only, from Gomel on even dates
+1987|*351|tik liepą–rugpjūtį, iš Rygos lyginėmis dienomis|July and August only, from Riga on even dates
+1987|*352|tik liepą–rugpjūtį, iš Novorosijsko nelyginėmis dienomis|July and August only, from Novorossiysk on odd dates
+1987|*121|vasarą (birželį–rugpjūtį), iš Rygos nelyginėmis dienomis|in summer (June to August), from Riga on odd dates
+1987|*122|vasarą (birželį–rugpjūtį), iš Odesos lyginėmis dienomis|in summer (June to August), from Odesa on even dates
+1987|*137|vasarą (birželį–rugpjūtį): iš Rygos į Adlerį nelyginėmis dienomis, į Charkivą lyginėmis|in summer (June to August): from Riga to Adler on odd dates, to Kharkiv on even dates
+1987|*138|vasarą (birželį–rugpjūtį), iš Charkivo į Rygą nelyginėmis dienomis|in summer (June to August), from Kharkiv to Riga on odd dates
+1980 1982 1987|*673|iš Rygos nelyginėmis dienomis|from Riga on odd dates
+1980 1982 1987|*674|iš Kaliningrado lyginėmis dienomis|from Kaliningrad on even dates
+1980 1982 1987|*683|iš Rygos lyginėmis dienomis|from Riga on even dates
+1980 1982 1987|*684|iš Kaliningrado nelyginėmis dienomis|from Kaliningrad on odd dates
+1980 1982|*669 670|knyga dienų nenurodo, bet 1981 ir 1983 m. važiavo tik atskiru nurodymu|the book gives no days, but in 1981 and 1983 it ran by special order only
+1987|*103 104|1987 m. knyga dienų nenurodo, 1988 m. važiavo kasdien|the 1987 book gives no days, in 1988 it ran daily
+1987|*109 110|1987 m. knyga dienų nenurodo, 1988 m. važiavo vasarą kasdien|the 1987 book gives no days, in 1988 it ran daily in summer
+1985|*6280 6281 6353 6607 6608 6611 6612|tik atskiru nurodymu|by special order only
+1985 1986|*445 446|knyga dienų nenurodo, bet 1983 ir 1988 m. važiavo tik atskiru nurodymu|the book gives no days, but in 1983 and 1988 it ran by special order only
+# 1998-2000: the Russian books only mark "not daily"; the pattern is taken from the 1997 and 2001-2003 staff books and says so
+1998 1999 2000|*79 80|knygoje pažymėta tik „ne kasdien“. 1997 ir 2001 m. važiavo kas antrą dieną: iš Kaliningrado nelyginėmis, iš Sankt Peterburgo lyginėmis dienomis|the book only marks it “not daily”. In 1997 and 2001 it ran every other day: from Kaliningrad on odd dates, from St Petersburg on even dates
+1998 1999 2000|*149 150|knygoje pažymėta tik „ne kasdien“. 1997 ir 2001 m. vasarą važiavo kasdien, kitu metu kas antrą dieną: iš Kaliningrado lyginėmis, iš Maskvos nelyginėmis dienomis|the book only marks it “not daily”. In 1997 and 2001 it ran daily in summer, otherwise every other day: from Kaliningrad on even dates, from Moscow on odd dates
+1998 1999 2000|*285 286|knygoje pažymėta tik „ne kasdien“. 1997 ir 2001 m. važiavo kas antrą dieną: iš Gomelio lyginėmis, iš Kaliningrado nelyginėmis dienomis|the book only marks it “not daily”. In 1997 and 2001 it ran every other day: from Gomel on even dates, from Kaliningrad on odd dates
+1998 1999 2000|*191 192|knygoje pažymėta tik „ne kasdien“. 1997 ir 2003 m. važiavo kas antrą dieną: iš Vilniaus lyginėmis, iš Sankt Peterburgo nelyginėmis dienomis|the book only marks it “not daily”. In 1997 and 2003 it ran every other day: from Vilnius on even dates, from St Petersburg on odd dates
+1998 1999 2000|*183 184|knygoje pažymėta tik „ne kasdien“. 1997 m. važiavo kas antrą dieną: iš Sankt Peterburgo nelyginėmis dienomis|the book only marks it “not daily”. In 1997 it ran every other day: from St Petersburg on odd dates
+1998 1999 2000|*525 526|knygoje pažymėta tik „ne kasdien“. 2001 m. važiavo tik vasarą, tam tikromis dienomis|the book only marks it “not daily”. In 2001 it ran in summer only, on set dates
+1998 1999|*87 88|knygoje pažymėta tik „ne kasdien“. 1997 m. važiavo tik atskiru nurodymu|the book only marks it “not daily”. In 1997 it ran by special order only
+1999 2000|*211 212|knygoje pažymėta tik „ne kasdien“. 1997 ir 2001 m. važiavo kas antrą dieną|the book only marks it “not daily”. In 1997 and 2001 it ran every other day
+# 1993, 1995: the Russian books give no days, the 1994-1996 staff books do
+1993 1995|*285 286|1994–1996 m. tarnybinėse knygose: kas antrą dieną|in the 1994–1996 staff books: every other day
+1993 1995|*525 526|1994 m. važiavo vasarą kas antrą dieną, 1996 m. vasarą kartą per savaitę|in 1994 it ran every other day in summer, in 1996 once a week in summer
+1993|*137 138|1994 m. važiavo vasarą kas antrą dieną, nelyginėmis dienomis|in 1994 it ran every other day in summer, on odd dates
+1993|*351 352|1994 m. važiavo tik atskiru nurodymu|in 1994 it ran by special order only
+2004|*149 150|kasdien nuo birželio 2 d. iki rugsėjo 5 d., vėliau kas antrą dieną: iš Kaliningrado lyginėmis, iš Maskvos nelyginėmis dienomis|daily 2 June to 5 September, then every other day: from Kaliningrad on even dates, from Moscow on odd dates
+2004|*79 80|kasdien nuo birželio 3 d. iki rugsėjo 4 d., vėliau kas antrą dieną: iš Kaliningrado nelyginėmis, iš Sankt Peterburgo lyginėmis dienomis|daily 3 June to 4 September, then every other day: from Kaliningrad on odd dates, from St Petersburg on even dates
+2004|*259 260|ištisus metus: iš Kaliningrado kiekvieno mėnesio 2, 6, 10, 14, 18, 22 ir 26 d., iš Anapos 5, 9, 13, 17, 21, 25 ir 29 d.|all year: from Kaliningrad on the 2nd, 6th, 10th, 14th, 18th, 22nd and 26th, from Anapa on the 5th, 9th, 13th, 17th, 21st, 25th and 29th
+2004|*525 526|vasarą tam tikromis dienomis: iš Kaliningrado 06-03, 06-12, 06-22, 07-01, 07-10, 07-20, 07-29, 08-07, 08-17, 08-26, iš Čeliabinsko 06-06, 06-15, 06-25, 07-04, 07-13, 07-23, 08-01, 08-10, 08-20, 08-29|in summer on set dates: from Kaliningrad 3, 12, 22 June, 1, 10, 20, 29 July, 7, 17, 26 August; from Chelyabinsk 6, 15, 25 June, 4, 13, 23 July, 1, 10, 20, 29 August
+2004|*311 312|kas antrą dieną: iš Charkivo nelyginėmis, iš Kaliningrado lyginėmis dienomis|every other day: from Kharkiv on odd dates, from Kaliningrad on even dates
+2004|*385 386|kas antrą dieną: iš Gomelio lyginėmis, iš Kaliningrado nelyginėmis dienomis|every other day: from Gomel on even dates, from Kaliningrad on odd dates
+2004|*419 420|tik atskiru nurodymu|by special order only
+2004|*27 28|kas antrą dieną: iš Vilniaus lyginėmis, iš Varšuvos nelyginėmis dienomis|every other day: from Vilnius on even dates, from Warsaw on odd dates
+2002|*27 28|kas antrą dieną: iš Vilniaus lyginėmis, iš Varšuvos nelyginėmis dienomis|every other day: from Vilnius on even dates, from Warsaw on odd dates
+2002|*191 192|kas antrą dieną: iš Vilniaus lyginėmis, iš Sankt Peterburgo nelyginėmis dienomis|every other day: from Vilnius on even dates, from St Petersburg on odd dates
+2002|*221/222|kas antrą dieną: iš Vilniaus nelyginėmis, iš Rygos lyginėmis dienomis|every other day: from Vilnius on odd dates, from Riga on even dates
+2003|*27 28|kas antrą dieną. 2002 ir 2004 m. iš Vilniaus važiavo lyginėmis, iš Varšuvos nelyginėmis dienomis|every other day. In 2002 and 2004 from Vilnius on even dates, from Warsaw on odd dates
+2005|*27 28|tik atskiru nurodymu|by special order only
+2007|*27 28|ne kasdien. 2005 m. važiavo tik atskiru nurodymu|not daily. In 2005 it ran by special order only
+2008|*7 8|tik atskiru „Lietuvos geležinkelių“ nurodymu|by special order of Lithuanian Railways only
+2018|*31 32|tik tam tikromis dienomis|on set dates only
