@@ -60,24 +60,32 @@ T Sankt Peterburgas – Vilnius – Varšuva|p. 108
 T Varšuva – Vilnius – Sankt Peterburgas|p. 108
 @ Varšuva;Balstogė;Gardinas;Vilnius;Ignalina;Visaginas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
 110 *: 0:47 3:30/3:55 12:11/12:47 15:39/16:10 17:37/17:39 18:14/18:16 18:50/19:30 21:05/21:20 0:50/1:03 6:10
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>; further stations: Lviv Railway 1986, <a href="https://forum.railwayz.info/viewtopic.php?t=271">railwayz.info</a>
 T Sankt Peterburgas – Vilnius – Truskavecas|p. 113
-@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Gryva;Turmantas;Visaginas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Vilnius;Benekainys;Lyda;Baranovičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Lvivas;Truskavecas
-113 *: 12:50 17:26/17:36 20:15/20:20 21:50/22:25 22:40/22:50 23:08/23:13 23:27/23:29 23:43/23:44 0:08/0:10 0:32/0:34 0:57/0:59 1:46/2:06 2:58/3:02 3:41/3:51 5:31/5:45 7:40/8:00 9:59/10:05 11:24/11:29 11:46/11:58 14:26/14:48 17:33
+@ Sankt Peterburgas;Luga;Pskovas;Rėzeknė;Daugpilis;Gryva;Turmantas;Visaginas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Vilnius;Benekainys;Lyda;Naujajelnia;Baranovičiai;Hancavičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Lvivas;Sambiras;Drohobyčius;Truskavecas
+113 *: 12:50 15:08/15:20 17:26/17:36 20:15/20:20 21:50/22:25 22:40/22:50 23:08/23:13 23:27/23:29 23:43/23:44 0:08/0:10 0:32/0:34 0:57/0:59 1:46/2:06 2:58/3:02 3:41/3:51 4:40/4:42 5:31/5:45 6:34/6:40 7:40/8:00 9:59/10:05 11:24/11:29 11:46/11:58 14:26/14:48 15:58/16:13 17:10/17:13 17:33
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>; further stations: Lviv Railway 1986, <a href="https://forum.railwayz.info/viewtopic.php?t=271">railwayz.info</a>
 T Truskavecas – Vilnius – Sankt Peterburgas|p. 113
-@ Truskavecas;Lvivas;Zdolbunivas;Rivnė;Sarny;Luninecas;Baranovičiai;Lyda;Bastūnai;Kirtimai;Vilnius;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Visaginas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
-114 *: 19:08 21:25/21:40 0:30/0:40 0:55/1:02 2:27/2:30 4:07/4:19 6:24/6:38 8:30/8:36 9:02/9:06 10:00/10:12 10:20/10:40 11:27/11:28 11:57/12:00 12:24/12:26 12:51/12:52 13:04/13:06 13:55/14:15 15:45/15:50 18:45/18:55 0:25
+@ Truskavecas;Drohobyčius;Sambiras;Lvivas;Brody;Dubnas;Zdolbunivas;Rivnė;Sarny;Luninecas;Hancavičiai;Baranovičiai;Lyda;Bastūnai;Kirtimai;Vilnius;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Visaginas;Daugpilis;Rėzeknė;Pskovas;Luga;Sankt Peterburgas
+114 *: 19:08 19:27/19:29 20:06/20:20 21:25/21:40 23:01/23:04 23:52/23:55 0:30/0:40 0:55/1:02 2:27/2:30 4:07/4:19 5:20/5:28 6:24/6:38 8:30/8:36 9:02/9:06 10:00/10:12 10:20/10:40 11:27/11:28 11:57/12:00 12:24/12:26 12:51/12:52 13:04/13:06 13:55/14:15 15:45/15:50 18:45/18:55 22:06/22:07 0:25
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>
 T Maskva – Vilnius|p. 116
 @ Maskva;Smolenskas;Minskas;Maladečina;Vilnius
 117 *: 14:29 20:18/20:21 2:39/2:52 3:59/4:04 6:00
 T Vilnius – Maskva|p. 116
 @ Vilnius;Maladečina;Minskas;Smolenskas;Maskva
 118 *: 19:20 21:59/22:03 23:27/23:40 4:39/4:56 11:40
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>; further stations: Lviv Railway 1986, <a href="https://forum.railwayz.info/viewtopic.php?t=271">railwayz.info</a>
 T Ryga – Šiauliai – Vilnius – Odesa|p. 118
-@ Ryga;Olaine;Jelgava;Šarkiai;Meškuičiai;Šiauliai;Radviliškis;Kėdainiai;Jonava;Gaižiūnai;Vievis;Lentvaris;Paneriai;Vilnius;Bastūnai;Lyda;Baranovičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Vinnycia;Žmerynka;Odesa
-121 *: 6:58 7:20/7:22 7:42/7:49 8:20/8:24 8:55/9:01 9:23/9:27 9:47/9:49 10:43/10:45 11:11/11:13 11:22/11:40 12:35/12:36 13:05/13:06 13:12/13:13 13:25/14:00 15:05/15:08 15:30/15:40 17:20/17:57 20:02/20:22 22:09/22:13 23:51/23:56 0:12/0:23 5:34/5:39 6:40/6:44 13:00
+@ Ryga;Olaine;Jelgava;Šarkiai;Meškuičiai;Šiauliai;Radviliškis;Kėdainiai;Jonava;Gaižiūnai;Vievis;Lentvaris;Paneriai;Vilnius;Bastūnai;Lyda;Naujajelnia;Baranovičiai;Hancavičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Vinnycia;Žmerynka;Odesa
+121 *: 6:58 7:20/7:22 7:42/7:49 8:20/8:24 8:55/9:01 9:23/9:27 9:47/9:49 10:43/10:45 11:11/11:13 11:22/11:40 12:35/12:36 13:05/13:06 13:12/13:13 13:25/14:00 15:05/15:08 15:30/15:40 16:22/16:26 17:20/17:57 18:54/18:57 20:02/20:22 22:09/22:13 23:51/23:56 0:12/0:23 5:34/5:39 6:40/6:44 13:00
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>; further stations: Lviv Railway 1986, <a href="https://forum.railwayz.info/viewtopic.php?t=271">railwayz.info</a>
 T Odesa – Vilnius – Šiauliai – Ryga|p. 118
-@ Odesa;Žmerynka;Vinnycia;Zdolbunivas;Rivnė;Sarny;Luninecas;Baranovičiai;Lyda;Vilnius;Jonava;Kėdainiai;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
-122 *: 15:50 22:30/22:32 23:11/23:15 4:28/4:40 4:56/5:00 6:23/6:27 8:31/8:43 10:40/10:50 12:25/12:36 13:58/14:30 15:58/16:00 16:31/16:36 17:49/17:53 18:13/18:18 19:07/19:08 19:54/19:57 20:41
+@ Odesa;Žmerynka;Vinnycia;Zdolbunivas;Rivnė;Sarny;Luninecas;Hancavičiai;Baranovičiai;Naujajelnia;Lyda;Vilnius;Jonava;Kėdainiai;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+122 *: 15:50 22:30/22:32 23:11/23:15 4:28/4:40 4:56/5:00 6:23/6:27 8:31/8:43 9:54/9:56 10:40/10:50 11:33/11:35 12:25/12:36 13:58/14:30 15:58/16:00 16:31/16:36 17:49/17:53 18:13/18:18 19:07/19:08 19:54/19:57 20:41
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>
 T Ryga – Šiauliai – Vilnius – Adleris|p. 126
 @ Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Kėdainiai;Jonava;Vilnius;Maladečina;Minskas;Gomelis;Charkivas;Krasnodaras;Sočis;Adleris
 137 *: 17:33 18:11/18:15 18:57/18:58 19:35/19:45 20:10/20:14 21:11/21:13 21:40/21:42 23:30/23:59 1:36/1:40 2:50/3:02 8:01/8:16 19:52/20:14 10:13/10:53 18:32/18:56 19:59
@@ -90,24 +98,32 @@ T Ryga – Šiauliai – Vilnius – Simferopolis|p. 140
 T Simferopolis – Vilnius – Šiauliai – Ryga|p. 140
 @ Simferopolis;Chersonas;Gomelis;Minskas;Maladečina;Vilnius;Kaišiadorys;Jonava;Kėdainiai;Dotnuva;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
 182: 18:48 1:24/1:49 18:56/19:21 0:39/0:55 2:06/2:13 4:11/4:31 5:33/5:34 6:06/6:08 6:40/6:42 6:55/6:57 7:57/8:02 8:23/8:40 9:16/9:18 10:06/10:10 10:51
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>; further stations: Lviv Railway 1986, <a href="https://forum.railwayz.info/viewtopic.php?t=271">railwayz.info</a>
 T Sankt Peterburgas – Vilnius – Truskavecas|p. 145
-@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Kurcums;Turmantas;Visaginas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Vilnius;Jašiūnai;Stasylos;Bastūnai;Baranovičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Lvivas;Truskavecas
-183: 23:55 5:40/5:57 9:20/9:25 11:10/11:35 11:57/12:00 12:09/12:11 12:25/12:28 12:42/12:44 13:08/13:10 13:32/13:34 13:57/13:59 14:45/15:10 15:41/15:55 16:08/16:09 16:45/16:46 19:34/19:59 22:15/22:30 0:09/0:13 1:32/1:37 1:53/2:04 4:50/6:48 9:47
+@ Sankt Peterburgas;Luga;Pskovas;Ostrovas;Rėzeknė;Daugpilis;Kurcums;Turmantas;Visaginas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Vilnius;Jašiūnai;Stasylos;Bastūnai;Lyda;Naujajelnia;Baranovičiai;Hancavičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Dubnas;Brody;Lvivas;Truskavecas
+183: 23:55 2:14/2:20 5:40/5:57 6:41/6:46 9:20/9:25 11:10/11:35 11:57/12:00 12:09/12:11 12:25/12:28 12:42/12:44 13:08/13:10 13:32/13:34 13:57/13:59 14:45/15:10 15:41/15:55 16:08/16:09 16:45/16:46 17:14/17:24 18:21/18:23 19:34/19:59 21:00/21:02 22:15/22:30 0:09/0:13 1:32/1:37 1:53/2:04 2:36/2:39 3:26/3:29 4:50/6:48 9:47
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>; further stations: Lviv Railway 1986, <a href="https://forum.railwayz.info/viewtopic.php?t=271">railwayz.info</a>
 T Truskavecas – Vilnius – Sankt Peterburgas|p. 145
-@ Truskavecas;Lvivas;Zdolbunivas;Rivnė;Sarny;Luninecas;Baranovičiai;Benekainys;Vilnius;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Visaginas;Turmantas;Kurcums;Gryva;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
-184: 11:14 14:25/17:05 19:49/20:01 20:17/20:25 21:41/21:45 23:26/23:37 1:30/1:55 4:26/4:27 5:20/5:45 6:32/6:34 6:57/6:59 7:20/7:23 7:49/7:52 8:04/8:08 8:20/8:28 8:36/8:37 8:49/8:55 9:05/9:30 11:10/11:20 14:30/14:45 19:51
+@ Truskavecas;Lvivas;Brody;Dubnas;Zdolbunivas;Rivnė;Sarny;Luninecas;Hancavičiai;Baranovičiai;Naujajelnia;Lyda;Benekainys;Vilnius;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Visaginas;Turmantas;Kurcums;Gryva;Daugpilis;Rėzeknė;Ostrovas;Pskovas;Luga;Sankt Peterburgas
+184: 11:14 14:25/17:05 18:25/18:27 19:13/19:15 19:49/20:01 20:17/20:25 21:41/21:45 23:26/23:37 0:40/0:42 1:30/1:55 2:45/2:47 3:37/3:49 4:26/4:27 5:20/5:45 6:32/6:34 6:57/6:59 7:20/7:23 7:49/7:52 8:04/8:08 8:20/8:28 8:36/8:37 8:49/8:55 9:05/9:30 11:10/11:20 13:31/13:36 14:30/14:45 17:34/17:37 19:51
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>
 T Talinas – Šiauliai – Minskas|p. 153
 @ Talinas;Tapa;Tamsalu;Jõgeva;Tartu;Elva;Valga;Valmiera;Cėsis;Sigulda;Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Dotnuva;Kėdainiai;Jonava;Kaišiadorys;Maladečina;Minskas
 188: 6:20 7:38/7:44 8:01/8:03 8:49/8:54 9:35/9:43 10:09/10:10 11:18/11:28 12:09/12:12 12:38/12:41 13:13/13:16 14:04/14:22 15:00/15:03 15:44/15:45 16:21/16:30 16:50/16:53 17:38/17:39 17:52/17:54 18:21/18:23 18:54/18:56 22:32/22:39 0:02
 T Minskas – Šiauliai – Talinas|p. 153
 @ Minskas;Maladečina;Gudagojis;Kaišiadorys;Jonava;Kėdainiai;Dotnuva;Radviliškis;Šiauliai;Joniškis;Jelgava;Olaine;Ryga;Sigulda;Cėsis;Valmiera;Valga;Elva;Tartu;Jõgeva;Tamsalu;Tapa;Talinas
 187: 6:25 7:30/7:35 9:02/9:04 11:00/11:02 11:32/11:34 12:00/12:02 12:15/12:16 13:04/13:06 13:26/13:35 14:08/14:09 14:54/14:57 15:17/15:20 15:42/16:00 16:50/16:53 17:26/17:29 17:53/17:59 18:45/18:55 20:02/20:04 20:30/20:38 21:17/21:22 22:09/22:11 22:27/22:32 23:50
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>; further stations: Lviv Railway 1986, <a href="https://forum.railwayz.info/viewtopic.php?t=271">railwayz.info</a>
 T Sankt Peterburgas – Vilnius – Lvivas|p. 158
-@ Sankt Peterburgas;Rėzeknė;Daugpilis;Turmantas;Visaginas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Vilnius;Kirtimai;Lyda;Baranovičiai;Luninecas;Sarny;Rivnė;Lvivas
-189: 11:20 19:35/19:40 21:10/21:30 22:04/22:05 22:19/22:21 22:35/22:36 23:00/23:02 23:24/23:26 23:49/23:50 0:40/1:00 1:11/1:17 2:31/2:35 4:07/4:17 6:34/6:49 8:33/8:38 10:01/10:13 15:57
+@ Sankt Peterburgas;Luga;Pskovas;Ostrovas;Rėzeknė;Daugpilis;Turmantas;Visaginas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Vilnius;Kirtimai;Lyda;Naujajelnia;Baranovičiai;Hancavičiai;Luninecas;Sarny;Rivnė;Luckas;Lvivas
+189: 11:20 13:50/13:52 16:06/16:16 17:00/17:04 19:35/19:40 21:10/21:30 22:04/22:05 22:19/22:21 22:35/22:36 23:00/23:02 23:24/23:26 23:49/23:50 0:40/1:00 1:11/1:17 2:31/2:35 3:16/3:18 4:07/4:17 5:25/5:26 6:34/6:49 8:33/8:38 10:01/10:13 11:59/12:09 15:57
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>; further stations: Lviv Railway 1986, <a href="https://forum.railwayz.info/viewtopic.php?t=271">railwayz.info</a>
 T Lvivas – Vilnius – Sankt Peterburgas|p. 158
-@ Lvivas;Rivnė;Sarny;Luninecas;Baranovičiai;Lyda;Bastūnai;Benekainys;Stasylos;Jašiūnai;Valčiūnai;Vilnius;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Visaginas;Turmantas;Daugpilis;Rėzeknė;Sankt Peterburgas
-190: 0:24 5:49/6:02 7:39/7:44 9:44/9:59 12:14/12:22 14:30/14:39 15:03/15:06 15:26/15:27 15:40/15:41 15:54/15:56 16:09/16:12 16:35/16:55 17:42/17:44 18:07/18:10 18:31/18:35 18:59/19:01 19:13/19:20 19:32/19:34 19:56/20:20 22:00/22:05 6:51
+@ Lvivas;Luckas;Rivnė;Sarny;Luninecas;Hancavičiai;Baranovičiai;Naujajelnia;Lyda;Bastūnai;Benekainys;Stasylos;Jašiūnai;Valčiūnai;Vilnius;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Visaginas;Turmantas;Daugpilis;Rėzeknė;Ostrovas;Pskovas;Luga;Sankt Peterburgas
+190: 0:24 4:01/4:10 5:49/6:02 7:39/7:44 9:44/9:59 11:14/11:16 12:14/12:22 13:22/13:24 14:30/14:39 15:03/15:06 15:26/15:27 15:40/15:41 15:54/15:56 16:09/16:12 16:35/16:55 17:42/17:44 18:07/18:10 18:31/18:35 18:59/19:01 19:13/19:20 19:32/19:34 19:56/20:20 22:00/22:05 0:34/0:42 1:26/1:47 4:46/4:47 6:51
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>
 T Sankt Peterburgas – Vilnius|p. 165
 @ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Turmantas;Visaginas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Vilnius
 191 *: 20:50 2:01/2:15 5:30/5:40 7:20/7:50 8:16/8:21 8:35/8:37 8:51/8:53 9:17/9:19 9:41/9:43 10:06/10:08 10:55
@@ -132,18 +148,26 @@ T Maskva – Panevėžys – Šiauliai – Klaipėda – Karaliaučius|p. 177
 T Karaliaučius – Klaipėda – Šiauliai – Panevėžys – Maskva|p. 177
 @ Karaliaučius;Sovietskas;Pagėgiai;Stoniškiai;Šilutė;Vilkyčiai;Priekulė;Rimkai;Klaipėda;Kretinga;Plungė;Telšiai;Pavenčiai;Šiauliai;Radviliškis;Šeduva;Laba;Dapšioniai;Gustonys;Panevėžys;Karsakiškis;Subačius;Radžiūnai;Kupiškis;Skapiškis;Panemunėlis;Rokiškis;Obeliai;Šapeliai;Eglainė;Daugpilis;Polockas;Vitebskas;Smolenskas;Maskva
 244: 11:45 13:52/14:06 14:14/14:16 14:30/14:31 14:55/14:57 15:25/15:26 15:36/15:37 15:51/15:52 16:05/16:24 16:49/16:52 17:34/17:36 18:04/18:07 18:41/18:42 19:06/19:16 19:36/19:51 20:11/20:16 20:25/20:26 20:34/20:35 20:43/20:44 20:55/21:05 21:18/21:19 21:33/21:35 21:47/21:48 21:59/22:03 22:16/22:19 22:32/22:35 22:50/23:01 23:16/23:26 23:39/23:40 23:50/23:53 0:45/1:05 4:03/4:15 6:01/6:26 9:26/9:41 16:07
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>; further stations: Lviv Railway 1986, <a href="https://forum.railwayz.info/viewtopic.php?t=271">railwayz.info</a>
 T Ryga – Šiauliai – Vilnius – Lvivas|p. 181
-@ Ryga;Jelgava;Joniškis;Šiauliai;Šilėnai;Radviliškis;Kėdainiai;Jonava;Kaišiadorys;Vilnius;Benekainys;Bastūnai;Lyda;Baranovičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Lvivas
-257: 21:11 21:49/21:53 22:34/22:35 23:11/23:21 23:31/23:32 23:44/23:48 0:42/0:44 1:11/1:13 1:44/1:48 2:51/3:23 4:20/4:28 4:48/4:49 5:11/5:21 7:03/7:23 9:38/9:50 11:37/11:42 13:05/13:12 13:28/13:40 16:39
+@ Ryga;Jelgava;Joniškis;Šiauliai;Šilėnai;Radviliškis;Kėdainiai;Jonava;Kaišiadorys;Vilnius;Benekainys;Bastūnai;Lyda;Naujajelnia;Baranovičiai;Hancavičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Dubnas;Brody;Lvivas
+257: 21:11 21:49/21:53 22:34/22:35 23:11/23:21 23:31/23:32 23:44/23:48 0:42/0:44 1:11/1:13 1:44/1:48 2:51/3:23 4:20/4:28 4:48/4:49 5:11/5:21 6:10/6:12 7:03/7:23 8:24/8:26 9:38/9:50 11:37/11:42 13:05/13:12 13:28/13:40 14:12/14:15 15:03/15:07 16:39
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>; further stations: Lviv Railway 1986, <a href="https://forum.railwayz.info/viewtopic.php?t=271">railwayz.info</a>
 T Lvivas – Vilnius – Šiauliai – Ryga|p. 181
-@ Lvivas;Zdolbunivas;Rivnė;Sarny;Luninecas;Baranovičiai;Lyda;Gūdai;Bastūnai;Benekainys;Jašiūnai;Vilnius;Kaišiadorys;Jonava;Slikiai;Kėdainiai;Dotnuva;Baisogala;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
-258: 19:31 22:27/22:37 22:52/22:59 0:44/0:52 2:38/2:53 5:19/5:37 7:42/7:54 8:06/8:07 8:23/8:24 8:45/8:46 9:11/9:13 9:40/10:12 11:13/11:16 11:47/11:49 12:07/12:08 12:19/12:21 12:34/12:36 12:59/13:00 13:36/13:39 13:59/14:07 14:40/14:41 15:39/15:41 16:23
+@ Lvivas;Brody;Dubnas;Zdolbunivas;Rivnė;Sarny;Luninecas;Hancavičiai;Baranovičiai;Naujajelnia;Lyda;Gūdai;Bastūnai;Benekainys;Jašiūnai;Vilnius;Kaišiadorys;Jonava;Slikiai;Kėdainiai;Dotnuva;Baisogala;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+258: 19:31 20:58/21:00 21:50/21:53 22:27/22:37 22:52/22:59 0:44/0:52 2:38/2:53 4:19/4:21 5:19/5:37 6:44/6:46 7:42/7:54 8:06/8:07 8:23/8:24 8:45/8:46 9:11/9:13 9:40/10:12 11:13/11:16 11:47/11:49 12:07/12:08 12:19/12:21 12:34/12:36 12:59/13:00 13:36/13:39 13:59/14:07 14:40/14:41 15:39/15:41 16:23
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>; further stations: Lviv Railway 1986, <a href="https://forum.railwayz.info/viewtopic.php?t=271">railwayz.info</a>
 T Ryga – Šiauliai – Vilnius – Simferopolis|p. 186
-@ Ryga;Jelgava;Joniškis;Meškuičiai;Šiauliai;Radviliškis;Kėdainiai;Jonava;Kaišiadorys;Vilnius;Valčiūnai;Benekainys;Gūdai;Lyda;Baranovičiai;Luninecas;Sarny;Kyjivas;Zaporižia;Simferopolis
-259 *: 0:49 1:27/1:34 2:23/2:24 2:43/2:46 3:18/3:25 3:45/3:47 4:41/4:43 5:11/5:19 5:51/5:53 7:08/7:40 8:00/8:10 8:43/8:47 9:16/9:20 9:32/9:43 11:44/12:02 14:12/14:24 16:37/16:53 22:50/23:06 11:30/11:35 18:07
+@ Ryga;Jelgava;Joniškis;Meškuičiai;Šiauliai;Radviliškis;Kėdainiai;Jonava;Kaišiadorys;Vilnius;Valčiūnai;Benekainys;Gūdai;Lyda;Naujajelnia;Baranovičiai;Hancavičiai;Luninecas;Sarny;Korostenis;Kyjivas;Myronivka;Smila;Znamjanka;Oleksandrija;Dnipro;Zaporižia;Melitopolis;Džankojus;Simferopolis
+259 *: 0:49 1:27/1:34 2:23/2:24 2:43/2:46 3:18/3:25 3:45/3:47 4:41/4:43 5:11/5:19 5:51/5:53 7:08/7:40 8:00/8:10 8:43/8:47 9:16/9:20 9:32/9:43 10:38/10:42 11:44/12:02 13:00/13:04 14:12/14:24 16:37/16:53 20:05/20:20 22:50/23:06 1:18/1:22 3:30/3:46 5:14/5:30 6:11/6:14 9:15/9:27 11:30/11:35 13:16/13:26 16:20/16:25 18:07
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>; further stations: Lviv Railway 1986, <a href="https://forum.railwayz.info/viewtopic.php?t=271">railwayz.info</a>
 T Simferopolis – Vilnius – Šiauliai – Ryga|p. 186
-@ Simferopolis;Zaporižia;Kyjivas;Sarny;Luninecas;Baranovičiai;Lyda;Bastūnai;Benekainys;Kirtimai;Vilnius;Kaišiadorys;Jonava;Kėdainiai;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
-260 *: 20:50 3:54/4:04 16:57/17:10 23:30/23:42 1:44/2:00 4:00/4:14 6:09/6:39 7:03/7:05 7:28/7:30 8:16/8:50 9:00/9:31 10:38/10:39 11:06/11:08 11:34/11:36 12:37/12:39 12:59/13:04 13:37/13:38 14:23/14:28 15:06
+@ Simferopolis;Džankojus;Melitopolis;Zaporižia;Dnipro;Oleksandrija;Znamjanka;Smila;Myronivka;Kyjivas;Korostenis;Sarny;Luninecas;Hancavičiai;Baranovičiai;Naujajelnia;Lyda;Bastūnai;Benekainys;Kirtimai;Vilnius;Kaišiadorys;Jonava;Kėdainiai;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+260 *: 20:50 23:10/23:19 2:02/2:12 3:54/4:04 6:40/6:55 10:10/10:13 10:51/11:01 12:30/12:43 14:36/14:40 16:57/17:10 19:50/20:05 23:30/23:42 1:44/2:00 3:10/3:18 4:00/4:14 5:13/5:15 6:09/6:39 7:03/7:05 7:28/7:30 8:16/8:50 9:00/9:31 10:38/10:39 11:06/11:08 11:34/11:36 12:37/12:39 12:59/13:04 13:37/13:38 14:23/14:28 15:06
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>
 T Karaliaučius – Kaunas – Vilnius – Gomelis|p. 196
 @ Karaliaučius;Černiachovskas;Gusevas;Nesterovas;Kybartai;Kazlų Rūda;Kaunas;Vilnius;Maladečina;Minskas;Gomelis
 344 *: 21:45 23:19/23:22 23:49/23:51 0:18/0:20 0:32/0:34 1:17/1:19 1:49/1:54 3:33/3:48 5:49/5:53 7:09/7:22 13:17
