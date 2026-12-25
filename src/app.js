@@ -58,7 +58,9 @@ const TC={1913:new Set('3л|8,8|1в,2в|7,7|18,11|12,12|19,20|3,3|12,9|3,12|10,1
 /* labels of one stop whose wait for a departure at minute m is at most w, in their first order */
 const win3=(v,m,w)=>{if(v.length<6)return v;let o=v.o;if(!o){o=v.o=v.map((h,i)=>[h.T%1440,i,h]).sort((p,q)=>p[0]-q[0])}
  const at=x=>{let l=0,r=o.length;while(l<r){const k=l+r>>1;o[k][0]<x?l=k+1:r=k}return l},f=m-w;let g=f>=0?o.slice(at(f),at(m+1)):[...o.slice(0,at(m+1)),...o.slice(at(f+1440))];return g.length>1?g.sort((p,q)=>p[1]-q[1]).map(p=>p[2]):g.map(p=>p[2])};
-function find(a,b,y,mx=MX){const k=[a,b,y,mx,mx?MW:0].join('|');if(cache[k])return cache[k];
+/* no change at a station far off the way: by straight lines, more than twice the distance plus 200 km (0.742 km to a unit) */
+const FAR={},farf=(a,b)=>FAR[a+'|'+b]||(FAR[a+'|'+b]=(()=>{const P=s=>XY[s]||OUT[s],p=P(a),q=P(b),h=(u,v)=>Math.hypot(u[0]-v[0],u[1]-v[1]),m={};if(!p||!q)return()=>false;const L=2*h(p,q)+270;return s=>{if(s in m)return m[s];const c=P(s);return m[s]=!!c&&h(p,c)+h(c,q)>L}})());
+function find(a,b,y,mx=MX){const k=[a,b,y,mx,mx?MW:0].join('|');if(cache[k])return cache[k];const far=farf(a,b);
  const all=TR[y],dir=[],seen=new Set(),noDE=!FO.has(a)&&!FO.has(b),none=new Map(),PA=fst(y).get(a)||none,PB=fst(y).get(b)||none;
  for(const[t,i]of PA){const j=PB.has(t)?PB.get(t):-1;if(j<=i||dup(t,i,j))continue;const dd=t.sp?t.d:shd(t.d,dyo(t.st[i][5],t.st[i][2]));
   const q=[t.no.split('/')[0],t.st[i][2]%1440].join(),e=t.no=='–'||t.sp?0:dir.find(x=>x.q==q&&!x.sp&&x.arr-x.dep==t.st[j][1]-t.st[i][2]);if(e){e.d=[...new Set(e.d+dd)].sort().join('');continue}if(seen.has(q+dd))continue;seen.add(q+dd);
@@ -75,7 +77,7 @@ function find(a,b,y,mx=MX){const k=[a,b,y,mx,mx?MW:0].join('|');if(cache[k])retu
     const hits=[];let lo=9;for(const[,e]of fr)if(e.n<lo)lo=e.n;const LB=RB[0][1];for(const s of F.keys()){if(s==b||noDE&&DE.has(s))continue;for(const p of ix.get(s)||[]){const u=p[0],i=p[1];if(LU.get(u)>i&&(MU.has(u)||lo+1<mx||lo+1==mx&&LB.get(u)>i))hits.push(p)}}hits.sort((p,q)=>p[2]-q[2]||p[1]-q[1]);
     for(const[u,i2]of hits){const z=LU.get(u),mu=MU.has(u),us=u.st[i2],s0=us[0],u2=us[2]%1440,lb=LB.get(u)>i2;for(const h of win3(F.get(s0),u2,mu?360:MW)){if(!mu&&(h.n>=mx||h.n+1==mx&&!lb))continue;let wait=(u2-h.T%1440)%1440;if(wait<0)wait+=1440;if(wait>360||wait>MW&&!mu)continue;const g=h.l[h.l.length-1][0];if(g==u)continue;
       const same=mu&&(g.no!='–'&&g.n0==u.n0&&s0==g.st[g.st.length-1][0]||!!TC[y]&&TC[y].has(g.no+'|'+u.no)),end=!mu&&h.n+1==mx;
-      if(h.n>=mx&&!same)continue;
+      if(!same&&(h.n>=mx||far(s0)))continue;
       if(wait>(same?360:MW)||(!same&&wait<5&&!(wait==0&&(g.no=='–')!=(u.no=='–'))))continue;
       const W=h.W+(same?0:wait),n=h.n+(same?0:1);if(W>180)continue;
       const dep=h.T+wait,sh=dep-u.st[i2][2],uh=u.st[i2][5],wd=((dyo(uh,base+dep)-dyo(uh,u.st[i2][2])-1)%7+7)%7+1;if(!u.d.includes(wd))continue;
@@ -127,12 +129,14 @@ function opts(){const set=new Set();for(const k of YRS)for(const t of Y[k])t.st.
 const yl=k=>k;
 const ch=x=>{const v=[];x.l.forEach((g,i)=>{if(i&&!g[3]){const p=x.l[i-1],s=g[0].st[g[1]];const w=((s[2]-p[0].st[p[2]][1])%1440+1440)%1440;v.push(`<b>${N(s[0])}</b> ${at(p[0].st[p[2]][5],p[0].st[p[2]][1])}–${at(s[5],s[2])} <i>(${w?duE(w):'laukimas nenurodytas'})</i>`)}});return v};
 const dn2=(x,dy)=>{const v=x.l.filter((g,i)=>g[0].nt&&(!i||x.l[i-1][0].no!=g[0].no)).map(g=>(x.l.length>1?'Nr. '+g[0].no+' ':'')+g[0].nt[0]),s=v.length?(x.l.length>1&&dy&&!x.sp?[dy,...v]:v):dy?[dy]:[];return s.map(t=>`<p class="dy">${t[0].toUpperCase()+t.slice(1)}</p>`).join('')};
+/* three or more trains: when the later ones have few stops, they go one under another in the second column */
+const stack=h=>{const v=h.split(/(?<=<\/ol>)/),n=v.map(q=>q.split('<li').length-1),r=n.slice(1).reduce((p,q)=>p+q+1,0);return v.length>2&&r<=Math.max(n[0]+4,14)?v[0]+'<div>'+v.slice(1).join('')+'</div>':h};
 const row=x=>{const l=x.l.at(-1),m=x.arr-x.dep,c=ch(x),dd=Math.floor((x.arr-o1(x))/1440)-Math.floor((x.dep-o0(x))/1440);
  const no=g=>g[0].no=='–'?'':'Nr. '+g[0].no,legs=x.l.map((g,i)=>{const st=g[0].st.slice(g[1],g[2]+1).filter((s,k,v)=>!s[4]||v.length>1&&(k==0||k==v.length-1)),q=x.l[i-1],w=i&&!g[3]?((g[0].st[g[1]][2]-q[0].st[q[2]][1])%1440+1440)%1440:0;
   const hd=x.l.length<2?'':[no(g),i&&!g[3]?'persėdimas '+(w?duE(w):'(laukimas nenurodytas)'):''].filter(Boolean).join(', ');
   return(i&&!g[3]?'</ol><ol class="st">':'')+(hd||c.length?`<li class="k">${hd?hd[0].toUpperCase()+hd.slice(1):'&nbsp;'}</li>`:'')+st.map((s,k)=>{const v=s[3].split('/');return(k&&g[0].v?via(g[0],g[1]+k-1,g[1]+k).map(q=>`<li><span title="${'laikas šaltinyje nenurodytas'}">?</span><span>${N(q[1])}</span></li>`).join(''):'')+`<li${k==0||k==st.length-1?' class="e"':''}><span>${k==0?v.at(-1):k==st.length-1?v[0]:[...new Set(v)].join('–')}</span><span>${N(s[4]?'Naujoji Vilnia':s[0])}</span></li>`}).join('')}).join('');
  const dl=x.d.length==7&&!x.sp,dy=DK(y)||x.sp&&x.l.some(g=>g[0].nt)?dn(x.d,x.sp).replace('darbo dienomis','darbo d.').replace('savaitgaliais','savaitg.').replace('tam tikromis dienomis','ne kasdien'):'';
- return`<li><details><summary><span class="tm"><b>${at(o0(x),x.dep)}</b><span aria-hidden="true">→</span><b>${at(o1(x),x.arr)}</b>${dd>0?`<sup title="${'kitą dieną'}">+${dd}</sup>`:''}</span><span class="du">${duE(m)}</span><span class="de">${c.length?x.l.slice(1).filter(g=>!g[3]).map(g=>'<b>'+N(g[0].st[g[1]][0])+'</b>').join(', '):dy&&!dl?no(x.l[0]).replace(/^(Nr\.|No\.) /,''):no(x.l[0])}${dy&&!dl?(c.length||no(x.l[0])?', ':'')+dy:''}${x.l.some(g=>nt(Y[y][g[0].ti]))?', '+'laikai nesutampa':''}${x.l[0][0].st[x.l[0][1]][4]?', '+'iš Naujosios Vilnios':l[0].st[l[2]][4]?', '+'iki Naujosios Vilnios':''}</span></summary>${dn2(x,dy)}<div class="${c.length?'lg':''}"><ol class="st">${legs}</ol></div>${orr(x)}</details></li>`};
+ return`<li><details><summary><span class="tm"><b>${at(o0(x),x.dep)}</b><span aria-hidden="true">→</span><b>${at(o1(x),x.arr)}</b>${dd>0?`<sup title="${'kitą dieną'}">+${dd}</sup>`:''}</span><span class="du">${duE(m)}</span><span class="de">${c.length?x.l.slice(1).filter(g=>!g[3]).map(g=>'<b>'+N(g[0].st[g[1]][0])+'</b>').join(', '):dy&&!dl?no(x.l[0]).replace(/^(Nr\.|No\.) /,''):no(x.l[0])}${dy&&!dl?(c.length||no(x.l[0])?', ':'')+dy:''}${x.l.some(g=>nt(Y[y][g[0].ti]))?', '+'laikai nesutampa':''}${x.l[0][0].st[x.l[0][1]][4]?', '+'iš Naujosios Vilnios':l[0].st[l[2]][4]?', '+'iki Naujosios Vilnios':''}</span></summary>${dn2(x,dy)}<div class="${c.length?'lg':''}">${stack(`<ol class="st">${legs}</ol>`)}</div>${orr(x)}</details></li>`};
 const cols=l=>`<ol class="tr">${l.map(row).join('')}</ol>`;
 function result(){const r=find(a,b,y),el=$('out'),has=s=>TR[y].some(t=>t.st.some(q=>q[0]==s));let h='',sm='';
  const med=l=>{const v=l.map(x=>x.arr-x.dep).sort((p,q)=>p-q);return v[v.length>>1]};
@@ -305,7 +309,12 @@ function matrix(){const T=Y[y],r=a==b?{D:[],C:[]}:find(a,b,y),use=[...new Set((r
  $('rx').innerHTML=G.map((g,k)=>g.length?(some?`<h3>${lb[k]}</h3>`:'')+list(g):'').join('')}
 const ttl=t=>t.replace('(vietiniai)','(vietiniai)').split(' – ').map(s=>N(s)).join(' – ');
 for(const k of['mx','rx'])$(k).addEventListener('toggle',e=>{const d=e.target;if(d.open&&!d.querySelector('.scroll'))d.insertAdjacentHTML('beforeend',mats(d.dataset.i.split(',').map(i=>Y[y][i]),k=='mx'))},true);
-function draw(){optB();$('sa').value=a;$('sb').value=b;$('ia').value=N(a);$('ib').value=N(b);$('sy').value=y;$('sx').value=MX;$('sw').value=MW;$('sw').disabled=!MX;$('sg').classList.toggle('on',MX!=2||MW!=180);result();years();matrix();map();try{localStorage.setItem('lt-trains',JSON.stringify([a,b,y,MX,MW]))}catch(e){}}
+function draw(){optB();$('sa').value=a;$('sb').value=b;$('ia').value=N(a);$('ib').value=N(b);$('sy').value=y;$('sx').value=MX;$('sw').value=MW;$('sw').disabled=!MX;$('sg').classList.toggle('on',MX!=2||MW!=180);result();years();matrix();map();try{localStorage.setItem('lt-trains',JSON.stringify([a,b,y,MX,MW]))}catch(e){}link()}
+/* the search is in the address, so it can be sent or bookmarked, and Back returns to the one before */
+let lk='';const hsh=()=>'#'+[a,b,y].map(s=>encodeURIComponent(s.replace(/ /g,'_'))).join('/'),
+ link=()=>{const h=hsh();document.title=N(a)+' – '+N(b)+', '+y+' m. | Lietuvos traukiniai';if(h==lk)return;try{history[lk&&location.hash!=h?'pushState':'replaceState'](null,'',h)}catch(e){}lk=h},
+ read=()=>{let q;try{q=decodeURIComponent(location.hash.slice(1)).replace(/_/g,' ').split('/')}catch(e){return 0}if(q.length!=3||!YRS.includes(q[2])||!ALL.includes(q[0])||!ALL.includes(q[1]))return 0;[a,b,y]=q;return 1};
+addEventListener('popstate',()=>{if(location.hash!=lk&&read()){lk=hsh();draw()}});
 $('sa').addEventListener('change',e=>{nx=0;a=e.target.value;draw()});$('sb').addEventListener('change',e=>{nx=0;b=e.target.value;draw()});$('sy').addEventListener('change',e=>{y=e.target.value;draw()});$('sx').addEventListener('change',e=>{MX=+e.target.value;draw()});$('sw').addEventListener('change',e=>{MW=+e.target.value;draw()});
 // typing a station: suggestions ignore accents and know foreign names
 const AL={'Vilnius':'Wilna Wilno Vilna','Kaunas':'Kowno Kovno Kauen','Klaipėda':'Memel','Šiauliai':'Schaulen Shavli','Mažeikiai':'Muravjovo Murawjowo Moscheiki','Ryga':'Riga','Talinas':'Tallinn Reval','Daugpilis':'Daugavpils Dünaburg','Liepoja':'Liepāja Libau','Jelgava':'Mitau Mintauja','Rėzeknė':'Rēzekne','Varšuva':'Warszawa Warsaw','Krokuva':'Kraków Cracow','Balstogė':'Białystok','Suvalkai':'Suwałki','Maskva':'Moskva Moscow','Sankt Peterburgas':'Petersburg Peterburgas Leningradas','Karaliaučius':'Kaliningradas Kaliningrad Königsberg','Sovietskas':'Tilžė Tilsit Sovetsk','Minskas':'Minsk','Gardinas':'Grodno Hrodna','Brestas':'Brest','Kyjivas':'Kyiv Kiev Kijevas','Lvivas':'Lviv Lvovas Lemberg','Charkivas':'Kharkiv','Odesa':'Odessa','Berlynas':'Berlin','Viena':'Wien Vienna','Praha':'Prague'};
@@ -327,5 +336,5 @@ $('out').addEventListener('click',e=>{const q=e.target.closest('#fy button');if(
 $('ys').addEventListener('click',e=>{const q=e.target.closest('button');if(q){y=q.dataset.y;draw();$('p-t').scrollTop=0;$('ys').querySelector(`[data-y="${y}"]`).focus()}});
 new ResizeObserver(()=>map()).observe($('mp').parentNode);
 const SO=v=>{$('sp').hidden=!v;$('sg').setAttribute('aria-expanded',v)};$('sg').addEventListener('click',()=>SO($('sp').hidden));document.addEventListener('click',e=>{if(!e.target.closest('.set'))SO(0)});document.addEventListener('keydown',e=>{if(e.key=='Escape'&&!$('sp').hidden){SO(0);$('sg').focus()}});
-opts();draw();
+opts();read();draw();
 }
