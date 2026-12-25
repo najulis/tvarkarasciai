@@ -78,7 +78,7 @@ function find(a,b,y,mx=MX){const k=[a,b,y,mx,mx?MW:0].join('|');if(cache[k])retu
     for(const[u,i2]of hits){const z=LU.get(u),mu=MU.has(u),us=u.st[i2],s0=us[0],u2=us[2]%1440,lb=LB.get(u)>i2;for(const h of win3(F.get(s0),u2,mu?360:MW)){if(!mu&&(h.n>=mx||h.n+1==mx&&!lb))continue;let wait=(u2-h.T%1440)%1440;if(wait<0)wait+=1440;if(wait>360||wait>MW&&!mu)continue;const g=h.l[h.l.length-1][0];if(g==u)continue;
       const same=mu&&(g.no!='–'&&g.n0==u.n0&&s0==g.st[g.st.length-1][0]||!!TC[y]&&TC[y].has(g.no+'|'+u.no)),end=!mu&&h.n+1==mx;
       if(!same&&(h.n>=mx||far(s0)))continue;
-      if(wait>(same?360:MW)||(!same&&wait<5&&!(wait==0&&(g.no=='–')!=(u.no=='–'))))continue;
+      if(wait>(same?360:MW)||(!same&&wait<5&&!(wait==0&&((g.no=='–')!=(u.no=='–')||y<1915&&!i2&&s0==g.st[g.st.length-1][0]))))continue;
       const W=h.W+(same?0:wait),n=h.n+(same?0:1);if(W>180)continue;
       const dep=h.T+wait,sh=dep-u.st[i2][2],uh=u.st[i2][5],wd=((dyo(uh,base+dep)-dyo(uh,u.st[i2][2])-1)%7+7)%7+1;if(!u.d.includes(wd))continue;
       const bk=h.l.map(q=>q[0].st[q[1]][0]);for(let j=i2+1;j<=z&&!bk.includes(u.st[j][0]);j++)(end?u.st[j][0]==b:U.has(u.st[j][0]))&&(dup(u,i2,j)||add(u.st[j][0],{T:u.st[j][1]+sh,W,n,l:[...h.l,[u,i2,j,same]]},nf))}}

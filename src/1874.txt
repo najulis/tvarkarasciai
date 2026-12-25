@@ -1,5 +1,5 @@
 Y 1874
-S <a href="https://periodika.lv/viewerOpener?id=52693938&isArticle=true">Laikraštis „Rigasche Zeitung“ (Ryga), 1874 m. liepos 16 d.; vietos laikas; didžiosios stotys, tarpinių laikų laikraštyje nėra; Virbalio maršrutas surašytas kaip laikraštyje; ar pakeliui reikėjo persėsti, jis nenurodo; Eitkūnų laikas yra vokiško traukinio išvykimas|Rigasche Zeitung newspaper (Riga), 16 July 1874 (O.S.); local times; main stations only, no intermediate times printed; the route to Wirballen is given as printed; the newspaper does not say whether passengers had to change on the way; the Eydtkuhnen time is the departure of the German train</a>
+S <a href="https://periodika.lv/viewerOpener?id=52693938&isArticle=true">Laikraštis „Rigasche Zeitung“ (Ryga), 1874 m. liepos 16 d.; vietos laikas; didžiosios stotys, tarpinių laikų laikraštyje nėra; Virbalio maršrutas surašytas kaip laikraštyje; kur traukinys sukdavo kita kryptimi, rodomas persėdimas; Eitkūnų laikas yra vokiško traukinio išvykimas|Rigasche Zeitung newspaper (Riga), 16 July 1874 (O.S.); local times; main stations only, no intermediate times printed; the route to Wirballen is given as printed; the newspaper does not say whether passengers had to change on the way; the Eydtkuhnen time is the departure of the German train</a>
 T Ryga – Jelgava – Mažeikiai|p. 6
 @ Ryga;Jelgava;Mažeikiai
 –: 13:20 14:29 18:58

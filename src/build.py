@@ -82,6 +82,50 @@ def split(y,st,r):
     if lt(a[2])==lt(b[2]): print('SPLIT?',y,r[0],s)
     (b if lt(a[2]) else a)[0]='–'
     return [a,b]
+# before 1915 the Russian line was broad gauge and the Prussian one standard: westbound people changed at Eitkunai, eastbound at Kybartai;
+# newspapers of 1874-1902 print connections in one column: the Liepaja train went on to Vilnius and Romny, other directions meant a change;
+# 1921-1939 the line from Warsaw was standard gauge to Zemgale, Riga-Daugavpils and Riga-Tallinn broad gauge
+def cuts(y,st,r):
+    w=r[2]+['']*(len(st)-len(r[2]));U=[n for n,x in zip(st,w) if x];o=[]
+    def cut(s,A,B,pick=None):
+        if s in U and U[0]!=s and U[-1]!=s:
+            i=U.index(s);l,q=set(U[:i]),set(U[i+1:])
+            if l&A and q&B or l&B and q&A: o.append(s)
+    Yr=int(y[:4]);RU={K_,'Vilkaviškis','Kazlų Rūda','Kaunas','Kaišiadorys','Vilnius'};DE=set()
+    if Yr<=1914:
+        if E_ in U:
+            i=U.index(E_);bef,aft=set(U[:i]),set(U[i+1:])
+            if bef&RU and aft: o.append(E_)
+            elif aft&RU and bef: o.append(K_ if K_ in U and U[-1]!=K_ else '' if K_ in U else E_)
+        cut('Varšuva',{'Vilnius','Balstogė'},{'Viena'})
+        if r[0]=='–' and Yr<=1902:
+            L_={'Liepoja','Šiauliai','Mažeikiai'}
+            cut('Mažeikiai',{'Jelgava',R_},{'Liepoja','Šiauliai','Radviliškis','Kaišiadorys'})
+            cut(R_,{'Jelgava','Mažeikiai'},{'Sankt Peterburgas','Pskovas',D_,'Valga'})
+            cut('Kaišiadorys',L_|{'Radviliškis',R_},{'Kaunas',K_,E_})
+            cut('Radviliškis',L_,{'Kalkūnai',D_,'Panevėžys','Sankt Peterburgas'})
+            cut(D_ if D_ in U else 'Kalkūnai',{'Radviliškis','Panevėžys'},{'Sankt Peterburgas','Pskovas','Rėzeknė'})
+            if y=='1890': cut('Baranovičiai',{'Vilnius'},{'Luninecas'}) if any(st[i]=='Baranovičiai' and x[:2]!=x[6:8] and '/' in x and abs(int(x[6:8])-int(x[:2]))>1 for i,x in enumerate(w)) else 0
+    elif 1919<=Yr<=1940:
+        cut('Zemgalė',{'Turmantas'},{D_,R_});cut(R_,{'Kaunas','Šiauliai','Vilnius',D_,'Jelgava'},{'Talinas','Valga','Valmiera'})
+    elif Yr>=1992:
+        if r[0] in('093','094','91001/194','193/91002'): o.append('Šeštokai')
+        if r[0]=='140/32': o.append('Mockava')
+    return [s for s in U if s in o]
+def split2(y,st,r):
+    out=[];CUT_=cuts(y,st,r)
+    for s in CUT_:
+        k=st.index(s);w=r[2];A=w[k].split('/')
+        a=[r[0],r[1],w[:k]+[A[0]],[i for i in r[3] if i<=k]];r=[r[0],r[1],['']*k+[A[-1]]+w[k+1:],[i for i in r[3] if i>k]]
+        out.append(a);NS.append((y,r[0],s))
+    out.append(r)
+    if CUT_:
+        lt=[any(x and n in LTS for n,x in zip(st,v[2])) for v in out]
+        if any(lt):
+            for v,q in zip(out,lt):
+                if not q: v[0]='–'
+    return out
+NS=[]
 def add(y,t,src,p,st,tr,of=None,dp=None):
     raw=st; st=[AL.get(s+'|'+y,AL.get(s,s)) for s in st]
     # merge neighbours with the same name
@@ -110,6 +154,7 @@ def add(y,t,src,p,st,tr,of=None,dp=None):
                 prev=a
     # drop stations no train of the table uses
     out=[q for r in out for q in split(y,[st[i] for i in keep],r)]
+    out=[q for r in out for q in split2(y,[st[i] for i in keep],r)]
     names=[st[i] for i in keep];old=[raw[i] if raw[i]!=st[i] and raw[i] in('Dabikinė','Virbalis') else '' for i in keep]
     u=[k for k in range(len(names)) if any(len(o[2])>k and o[2][k] for o in out)]
     tr=[[a,b,[c[k] if k<len(c) else '' for k in u]] for a,b,c,_ in out]
@@ -282,3 +327,6 @@ for y in J:
         for s in t['st']: S.setdefault(s,set()).add(y)
 print(sorted(S))
 print([t['s'] for y in J for t in J[y]][0:3])
+
+from collections import Counter as _C
+print('CUTS',len(NS),_C((y,s) for y,n,s in NS))
