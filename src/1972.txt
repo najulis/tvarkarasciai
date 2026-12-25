@@ -1,8 +1,5 @@
 Y 1972
 S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=82">Lenkijos geležinkelių tvarkaraštis, 1972-05-28–1973-06-02, 530 lentelė|Polish State Railways timetable, 28 May 1972–2 June 1973, table 530</a>
-T Varšuva – Gardinas – Vilnius|p. 808–811
-@ Varšuva;Balstogė;Gardinas;Vilnius
-26: 6:34 9:14/9:22 14:17/15:03 17:50
 T Balstogė – Gardinas – Vilnius|p. 808–811
 @ Balstogė;Kuźnica;Gardinas;Vilnius
 114: 10:15 11:05/12:20 15:12/15:55 18:55
@@ -15,6 +12,3 @@ T Vilnius – Gardinas – Balstogė|p. 812–813
 T Vilnius – Gardinas|p. 812–813
 @ Vilnius;Gardinas
 115 *: 6:30 9:27
-T Vilnius – Gardinas – Varšuva|p. 814–815
-@ Vilnius;Gardinas;Kuźnica;Balstogė;Varšuva
-25: 12:45 15:50 15:40/16:53 17:41/17:49 20:22
