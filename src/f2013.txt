@@ -17,9 +17,6 @@ T Kaunas – Šeštokai|s
 T Šeštokai – Kaunas|s
 @ Šeštokai;Kalvarija;Marijampolė;Vinčai;Kazlų Rūda;Jūrė;Kaunas
 394: 15:10 15:28/15:29 15:44/15:45 15:59/16:00 16:11/16:12 16:19/16:20 16:45
-T Kaunas – Šiauliai|s
-@ Kaunas;Šiauliai
-– *: 15:00 18:25
 T Vilnius – Valčiūnai|s
 @ Vilnius;Kirtimai;Juodšiliai;Valčiūnai
 637: 18:47 18:55/18:57 19:04/19:05 19:09

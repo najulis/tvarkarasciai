@@ -35,3 +35,71 @@ T Vilnius – Vilniaus oro uostas|
 @ Vilnius;Vilniaus oro uostas
 907: 9:17 9:24
 909: 10:38 10:45
+S <a href="https://ltg.lt/naujienos/2014/traukiniuose-fotografiju-paroda/">„Lietuvos geležinkelių“ pranešimas, 2012 m. gegužė (dviaukščiai traukiniai)|Lithuanian Railways notice, May 2012 (double-deck trains)</a>
+T Vilnius – Kaunas|
+@ Vilnius;Kaunas
+817: 10:25 11:34
+821: 13:50 15:01
+825: 17:25 18:30
+827: 19:30 20:42
+T Kaunas – Vilnius|
+@ Kaunas;Vilnius
+816: 12:05 13:18
+818: 15:30 16:45
+822: 19:40 20:53
+824: 21:17 22:33
+S <a href="https://www.miestai.net/forumas/forum/bendrosios-diskusijos/infrastrukt%C5%ABra-ir-pramon%C4%97/b%C4%97ginis-transportas/6299-vln-traukini%C5%B3-mar%C5%A1rutas-stotis-oro-uostas/page53">miestai.net forumas, 2011–2012 m. tvarkaraštis (galiojo iki 2012-05-26)</a>
+T Vilnius – Valčiūnai|
+@ Vilnius;Vilniaus oro uostas;Juodšiliai;Valčiūnai
+639 12345: 6:20 6:27/6:28 6:37/6:38 6:42
+T Valčiūnai – Vilnius|
+@ Valčiūnai;Juodšiliai;Vilniaus oro uostas;Vilnius
+640 12345: 6:52 6:56/6:57 7:12/7:13 7:20
+S <a href="https://www.miestai.net/forumas/forum/bendrosios-diskusijos/infrastrukt%C5%ABra-ir-pramon%C4%97/b%C4%97ginis-transportas/11423-naujas-2011-met%C5%B3-keleivini%C5%B3-traukini%C5%B3-eismo-tvarkara%C5%A1tis/page12">miestai.net forumas, 2011–2012 m. tvarkaraštis (nuo 2012-03-25)</a>
+T Stasylos – Vilnius|
+@ Stasylos;Vilnius
+634: 8:42 9:47
+S <a href="https://www.miestai.net/forumas/forum/bendrosios-diskusijos/infrastrukt%C5%ABra-ir-pramon%C4%97/b%C4%97ginis-transportas/7942-dyzeliniai-traukiniai-ir-automotris%C4%97s-lietuvoje/page57">miestai.net forumas, 2011–2012 m. tvarkaraštis (galiojo iki 2012-05-26)</a>
+T Kaunas – Kazlų Rūda|
+@ Kaunas;Kazlų Rūda
+–: 9:35 10:15
+T Kybartai – Kaunas|
+@ Kybartai;Kaunas
+–: 17:40 19:16
+S <a href="https://www.miestai.net/forumas/forum/bendrosios-diskusijos/infrastrukt%C5%ABra-ir-pramon%C4%97/b%C4%97ginis-transportas/8410-keleivi%C5%B3-srautai-lg-mar%C5%A1rutuose/page34">miestai.net forumas, 2012–2013 m. tvarkaraštis (nuo 2012-05-27)</a>
+T Kazlų Rūda – Kaunas|
+@ Kazlų Rūda;Kaunas
+690: 6:00 6:46
+S <a href="https://www.miestai.net/forumas/forum/bendrosios-diskusijos/infrastrukt%C5%ABra-ir-pramon%C4%97/b%C4%97ginis-transportas/7058-kelion%C4%97-traukiniu/page25">miestai.net forumas, 2012–2013 m. tvarkaraštis (nuo 2012-05-27)</a>
+T Kaunas – Kaišiadorys|
+@ Kaunas;Kaišiadorys
+–: 17:00 17:25
+886: 17:10 17:46
+T Vilnius – Klaipėda|
+@ Kaišiadorys;Jonava
+21: 18:27 18:47
+T Šiauliai – Kaunas|
+@ Jonava;Kaunas
+– 57: 20:02 20:42
+S <a href="https://www.miestai.net/forumas/forum/bendrosios-diskusijos/infrastrukt%C5%ABra-ir-pramon%C4%97/b%C4%97ginis-transportas/366-gele%C5%BEinkeliai-lietuvoje/page191">miestai.net forumas, 2012–2013 m. tvarkaraštis (nuo 2012-05-27)</a>
+T Kaunas – Kaišiadorys|
+@ Kaunas;Kaišiadorys
+–: 6:57 7:31
+T Vilnius – Klaipėda|
+@ Kaišiadorys;Klaipėda
+17: 7:32 11:22
+S <a href="https://www.miestai.net/forumas/forum/bendrosios-diskusijos/infrastrukt%C5%ABra-ir-pramon%C4%97/b%C4%97ginis-transportas/8157-elektriniai-traukiniai-lietuvoje/page29">miestai.net forumas, 2012–2013 m. tvarkaraštis (2012 m. gruodis)</a>
+T Vilnius – Kaunas|
+@ Vilnius;Kaunas
+813: 6:20 7:35
+879: 16:36 18:19
+881: 17:47 19:16
+T Kaunas – Vilnius|
+@ Kaunas;Vilnius
+882: 13:40 15:15
+T Kaunas – Naujoji Vilnia|
+@ Kaunas;Vilnius;Naujoji Vilnia
+890: 20:15 21:44 22:03
+T Trakai – Vilnius|
+@ Trakai;Vilnius
+–: 16:38 17:17
