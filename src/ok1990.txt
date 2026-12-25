@@ -12,11 +12,13 @@ D Klaipėda;Kretinga;Kūlupėnai;Plungė;Telšiai;Šiauliai;Radviliškis;Panevė
 S <a href="https://forum.railwayz.info/viewtopic.php?t=271">Spalio geležinkelio (Leningradas) tarnybinis tvarkaraštis nuo 1990-05-27|October Railway staff timetable from 27 May 1990</a>
 T Sankt Peterburgas – Vilnius – Druskininkai|p. 75
 @ Sankt Peterburgas;Luga;Pskovas;Ostrovas;Rėzeknė;Daugpilis;Visaginas;Vilnius;Paneriai;Lentvaris;Senieji Trakai;Rūdiškės;Valkininkai;Pamerkiai;Matuizos;Varėna;Zervynos;Marcinkonys;Darželiai;Margionys;Kabeliai;Senovė;Lichačiai;Porečjė;Druskininkai
+O Lichačiai=0;Porečjė=0
 D Sankt Peterburgas;Luga;Pskovas;Ostrovas;Rėzeknė;Daugpilis;Visaginas;Vilnius|Vilnius;Paneriai;Lentvaris;Senieji Trakai;Rūdiškės;Valkininkai;Pamerkiai;Matuizos;Varėna;Zervynos;Marcinkonys;Darželiai;Margionys;Kabeliai;Senovė;Lichačiai;Porečjė;Druskininkai
 79/6335 *: 14:47 17:02/17:12 20:29/20:40 21:30/21:34 22:55/23:00 0:40/1:00 1:38/1:40 3:42/11:19 11:32/11:33 11:45/11:47 11:56/11:57 12:16/12:17 12:43/12:45 12:51/12:52 12:59/13:00 13:15/13:22 13:35/13:36 13:45/13:46 13:55/13:56 14:01/14:02 14:08/14:09 14:14/14:15 14:21/14:22 14:31/14:51 15:14
 S <a href="https://forum.railwayz.info/viewtopic.php?t=271">Spalio geležinkelio (Leningradas) tarnybinis tvarkaraštis nuo 1990-05-27|October Railway staff timetable from 27 May 1990</a>
 T Druskininkai – Vilnius – Sankt Peterburgas|p. 75
 @ Druskininkai;Porečjė;Lichačiai;Senovė;Kabeliai;Margionys;Darželiai;Marcinkonys;Zervynos;Varėna;Matuizos;Pamerkiai;Valkininkai;Kalviai;Klepočiai;Rūdiškės;Šklėriai;Miškiniai;Senieji Trakai;Lentvaris;Paneriai;Vilnius;Visaginas;Daugpilis;Rėzeknė;Ostrovas;Pskovas;Luga;Sankt Peterburgas
+O Porečjė=0;Lichačiai=0
 D Druskininkai;Porečjė;Lichačiai;Senovė;Kabeliai;Margionys;Darželiai;Marcinkonys;Zervynos;Varėna;Matuizos;Pamerkiai;Valkininkai;Kalviai;Klepočiai;Rūdiškės;Šklėriai;Miškiniai;Senieji Trakai;Lentvaris;Paneriai;Vilnius|Vilnius;Visaginas;Daugpilis;Rėzeknė;Ostrovas;Pskovas;Luga;Sankt Peterburgas
 6338/80 *: 15:54 16:17/16:37 16:48/16:49 16:55/16:56 17:01/17:02 17:08/17:09 17:13/17:14 17:21/17:23 17:32/17:33 17:46/17:50 18:01/18:02 18:08/18:09 18:16/18:18 18:26/18:27 18:34/18:35 18:43/18:45 18:53/18:54 19:00/19:01 19:07/19:08 19:18/19:20 19:30/19:31 19:44/21:30 23:27/23:29 0:00/0:20 1:40/1:45 4:59/5:02 6:07/6:17 8:51/8:55 11:05
 S <a href="https://forum.railwayz.info/viewtopic.php?t=271">Spalio geležinkelio (Leningradas) tarnybinis tvarkaraštis nuo 1990-05-27|October Railway staff timetable from 27 May 1990</a>

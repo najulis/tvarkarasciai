@@ -660,10 +660,10 @@ T Karaliaučius – Kaunas – Vilnius – Charkivas|p. 115, 209–210
 212: 9:38 10:57/11:02 12:13/12:15 12:58/13:00 13:35/13:45 15:28/15:52 18:09/18:16 19:44/20:04 1:28/1:58 14:55
 T Čeliabinskas – Vilnius – Kaunas – Karaliaučius|p. 111–114
 @ Čeliabinskas;Smolenskas;Minskas;Maladečina;Vilnius;Kaunas;Kazlų Rūda;Kybartai;Černiachovskas;Karaliaučius
-525 *: 16:45 +20:23/20:48 1:45/1:59 3:48/3:52 5:49/6:08 7:51/8:01 8:36/8:38 9:20/9:22 10:25/10:30 12:05
+525 *: 16:45 ++20:23/20:48 1:45/1:59 3:48/3:52 5:49/6:08 7:51/8:01 8:36/8:38 9:20/9:22 10:25/10:30 12:05
 T Karaliaučius – Kaunas – Vilnius – Čeliabinskas|p. 115–118
 @ Karaliaučius;Černiachovskas;Kybartai;Kazlų Rūda;Kaunas;Kaišiadorys;Vilnius;Maladečina;Minskas;Smolenskas;Čeliabinskas
-526 *: 10:30 11:53/11:56 13:00/13:02 13:48/13:49 14:25/14:32 15:14/15:15 16:11/16:30 18:22/18:24 19:52/20:06 1:06/1:30 +4:33
+526 *: 10:30 11:53/11:56 13:00/13:02 13:48/13:49 14:25/14:32 15:14/15:15 16:11/16:30 18:22/18:24 19:52/20:06 1:06/1:30 ++4:33
 T Sankt Peterburgas – Vilnius – Kaunas – Karaliaučius|p. 217, 114
 @ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Vilnius;Kaunas;Kazlų Rūda;Kybartai;Černiachovskas;Karaliaučius
 79: 14:45 20:30/20:42 23:57/0:02 1:35/1:55 4:57/5:23 6:57/7:06 7:41/7:43 8:38/8:40 9:48/9:53 11:15
