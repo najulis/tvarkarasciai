@@ -1,0 +1,43 @@
+# Laikraščių žinutės, kuriose nurodytas tik išvykimo arba tik atvykimo laikas
+# S nuoroda|LT|EN|nuotrauka;  numeris[*]: stotis atvykimas/išvykimas; ...  (* – ne kasdien, S – sekmadieniais)
+Y 1948
+S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1948-Nr63|„Lietuvos geležinkelietis“, 1948 m. Nr. 63, vasara nuo gegužės 21 d.|Lietuvos geležinkelietis, 1948 No. 63, summer from 21 May|n1948
+–: Maskva -/-; Vilnius 5:00/5:35; Kaunas -/-; Karaliaučius -/-
+–: Karaliaučius -/-; Kaunas -/-; Vilnius 9:20/9:50; Maskva -/-
+–*: Maskva -/-; Vilnius 22:04/-
+–: Vilnius -/10:50; Lvivas -/-
+–: Lvivas -/-; Vilnius 4:10/-
+–*: Vilnius -/23:50; Ryga -/-
+Y 1950
+S https://www.epaveldas.lt/preview?id=C1B0004120390-1950-Nr284|„Tiesa“, 1950 m. Nr. 284, žiemos tvarkaraštis|Tiesa, 1950 No. 284, winter timetable|n1950
+–: Vilnius -/12:45; Kaišiadorys -/-; Kaunas -/-; Kybartai -/-; Černiachovskas -/-; Karaliaučius -/-; Sovietskas -/-; Šilutė -/-; Klaipėda -/-; Šiauliai -/-
+–: Vilnius -/1:05; Kaišiadorys -/-; Šiauliai -/-; Klaipėda -/-; Šilutė -/-; Sovietskas -/-; Karaliaučius -/-; Černiachovskas -/-; Kybartai -/-; Kaunas -/-
+Y 1951
+S https://www.epaveldas.lt/preview?id=C1B0004120390-1951-Nr117|„Tiesa“, 1951 m. Nr. 117, vasara nuo gegužės 21 d.|Tiesa, 1951 No. 117, summer from 21 May|n1951
+–: Vilnius -/7:10; Karaliaučius -/-
+–: Vilnius -/18:15; Klaipėda -/-
+–: Vilnius -/8:50; Kaunas -/-
+–: Vilnius -/17:30; Kaunas -/-
+–: Vilnius -/6:50; Ryga -/-
+–: Vilnius -/10:00; Druskininkai -/-
+Y 1958
+S https://www.epaveldas.lt/preview?id=C150000461461-1958-Nr.60|„Komunistinis rytojus“ (Mažeikiai), 1958 m. Nr. 60, vasara nuo gegužės 21 d.|Komunistinis rytojus (Mažeikiai), 1958 No. 60, summer from 21 May|n1958
+–*: Ryga -/-; Mažeikiai 3:24/3:40; Liepoja -/-
+–*: Liepoja -/-; Mažeikiai 2:16/2:31; Ryga -/-
+–: Ryga -/-; Mažeikiai 2:09/2:24; Karaliaučius -/-
+–: Karaliaučius -/-; Mažeikiai 3:32/3:47; Ryga -/-
+–: Kaunas -/-; Mažeikiai 23:52/-
+–: Mažeikiai -/4:30; Kaunas -/-
+Y 1959
+S https://www.epaveldas.lt/preview?id=C150000432418-1959-Nr.48|„Raudonoji žvaigždė“ (Radviliškis), 1959 m. Nr. 48|Raudonoji žvaigždė (Radviliškis), 1959 No. 48|n1959
+205S: Radviliškis -/9:05; Pavenčiai -/-
+–S: Pavenčiai -/-; Radviliškis 12:30/-
+–S: Radviliškis -/16:59; Pavenčiai -/-
+–S: Pavenčiai -/-; Radviliškis 19:56/-
+Y 1971
+S https://www.epaveldas.lt/preview?id=C150000481257-1971-Nr.65|„Komunizmo švyturys“ (Telšiai), 1971 m. Nr. 65, vasara nuo gegužės 30 d.|Komunizmo švyturys (Telšiai), 1971 No. 65, summer from 30 May|n1971
+267: Radviliškis -/-; Telšiai 19:10/19:16; Klaipėda -/-
+268: Klaipėda -/-; Telšiai 8:53/8:58; Radviliškis -/-
+102: Karaliaučius -/-; Telšiai -/21:06; Maskva -/-
+144*: Karaliaučius -/-; Telšiai 13:11/13:24; Maskva -/-
+143*: Maskva -/-; Telšiai 22:07/22:21; Karaliaučius -/-

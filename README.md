@@ -9,6 +9,7 @@ Pasirenki išvykimo ir atvykimo stotis bei metus ir matai, kiek traukinių per d
 - `index.html` – paruoštas puslapis, kurį rodo GitHub Pages.
 - `img/` – senų tvarkaraščių nuotraukos.
 - `src/*.txt` – perrašyti tvarkaraščiai, po failą metams. `p` gale reiškia lenkišką tvarkaraštį, `k` ir `l` kitus tų pačių metų šaltinius.
+- `src/skelbimai.txt`, `src/skelb/` – laikraščių žinutės, kuriose nurodytas tik vienas laikas, ir jų iškarpos.
 - `src/app.js`, `src/page.html` – puslapio kodas ir išvaizda.
 - `src/build.sh` – iš `src/` duomenų surenka `index.html` ir `img/`.
 - `src/chk.py` – patikrina metų duomenis, pvz. `python3 chk.py 1935`.

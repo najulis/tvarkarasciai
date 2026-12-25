@@ -18,3 +18,16 @@ T Klaipėda – Daugpilis|p. 1
 T Daugpilis – Klaipėda|p. 1
 @ Daugpilis;Eglainė;Klaipėda
 77: 21:55 23:00/23:05 11:25
+S <a href="https://www.epaveldas.lt/preview?id=LIBIS000000939667-1948-Nr63">„Lietuvos geležinkelietis“, 1948 m. Nr. 63|Lietuvos geležinkelietis, 1948 No. 63</a>
+T Vilnius – Šiauliai|p. 4
+@ Vilnius;Šiauliai
+–: 7:30 13:50
+T Šiauliai – Vilnius|p. 4
+@ Šiauliai;Vilnius
+–: 16:30 23:06
+T Ryga – Vilnius|p. 4
+@ Ryga;Vilnius
+– *: 21:30 8:10
+T Vilnius – Maskva|p. 4
+@ Vilnius;Maskva
+– *: 1:10 +9:00
