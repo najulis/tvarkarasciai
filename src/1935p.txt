@@ -306,3 +306,16 @@ T Naujoji Vilnia – Vilnius|p. 293
 T Naujoji Vilnia – Vilnius|p. 293
 @ Naujoji Vilnia;Pavilnys;Vilnius
 1750: 23:15 23:23 23:30
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&tab=[['25019', 'Poznań – Zbąszyń']]">Lenkijos geležinkelių tvarkaraštis: Varšuva – Berlynas, 1935 m. vasara|Polish State Railways timetable: Warsaw – Berlin, summer 1935</a>
+T Varšuva – Berlynas|p. 96
+@ Varšuva;Poznanė;Berlynas
+511: 21:48 5:05 10:53
+1303: 22:13 2:58 8:02
+305: 9:05 14:16 18:51
+L1301 246: 12:15 16:41 20:42
+T Berlynas – Varšuva|p. 96
+@ Berlynas;Poznanė;Varšuva
+512: 17:43 0:30 8:36
+1304: 23:28 4:26 9:02
+306: 9:49 14:30 19:55
+L1302 357: 8:46 13:08 17:35

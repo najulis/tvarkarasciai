@@ -273,3 +273,16 @@ T Naujoji Vilnia – Vilnius|p. 335
 T Naujoji Vilnia – Vilnius|p. 335
 @ Naujoji Vilnia;Pavilnys;Vilnius
 1760: 23:10 23:23 23:35
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&tab=[['19472', 'Warszawa – Kutno – Konin – Poznań – Zbąszyń']]">Lenkijos geležinkelių tvarkaraštis: Varšuva – Berlynas, 1934 m. vasara|Polish State Railways timetable: Warsaw – Berlin, summer 1934</a>
+T Varšuva – Berlynas|p. 82, 83, 84, 85, 86, 87
+@ Varšuva;Poznanė;Berlynas
+511: 21:52 5:14/5:22 10:53
+1303: 21:37 2:52/3:02 8:02
+1305: 9:05 14:01/14:34 19:22
+L1301 246: 12:35 17:04/17:10 21:23
+T Berlynas – Varšuva|p. 82, 83, 84, 85, 86, 87
+@ Berlynas;Poznanė;Varšuva
+512: 17:43 0:30/1:05 8:30
+1304: 23:35 4:29/4:37 9:10
+1306: 9:49 14:21/15:10 20:10
+L1302 357: 8:47 13:13/13:19 17:50

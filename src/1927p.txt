@@ -162,3 +162,12 @@ T Druja – Dūkštas|p. 295
 T Druja – Dūkštas|p. 295
 @ Druja;Slabodka;Braslavas;Opsa;Rimšė;Dūkštas
 3452: 17:50 19:28 20:31 22:08 1:30 2:35
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&tab=[['21719', 'Warszawa – Kalisz – Poznań – Zbąszyń']]">Lenkijos geležinkelių tvarkaraštis: Varšuva – Berlynas, 1927 m. vasara|Polish State Railways timetable: Warsaw – Berlin, summer 1927</a>
+T Varšuva – Berlynas|p. 137, 138, 139
+@ Varšuva;Poznanė;Berlynas
+501: 20:45 3:31/3:45 9:21
+L503 135: 9:45 16:03/16:13 21:25
+T Berlynas – Varšuva|p. 137, 138, 139
+@ Berlynas;Poznanė;Varšuva
+502: 18:52 1:46/2:02 9:00
+L504 135: 9:13 14:37/14:50 21:25

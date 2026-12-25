@@ -94,7 +94,10 @@ function find(a,b,y,mx=MX){const k=[a,b,y,mx,mx?MW:0].join('|');if(cache[k])retu
  /* no big detours: a way over 1.35 times the shortest one stays only when it is about as fast as the best journey */
  const km=x=>{let p,n=0;for(const g of x.l)for(const z of g[0].st.slice(g[1],g[2]+1)){const c=XY[z[0]]||OUT[z[0]];if(!c)continue;if(p)n+=Math.hypot(c[0]-p[0],c[1]-p[1]);p=c}return n},K=Math.min(...[...dir,...reached].map(km));
  const q0=Math.min(...[...dir,...reached].map(x=>x.arr-x.dep));
- const C=reached.filter(x=>x.n&&x.arr-x.dep<Math.min(2880,q*2.5+60)&&(km(x)<=K*1.35+15||x.arr-x.dep<=q0*1.3));
+ /* no roundabout ways: over 2.2 times the straight line on long trips, 3 times on short ones. In 1920-1938 the border with Poland was closed and people did go through Zemgalė, but never to Germany */
+ const pa=XY[a]||OUT[a],pb=XY[b]||OUT[b],SL=pa&&pb?Math.hypot(pa[0]-pb[0],pa[1]-pb[1]):0;
+ const odd=x=>{const z=+y>1919&&+y<1940&&x.l.some(g=>g[0].st.slice(g[1],g[2]+1).some(v=>v[0]=='Zemgalė'));if(z)return DE.has(a)||DE.has(b);return SL>108&&km(x)>SL*(SL>337?2.2:3)};
+ const C=reached.filter(x=>x.n&&!odd(x)&&x.arr-x.dep<Math.min(2880,q*2.5+60)&&(km(x)<=K*1.35+15||x.arr-x.dep<=q0*1.3));
  const s=(p,q)=>p.dep%1440-q.dep%1440||p.arr-p.dep-q.arr+q.dep;D.sort(s);C.sort(s);
  const cnt=l=>{const v=[1,2,3,4,5,6,7].map(w=>l.filter(x=>!x.sp&&x.d.includes(w)).length),lo=Math.min(...v),hi=Math.max(...v);return{lo,hi}};
  /* journeys with a change that beat the next direct train of the same day join the main list, but not the train count */

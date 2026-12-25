@@ -114,3 +114,10 @@ T Dūkštas – Druja|p. 247
 T Druja – Dūkštas|p. 247
 @ Druja;Slabodka;Braslavas;Opsa;Rimšė;Dūkštas
 3452: 6:20 8:30 10:00 12:25 17:00 18:10
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&tab=[['275', 'Warszawa – Skalmierzyce – Poznań – Zbąszyń']]">Lenkijos geležinkelių tvarkaraštis: Varšuva – Berlynas, 1922 m. vasara|Polish State Railways timetable: Warsaw – Berlin, summer 1922</a>
+T Varšuva – Berlynas|p. 107, 108, 109
+@ Varšuva;Poznanė;Berlynas
+501: 21:45 5:47/6:02 13:57
+T Berlynas – Varšuva|p. 107, 108, 109
+@ Berlynas;Poznanė;Varšuva
+502: 17:38 0:56/1:10 9:15

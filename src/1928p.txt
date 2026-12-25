@@ -279,3 +279,12 @@ T Varšuva – Lyda|p. 215, 216
 T Lyda – Varšuva|p. 215, 216
 @ Lyda;Varšuva
 812: 9:45 19:35
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&tab=[['8944', 'Warszawa – Kalisz – Poznań – Zbąszyń']]">Lenkijos geležinkelių tvarkaraštis: Varšuva – Berlynas, 1928 m. vasara|Polish State Railways timetable: Warsaw – Berlin, summer 1928</a>
+T Varšuva – Berlynas|p. 72, 73, 74
+@ Varšuva;Poznanė;Berlynas
+501: 20:50 3:37/3:50 9:58
+L503 135: 10:10 16:30/16:40 22:06
+T Berlynas – Varšuva|p. 72, 73, 74
+@ Berlynas;Poznanė;Varšuva
+502: 18:18 1:43/1:58 9:00
+L504 135: 8:36 13:49/14:04 20:40

@@ -534,3 +534,16 @@ T Druja – Dūkštas|p. 345
 T Druja – Dūkštas|p. 345
 @ Druja;Slabodka;Braslavas;Opsa;Rimšė;Dūkštas
 3412: 15:50 16:43 17:22 18:18 19:40 19:59
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&tab=[['9371', 'Warszawa – Kutno – Poznań – Zbąszyń']]">Lenkijos geležinkelių tvarkaraštis: Varšuva – Berlynas, 1938 m. vasara|Polish State Railways timetable: Warsaw – Berlin, summer 1938</a>
+T Varšuva – Berlynas|p. 104, 105, 106, 107
+@ Varšuva;Poznanė;Berlynas
+511: 21:50 4:57/5:20 10:52
+1303: 22:15 2:37/2:47 8:00
+1305: 9:15 14:01/14:25 19:16
+L1301: 13:23 17:15/17:16 21:12
+T Berlynas – Varšuva|p. 104, 105, 106, 107
+@ Berlynas;Poznanė;Varšuva
+512: 17:43 0:22/0:50 8:48
+1304: 23:49 4:36/4:44 8:58
+1306: 9:49 14:27/14:50 19:48
+L1302: 8:35 12:38/12:39 16:38
