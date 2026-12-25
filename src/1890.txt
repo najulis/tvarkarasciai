@@ -1,0 +1,90 @@
+Y 1890
+S <a href="https://books.google.com/books?id=CCY6YOEXnZ4C">Vokietijos „Reichs-Kursbuch“, 1890 m. vasara (nuo gegužės 13 d.); Vokietijos stotyse vietos laikas, kitur Sankt Peterburgo; tik didesnės stotys|German Reichs-Kursbuch, summer 1890 (from 13 May); stations in Germany in local time, others St Petersburg time; larger stations only</a>
+T Virbalis – Vilnius – Sankt Peterburgas|p. 62
+@ Virbalis;Kaunas;Kaišiadorys;Lentvaris;Vilnius;Naujoji Vilnia;Kalkūnai;Daugpilis;Pskovas;Sankt Peterburgas
+–: 0:10 2:11 – – 4:27/4:33 – – 8:15/8:35 14:21 20:40
+–: 8:05 10:25 11:22/11:30 12:54 13:17/13:37 13:52/13:59 18:07/18:11 18:21/18:41 2:54 11:35
+–: 14:30 16:52 17:49/17:55 19:20 19:42/20:02 – – 23:58/0:06 6:54 13:40
+T Vilnius – Daugpilis – Sankt Peterburgas|p. 62
+@ Vilnius;Naujoji Vilnia;Kalkūnai;Daugpilis;Pskovas;Sankt Peterburgas
+–: 8:45 9:01/9:13 13:35/13:43 13:54/14:20 22:50 7:40
+T Varšuva – Vilnius – Sankt Peterburgas|p. 62
+@ Varšuva;Balstogė;Gardinas;Porečjė;Lentvaris;Vilnius;Naujoji Vilnia;Kalkūnai;Daugpilis;Pskovas;Sankt Peterburgas
+–: 10:50 16:15 18:28 19:20 22:04/22:07 22:30/23:10 23:24/23:32 3:26/3:30 3:40/4:00 10:45 18:15
+T Varšuva – Vilnius|p. 62
+@ Varšuva;Balstogė;Gardinas;Porečjė;Lentvaris;Vilnius
+–: 0:05 5:51 8:03 8:59 12:13/12:21 12:46
+T Sankt Peterburgas – Vilnius – Virbalis|p. 62
+@ Sankt Peterburgas;Pskovas;Daugpilis;Kalkūnai;Naujoji Vilnia;Vilnius;Lentvaris;Kaišiadorys;Kaunas;Virbalis
+–: 22:30 7:38 15:20/15:45 15:57/16:02 20:43/20:51 21:05 – – – –
+–: 17:00 1:56 9:03/9:20 9:29/9:35 13:43/13:53 14:06/14:26 14:56 16:08/16:13 17:12 19:28
+–: 19:00 1:26 7:13/7:23 7:32/7:34 – 11:15/11:35 12:02 13:09/13:17 14:13 16:20
+–: 10:30 16:27 21:44/21:52 – – 1:23/1:28 – – 3:38 5:26
+T Sankt Peterburgas – Vilnius – Varšuva|p. 62
+@ Sankt Peterburgas;Pskovas;Daugpilis;Kalkūnai;Naujoji Vilnia;Vilnius;Lentvaris;Porečjė;Gardinas;Balstogė;Varšuva
+–: 13:30 20:44 3:02/3:22 3:31/3:35 7:19/7:25 7:38/8:13 8:39/8:41 11:32 12:22 14:50 19:40
+T Vilnius – Varšuva|p. 62
+@ Vilnius;Lentvaris;Porečjė;Gardinas;Balstogė;Varšuva
+–: 19:00 19:34/19:46 23:02 23:59 2:35 7:45
+T Berlynas – Virbalis|p. 62
+@ Berlynas;Karaliaučius;Eitkūnai;Virbalis
+–: 9:15 20:13 22:49/22:59 23:35
+–: 11:25 2:59 6:42/6:57 7:33
+–: 23:22 9:49 12:32/12:42 13:18
+T Virbalis – Berlynas|p. 62
+@ Virbalis;Eitkūnai;Karaliaučius;Berlynas
+–: 6:05 5:39/6:56 9:13 19:05
+–: 17:00 16:34/18:12 20:36 6:11
+–: 20:00 19:34/20:59 0:51 17:30
+T Vilnius – Minskas|p. 63
+@ Vilnius;Naujoji Vilnia;Minskas
+–: 0:50 1:05/1:20 7:20
+–: 14:10 14:27/15:00 20:25
+T Minskas – Vilnius|p. 63
+@ Minskas;Naujoji Vilnia;Vilnius
+–: 0:20 6:30/7:40 7:57
+–: 16:00 21:20/21:35 21:50
+T Kaišiadorys – Šiauliai – Liepoja|p. 63
+@ Kaišiadorys;Kėdainiai;Radviliškis;Šiauliai;Mažeikiai;Liepoja
+–: 12:15 14:23 17:00 17:49 20:00/20:20 23:05
+T Liepoja – Šiauliai – Kaišiadorys|p. 63
+@ Liepoja;Mažeikiai;Šiauliai;Radviliškis;Kėdainiai;Kaišiadorys
+–: 0:10 3:16/3:40 6:18 7:20 9:17 11:15
+T Mažeikiai – Liepoja|p. 63
+@ Mažeikiai;Liepoja
+–: 2:30 6:50
+T Liepoja – Mažeikiai|p. 63
+@ Liepoja;Mažeikiai
+–: 15:25 19:40
+T Mažeikiai – Ryga|p. 63
+@ Mažeikiai;Jelgava;Ryga
+–: 20:54 23:38/23:53 1:03
+–: 5:18 8:23/8:41 9:55
+T Ryga – Mažeikiai|p. 63
+@ Ryga;Jelgava;Mažeikiai
+–: 20:35 21:49/22:09 1:20
+–: 14:05 15:20/15:40 18:55
+T Radviliškis – Kalkūnai|p. 62
+@ Radviliškis;Kalkūnai
+–: 7:40 14:50
+T Kalkūnai – Radviliškis|p. 62
+@ Kalkūnai;Radviliškis
+–: 10:00 17:00
+T Daugpilis – Ryga|p. 62
+@ Daugpilis;Ryga
+–: 10:30 16:30
+–: 17:00 23:00
+–: 5:40 11:40
+T Ryga – Daugpilis|p. 62
+@ Ryga;Daugpilis
+–: 14:40 20:40
+–: 19:25 1:25
+–: 8:35 14:35
+T Vilnius – Rivnė|p. 65
+@ Vilnius;Baranovičiai;Luninecas;Rivnė
+–: 16:25 0:50/3:20 7:30 –
+–: 8:35 16:46/17:06 22:05 6:10
+T Rivnė – Vilnius|p. 65
+@ Rivnė;Luninecas;Baranovičiai;Vilnius
+–: – 21:15 1:32/5:25 13:00
+–: 0:01 7:47 12:22/12:47 21:10

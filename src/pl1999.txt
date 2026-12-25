@@ -1,0 +1,49 @@
+Y 1999
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=209">1999 m. vasara, p. 34–46</a>
+T Varšuva – Šeštokai|
+@ Varšuva;Balstogė;Augustavas;Suvalkai;Mockava;Šeštokai
+91001: 9:06 11:53/11:57 13:35 14:00/14:10 15:30/15:40 16:00
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=209">1999 m. vasara, p. 34–46</a>
+T Šeštokai – Varšuva|
+@ Šeštokai;Mockava;Suvalkai;Augustavas;Balstogė;Varšuva
+91002: 11:45 12:10/12:20 13:35/13:45 14:17 15:52/15:58 18:37
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=209">1999 m. vasara, p. 34–46</a>
+T Šeštokai – Vilnius|
+@ Šeštokai;Marijampolė;Kazlų Rūda;Kaunas;Kaišiadorys;Lentvaris;Vilnius
+94: 16:20 16:59 17:31 18:13/18:18 18:54 19:36 19:56
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=209">1999 m. vasara, p. 34–46</a>
+T Vilnius – Šeštokai|
+@ Vilnius;Lentvaris;Kaišiadorys;Kaunas;Kazlų Rūda;Marijampolė;Šeštokai
+93: 7:58 8:22 9:03 9:35/9:40 10:23 10:52 11:30
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=209">1999 m. vasara, p. 34–46</a>
+T Šeštokai – Kaunas|
+@ Šeštokai;Marijampolė;Kazlų Rūda;Kaunas
+534: 12:43 13:31 13:58 14:52
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=209">1999 m. vasara, p. 34–46</a>
+T Kaunas – Šeštokai|
+@ Kaunas;Kazlų Rūda;Marijampolė;Šeštokai
+537: 13:32 14:21 14:58 15:47
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=209">1999 m. vasara, p. 34–46</a>
+T Suvalkai – Šeštokai|
+@ Suvalkai;Mockava;Šeštokai
+91021: 8:45 10:05/10:25 10:45
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=209">1999 m. vasara, p. 34–46</a>
+T Šeštokai – Suvalkai|
+@ Šeštokai;Mockava;Suvalkai
+91020: 16:40 17:00/17:20 18:45
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=209">1999 m. vasara, p. 34–46</a>
+T Varšuva – Vilnius|
+@ Varšuva;Balstogė;Gardinas;Porečjė;Varėna;Vilnius
+24: 9:06 11:53/11:57 16:04/16:29 17:09/17:11 17:23 18:42
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=209">1999 m. vasara, p. 34–46</a>
+T Varšuva – Vilnius|
+@ Varšuva;Balstogė;Gardinas;Porečjė;Varėna;Vilnius
+28: 22:26 0:55/1:04 5:04/5:24 6:04/6:06 6:16 7:38
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=209">1999 m. vasara, p. 34–46</a>
+T Vilnius – Varšuva|
+@ Vilnius;Varėna;Porečjė;Gardinas;Balstogė;Varšuva
+27: 20:28 21:47 23:56/23:58 0:36/0:56 2:45/3:00 5:43
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=209">1999 m. vasara, p. 34–46</a>
+T Vilnius – Varšuva|
+@ Vilnius;Varėna;Porečjė;Gardinas;Balstogė;Varšuva
+23: 8:50 10:09 12:18/12:20 12:57/13:22 15:52/15:58 18:37

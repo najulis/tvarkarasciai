@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="lt"><head><meta charset="utf-8">
+<title>Mažeikiai: traukiniai ir istorija</title>
+<meta name="claude:search" content="Mažeikių geležinkelio stotis nuo 1875 metų iki šiandien, lietuvių ir anglų kalbomis. Mažeikiai railway station (once Mosheiki and Murawjewo) in Lithuania: a journey planner with today’s train connections to Vilnius, Kaunas, Klaipėda, Riga, Panevėžys, Telšiai and Šiauliai, station boards for 19 years, 25 historic timetables, 23 photographs, a map, a history and links to every source.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161516);--ink:light-dark(#1c1a1b,#f4f1f2);--dim:light-dark(#625c5e,#b5adb0);--soft:light-dark(#f4f2f2,#211f20);--card:light-dark(#fff,#2a2728);--rule:light-dark(#dfdadb,#3d383a);--red:light-dark(#b8142f,#ff8291);--band:light-dark(#b8142f,#8d0f24);--yel:#ffd034;--mark:light-dark(#fff0b8,#4b3d0c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+html[lang=lt] body [lang=en],html[lang=en] body [lang=lt]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1200px;margin:auto;padding-inline:clamp(16px,3.4vw,40px)}
+section{padding-block:clamp(36px,5vw,64px)}
+h1,h2,h3{line-height:1.1;margin:0;text-wrap:balance;letter-spacing:-.02em}
+h1{font-size:clamp(40px,5.6vw,52px);font-weight:850}h2{font-size:clamp(28px,3.8vw,40px);font-weight:800;margin-bottom:12px}
+h3{font-size:20px;font-weight:750;letter-spacing:-.01em;margin:30px 0 8px}
+p{margin:0 0 12px;max-width:66ch}
+a{color:var(--red);text-underline-offset:3px;text-decoration-thickness:1px}
+:is(a,button,summary,select,input,.scroll):focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.soft{background:var(--soft)}
+.note{font-size:14.5px;color:var(--dim);max-width:78ch}
+button,select,input{font:inherit;color:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.chips button{min-height:44px;padding:8px 17px;border-radius:22px;border:1px solid var(--rule);background:var(--card);font-weight:650;cursor:pointer}
+.chips button:hover{border-color:var(--red)}
+.chips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+/* hero */
+.hero{background:var(--band);color:#fff}.hero a{color:#fff}.hero :focus-visible{outline-color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:10px}
+.bar nav{display:flex;flex-wrap:wrap;gap:0 22px}.bar nav a{padding:10px 0;font-weight:600;text-decoration:none;font-size:15.5px}.bar nav a:hover{text-decoration:underline}
+.lang{display:flex;border:1px solid #ffffff80;border-radius:22px;overflow:hidden;flex:none}
+.lang button{border:0;background:none;color:#fff;min-width:48px;min-height:44px;font-weight:700;cursor:pointer}.lang button[aria-pressed=true]{background:#fff;color:#b8142f}
+.hg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);align-items:end}
+.hg>div{padding-block:20px clamp(28px,4vw,52px)}.hg p{font-size:18px;margin-top:16px;max-width:44ch}
+.hg img{display:block;width:100%;height:clamp(260px,43vw,500px);object-fit:cover;object-position:62% 60%;border-radius:18px 18px 0 0}
+.next{list-style:none;margin:8px 0 0;padding:0;border-top:1px solid #ffffff66}
+.next li{display:flex;gap:14px;align-items:baseline;border-bottom:1px solid #ffffff66;padding:9px 0}
+.next b{font-size:25px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.2;min-width:74px}.next span{font-size:15.5px}
+.next li:first-child b{background:var(--yel);color:#1c1a1b;border-radius:6px;padding:0 8px;margin-left:-8px;min-width:82px;margin-right:-0px}
+/* planner */
+.ctl{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-top:4px}
+.ctl label{font-weight:650;font-size:15px;display:grid;gap:5px}
+.ctl input,select{min-height:46px;border:1px solid var(--rule);border-radius:10px;background:var(--card);padding:8px 12px}
+.swap{min-height:46px;border-radius:10px;border:1px solid var(--ink);background:none;font-weight:650;padding:8px 16px;cursor:pointer}.swap:hover{background:var(--ink);color:var(--bg)}
+.trip{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:6px 28px;padding:20px 0;border-top:1px solid var(--rule)}
+.trip:last-child{border-bottom:1px solid var(--rule)}
+.ends{display:flex;justify-content:space-between;gap:12px;font-variant-numeric:tabular-nums}
+.ends b{font-size:28px;font-weight:800;line-height:1.1;display:block}.ends span{font-size:15px}.ends>:last-child{text-align:right}
+.leg{display:flex;align-items:center;margin:10px 0 6px;height:10px}
+.leg i{display:block;height:10px;background:var(--red);border-radius:5px}.leg i.g{height:0;border-top:3px dotted var(--dim);border-radius:0;background:none;margin-inline:4px}
+.trip .d{align-self:center;text-align:right}.trip .d b{display:block;font-size:22px;font-weight:800;white-space:nowrap}
+.trip small,.d span{font-size:14.5px;color:var(--dim)}
+/* compare */
+.cmp{display:grid;gap:22px;margin-top:22px}.cmp>div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:4px 18px}
+.cmp strong{font-size:20px;font-weight:750;grid-row:span 2}
+.bx{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:14px;align-items:center;font-size:15px}
+.bx u{display:block;height:20px;border-radius:0 5px 5px 0;background:var(--dim)}.bx.n u{background:var(--red)}.bx.z u{background:none;border:1px dashed var(--dim);width:100%}
+.bx b{font-weight:800;font-variant-numeric:tabular-nums}
+svg{display:block;width:100%;overflow:visible}svg text{font-family:inherit;fill:currentColor}
+/* photos */
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:22px 0 34px}.pair img{width:100%;aspect-ratio:4/3;object-fit:cover}
+figure{margin:0}img{max-width:100%}
+.pair img,.gal img,.scan img{border-radius:10px;display:block}
+figcaption{font-size:14.5px;line-height:1.45;margin-top:8px}figcaption small::first-letter{text-transform:uppercase}figcaption small{display:block;font-size:13px;color:var(--dim)}
+.gal{columns:3;column-gap:20px}.gal figure{break-inside:avoid;margin-bottom:26px}
+.gal button{border:0;padding:0;background:none;display:block;width:100%;cursor:zoom-in}.gal img{width:100%;height:auto}
+dialog{border:0;padding:0;background:#141213;color:#fff;border-radius:14px;max-width:min(1160px,96vw);max-height:94vh}
+dialog::backdrop{background:#000c}dialog img{display:block;max-width:100%;max-height:74vh;margin:auto}
+dialog div{padding:12px 18px 16px;display:flex;gap:16px;justify-content:space-between;align-items:start}dialog p{margin:0;font-size:15px}dialog a{color:#fff}
+dialog button{min-height:44px;border:1px solid #fff;border-radius:22px;background:none;color:#fff;padding:6px 16px;font-weight:650;cursor:pointer;flex:none}
+/* board */
+.seg{display:inline-flex;border:1px solid var(--ink);border-radius:10px;overflow:hidden;margin:0 0 14px}
+.seg button{min-height:46px;padding:8px 18px;border:0;background:none;font-weight:650;cursor:pointer}.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.bh{border-bottom:3px solid var(--ink);padding-bottom:8px;margin:26px 0 0}#far>p{margin-top:14px}
+.grp{display:grid;grid-template-columns:200px minmax(0,1fr);gap:4px 24px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.grp h4{margin:0;font-size:20px;font-weight:750;line-height:1.3}
+.grp ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.grp li{display:grid;grid-template-columns:230px 150px minmax(0,1fr);gap:2px 20px;align-items:baseline;font-variant-numeric:tabular-nums}
+.grp li b{font-size:21px;font-weight:800;line-height:1.3;white-space:nowrap}.grp sup{font-size:12.5px;font-weight:650;margin-left:5px;color:var(--dim)}
+.grp li strong{font-size:17px;font-weight:700;color:var(--red)}.grp li small{font-size:14.5px;color:var(--dim);line-height:1.45}
+@media(max-width:800px){.grp{grid-template-columns:minmax(0,1fr)}.grp li{grid-template-columns:minmax(0,1fr) auto}.grp li small{grid-column:1/-1}}
+/* tables */
+.scroll{overflow-x:auto;margin:16px 0}
+table{border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;width:100%}
+th,td{text-align:right;padding:6px 10px;border-bottom:1px solid var(--rule);white-space:nowrap;line-height:1.25;vertical-align:middle}
+thead th{border-bottom:2px solid var(--ink);vertical-align:bottom}
+#ttable :is(th,td):first-child{text-align:left;position:sticky;left:0;background:var(--bg);padding-left:0}
+#ttable thead tr:nth-child(2) th{position:static;text-align:right;padding-left:10px}
+td small{display:block;color:var(--dim);font-size:13px}
+#ttable tr.m td{background:var(--mark);font-weight:750}#ttable tr.m td:first-child{padding-left:8px;border-radius:6px 0 0 6px}
+.stack :is(td,th){text-align:left;white-space:normal;vertical-align:top}.stack{font-size:15px}
+summary{cursor:pointer;font-weight:700;padding:13px 0;min-height:48px;font-size:18px}
+.era{border-top:1px solid var(--rule)}.era:last-child{border-bottom:1px solid var(--rule)}
+.tl{list-style:none;margin:0 0 20px;padding:0}.tl li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:18px;padding:10px 0}
+.tl b{font-weight:800;font-size:18px;line-height:1.4}.tl span{max-width:70ch}
+.scan{display:grid;gap:16px;max-width:900px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+@media(max-width:800px){.hg{grid-template-columns:minmax(0,1fr);gap:0}.hg>div{padding-block:10px 24px}.hg img{height:56vw;border-radius:14px 14px 0 0}.gal{columns:2;column-gap:14px}.two{grid-template-columns:minmax(0,1fr)}.bx{grid-template-columns:minmax(0,1fr);gap:3px}.cmp>div{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.bar{align-items:flex-start}.bar nav{gap:0 16px}.trip{grid-template-columns:minmax(0,1fr)}.trip .d{text-align:left;display:flex;gap:10px;align-items:baseline}.tl li{grid-template-columns:minmax(0,1fr);gap:0}#ttable td:first-child{white-space:normal;min-width:98px;max-width:112px;overflow-wrap:break-word}#ttable :is(th,td){padding-inline:6px}.stack thead{display:none}.stack tr{display:block;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:block;border:0;padding:1px 0}.stack td:first-child{font-weight:750}.pair{gap:10px}}
+@media(max-width:420px){.gal{columns:1}.row{grid-template-columns:66px minmax(0,1fr) auto;gap:8px}.row b{font-size:21px}}
+</style></head><body>
+<header class="hero"><div class="w">
+<div class="bar"><nav aria-label="Skyriai / Sections">
+<a href="#kelione"><x lang="lt">Kelionės</x><x lang="en">Journeys</x></a><a href="#nuotraukos"><x lang="lt">Nuotraukos</x><x lang="en">Photos</x></a><a href="#stotis"><x lang="lt">Senos kelionės</x><x lang="en">Past journeys</x></a><a href="#tvarkarasciai"><x lang="lt">Tvarkaraščiai</x><x lang="en">Timetables</x></a><a href="#istorija"><x lang="lt">Istorija</x><x lang="en">History</x></a><a href="#saltiniai"><x lang="lt">Šaltiniai</x><x lang="en">Sources</x></a></nav>
+<div class="lang" role="group" aria-label="Kalba / Language"><button id="lt" aria-pressed="true" aria-label="Lietuvių">LT</button><button id="en" aria-pressed="false" aria-label="English">EN</button></div></div>
+<div class="hg"><div>
+<h1>Mažeikiai</h1>
+<p><x lang="lt">Traukiniai iš čia važiuoja nuo 1871 metų. Kadaise be persėdimo buvo galima pasiekti Rygą, Liepoją, Klaipėdą, Kauną ir Vilnių. Šiandien visi keliai eina per Šiaulius.</x><x lang="en">Trains have run here since 1871. You could once reach Riga, Liepāja, Klaipėda, Kaunas and Vilnius without changing. Today every journey goes through Šiauliai.</x></p>
+<p style="font-weight:700;font-size:16px;margin:22px 0 0"><x lang="lt">Artimiausi traukiniai</x><x lang="en">Next trains</x></p><ul class="next" id="next" aria-live="polite"></ul>
+</div><img src="p2008.jpg" width="1144" height="855" alt="Raudonai geltonas dyzelinis traukinys D1 prie Mažeikių stoties, 2008 m. / Red and cream D1 diesel train at Mažeikiai station, 2008"></div>
+</div></header>
+
+<section id="kelione"><div class="w">
+<h2><x lang="lt">Iš Mažeikių į didžiuosius miestus</x><x lang="en">From Mažeikiai to the major cities</x></h2>
+<p><x lang="lt">Pasirinkite miestą ir dieną. Persėsti reikia Šiauliuose.</x><x lang="en">Pick a city and a day. You change trains at Šiauliai.</x></p>
+<div class="chips" id="cities" role="group" aria-label="Miestas / City"></div>
+<div class="ctl"><label for="day"><span><x lang="lt">Data</x><x lang="en">Date</x></span><input type="date" id="day" min="2026-12-23" max="2027-12-11"></label><button class="swap" id="swap"></button></div>
+<h3 id="ptitle"></h3><div id="trips" aria-live="polite"></div>
+<p class="note" style="margin-top:16px"><x lang="lt">Sudaryta pagal <a href="https://ltglink.lt/metiniai-tvarkarasciai">LTG Link</a> metinius tvarkaraščius nuo 2026 m. gruodžio 13 d. ir kelio remonto tvarkaraščius nuo gruodžio 23 d. iki sausio 31 d. Persėdimui palikta bent 5 minutės. Rodomas anksčiausiai atvykstantis variantas kiekvienam Mažeikių traukiniui. Nuo vasario tvarkaraštis gali keistis, todėl prieš kelionę pasitikrinkite <a href="https://ltglink.lt">ltglink.lt</a>.</x><x lang="en">Worked out from <a href="https://ltglink.lt/metiniai-tvarkarasciai">LTG Link’s</a> yearly timetables from 13 December 2026 and its track-works timetables for 23 December to 31 January. At least 5 minutes are allowed for the change. The earliest arrival is shown for each Mažeikiai train. Times may change from February, so check <a href="https://ltglink.lt">ltglink.lt</a> before you travel.</x></p>
+</div></section>
+
+<section class="soft"><div class="w">
+<h2><x lang="lt">Kada kelionė buvo greičiausia</x><x lang="en">When the journey was fastest</x></h2>
+<p><x lang="lt">Trumpiausia rasta tiesioginė kelionė iš Mažeikių ir trumpiausia šiandieninė kelionė su persėdimu, kuri vyksta kasdien.</x><x lang="en">The shortest direct journey found from Mažeikiai, and the shortest one today with a change that runs every day.</x></p>
+<div class="cmp" id="cmp"></div>
+<p class="note" style="margin-top:20px"><x lang="lt">Šiandieniniai laikai pagal metinį tvarkaraštį, galiojantį pasibaigus remontui.</x><x lang="en">Today’s times follow the yearly timetable that applies once the track works end.</x></p>
+</div></section>
+
+<section id="zemelapis"><div class="w">
+<h2><x lang="lt">Trys linijos, ir tik viena su keleiviais</x><x lang="en">Three lines, and only one with passengers</x></h2>
+<p><x lang="lt"><b style="color:var(--red)">Raudonomis</b> linijomis šiandien važiuoja keleiviniai traukiniai, <b>tamsia</b> tik prekiniai, o <b>punktyru</b> pažymėtos uždarytos.</x><x lang="en"><b style="color:var(--red)">Red</b> lines have passenger trains today, the <b>dark</b> line carries only goods trains, and <b>dotted</b> lines are closed.</x></p>
+<svg id="map" role="img" aria-label="Geležinkelių žemėlapis: Mažeikiai, Šiauliai, Vilnius, Kaunas, Klaipėda, Panevėžys, Ryga, Liepoja / Railway map"></svg>
+<p class="note" style="margin-top:12px"><x lang="lt">Stotys pažymėtos tikrose vietose, linijos tarp jų supaprastintos. Linijų būklė pagal LTG Link ir <a href="https://egtre.info/wiki/Border_Crossings:_Latvia_-_Lithuania">Europos geležinkelių vikį</a>.</x><x lang="en">Stations are at their real positions, and the lines between them are simplified. The state of the lines is from LTG Link and the <a href="https://egtre.info/wiki/Border_Crossings:_Latvia_-_Lithuania">European railways wiki</a>.</x></p>
+</div></section>
+
+<section id="nuotraukos" class="soft"><div class="w">
+<h2><x lang="lt">Stotis nuotraukose</x><x lang="en">The station in pictures</x></h2>
+<p><x lang="lt">Tas pats pastatas iš to paties kampo: atvirukas iš XX a. pradžios ir 2006 metai.</x><x lang="en">The same building from the same angle: a postcard from the early 20th century, and 2006.</x></p>
+<div class="pair"><figure><img src="pcard.jpg" alt="Spalvintas atvirukas „Муравьево. Вокзалъ“ / Tinted postcard of Muravyovo station"></figure><figure><img src="p2006.jpg" alt="Mažeikių stotis 2006 m. / Mažeikiai station in 2006"></figure></div>
+<div class="gal" id="gal"></div>
+<p class="note"><x lang="lt">Čia sudėtos visos rastos nuotraukos, kurias leidžiama laisvai naudoti. Daugiau, bet su autorių teisėmis: <a href="https://militaryheritagetourism.info/en/military/sites/view/982">Baltijos karinio paveldo puslapis</a>, <a href="https://kehilalinks.jewishgen.org/Mazeikiai/PhotoGallery.htm">Mažeikių žydų bendruomenės galerija</a>, <a href="https://senas.limis.lt/en/muziejai/-/museumSearch/view/805745">muziejų katalogas LIMIS</a> ir <a href="https://www.lrt.lt/mediateka/irasas/2000634052">LRT mediateka</a>. Kiti istoriniai vaizdai yra <a href="https://commons.wikimedia.org/wiki/Category:Historical_images_of_Mažeikiai_train_station">Vikitekoje</a>.</x><x lang="en">These are the freely usable pictures found. More, under copyright: the <a href="https://militaryheritagetourism.info/en/military/sites/view/982">Baltic military heritage site</a>, the <a href="https://kehilalinks.jewishgen.org/Mazeikiai/PhotoGallery.htm">Mažeikiai Jewish community gallery</a>, the <a href="https://senas.limis.lt/en/muziejai/-/museumSearch/view/805745">LIMIS museum catalogue</a> and the <a href="https://www.lrt.lt/mediateka/irasas/2000634052">LRT media library</a>. Other historical images are on <a href="https://commons.wikimedia.org/wiki/Category:Historical_images_of_Mažeikiai_train_station">Wikimedia Commons</a>.</x></p>
+</div></section>
+<dialog id="dlg" aria-label="Nuotrauka / Photo"><img id="dimg" alt=""><div><p id="dcap"></p><button id="dx"><x lang="lt">Uždaryti</x><x lang="en">Close</x></button></div></dialog>
+
+<section id="stotis"><div class="w">
+<h2><x lang="lt">Kur nuveždavo traukinys ir per kiek laiko</x><x lang="en">Where the train took you, and how fast</x></h2>
+<p><x lang="lt">Pasirinkite metus ir kryptį. Traukiniai sugrupuoti pagal miestą.</x><x lang="en">Pick a year and a direction. Trains are grouped by city.</x></p>
+<div class="chips" id="years" role="group" aria-label="Metai / Year"></div>
+<div class="seg" role="group" aria-label="Kryptis / Direction"><button id="bfrom"><x lang="lt">Iš Mažeikių</x><x lang="en">From Mažeikiai</x></button><button id="bto"><x lang="lt">Į Mažeikius</x><x lang="en">To Mažeikiai</x></button></div>
+<p id="bnote"></p>
+<div aria-live="polite"><h3 class="bh"><x lang="lt">Be persėdimo</x><x lang="en">Direct</x></h3><div id="direct"></div>
+<h3 class="bh"><x lang="lt">Su persėdimais</x><x lang="en">With changes</x></h3><div id="far"></div></div>
+<p class="note" id="farn" style="margin:14px 0 0"></p><p class="note" id="clock" style="margin:4px 0 0"></p>
+<p class="note" id="bsrc" style="margin-top:14px"></p>
+</div></section>
+
+<section id="tvarkarasciai" class="tt"><div class="w">
+<h2><x lang="lt">Tvarkaraščiai stotis po stoties</x><x lang="en">Station by station</x></h2>
+<p><x lang="lt">Rodomi šiandieniniai stočių vardai, seni vardai parašyti mažesnėmis raidėmis. Du laikai langelyje yra atvykimas ir išvykimas.</x><x lang="en">Today’s station names are shown, with old names in smaller type. Two times in a cell are arrival and departure.</x></p>
+<div class="ctl" style="margin-top:18px"><label for="tsel"><span><x lang="lt">Tvarkaraštis</x><x lang="en">Timetable</x></span><select id="tsel"></select></label></div>
+<h3 id="ttitle"></h3><p id="tnote"></p>
+<svg id="tgraph" role="img"></svg>
+<div class="scroll" tabindex="0" role="region" aria-label="Tvarkaraštis / Timetable" id="ttable"></div>
+<details id="tdet"><summary><x lang="lt">Pamatyti originalą</x><x lang="en">See the original page</x></summary><div class="scan" id="tscan"></div></details>
+<p class="note" id="tsrc"></p>
+</div></section>
+
+<section id="istorija" class="soft"><div class="w">
+<h2><x lang="lt">Pusantro šimto metų</x><x lang="en">A century and a half</x></h2>
+<p><x lang="lt">Stotis iki 1899 m. vadinosi Možeikiai (Mosheiki), iki 1918 m. pabaigos Muravjovas (Murawjewo), o nuo tada Mažeikiai.</x><x lang="en">The station was called Mosheiki until 1899, Murawjewo until the end of 1918, and Mažeikiai since then.</x></p>
+<div id="hist"></div>
+</div></section>
+
+<section id="saltiniai"><div class="w">
+<h2><x lang="lt">Šaltiniai ir jų patikimumas</x><x lang="en">Sources and how far to trust them</x></h2>
+<div class="two"><div>
+<h3><x lang="lt">Skaityta iš puslapių vaizdų</x><x lang="en">Read from page images</x></h3>
+<p><x lang="lt">1901, 1916, 1922, 1923, 1929, 1935, 1939, 1947, 1959, 1962, 1975, 1976, 1990, 1991 ir 1996 m. laikai perrašyti iš skenuotų puslapių.</x><x lang="en">The times for 1901, 1916, 1922, 1923, 1929, 1935, 1939, 1947, 1959, 1962, 1975, 1976, 1990, 1991 and 1996 were copied from scanned pages.</x></p>
+<h3><x lang="lt">Skaityta kompiuteriu</x><x lang="en">Machine-read text</x></h3>
+<p><x lang="lt">1875, 1877, 1887, 1934, 1940, 1941 m. ir devintojo dešimtmečio laikai paimti iš kompiuterio atpažinto teksto, todėl pavienis skaitmuo gali būti klaidingas. Mažiausiai patikimas 1875 m. išvykimas iš Liepojos 14:15.</x><x lang="en">Times for 1875, 1877, 1887, 1934, 1940, 1941 and the 1980s come from text read by a computer, so a digit may be wrong. The 14:15 departure from Liepāja in 1875 is the least certain.</x></p></div><div>
+<h3><x lang="lt">Datos ir laikrodžiai</x><x lang="en">Dates and clocks</x></h3>
+<p><x lang="lt">Iki 1918 m. laikraščiai naudojo senąjį kalendorių, kuris atsiliko 12–13 dienų. 1901 m. vadove nurodytas Peterburgo laikas, sovietmečiu dažniausiai Maskvos. Todėl skirtingų metų valandas lyginkite atsargiai.</x><x lang="en">Newspapers before 1918 used the old calendar, 12 to 13 days behind. The 1901 guide uses St Petersburg time, and Soviet timetables normally used Moscow time. Be careful when you compare hours across years.</x></p>
+<h3><x lang="lt">Ko dar trūksta</x><x lang="en">What is missing</x></h3>
+<p><x lang="lt">Nerasta pilnų tvarkaraščių 1942–1946, 1963–1974 ir 1998–2025 m. Vikitekoje yra dar apie trisdešimt 1921–1950 m. tvarkaraščių, iš kurių čia perrašyti tik svarbiausi metai.</x><x lang="en">No full table was found for 1942 to 1946, 1963 to 1974 or 1998 to 2025. Wikimedia Commons holds about thirty more timetables from 1921 to 1950, and only the key years are copied here.</x></p></div></div>
+<h3><x lang="lt">Visi tvarkaraščių šaltiniai</x><x lang="en">All timetable sources</x></h3>
+<table class="stack"><thead><tr><th><x lang="lt">Data</x><x lang="en">Date</x></th><th><x lang="lt">Šaltinis</x><x lang="en">Source</x></th><th><x lang="lt">Kas jame yra</x><x lang="en">What it lists</x></th></tr></thead><tbody id="srcs"></tbody></table>
+</div></section>

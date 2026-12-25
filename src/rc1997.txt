@@ -1,0 +1,97 @@
+Y 1997
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Maskva – Kaunas|
+@ Maskva;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kaišiadorys;Kaunas
+5: 17:17 23:40/23:47 3:03/3:19 4:34/4:38 5:53/6:31 6:48/7:18 7:52/8:45 9:43/9:45 10:23
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Kaunas – Maskva|
+@ Kaunas;Kaišiadorys;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Maskva
+6: 14:44 15:18/15:20 16:16/16:48 17:22/17:52 18:10/18:50 19:56/20:00 21:31/21:46 3:05/3:10 9:12
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Vilnius – Varšuva|
+@ Vilnius;Varėna;Kabeliai;Porečjė;Gardinas;Balstogė;Varšuva
+27: 17:26 18:39/18:41 19:15/19:35 19:52/20:20 21:07/21:34 1:28/2:25 6:05
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Varšuva – Vilnius|
+@ Varšuva;Balstogė;Gardinas;Porečjė;Kabeliai;Varėna;Vilnius
+28: 21:10 23:56/0:01 4:56/5:20 6:06/6:30 6:46/7:26 7:41/7:43 9:00
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Maskva – Karaliaučius|
+@ Maskva;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Nesterovas;Černiachovskas;Karaliaučius
+29: 13:59 19:58/20:03 23:38/23:55 1:11/1:18 2:35/3:10 3:28/3:48 4:23/4:38 7:35/7:40 7:58/8:38 9:30/9:35 11:10
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Karaliaučius – Maskva|
+@ Karaliaučius;Černiachovskas;Nesterovas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Maskva
+30: 10:50 12:25/12:30 13:23/14:13 14:31/14:51 17:43/18:02 18:37/18:42 19:00/19:40 20:51/20:57 22:25/22:40 3:52/3:57 10:00
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Maskva – Karaliaučius|
+@ Maskva;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Nesterovas;Gusevas;Černiachovskas;Karaliaučius
+149: 19:20 1:16/1:21 5:04/5:23 6:37/6:40 8:01/8:41 8:59/9:19 9:43/10:28 13:25/13:30 13:48/14:40 15:05/15:07 15:37/15:42 17:27
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Karaliaučius – Maskva|
+@ Karaliaučius;Černiachovskas;Gusevas;Nesterovas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Maskva
+150: 15:20 17:05/17:10 17:41/17:43 18:08/18:58 19:16/19:36 22:26/22:45 23:19/23:24 23:42/0:22 1:36/1:40 2:57/3:12 9:03/9:13 15:50
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Charkivas – Karaliaučius|
+@ Charkivas;Gomelis;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Nesterovas;Gusevas;Černiachovskas;Karaliaučius
+211 *: 23:58 13:54/14:20 20:01/20:16 21:46/21:51 23:11/23:51 0:08/0:33 1:06/1:37 4:30/4:35 4:53/5:33 5:58/6:00 6:30/6:35 8:22
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Karaliaučius – Charkivas|
+@ Karaliaučius;Černiachovskas;Gusevas;Nesterovas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Gomelis;Charkivas
+212 *: 16:10 18:07/18:12 18:43/18:45 19:10/20:02 20:20/20:45 23:29/23:54 0:28/0:33 0:50/1:25 2:36/2:41 4:00/4:18 9:55/10:25 23:30
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Gomelis – Karaliaučius|
+@ Gomelis;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Nesterovas;Gusevas;Černiachovskas;Karaliaučius
+285 *: 15:15 20:24/20:42 22:06/22:10 23:33/0:08 0:24/0:44 1:17/1:37 4:30/4:35 4:53/5:33 5:58/6:00 6:30/6:35 8:22
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Karaliaučius – Gomelis|
+@ Karaliaučius;Černiachovskas;Gusevas;Nesterovas;Kybartai;Vilnius;Minskas;Gomelis
+286 *: 17:54 19:51/19:56 20:27/20:29 20:54/21:44 22:02/22:22 1:02/1:22 5:27/5:47 11:04
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Stasylos – Lyda|
+@ Stasylos;Šalčininkai;Benekainys;Varanavas;Bastūnai;Gūdai;Lyda
+207: 10:25 10:31/10:33 10:40/11:10 11:21/11:24 11:35/11:37 11:52/11:54 12:09
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Lyda – Stasylos|
+@ Lyda;Gūdai;Bastūnai;Varanavas;Benekainys;Šalčininkai;Stasylos
+208: 8:10 8:22/8:24 8:38/8:40 8:50/8:53 9:05/9:30 9:37/9:39 9:45
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Stasylos – Lyda|
+@ Stasylos;Šalčininkai;Benekainys;Varanavas;Bastūnai;Gūdai;Lyda
+209: 18:15 18:21/18:23 18:30/18:57 19:08/19:11 19:23/19:25 19:40/19:42 19:54
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Lyda – Stasylos|
+@ Lyda;Gūdai;Bastūnai;Varanavas;Benekainys;Šalčininkai;Stasylos
+210: 15:52 16:06/16:08 16:23/16:25 16:35/16:38 16:50/17:20 17:27/17:29 17:35
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Vilnius – Benekainys|
+@ Vilnius;Kirtimai;Juodšiliai;Valčiūnai;Parudaminys;Terešiškės;Jašiūnai;Kidarai;Stasylos;Šalčininkai;Benekainys
+251: 3:31 3:41/3:42 3:51/3:52 3:56/3:57 4:03/4:04 4:10/4:11 4:18/4:19 4:26/4:27 4:35/4:45 4:51/4:52 4:59
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Benekainys – Vilnius|
+@ Benekainys;Šalčininkai;Stasylos;Kidarai;Jašiūnai;Terešiškės;Parudaminys;Valčiūnai;Vaidotų AIK;Vaidotai;Vaidotų KIK;Pušynas;Paneriai;Vilnius
+252: 5:33 5:40/5:41 5:48/6:03 6:11/6:12 6:20/6:21 6:27/6:28 6:33/6:34 6:41/6:42 6:48/6:49 6:51/6:52 6:54/6:55 7:00/7:01 7:07/7:08 7:22
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Vilnius – Benekainys|
+@ Vilnius;Kirtimai;Juodšiliai;Valčiūnai;Parudaminys;Terešiškės;Jašiūnai;Kidarai;Stasylos;Šalčininkai;Benekainys
+253: 17:34 17:44/17:45 17:54/17:55 17:59/18:00 18:06/18:07 18:13/18:14 18:21/18:24 18:31/18:32 18:40/18:50 18:56/18:57 19:04
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Benekainys – Vilnius|
+@ Benekainys;Šalčininkai;Stasylos;Kidarai;Jašiūnai;Terešiškės;Parudaminys;Valčiūnai;Juodšiliai;Kirtimai;Vilnius
+254: 19:29 19:36/19:37 19:43/19:58 20:06/20:07 20:15/20:16 20:22/20:23 20:28/20:29 20:36/20:37 20:40/20:41 20:50/20:51 21:01
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Vilnius – Didžiasalis|
+@ Vilnius;Pavilnys;Naujoji Vilnia;Elektrodepas;Mickūnai;Bezdonys;Skersabaliai;Santaka;Pailgis;Pabradė;Pavoverė;Zalavas;Geledinė;Rudnia;Peskariškės;Maslenikai;Lentupis;Razlogai;Kamaika;Adutiškis;Gudeliai;Svirkos;Didžiasalis
+264: 10:14 10:24/10:25 10:31/10:32 10:36/10:37 10:42/10:43 10:52/10:53 11:01/11:02 11:09/11:10 11:15/11:16 11:25/11:26 11:33/11:34 11:47/11:48 11:59/12:09 12:17/12:18 12:27/12:28 12:33/12:34 12:43/12:58 13:10/13:11 13:20/13:21 13:30/13:45 13:56/13:57 14:11/14:12 14:20
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Didžiasalis – Vilnius|
+@ Didžiasalis;Svirkos;Gudeliai;Adutiškis;Kamaika;Razlogai;Lentupis;Maslenikai;Peskariškės;Rudnia;Geledinė;Zalavas;Pavoverė;Pabradė;Pailgis;Santaka;Skersabaliai;Bezdonys;Mickūnai;Elektrodepas;Naujoji Vilnia;Pavilnys;Vilnius
+265: 15:37 15:45/15:46 16:00/16:01 16:13/16:23 16:31/16:32 16:42/16:43 16:55/17:10 17:17/17:18 17:23/17:24 17:33/17:34 17:42/17:57 18:07/18:08 18:21/18:22 18:31/18:32 18:40/18:41 18:47/18:48 18:55/18:56 19:04/19:05 19:15/19:16 19:22/19:23 19:27/19:28 19:34/19:35 19:45
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Vilnius – Didžiasalis|
+@ Vilnius;Pavilnys;Naujoji Vilnia;Elektrodepas;Mickūnai;Bezdonys;Skersabaliai;Santaka;Pailgis;Pabradė;Pavoverė;Zalavas;Geledinė;Rudnia;Peskariškės;Maslenikai;Lentupis;Razlogai;Kamaika;Adutiškis;Gudeliai;Svirkos;Didžiasalis
+266: 18:27 18:37/18:38 18:44/18:45 18:49/18:50 18:55/18:56 19:05/19:06 19:14/19:15 19:22/19:23 19:28/19:29 19:38/19:39 19:46/19:47 20:00/20:01 20:12/20:22 20:30/20:31 20:40/20:41 20:46/20:47 20:56/21:11 21:23/21:24 21:33/21:34 21:43/21:58 22:09/22:10 22:24/22:25 22:33
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis nuo 1997-06-01|Belarusian Railways staff timetable from 1 June 1997</a>
+T Didžiasalis – Vilnius|
+@ Didžiasalis;Svirkos;Gudeliai;Adutiškis;Kamaika;Razlogai;Lentupis;Maslenikai;Peskariškės;Rudnia;Geledinė;Zalavas;Pavoverė;Pabradė;Pailgis;Santaka;Skersabaliai;Bezdonys;Mickūnai;Elektrodepas;Naujoji Vilnia;Pavilnys;Vilnius
+263: 3:55 4:03/4:04 4:18/4:19 4:31/4:41 4:49/4:50 5:00/5:01 5:13/5:28 5:35/5:36 5:41/5:42 5:51/5:52 6:00/6:15 6:25/6:26 6:39/6:40 6:49/6:50 6:58/6:59 7:05/7:06 7:13/7:14 7:22/7:23 7:33/7:34 7:40/7:41 7:45/7:46 7:52/7:53 8:03

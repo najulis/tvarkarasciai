@@ -1,0 +1,56 @@
+Y 1888
+S <a href="https://timetableworld.com/">Bradshaw’s Continental Railway Guide, 1888 m. rugsėjis; Rygos linijoje ir Eitkūnuose vietos laikas, kitur Sankt Peterburgo|Bradshaw’s Continental Railway Guide, September 1888; Riga line and Eydtkuhnen in local time, others St Petersburg time</a>
+T Sankt Peterburgas – Kaunas – Eitkūnai|p. 287
+@ Sankt Peterburgas;Pskovas;Daugpilis;Kalkūnai;Švenčionėliai;Naujoji Vilnia;Vilnius;Lentvaris;Kaišiadorys;Kaunas;Virbalis;Eitkūnai
+–: 11:30 17:22 22:55/23:03 – 1:03 – 2:37/2:42 – – 4:39 6:27/7:17 6:50
+–: 13:30 21:05 3:20/3:40 3:54 6:10 7:35 7:50/8:42 9:10 10:22 11:14 13:14/13:42 13:15
+–: 17:30 2:02 8:25/8:45 9:05 11:50 14:07 14:25/14:50 – 16:43 17:40 20:00/20:32 20:05
+–: 21:30 6:28 13:40/14:05 14:25 17:35 19:28 19:45
+T Eitkūnai – Kaunas – Sankt Peterburgas|p. 287
+@ Eitkūnai;Virbalis;Kaunas;Kaišiadorys;Lentvaris;Vilnius;Naujoji Vilnia;Švenčionėliai;Kalkūnai;Daugpilis;Pskovas;Sankt Peterburgas
+–: – – – – – 9:10 9:34 11:34 14:45 14:57/15:35 23:23 7:55
+–: 6:24 6:59/8:05 10:29 11:35 13:00 13:40/14:10 14:36 16:23 18:52 19:05/19:35 2:32 10:45
+–: 16:20 16:55/18:30 20:50 21:47 23:11 23:33/0:03 0:24 2:01 4:17 4:27/4:52 11:20 18:00
+–: 23:25 0:05/1:15 3:00 – – 5:21/5:27 – 7:03 – 8:55/9:10 14:36 20:25
+T Vilnius – Varšuva|p. 287
+@ Vilnius;Porečjė;Gardinas;Balstogė;Varšuva
+–: 8:15 11:36 12:21 14:32/14:47 19:40
+–: 17:00 21:22 22:17 0:56/1:10 6:45
+T Varšuva – Vilnius|p. 287
+@ Varšuva;Balstogė;Gardinas;Porečjė;Vilnius
+–: 0:00 5:13/5:23 7:55 8:58 12:50
+–: 10:50 15:57/16:17 18:46 19:51 23:07
+T Liepoja – Šiauliai – Vilnius|p. 287
+@ Liepoja;Mažeikiai;Radviliškis;Kaišiadorys;Vilnius
+–: 22:10 1:19/1:44 5:33 9:35/10:20 12:14
+T Vilnius – Šiauliai – Liepoja|p. 287
+@ Vilnius;Kaišiadorys;Radviliškis;Mažeikiai;Liepoja
+–: 9:23 11:15/12:15 16:50 19:55/20:20 23:10
+T Liepoja – Mažeikiai|p. 287
+@ Liepoja;Mažeikiai
+–: 15:25 19:42
+T Mažeikiai – Liepoja|p. 287
+@ Mažeikiai;Liepoja
+–: 2:50 7:00
+T Vilnius – Minskas – Gomelis|p. 287
+@ Vilnius;Naujoji Vilnia;Minskas;Gomelis
+–: 0:41 1:15 7:22 –
+–: 13:33 14:55 20:32/0:20 9:45
+T Minskas – Vilnius|p. 287
+@ Minskas;Naujoji Vilnia;Vilnius
+–: 0:30 6:50 8:25
+–: 16:00 21:50 22:25
+T Radviliškis – Kalkūnai|p. 287
+@ Radviliškis;Kalkūnai
+–: 6:35 13:40
+T Kalkūnai – Radviliškis|p. 287
+@ Kalkūnai;Radviliškis
+–: 9:20 16:05
+T Ryga – Mažeikiai|p. 287
+@ Ryga;Jelgava;Auce;Mažeikiai
+–: 13:40 14:51 16:52 18:25
+–: 19:55 21:05 22:57 0:33
+T Mažeikiai – Ryga|p. 287
+@ Mažeikiai;Auce;Jelgava;Ryga
+–: 5:12 6:14 8:15 9:30
+–: 21:31 22:20 0:08 1:20

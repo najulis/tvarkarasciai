@@ -1,0 +1,53 @@
+Y 1894
+S <a href="https://periodika.lv/viewerOpener?id=86887206&isArticle=true">Laikraštis „Libausche Zeitung“ (Liepoja), 1894 m. sausio 31 d.; žiemos tvarkaraštis nuo 1893 m. spalio 15 d.; Sankt Peterburgo laikas; didžiosios stotys, tarpinių laikų laikraštyje nėra|Libausche Zeitung newspaper (Libau), 31 January 1894 (O.S.), winter timetable from 15 October 1893; St Petersburg time; main stations only, no intermediate times printed</a>
+T Liepoja – Mažeikiai|p. 3
+@ Liepoja;Mažeikiai
+–: 17:05 20:15
+–: 0:10 3:16
+T Mažeikiai – Ryga|p. 3
+@ Mažeikiai;Ryga
+–: 21:10 1:24
+–: 5:45 10:30
+T Ryga – Mažeikiai|p. 3
+@ Ryga;Mažeikiai
+–: 14:05 18:55
+–: 21:00 1:43
+T Mažeikiai – Liepoja|p. 3
+@ Mažeikiai;Liepoja
+–: 20:20 23:07
+–: 5:39 8:14
+T Liepoja – Mažeikiai – Kaišiadorys|p. 3
+@ Liepoja;Mažeikiai;Radviliškis;Kaišiadorys
+–: 0:10 – – 11:25
+–: 17:05 – – 5:31
+T Kaišiadorys – Virbalis|p. 3
+@ Kaišiadorys;Virbalis
+–: 13:25 16:50
+–: 8:02 11:30
+T Virbalis – Kaišiadorys|p. 3
+@ Virbalis;Kaišiadorys
+–: 8:45 12:08
+–: 15:05 18:25
+T Kaišiadorys – Radviliškis – Liepoja|p. 3
+@ Kaišiadorys;Radviliškis;Mažeikiai;Liepoja
+–: 12:43 – – 23:07
+–: 23:06 – – 8:14
+T Liepoja – Mažeikiai – Radviliškis|p. 3
+@ Liepoja;Mažeikiai;Radviliškis
+–: 0:10 – 7:05
+T Radviliškis – Kalkūnai|p. 3
+@ Radviliškis;Kalkūnai
+–: 7:30 13:59
+T Kalkūnai – Sankt Peterburgas|p. 3
+@ Kalkūnai;Sankt Peterburgas
+–: 14:59 7:55
+T Sankt Peterburgas – Kalkūnai|p. 3
+@ Sankt Peterburgas;Kalkūnai
+–: 12:45 3:50
+–: 19:45 7:15
+T Kalkūnai – Radviliškis|p. 3
+@ Kalkūnai;Radviliškis
+–: 8:22 15:37
+T Radviliškis – Mažeikiai – Liepoja|p. 3
+@ Radviliškis;Mažeikiai;Liepoja
+–: 17:00 – 23:07

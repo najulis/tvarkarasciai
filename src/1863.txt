@@ -1,0 +1,14 @@
+Y 1863
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">1863 m. rusiškas kalendorius, žiemos tvarkaraštis; laikas – kiekvienos stoties vietinis|Russian calendar for 1863, winter timetable; each station in its own local time</a>
+T Sankt Peterburgas – Kaunas – Virbalis|p. 287
+@ Sankt Peterburgas;Pskovas;Daugpilis;Vilnius;Kaunas;Virbalis
+–: 21:30 6:22 15:25 21:55/22:30 2:02 6:00
+T Vilnius – Kaunas – Virbalis|p. 287
+@ Vilnius;Kaunas;Virbalis
+–: 9:40 13:24 17:20
+T Virbalis – Kaunas – Vilnius|p. 288
+@ Virbalis;Kaunas;Vilnius
+–: 10:40 14:44 18:45
+T Virbalis – Kaunas – Sankt Peterburgas|p. 288
+@ Virbalis;Kaunas;Vilnius;Daugpilis;Pskovas;Sankt Peterburgas
+–: 22:40 2:03 5:51/6:25 14:00 22:12 7:00

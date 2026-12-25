@@ -1,0 +1,93 @@
+import json,re,os,glob,shutil
+from PIL import Image,ImageChops
+OUT='../docs/'
+for f in glob.glob(OUT+'p*.jpg')+glob.glob(OUT+'o*.jpg'): os.remove(f)
+W='https://commons.wikimedia.org/w/index.php?title=File:LT_train_timetables_%s.pdf&page=%d'
+# (year, first page, last page) -> shot, pdf page
+V={'1930':('1930-05-15',[]),'1931':('1931-05-15',[]),'1932':('1932-05-22',[]),'1933':('1933-05-15',[]),'1934':('1934-05-15',[]),'1936':('1936-10-15',[]),'1937':('1937-05-22',[]),'1938':('1938-07-01',[]),'1961':('',[]),'1941':('1941-01-28',[]),'1940':('1940-06-16',[]),'1947':('',[]),'1950':('',[]),
+'1929':('1929-05-15',[(14,15,119,7),(16,16,80,8),(18,18,61,9),(19,19,81,9),(20,20,82,10),(21,21,83,10),(22,23,84,11),(24,24,85,12),(25,25,86,13),(26,27,87,14),(28,29,120,15)]),
+'1935':('1935-10-06',[]),
+'1939x':('1939-10-01',[(2,3,91,3),(4,5,90,4),(6,7,92,5),(8,9,93,6),(10,11,103,7),(12,12,9,8),(13,13,6,8),(14,14,7,9),(16,17,94,10),(18,19,95,11),(20,21,96,12),(22,23,97,13),(24,25,98,14),(26,27,99,15),(28,29,100,16),(30,31,101,17),(32,32,102,18)]),
+
+'1959':('1959',[(8,9,116,6),(10,11,117,7),(13,13,122,8),(14,15,64,9),(16,17,118,10),(20,21,104,12),(22,23,105,13),(24,25,106,14),(31,31,115,17),(32,33,107,18),(34,35,108,19),(36,37,109,20),(38,39,110,21),(40,40,25,22),(42,43,112,23),(44,45,113,24),(46,47,114,25)]),
+'1962':('1962_summer',[(70,71,76,37),(72,73,78,38),(146,147,32,75),(148,149,33,76),(172,173,43,88),(212,213,74,108),(214,215,79,109),(244,245,28,124)])}
+OWN={('1959','Ryg'):'15, 40',('1959','Lie'):'15, 40',('1959','Kau'):'22',('1959','Maž'):'22',('1962','Ryg'):'146–148, 244–245',('1962','Lie'):'146–148, 244–245',('1962','Kau'):'172–173',('1962','Maž'):'172–173'}
+D=json.load(open('data.json'));sz={}
+def trim(shot,name):
+    m=Image.open(glob.glob(f'shots/{shot:03d}.*')[0]).convert('L')
+    # the canvas sits top-left; page background beyond it is pure white
+    b=ImageChops.invert(m).point(lambda v:255 if v>2 else 0).getbbox();m=m.crop((0,0,b[2],b[3]))
+    m.save(OUT+name+'.jpg',quality=72,optimize=True);sz[name]=m.size
+for y,ts in D['Y'].items():
+    for t in ts:
+        og=[]
+        if y in V and 'Kursbuch' not in t['s'] and 'Polish State' not in t['s']:
+            b,rows=V[y];p=t['p'] if t['p'] else OWN.get((y,t['t'][:3])) if '1962' in t['s'] and '1959' in t['s'] else re.search(r'p\. ([\d, –]+)',re.sub('<.*?>','',t['s'])).group(1)
+            pg=[]
+            for q in p.replace('p.','').strip(' ,').split(','):
+                a=[int(x) for x in q.strip().split('–')];pg+=range(a[0],a[-1]+1)
+            seen=[]
+            for n in pg:
+                r=next((r for r in rows if r[0]<=n<=r[1]),None)
+                if y in('1935','1930','1931','1932','1933','1934','1936','1937','1938','1940','1941','1947','1950','1961','1962'):
+                    e=n-n%2;r=(e,e+1,0,e//2+(1 if y=='1950' else 3 if y=='1935' else 2))
+                assert r,(y,t['t'],n)
+                if r in seen: continue
+                seen.append(r);nm=f'o{y}-{r[0]}'
+                if nm not in sz:
+                    if y in('1935','1930','1931','1932','1933','1934','1936','1937','1938','1940','1941','1947','1950','1961','1962'):
+                        shutil.copy(f's{y[2:]}/{r[3]}.jpg',OUT+nm+'.jpg');sz[nm]=Image.open(OUT+nm+'.jpg').size
+                    else: trim(r[2],nm)
+                og.append([nm,f'p. {r[0]}' if r[0]==r[1] else f'p. {r[0]}–{r[1]}',W%(b,r[3]) if y not in('1947','1950','1961') else 'https://rail-club.ru/forum/viewtopic.php?f=7&t=16269'])
+        elif y=='1901':
+            f,g=('s55','p. 12') if 'table 55' in t['s'] else ('s94','p. 40');og=[[f,g,'https://archive.org/details/ukazatelzheleznodorozhnyhparohodnyhiin75']]
+        elif y=='1916': og=[[f,'',''] for f in('s16a','s16b','s16c')]
+        t['og']=og
+for f in glob.glob(OUT+'s*.jpg'): sz[os.path.basename(f)[:-4]]=Image.open(f).size
+# 1963-1990: several book pages to one file
+SPR={'1962':[('62p','')],'1969':[('69p','')],'1970':[('69p','')],'1870':[('1870','')],'1881':[('1881','')],'1884':[('1884','')],'1885':[('1885','')],'1886':[('1886','')],'1903':[('1903','')],'1909':[('1909','')],'1910':[('1910','')],'1908':[('07','')],'1878':[('1878','')],'1890':[('1890','')],'1895':[('1895','')],'1874':[('1874','')],'1876':[('1876','')],'1883':[('1883','')],'1889':[('1889','')],'1891':[('1891','')],'1892':[('1892','')],'1893':[('1893','')],'1894':[('1894','')],'1896':[('1896','')],'1899':[('1899','')],'1900':[('1900','')],'1902':[('1902','')],'1904':[('1904','')],'1906':[('1906','')],'1861':[('1861','')],'1880':[('1880','')],'1887':[('1887','')],'1888':[('1888','')],'1911':[('1911','')],'1920':[('20','')],'1905':[('05','')],'1897':[('97','')],'1921':[('21','')],'1957':[('57p','')],'1958':[('58p','')],'1960':[('60p','')],'1971':[('71p',''),('69p','')],'1972':[('72p','')],'1973':[('73p','')],'1966':[('65',''),('65p','')],'1968':[('67',''),('67p','')],'1977':[('76v','Latvi'),('77e','Eston'),('77p','')],'1948':[('48','')],'1976':[('76v','Latvi'),('76p','')],'1979':[('79v','Latvi'),('79p','')],'1912':[('12','')],'1945':[('45','')],'1949':[('49','')],'1946':[('46','')],'1862':[('62','')],'1863':[('63','')],'1864':[('64','')],'1865':[('65','')],'1866':[('66','')],'1868':[('68','')],'1869':[('69','')],'1871':[('71','')],'1872':[('72','')],'1873':[('73','')],'1877':[('77','')],'1875':[('75','')],'1879':[('79','')],'1882':[('82','')],'1898':[('98','')],'1907':[('07','')],'1914':[('14','')],'1919':[('19p','Polish State')],'1929':[('29p','Polish State')],'1930':[('30p','Polish State')],'1931':[('31p','Polish State')],'1932':[('32p','Polish State')],'1933':[('33p','Polish State')],'1934':[('34p','Polish State')],'1935':[('35p','Polish State')],'1936':[('36p','Polish State')],'1937':[('37p','Polish State')],'1938':[('38p','Polish State')],'1913':[('13','')],'1917':[('17','')],'1922':[('22p','Polish State'),('22','')],'1923':[('23p','Polish State'),('23','')],'1924':[('24p','Polish State'),('24','')],'1925':[('25p','Polish State'),('25','')],'1926':[('26p','Polish State'),('26','')],'1927':[('27p','Polish State'),('27','')],'1928':[('28p','Polish State'),('28','')],'1939':[('39','Tarnybinis'),('39k','Kursbuch'),('39p','Polish State')],'1941':[('41k','Kursbuch')],'1942':[('42k','')],'1943':[('43k','')],'1944':[('44k','')],'1963':[('63',''),('63p','')],'1964':[('64',''),('64p','')],'1965':[('65',''),('65p','')],'1967':[('67',''),('67p','')],'1974':[('74','USSR'),('74v','Latvi')],'1975':[('74','USSR'),('74v','Latvi'),('75p','')],'1978':[('78',''),('77e','Eston'),('78p','')],'1980':[('80','1980'),('79p','')],'1981':[('81','')],'1982':[('82','1982')],'1983':[('83','')],'1984':[('84','')],'1985':[('85','Baltic'),('85v','Vilnius')],'1986':[('86','Baltic'),('85v','Vilnius')],'1987':[('87','')],'1988':[('88','USSR'),('88v','Vilnius')],'1989':[('89','Baltic'),('89b','Baltic'),('88v','Vilnius')],'1990':[('90','Baltic')],'1991':[('90','27 May 1990')]}
+import sys;sys.path.insert(0,'lib')
+from find import pages
+for f in glob.glob(OUT+'q*.webp'): os.remove(f)
+for y,L in SPR.items():
+    for k,flt in L:
+        p=f'spr/{k}.json'
+        if not os.path.exists(p): continue
+        J=json.load(open(p));used=set()
+        for t in D['Y'][y]:
+            if not t['p'] or (k[-1]=='p')!=('Polish State' in t['s']) or (t.get('cy') and k not in('85v','88v','90','65','67','76v','74','74v','77e','65p','67p','69p','79p')) or flt not in re.sub('<a href="[^"]*">','',t['s']): continue
+            href=re.findall(r'<a href="([^"]+)"',t['s']);h=[u for u in href if 'rail-club' in u] or href or ['https://rail-club.ru/forum/viewtopic.php?f=7&t=16269']
+            seen={o[0] for o in t['og']}
+            for n in sorted(pages(t['p'])):
+                m=J['P'].get(str(n))
+                if m and m not in seen: seen.add(m);used.add(m);t['og'].append([m,f'p. {n}',h[0]])
+        for m in sorted(used): sz[m]=J['Z'][m]
+        for b in sorted({m.split('#')[0] for m in used}): shutil.copy(f'spr/{b}.webp',OUT)
+# older books: several pages to one file as well (an artifact holds at most 512 files)
+import hashlib,collections,concurrent.futures as F
+SPO='spo/';os.makedirs(SPO,exist_ok=True)
+for f in glob.glob(OUT+'r*.webp'): os.remove(f)
+G=collections.defaultdict(list)
+for nm in sz:
+    if nm[0]=='o': G[nm[1:5]].append(nm)
+ren={};J=[]
+for y,L in G.items():
+    L.sort(key=lambda n:int(n.split('-')[1]))
+    for i in range(0,len(L),6):
+        g=L[i:i+6];w=max(sz[n][0] for n in g);H=sum(sz[n][1] for n in g);b=f'r{y}-{i//6}';top=0;J.append((b,g,w,H))
+        for j,n in enumerate(g): ren[n]=f'{b}#{j}';sz[f'{b}#{j}']=[w,sz[n][1],top,H];top+=sz[n][1]
+def mk(a):
+    b,g,w,H=a;h=hashlib.md5(b''.join(open(OUT+n+'.jpg','rb').read() for n in g)).hexdigest()[:12];c=f'{SPO}{b}-{h}.webp'
+    if not os.path.exists(c):
+        S=Image.new('L',(w,H),255);yy=0
+        for n in g: m=Image.open(OUT+n+'.jpg').convert('L');S.paste(m,(0,yy));yy+=m.height
+        S.save(c,quality=62,method=4)
+    shutil.copy(c,OUT+b+'.webp')
+list(F.ThreadPoolExecutor(4).map(mk,J))
+for n in ren: os.remove(OUT+n+'.jpg');del sz[n]
+for ts in D['Y'].values():
+    for t in ts:
+        for o in t['og']: o[0]=ren.get(o[0],o[0])
+D['Z']=sz
+json.dump(D,open('data2.json','w'),ensure_ascii=False,separators=(',',':'))
+print(len(sz),0 and sum(os.path.getsize(f) for f in glob.glob(OUT+'*.jpg'))//1024,'KB',sz)

@@ -1,0 +1,6 @@
+Y 1895
+S <a href="https://periodika.lv/viewerOpener?id=58598260&isArticle=true">Laikraštis „Düna Zeitung“ (Ryga), 1895 m. gegužės 19 d.; vasaros tvarkaraštis; vietos laikas; tik traukiniai iš Mažeikių į Rygą; didžiosios stotys, tarpinių laikų laikraštyje nėra|Düna Zeitung newspaper (Riga), 19 May 1895 (O.S.), summer timetable; local times; Mosheiki to Riga trains only; main stations only, no intermediate times printed</a>
+T Mažeikiai – Jelgava – Ryga|p. 6
+@ Mažeikiai;Jelgava;Ryga
+–: 5:08 8:13 9:20
+–: 20:28 0:11 1:23

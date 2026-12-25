@@ -1,0 +1,25 @@
+Y 1910
+S <a href="https://periodika.lv/viewerOpener?id=83295497&isArticle=true">Laikraštis „Baltische Post“ (Ryga), 1910 m. balandžio 20 d.; Sankt Peterburgo laikas, Eitkūnuose ir Berlyne Vidurio Europos; didžiosios stotys, tarpinių laikų laikraštyje nėra|Baltische Post newspaper (Riga), 20 April 1910 (O.S.); St Petersburg time, Eydtkuhnen and Berlin in Central European Time; main stations only, no intermediate times printed</a>
+T Ryga – Daugpilis – Berlynas|p. 4
+@ Ryga;Daugpilis;Vilnius;Kaunas;Eitkūnai;Berlynas
+–: 17:00 21:26/22:18 – – 5:28 19:13
+T Berlynas – Kaunas – Ryga|p. 4
+@ Berlynas;Kaunas;Vilnius;Daugpilis;Ryga
+–: 9:15 – – 8:16/8:55 13:30
+S <a href="https://periodika.lv/viewerOpener?id=32760918&isArticle=true">„Rigasche Rundschau“, 1910 m. rugsėjo 28 d.: žiemos traukiniai nuo spalio 15 d.; Sankt Peterburgo laikas, Eitkūnuose Vidurio Europos; didžiosios stotys, tarpinių laikų laikraštyje nėra|Rigasche Rundschau, 28 September 1910: winter trains from 15 October; St Petersburg time, Eydtkuhnen in Central European Time; main stations only, no intermediate times printed</a>
+T Ryga – Mažeikiai – Eitkūnai|p. 10
+@ Ryga;Mažeikiai;Kaišiadorys;Kaunas;Eitkūnai
+–: 15:36 – – – 5:33
+T Virbalis – Kaunas – Ryga|p. 10
+@ Virbalis;Kaunas;Kaišiadorys;Mažeikiai;Ryga
+–: 1:15 – – – 18:30
+T Daugpilis – Vilnius – Eitkūnai|p. 10
+@ Daugpilis;Vilnius;Kaunas;Eitkūnai
+–: 18:30 – – 5:33
+T Virbalis – Kaunas – Daugpilis|p. 10
+@ Virbalis;Kaunas;Vilnius;Daugpilis
+–: 1:15 – – 14:42
+S <a href="https://periodika.lv/viewerOpener?id=52661204&isArticle=true">„Rigasche Zeitung“, 1910 m. lapkričio 3 d.; Sankt Peterburgo laikas, Eitkūnuose ir Berlyne Vidurio Europos; didžiosios stotys, tarpinių laikų laikraštyje nėra|Rigasche Zeitung, 3 November 1910; St Petersburg time, Eydtkuhnen and Berlin in Central European Time; main stations only, no intermediate times printed</a>
+T Sankt Peterburgas – Vilnius – Virbalis|p. 3
+@ Sankt Peterburgas;Vilnius;Kaunas;Virbalis
+–: 11:30 – – 5:39

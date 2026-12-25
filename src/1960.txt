@@ -1,0 +1,20 @@
+Y 1960
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=23">Lenkijos geležinkelių tvarkaraštis, 1960-05-29–1960-10-01, E lentelė|Polish State Railways timetable, 29 May–1 October 1960, table E</a>
+T Kuźnica – Vilnius – Sankt Peterburgas|p. 101
+@ Kuźnica;Gardinas;Vilnius;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+26: 15:45 17:38/19:00 21:48/21:58 1:07/1:22 3:02/3:15 6:48/7:00 12:20
+T Sankt Peterburgas – Vilnius – Kuźnica|p. 101
+@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Vilnius;Gardinas;Kuźnica
+25: 19:10 0:23/0:36 4:18/4:32 6:11/6:16 9:38/9:50 12:38/14:17 14:10
+T Vilnius – Maladečina|p. 101
+@ Vilnius;Maladečina
+98: 20:15 22:27
+T Maladečina – Vilnius|p. 101
+@ Maladečina;Vilnius
+29: 5:10 7:25
+T Berlynas – Varšuva – Kuźnica|p. 101
+@ Berlynas;Poznanė;Varšuva;Balstogė;Kuźnica
+7502: 22:58 5:12/5:25 9:47/10:07 13:02/13:17 14:12
+T Kuźnica – Varšuva – Berlynas|p. 101
+@ Kuźnica;Balstogė;Varšuva;Poznanė;Berlynas
+5702: 16:55 17:50/18:04 20:54/21:23 1:39/1:55 5:57

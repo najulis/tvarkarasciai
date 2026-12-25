@@ -1,0 +1,416 @@
+Y 1986
+S Baltic Railway staff timetable from 1 June 1986, <a href="https://lt.wikibooks.org/wiki/Traukini%C5%B3_tvarkara%C5%A1%C4%8Diai/1986">1986 (Wikibooks)</a>
+T Maskva – Vilnius|p. 66
+@ Maskva;Smolenskas;Minskas;Maladečina;Vilnius
+5: 19:19 0:51/0:58 4:47/5:02 6:25/6:30 8:15
+T Vilnius – Maskva|p. 66
+@ Vilnius;Maladečina;Minskas;Smolenskas;Maskva
+6: 19:35 21:19/21:22 22:35/22:51 3:04/3:06 8:55
+T Maskva – Kaunas|p. 68
+@ Maskva;Smolenskas;Minskas;Maladečina;Vilnius;Kaunas
+23: 17:16 22:54/22:58 2:58/3:12 4:18/4:22 6:17/6:41 8:30
+T Kaunas – Maskva|p. 68
+@ Kaunas;Kaišiadorys;Vievis;Vilnius;Maladečina;Minskas;Smolenskas;Maskva
+24: 17:35 18:13/18:15 18:40/18:42 19:28/19:55 21:44/21:47 23:13/23:28 3:46/4:07 10:21
+T Vilnius – Druskininkai|p. 69
+@ Vilnius;Paneriai;Lentvaris;Senieji Trakai;Rūdiškės;Valkininkai;Pamerkiai;Matuizos;Varėna;Zervynos;Marcinkonys;Kabeliai;Senovė;Porečjė;Druskininkai
+6333: 9:25 9:38/9:39 9:52/9:54 10:03/10:05 10:19/10:21 10:38/10:40 10:46/10:48 10:53/10:55 11:07/11:15 11:27/11:29 11:39/11:41 11:57/11:59 12:04/12:06 12:20/12:40 13:07
+T Druskininkai – Vilnius|p. 69
+@ Druskininkai;Porečjė;Lichačiai;Senovė;Kabeliai;Marcinkonys;Zervynos;Varėna;Matuizos;Pamerkiai;Valkininkai;Rūdiškės;Senieji Trakai;Lentvaris;Paneriai;Vilnius
+6334: 14:13 14:40/15:00 15:11/15:13 15:19/15:21 15:26/15:28 15:44/15:46 15:56/15:58 16:10/16:18 16:30/16:32 16:38/16:40 16:46/16:48 17:10/17:12 17:25/17:27 17:37/17:39 17:50/17:52 18:06
+T Sankt Peterburgas – Vilnius – Berlynas|p. 72
+@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Turmantas;Visaginas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Vilnius;Gardinas;Balstogė;Varšuva;Poznanė;Berlynas
+25: 23:45 4:05/4:15 6:55/7:05 8:20/8:45 9:10/9:11 9:25/9:27 9:41/9:42 10:06/10:08 10:30/10:32 10:55/10:56 11:45/12:05 14:57/15:37 18:00/18:15 21:17/21:25 1:33/1:43 7:02
+T Berlynas – Vilnius – Sankt Peterburgas|p. 72
+@ Berlynas;Poznanė;Varšuva;Balstogė;Gardinas;Vilnius;Švenčionėliai;Ignalina;Visaginas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+26: 22:04 2:55/3:05 7:20/7:27 11:01/11:20 17:52/18:32 21:20/21:45 22:52/22:53 23:14/23:15 23:53/23:55 0:25/0:45 2:10/2:15 4:56/5:06 9:10
+T Maskva – Karaliaučius|p. 83
+@ Maskva;Smolenskas;Vilnius;Kaunas;Kybartai;Černiachovskas;Karaliaučius
+29: 15:36 21:08/21:23 4:56/5:11 6:50/6:55 8:16/8:18 9:17/9:22 10:33
+T Karaliaučius – Maskva|p. 83
+@ Karaliaučius;Černiachovskas;Kybartai;Kaunas;Vilnius;Smolenskas;Maskva
+30: 17:42 18:57/19:02 20:02/20:04 21:17/21:22 23:02/23:17 6:08/6:12 12:05
+T Ryga – Šiauliai – Vilnius – Kyjivas|p. 93
+@ Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Jonava;Gaižiūnai;Kaišiadorys;Vilnius;Maladečina;Minskas;Kyjivas
+75: 15:16 15:55/15:59 16:43/16:44 17:21/17:28 17:48/17:52 19:18/19:20 19:30/19:33 20:02/20:03 21:08/21:23 23:05/23:12 0:24/0:42 12:00
+T Kyjivas – Vilnius – Šiauliai – Ryga|p. 93
+@ Kyjivas;Minskas;Maladečina;Vilnius;Kaišiadorys;Gaižiūnai;Jonava;Kėdainiai;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+76: 12:55 23:55/0:14 1:22/1:29 3:17/3:37 4:39/4:40 5:02/5:09 5:18/5:25 5:53/6:03 7:04/7:07 7:27/7:36 8:11/8:12 8:55/9:00 9:39
+T Sankt Peterburgas – Vilnius – Kaunas – Karaliaučius|p. 97
+@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Visaginas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Vilnius;Kaunas;Kazlų Rūda;Pilviškiai;Vilkaviškis;Kybartai;Nesterovas;Gusevas;Černiachovskas;Karaliaučius
+79: 14:33 20:27/20:37 0:00/0:05 1:40/2:05 2:40/2:42 2:56/2:57 3:21/3:23 3:44/3:46 4:10/4:11 5:03/5:28 7:02/7:10 7:45/7:47 8:03/8:04 8:21/8:23 8:38/8:40 8:53/8:54 9:20/9:22 9:48/9:53 11:15
+T Karaliaučius – Kaunas – Vilnius – Sankt Peterburgas|p. 97
+@ Karaliaučius;Černiachovskas;Gusevas;Nesterovas;Kybartai;Kazlų Rūda;Kaunas;Vilnius;Ignalina;Visaginas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+80: 16:00 17:40/17:45 18:12/18:14 18:43/18:45 18:57/18:59 19:41/19:42 20:13/20:18 21:57/22:22 23:53/23:55 0:30/0:32 1:00/1:25 2:42/2:47 6:17/6:30 11:00
+T Maskva – Panevėžys – Šiauliai – Klaipėda – Karaliaučius|p. 102
+@ Maskva;Smolenskas;Vitebskas;Polockas;Daugpilis;Rokiškis;Kupiškis;Subačius;Panevėžys;Dapšioniai;Šeduva;Radviliškis;Šiauliai;Pavenčiai;Telšiai;Plungė;Kretinga;Klaipėda;Sovietskas;Karaliaučius
+101 *: 10:05 16:14/16:29 19:30/19:47 21:15/21:23 23:30/23:50 0:45/0:52 1:25/1:26 1:44/1:45 2:09/2:13 2:28/2:33 2:48/2:55 3:16/3:31 3:51/4:04 4:27/4:34 5:10/5:19 5:45/5:47 6:23/6:33 6:55/7:17 8:49/8:52 10:40
+T Karaliaučius – Klaipėda – Šiauliai – Panevėžys – Maskva|p. 102
+@ Karaliaučius;Sovietskas;Klaipėda;Kretinga;Kūlupėnai;Plungė;Telšiai;Pavenčiai;Šiauliai;Radviliškis;Šeduva;Panevėžys;Subačius;Kupiškis;Rokiškis;Daugpilis;Polockas;Vitebskas;Smolenskas;Maskva
+102 *: 18:15 20:07/20:13 21:42/21:57 22:22/22:25 22:42/22:46 23:14/23:23 23:51/0:06 0:42/0:46 1:10/1:19 1:39/1:54 2:12/2:19 2:46/2:52 3:16/3:17 3:36/3:38 4:11/4:19 5:20/5:40 8:14/8:25 10:00/10:28 12:46/13:01 19:14
+T Vilnius – Varšuva|p. 106
+@ Vilnius;Varėna;Porečjė;Gardinas;Balstogė;Varšuva
+103 *: 23:50 1:10/1:12 2:11/2:13 2:50/3:58 7:43/8:03 10:47
+T Varšuva – Vilnius|p. 106
+@ Varšuva;Balstogė;Gardinas;Porečjė;Varėna;Vilnius
+104 *: 15:47 19:10/19:28 2:10/3:12 3:50/3:52 4:44/4:46 6:19
+T Sankt Peterburgas – Vilnius – Varšuva|p. 108
+@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Visaginas;Vilnius;Varėna;Gardinas;Balstogė;Varšuva
+109 *: 15:30 20:58/21:10 0:40/0:50 2:15/2:35 3:13/3:15 5:24/5:58 7:31/7:35 9:15/9:50 14:20/14:40 17:47
+T Varšuva – Vilnius – Sankt Peterburgas|p. 108
+@ Varšuva;Balstogė;Gardinas;Vilnius;Ignalina;Visaginas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+110 *: 0:47 3:30/3:55 12:11/12:47 15:39/16:10 17:37/17:39 18:14/18:16 18:50/19:30 21:05/21:20 0:50/1:03 6:10
+T Sankt Peterburgas – Vilnius – Truskavecas|p. 113
+@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Gryva;Turmantas;Visaginas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Vilnius;Benekainys;Lyda;Baranovičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Lvivas;Truskavecas
+113 *: 12:50 17:26/17:36 20:15/20:20 21:50/22:25 22:40/22:50 23:08/23:13 23:27/23:29 23:43/23:44 0:08/0:10 0:32/0:34 0:57/0:59 1:46/2:06 2:58/3:02 3:41/3:51 5:31/5:45 7:40/8:00 9:59/10:05 11:24/11:29 11:46/11:58 14:26/14:48 17:33
+T Truskavecas – Vilnius – Sankt Peterburgas|p. 113
+@ Truskavecas;Lvivas;Zdolbunivas;Rivnė;Sarny;Luninecas;Baranovičiai;Lyda;Bastūnai;Kirtimai;Vilnius;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Visaginas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+114 *: 19:08 21:25/21:40 0:30/0:40 0:55/1:02 2:27/2:30 4:07/4:19 6:24/6:38 8:30/8:36 9:02/9:06 10:00/10:12 10:20/10:40 11:27/11:28 11:57/12:00 12:24/12:26 12:51/12:52 13:04/13:06 13:55/14:15 15:45/15:50 18:45/18:55 0:25
+T Maskva – Vilnius|p. 116
+@ Maskva;Smolenskas;Minskas;Maladečina;Vilnius
+117 *: 14:29 20:18/20:21 2:39/2:52 3:59/4:04 6:00
+T Vilnius – Maskva|p. 116
+@ Vilnius;Maladečina;Minskas;Smolenskas;Maskva
+118 *: 19:20 21:59/22:03 23:27/23:40 4:39/4:56 11:40
+T Ryga – Šiauliai – Vilnius – Odesa|p. 118
+@ Ryga;Olaine;Jelgava;Šarkiai;Meškuičiai;Šiauliai;Radviliškis;Kėdainiai;Jonava;Gaižiūnai;Vievis;Lentvaris;Paneriai;Vilnius;Bastūnai;Lyda;Baranovičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Vinnycia;Žmerynka;Odesa
+121 *: 6:58 7:20/7:22 7:42/7:49 8:20/8:24 8:55/9:01 9:23/9:27 9:47/9:49 10:43/10:45 11:11/11:13 11:22/11:40 12:35/12:36 13:05/13:06 13:12/13:13 13:25/14:00 15:05/15:08 15:30/15:40 17:20/17:57 20:02/20:22 22:09/22:13 23:51/23:56 0:12/0:23 5:34/5:39 6:40/6:44 13:00
+T Odesa – Vilnius – Šiauliai – Ryga|p. 118
+@ Odesa;Žmerynka;Vinnycia;Zdolbunivas;Rivnė;Sarny;Luninecas;Baranovičiai;Lyda;Vilnius;Jonava;Kėdainiai;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+122 *: 15:50 22:30/22:32 23:11/23:15 4:28/4:40 4:56/5:00 6:23/6:27 8:31/8:43 10:40/10:50 12:25/12:36 13:58/14:30 15:58/16:00 16:31/16:36 17:49/17:53 18:13/18:18 19:07/19:08 19:54/19:57 20:41
+T Ryga – Šiauliai – Vilnius – Adleris|p. 126
+@ Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Kėdainiai;Jonava;Vilnius;Maladečina;Minskas;Gomelis;Charkivas;Krasnodaras;Sočis;Adleris
+137 *: 17:33 18:11/18:15 18:57/18:58 19:35/19:45 20:10/20:14 21:11/21:13 21:40/21:42 23:30/23:59 1:36/1:40 2:50/3:02 8:01/8:16 19:52/20:14 10:13/10:53 18:32/18:56 19:59
+T Adleris – Vilnius – Šiauliai – Ryga|p. 126
+@ Adleris;Sočis;Krasnodaras;Charkivas;Gomelis;Minskas;Maladečina;Kyviškės;Vilnius;Jonava;Kėdainiai;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+138 *: 22:50 23:24/23:34 6:49/6:53 21:56/22:11 8:08/8:23 13:15/13:25 14:30/14:35 15:49/15:56 16:15/16:35 18:00/18:05 18:32/18:34 19:30/19:33 19:53/19:58 20:31/20:32 21:15/21:18 21:57
+T Ryga – Šiauliai – Vilnius – Simferopolis|p. 140
+@ Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Dotnuva;Kėdainiai;Jonava;Kaišiadorys;Vilnius;Maladečina;Minskas;Gomelis;Chersonas;Simferopolis
+181: 16:31 17:10/17:14 18:02/18:04 18:41/18:53 19:13/19:20 20:06/20:07 20:20/20:23 20:52/20:54 21:26/21:28 22:40/23:00 1:09/1:18 3:01/3:20 8:58/9:18 2:19/2:56 9:57
+T Simferopolis – Vilnius – Šiauliai – Ryga|p. 140
+@ Simferopolis;Chersonas;Gomelis;Minskas;Maladečina;Vilnius;Kaišiadorys;Jonava;Kėdainiai;Dotnuva;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+182: 18:48 1:24/1:49 18:56/19:21 0:39/0:55 2:06/2:13 4:11/4:31 5:33/5:34 6:06/6:08 6:40/6:42 6:55/6:57 7:57/8:02 8:23/8:40 9:16/9:18 10:06/10:10 10:51
+T Sankt Peterburgas – Vilnius – Truskavecas|p. 145
+@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Kurcums;Turmantas;Visaginas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Vilnius;Jašiūnai;Stasylos;Bastūnai;Baranovičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Lvivas;Truskavecas
+183: 23:55 5:40/5:57 9:20/9:25 11:10/11:35 11:57/12:00 12:09/12:11 12:25/12:28 12:42/12:44 13:08/13:10 13:32/13:34 13:57/13:59 14:45/15:10 15:41/15:55 16:08/16:09 16:45/16:46 19:34/19:59 22:15/22:30 0:09/0:13 1:32/1:37 1:53/2:04 4:50/6:48 9:47
+T Truskavecas – Vilnius – Sankt Peterburgas|p. 145
+@ Truskavecas;Lvivas;Zdolbunivas;Rivnė;Sarny;Luninecas;Baranovičiai;Benekainys;Vilnius;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Visaginas;Turmantas;Kurcums;Gryva;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+184: 11:14 14:25/17:05 19:49/20:01 20:17/20:25 21:41/21:45 23:26/23:37 1:30/1:55 4:26/4:27 5:20/5:45 6:32/6:34 6:57/6:59 7:20/7:23 7:49/7:52 8:04/8:08 8:20/8:28 8:36/8:37 8:49/8:55 9:05/9:30 11:10/11:20 14:30/14:45 19:51
+T Talinas – Šiauliai – Minskas|p. 153
+@ Talinas;Tapa;Tamsalu;Jõgeva;Tartu;Elva;Valga;Valmiera;Cėsis;Sigulda;Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Dotnuva;Kėdainiai;Jonava;Kaišiadorys;Maladečina;Minskas
+188: 6:20 7:38/7:44 8:01/8:03 8:49/8:54 9:35/9:43 10:09/10:10 11:18/11:28 12:09/12:12 12:38/12:41 13:13/13:16 14:04/14:22 15:00/15:03 15:44/15:45 16:21/16:30 16:50/16:53 17:38/17:39 17:52/17:54 18:21/18:23 18:54/18:56 22:32/22:39 0:02
+T Minskas – Šiauliai – Talinas|p. 153
+@ Minskas;Maladečina;Gudagojis;Kaišiadorys;Jonava;Kėdainiai;Dotnuva;Radviliškis;Šiauliai;Joniškis;Jelgava;Olaine;Ryga;Sigulda;Cėsis;Valmiera;Valga;Elva;Tartu;Jõgeva;Tamsalu;Tapa;Talinas
+187: 6:25 7:30/7:35 9:02/9:04 11:00/11:02 11:32/11:34 12:00/12:02 12:15/12:16 13:04/13:06 13:26/13:35 14:08/14:09 14:54/14:57 15:17/15:20 15:42/16:00 16:50/16:53 17:26/17:29 17:53/17:59 18:45/18:55 20:02/20:04 20:30/20:38 21:17/21:22 22:09/22:11 22:27/22:32 23:50
+T Sankt Peterburgas – Vilnius – Lvivas|p. 158
+@ Sankt Peterburgas;Rėzeknė;Daugpilis;Turmantas;Visaginas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Vilnius;Kirtimai;Lyda;Baranovičiai;Luninecas;Sarny;Rivnė;Lvivas
+189: 11:20 19:35/19:40 21:10/21:30 22:04/22:05 22:19/22:21 22:35/22:36 23:00/23:02 23:24/23:26 23:49/23:50 0:40/1:00 1:11/1:17 2:31/2:35 4:07/4:17 6:34/6:49 8:33/8:38 10:01/10:13 15:57
+T Lvivas – Vilnius – Sankt Peterburgas|p. 158
+@ Lvivas;Rivnė;Sarny;Luninecas;Baranovičiai;Lyda;Bastūnai;Benekainys;Stasylos;Jašiūnai;Valčiūnai;Vilnius;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Visaginas;Turmantas;Daugpilis;Rėzeknė;Sankt Peterburgas
+190: 0:24 5:49/6:02 7:39/7:44 9:44/9:59 12:14/12:22 14:30/14:39 15:03/15:06 15:26/15:27 15:40/15:41 15:54/15:56 16:09/16:12 16:35/16:55 17:42/17:44 18:07/18:10 18:31/18:35 18:59/19:01 19:13/19:20 19:32/19:34 19:56/20:20 22:00/22:05 6:51
+T Sankt Peterburgas – Vilnius|p. 165
+@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Turmantas;Visaginas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Vilnius
+191 *: 20:50 2:01/2:15 5:30/5:40 7:20/7:50 8:16/8:21 8:35/8:37 8:51/8:53 9:17/9:19 9:41/9:43 10:06/10:08 10:55
+T Vilnius – Sankt Peterburgas|p. 165
+@ Vilnius;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Visaginas;Turmantas;Kurcums;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+192 *: 19:00 19:47/19:50 20:13/20:16 20:38/20:42 21:07/21:10 21:22/21:26 21:38/21:42 21:50/21:57 22:20/22:40 0:10/0:15 3:20/3:30 8:55
+T Maskva – Vilnius – Kaunas – Karaliaučius|p. 168
+@ Maskva;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kaišiadorys;Kaunas;Kazlų Rūda;Pilviškiai;Vilkaviškis;Kybartai;Nesterovas;Gusevas;Černiachovskas;Karaliaučius
+193: 22:19 5:01/5:15 11:08/11:27 12:42/12:46 14:20/14:22 14:37/14:39 15:08/15:30 16:32/16:34 17:10/17:16 17:47/17:49 18:05/18:07 18:24/18:26 18:41/18:43 18:56/18:57 19:26/19:28 19:57/20:02 21:40
+T Karaliaučius – Kaunas – Vilnius – Maskva|p. 168
+@ Karaliaučius;Černiachovskas;Gusevas;Nesterovas;Kybartai;Vilkaviškis;Pilviškiai;Kazlų Rūda;Kaunas;Kaišiadorys;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Maskva
+194: 23:30 1:09/1:16 1:47/1:49 2:21/2:23 2:35/2:37 2:54/2:56 3:12/3:14 3:31/3:33 4:03/4:10 4:47/4:49 5:51/6:30 7:06/7:08 7:23/7:25 8:54/9:00 10:27/10:40 15:55/15:58 22:09
+T Karaliaučius – Kaunas – Vilnius – Charkivas|p. 171
+@ Karaliaučius;Černiachovskas;Gusevas;Nesterovas;Kybartai;Vilkaviškis;Kazlų Rūda;Kaunas;Vilnius;Gudagojis;Maladečina;Minskas;Gomelis;Charkivas
+212: 9:30 10:57/11:02 11:29/11:31 11:58/11:59 12:11/12:13 12:30/12:32 13:01/13:03 13:33/13:43 15:29/15:53 16:38/16:40 18:16/18:24 19:46/20:04 1:28/1:58 14:55
+T Charkivas – Vilnius – Kaunas – Karaliaučius|p. 171
+@ Charkivas;Gomelis;Minskas;Maladečina;Gudagojis;Vilnius;Kaunas;Kazlų Rūda;Vilkaviškis;Kybartai;Nesterovas;Gusevas;Černiachovskas;Karaliaučius
+211: 1:06 13:41/14:09 20:14/20:33 21:49/21:58 23:36/23:38 0:20/0:45 2:20/2:30 3:03/3:05 3:35/3:38 3:54/3:57 4:10/4:12 4:38/4:41 5:07/5:12 6:33
+T Maskva – Panevėžys – Šiauliai – Klaipėda – Karaliaučius|p. 177
+@ Maskva;Smolenskas;Vitebskas;Polockas;Daugpilis;Eglainė;Šapeliai;Obeliai;Rokiškis;Panemunėlis;Skapiškis;Kupiškis;Radžiūnai;Subačius;Karsakiškis;Panevėžys;Gustonys;Dapšioniai;Laba;Šeduva;Radviliškis;Šilėnai;Šiauliai;Pavenčiai;Telšiai;Plungė;Kretinga;Klaipėda;Rimkai;Priekulė;Vilkyčiai;Šilutė;Stoniškiai;Pagėgiai;Sovietskas;Karaliaučius
+243: 1:20 7:24/7:39 10:14/10:27 11:53/12:04 15:03/15:30 16:10/16:20 16:29/16:30 16:42/16:43 16:57/16:58 17:13/17:14 17:27/17:28 17:41/17:42 17:53/17:54 18:04/18:05 18:19/18:20 18:33/18:43 18:54/18:55 19:03/19:04 19:12/19:13 19:23/19:24 19:46/20:04 20:16/20:17 20:28/20:43 21:06/21:07 21:43/21:53 22:19/22:24 23:02/23:07 23:30/23:52 0:04/0:06 0:20/0:21 0:31/0:32 1:00/1:02 1:26/1:27 1:41/1:43 1:52/2:12 4:30
+T Karaliaučius – Klaipėda – Šiauliai – Panevėžys – Maskva|p. 177
+@ Karaliaučius;Sovietskas;Pagėgiai;Stoniškiai;Šilutė;Vilkyčiai;Priekulė;Rimkai;Klaipėda;Kretinga;Plungė;Telšiai;Pavenčiai;Šiauliai;Radviliškis;Šeduva;Laba;Dapšioniai;Gustonys;Panevėžys;Karsakiškis;Subačius;Radžiūnai;Kupiškis;Skapiškis;Panemunėlis;Rokiškis;Obeliai;Šapeliai;Eglainė;Daugpilis;Polockas;Vitebskas;Smolenskas;Maskva
+244: 11:45 13:52/14:06 14:14/14:16 14:30/14:31 14:55/14:57 15:25/15:26 15:36/15:37 15:51/15:52 16:05/16:24 16:49/16:52 17:34/17:36 18:04/18:07 18:41/18:42 19:06/19:16 19:36/19:51 20:11/20:16 20:25/20:26 20:34/20:35 20:43/20:44 20:55/21:05 21:18/21:19 21:33/21:35 21:47/21:48 21:59/22:03 22:16/22:19 22:32/22:35 22:50/23:01 23:16/23:26 23:39/23:40 23:50/23:53 0:45/1:05 4:03/4:15 6:01/6:26 9:26/9:41 16:07
+T Ryga – Šiauliai – Vilnius – Lvivas|p. 181
+@ Ryga;Jelgava;Joniškis;Šiauliai;Šilėnai;Radviliškis;Kėdainiai;Jonava;Kaišiadorys;Vilnius;Benekainys;Bastūnai;Lyda;Baranovičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Lvivas
+257: 21:11 21:49/21:53 22:34/22:35 23:11/23:21 23:31/23:32 23:44/23:48 0:42/0:44 1:11/1:13 1:44/1:48 2:51/3:23 4:20/4:28 4:48/4:49 5:11/5:21 7:03/7:23 9:38/9:50 11:37/11:42 13:05/13:12 13:28/13:40 16:39
+T Lvivas – Vilnius – Šiauliai – Ryga|p. 181
+@ Lvivas;Zdolbunivas;Rivnė;Sarny;Luninecas;Baranovičiai;Lyda;Gūdai;Bastūnai;Benekainys;Jašiūnai;Vilnius;Kaišiadorys;Jonava;Slikiai;Kėdainiai;Dotnuva;Baisogala;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+258: 19:31 22:27/22:37 22:52/22:59 0:44/0:52 2:38/2:53 5:19/5:37 7:42/7:54 8:06/8:07 8:23/8:24 8:45/8:46 9:11/9:13 9:40/10:12 11:13/11:16 11:47/11:49 12:07/12:08 12:19/12:21 12:34/12:36 12:59/13:00 13:36/13:39 13:59/14:07 14:40/14:41 15:39/15:41 16:23
+T Ryga – Šiauliai – Vilnius – Simferopolis|p. 186
+@ Ryga;Jelgava;Joniškis;Meškuičiai;Šiauliai;Radviliškis;Kėdainiai;Jonava;Kaišiadorys;Vilnius;Valčiūnai;Benekainys;Gūdai;Lyda;Baranovičiai;Luninecas;Sarny;Kyjivas;Zaporižia;Simferopolis
+259 *: 0:49 1:27/1:34 2:23/2:24 2:43/2:46 3:18/3:25 3:45/3:47 4:41/4:43 5:11/5:19 5:51/5:53 7:08/7:40 8:00/8:10 8:43/8:47 9:16/9:20 9:32/9:43 11:44/12:02 14:12/14:24 16:37/16:53 22:50/23:06 11:30/11:35 18:07
+T Simferopolis – Vilnius – Šiauliai – Ryga|p. 186
+@ Simferopolis;Zaporižia;Kyjivas;Sarny;Luninecas;Baranovičiai;Lyda;Bastūnai;Benekainys;Kirtimai;Vilnius;Kaišiadorys;Jonava;Kėdainiai;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+260 *: 20:50 3:54/4:04 16:57/17:10 23:30/23:42 1:44/2:00 4:00/4:14 6:09/6:39 7:03/7:05 7:28/7:30 8:16/8:50 9:00/9:31 10:38/10:39 11:06/11:08 11:34/11:36 12:37/12:39 12:59/13:04 13:37/13:38 14:23/14:28 15:06
+T Karaliaučius – Kaunas – Vilnius – Gomelis|p. 196
+@ Karaliaučius;Černiachovskas;Gusevas;Nesterovas;Kybartai;Kazlų Rūda;Kaunas;Vilnius;Maladečina;Minskas;Gomelis
+344 *: 21:45 23:19/23:22 23:49/23:51 0:18/0:20 0:32/0:34 1:17/1:19 1:49/1:54 3:33/3:48 5:49/5:53 7:09/7:22 13:17
+T Gomelis – Vilnius – Kaunas – Karaliaučius|p. 196
+@ Gomelis;Minskas;Maladečina;Vilnius;Kaunas;Kazlų Rūda;Kybartai;Nesterovas;Gusevas;Černiachovskas;Karaliaučius
+343 *: 20:01 1:28/1:42 3:30/3:35 5:33/5:48 7:29/7:45 8:20/8:22 9:05/9:07 9:20/9:22 9:48/9:50 10:16/10:19 11:53
+T Ryga – Šiauliai – Vilnius – Gomelis|p. 199
+@ Ryga;Jelgava;Joniškis;Šiauliai;Šilėnai;Radviliškis;Kėdainiai;Jonava;Vilnius;Maladečina;Minskas;Gomelis
+345 *: 21:47 22:26/22:32 23:17/23:18 23:54/23:59 0:09/0:10 0:23/0:28 1:22/1:24 1:52/1:56 3:33/3:48 5:49/5:53 7:09/7:22 13:17
+T Gomelis – Vilnius – Šiauliai – Ryga|p. 199
+@ Gomelis;Minskas;Maladečina;Vilnius;Jonava;Kėdainiai;Radviliškis;Šilėnai;Šiauliai;Joniškis;Jelgava;Ryga
+346 *: 20:01 1:28/1:42 3:30/3:35 5:33/5:48 7:13/7:15 7:41/7:43 8:47/8:50 9:02/9:03 9:14/9:24 9:57/9:58 10:47/10:52 11:39
+T Maskva – Vilnius – Kaunas – Karaliaučius|p. 202
+@ Maskva;Smolenskas;Minskas;Maladečina;Vilnius;Kaišiadorys;Kaunas;Kazlų Rūda;Vilkaviškis;Kybartai;Nesterovas;Gusevas;Černiachovskas;Karaliaučius
+349 *: 21:10 3:27/3:32 9:05/9:23 10:39/10:44 12:40/13:00 14:05/14:07 14:45/14:50 15:21/15:22 15:56/15:58 16:13/16:15 16:28/16:29 16:54/16:55 17:20/17:25 18:51
+T Karaliaučius – Kaunas – Vilnius – Maskva|p. 202
+@ Karaliaučius;Černiachovskas;Gusevas;Nesterovas;Kybartai;Vilkaviškis;Kazlų Rūda;Kaunas;Kaišiadorys;Vilnius;Maladečina;Minskas;Smolenskas;Maskva
+350 *: 19:05 20:38/20:43 21:11/21:14 21:45/21:47 21:59/22:01 22:18/22:20 22:48/22:49 23:19/23:24 0:03/0:05 1:10/1:34 3:21/3:26 4:36/4:49 9:55/9:59 16:41
+T Ryga – Šiauliai – Vilnius – Novorosijskas|p. 205
+@ Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Kėdainiai;Slikiai;Jonava;Kaišiadorys;Vilnius;Kena;Maladečina;Minskas;Gomelis;Charkivas;Krasnodaras;Novorosijskas
+351 *: 22:25 23:04/23:11 0:03/0:04 0:54/0:59 1:19/1:22 2:16/2:26 2:38/2:47 3:04/3:06 3:37/3:38 4:41/4:57 5:34/6:07 7:59/8:09 9:50/10:04 16:03/16:13 4:32/4:52 20:08/20:54 1:42
+T Novorosijskas – Vilnius – Šiauliai – Ryga|p. 205
+@ Novorosijskas;Krasnodaras;Charkivas;Gomelis;Minskas;Maladečina;Vilnius;Kaišiadorys;Jonava;Kėdainiai;Radviliškis;Šilėnai;Šiauliai;Joniškis;Jelgava;Ryga
+352 *: 22:18 2:10/2:24 17:46/18:08 3:55/4:24 9:50/9:52 11:23/11:27 13:18/13:40 14:40/14:42 15:09/15:11 15:40/15:42 17:03/17:10 17:22/17:25 17:37/17:40 18:13/18:14 19:14/19:36 20:14
+T Maskva – Vilnius|p. 214
+@ Maskva;Smolenskas;Minskas;Maladečina;Naujoji Vilnia;Vilnius
+417 *: 2:30 8:13/8:17 16:04/16:16 17:38/17:45 19:55/20:27 20:40
+T Ryga – Šiauliai – Vilnius – Simferopolis|p. 215
+@ Ryga;Jelgava;Meškuičiai;Šiauliai;Radviliškis;Kėdainiai;Vilnius;Maladečina;Minskas;Gomelis;Zaporižia;Simferopolis
+445 *: 2:40 3:25/3:29 5:05/5:11 5:46/5:49 6:15/6:20 7:26/7:42 10:30/11:07 13:03/13:07 14:52/15:04 20:26/20:41 19:51/20:01 2:12
+T Simferopolis – Vilnius – Šiauliai – Ryga|p. 215
+@ Simferopolis;Zaporižia;Gomelis;Minskas;Maladečina;Naujoji Vilnia;Vilnius;Radviliškis;Šiauliai;Joniškis;Šarkiai;Jelgava;Ryga
+446 *: 5:12 12:06/12:16 10:06/10:20 16:04/16:16 17:38/17:45 19:55/20:27 20:40/21:10 23:58/0:06 0:26/0:30 1:13/1:33 1:46/1:50 2:39/2:48 3:36
+T Karaliaučius – Kaunas – Vilnius – Čeliabinskas|p. 220
+@ Karaliaučius;Černiachovskas;Gusevas;Nesterovas;Kybartai;Kazlų Rūda;Kaunas;Kaišiadorys;Vilnius;Maladečina;Minskas;Smolenskas;Suchiničiai;Penza;Samara;Ufa;Čeliabinskas
+526 *: 10:00 11:38/11:51 12:18/12:20 12:47/12:48 13:00/13:02 13:50/13:51 14:25/14:33 15:10/15:11 16:24/16:44 18:55/19:00 20:18/20:32 1:15/1:40 6:45/7:00 23:52/0:12 7:19/7:54 17:51/18:12 4:18
+T Čeliabinskas – Vilnius – Kaunas – Karaliaučius|p. 220
+@ Čeliabinskas;Ufa;Samara;Penza;Suchiničiai;Smolenskas;Minskas;Maladečina;Vilnius;Kaunas;Kazlų Rūda;Kybartai;Nesterovas;Gusevas;Černiachovskas;Karaliaučius
+525 *: 16:44 3:11/3:32 13:08/13:45 21:17/21:40 15:05/15:20 20:30/20:32 1:04/1:18 2:37/2:42 4:28/4:43 6:16/6:21 6:52/6:53 7:37/7:39 7:52/7:53 8:19/8:21 8:47/8:50 10:20
+T Vilnius – Saratovas|p. 231
+@ Vilnius;Maladečina;Smolenskas;Suchiničiai;Tambovas;Saratovas
+560 *: 16:02 18:32/18:38 0:27/0:42 9:21/9:50 1:43/2:10 10:20
+T Saratovas – Vilnius|p. 231
+@ Saratovas;Tambovas;Suchiničiai;Smolenskas;Maladečina;Vilnius
+559 *: 15:00 23:18/23:22 16:06/16:22 1:55/2:10 9:03/9:10 11:35
+T Vilnius – Kaunas – Karaliaučius|p. 260
+@ Vilnius;Vievis;Kaišiadorys;Kaunas;Mauručiai;Jūrė;Kazlų Rūda;Bagotoji;Pilviškiai;Alksnėnai;Vilkaviškis;Alvitas;Kybartai;Nesterovas;Gusevas;Černiachovskas;Karaliaučius
+601: 17:06 17:42/17:43 18:06/18:07 18:40/18:45 19:01/19:02 19:11/19:12 19:18/19:19 19:28/19:29 19:37/19:38 19:43/19:44 19:54/19:55 20:03/20:04 20:11/20:12 20:22/20:23 20:49/20:51 21:18/21:21 22:57
+T Karaliaučius – Kaunas – Vilnius|p. 260
+@ Karaliaučius;Černiachovskas;Gusevas;Nesterovas;Kybartai;Alvitas;Vilkaviškis;Alksnėnai;Pilviškiai;Bagotoji;Kazlų Rūda;Jūrė;Mauručiai;Kaunas;Kaišiadorys;Vievis;Lentvaris;Paneriai;Vilnius
+602: 7:10 8:45/8:48 9:23/9:24 9:53/9:54 10:04/10:06 10:13/10:14 10:22/10:24 10:31/10:32 10:41/10:43 10:51/10:52 11:01/11:03 11:09/11:10 11:19/11:20 11:37/11:45 12:18/12:19 12:44/12:45 13:16/13:17 13:25/13:26 13:39
+T Vilnius – Gardinas|p. 264
+@ Vilnius;Paneriai;Lentvaris;Senieji Trakai;Rūdiškės;Valkininkai;Varėna;Marcinkonys;Kabeliai;Lichačiai;Porečjė;Gardinas
+609: 11:00 11:11/11:12 11:22/11:23 11:30/11:31 11:44/11:45 12:03/12:04 12:24/12:34 12:52/12:53 13:05/13:06 13:13/13:14 13:20/13:22 14:06
+T Gardinas – Vilnius|p. 264
+@ Gardinas;Porečjė;Lichačiai;Kabeliai;Marcinkonys;Zervynos;Varėna;Matuizos;Pamerkiai;Valkininkai;Rūdiškės;Senieji Trakai;Lentvaris;Paneriai;Vilnius
+612: 19:22 20:06/20:08 20:15/20:16 20:24/20:25 20:38/20:39 20:47/20:48 21:00/21:03 21:13/21:14 21:19/21:20 21:25/21:26 21:44/21:45 21:58/21:59 22:06/22:07 22:16/22:17 22:31
+T Vilnius – Gardinas|p. 265
+@ Vilnius;Paneriai;Vokė;Lentvaris;Senieji Trakai;Miškiniai;Šklėriai;Rūdiškės;Klepočiai;Kalviai;Valkininkai;Pamerkiai;Matuizos;Varėna;Zervynos;Marcinkonys;Margionys;Kabeliai;Senovė;Lichačiai;Porečjė;Gardinas
+611: 19:00 19:11/19:12 19:16/19:17 19:24/19:26 19:33/19:40 19:44/19:45 19:51/19:52 19:58/20:00 20:08/20:09 20:16/20:17 20:23/20:28 20:33/20:34 20:40/20:41 20:52/21:03 21:14/21:15 21:24/21:25 21:34/21:35 21:39/21:40 21:44/21:45 21:50/21:51 21:58/22:00 22:48
+T Gardinas – Vilnius|p. 265
+@ Gardinas;Porečjė;Lichačiai;Varėna;Matuizos;Pamerkiai;Valkininkai;Kalviai;Klepočiai;Rūdiškės;Šklėriai;Miškiniai;Senieji Trakai;Lentvaris;Vokė;Paneriai;Vilnius
+610: 4:09 4:58/4:59 5:06/5:07 5:53/5:55 6:05/6:06 6:10/6:11 6:17/6:18 6:24/6:25 6:32/6:33 6:41/6:42 6:48/6:49 6:55/6:56 7:00/7:01 7:08/7:10 7:17/7:18 7:22/7:23 7:39
+T Vilnius – Kaunas – Šiauliai – Ryga|p. 267
+@ Vilnius;Lentvaris;Vievis;Kaišiadorys;Kaunas;Palemonas;Jonava;Kėdainiai;Dotnuva;Gudžiūnai;Baisogala;Gimbogala;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+621: 23:14 23:35/23:36 23:55/23:56 0:23/0:25 1:00/1:25 1:41/1:42 2:22/2:24 2:52/2:54 3:07/3:09 3:24/3:25 3:40/3:42 3:59/4:01 4:16/4:20 4:40/4:50 5:25/5:27 6:18/6:22 7:03
+T Ryga – Šiauliai – Kaunas – Vilnius|p. 267
+@ Ryga;Olaine;Jelgava;Joniškis;Šiauliai;Radviliškis;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Jonava;Palemonas;Kaunas;Kaišiadorys;Vievis;Lentvaris;Vilnius
+622: 23:58 0:20/0:22 0:42/0:45 1:30/1:31 2:07/2:17 2:37/2:41 3:06/3:07 3:19/3:20 3:36/3:37 3:50/3:52 4:19/4:21 4:58/4:59 5:14/5:38 6:17/6:20 6:46/6:47 7:13/7:18 7:45
+T Vilnius – Šiauliai – Joniškis|p. 270
+@ Vilnius;Paneriai;Lentvaris;Vievis;Žasliai;Kaišiadorys;Livintai;Gaižiūnai;Jonava;Žeimiai;Slikiai;Kėdainiai;Dotnuva;Gudžiūnai;Baisogala;Gimbogala;Linkaičiai;Radviliškis;Šilėnai;Šiauliai;Meškuičiai;Joniškis
+623 7: 8:02 8:13/8:14 8:23/8:24 8:42/8:43 8:55/8:56 9:08/9:09 9:19/9:20 9:29/9:30 9:37/9:38 9:47/9:48 9:57/9:58 10:11/10:12 10:22/10:23 10:35/10:36 10:46/10:47 11:07/11:08 11:19/11:20 11:27/11:37 11:48/11:49 12:00/12:25 12:40/12:41 12:57
+T Vilnius – Šiauliai|p. 270
+@ Vilnius;Paneriai;Lentvaris;Vievis;Žasliai;Kaišiadorys;Livintai;Gaižiūnai;Jonava;Žeimiai;Slikiai;Kėdainiai;Dotnuva;Gudžiūnai;Baisogala;Gimbogala;Linkaičiai;Radviliškis;Šilėnai;Šiauliai
+623 123456: 8:02 8:13/8:14 8:23/8:24 8:42/8:43 8:55/8:56 9:08/9:09 9:19/9:20 9:29/9:30 9:37/9:38 9:47/9:48 9:57/9:58 10:11/10:12 10:22/10:23 10:35/10:36 10:46/10:47 11:07/11:08 11:19/11:20 11:27/11:37 11:48/11:49 12:00
+T Joniškis – Šiauliai – Vilnius|p. 270
+@ Joniškis;Meškuičiai;Šiauliai;Zokniai;Sodai;Šilėnai;Mankiškiai;Kutiškiai;Durpynas;Radviliškis;Linkaičiai;Gimbogala;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Slikiai;Žeimiai;Jonava;Gaižiūnai;Livintai;Kaišiadorys;Žasliai;Vievis;Lentvaris;Paneriai;Vilnius
+624 7: 13:30 13:48/13:54 14:26/14:45 14:50/14:51 14:55/14:56 14:59/15:00 15:03/15:04 15:08/15:09 15:13/15:14 15:20/15:30 15:38/15:39 15:46/15:47 15:59/16:00 16:10/16:11 16:23/16:24 16:35/16:37 16:49/16:50 16:59/17:00 17:09/17:11 17:18/17:19 17:30/17:31 17:45/17:46 17:55/17:56 18:09/18:10 18:33/18:34 18:43/18:44 18:57
+T Šiauliai – Vilnius|p. 270
+@ Šiauliai;Zokniai;Sodai;Šilėnai;Mankiškiai;Kutiškiai;Durpynas;Radviliškis;Linkaičiai;Gimbogala;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Slikiai;Žeimiai;Jonava;Gaižiūnai;Livintai;Kaišiadorys;Žasliai;Vievis;Lentvaris;Paneriai;Vilnius
+624 123456: 14:45 14:50/14:51 14:55/14:56 14:59/15:00 15:03/15:04 15:08/15:09 15:13/15:14 15:20/15:30 15:38/15:39 15:46/15:47 15:59/16:00 16:10/16:11 16:23/16:24 16:35/16:37 16:49/16:50 16:59/17:00 17:09/17:11 17:18/17:19 17:30/17:31 17:45/17:46 17:55/17:56 18:09/18:10 18:33/18:34 18:43/18:44 18:57
+T Šiauliai – Panevėžys – Daugpilis|p. 271
+@ Šiauliai;Zokniai;Šilėnai;Radviliškis;Linkaičiai;Šeduva;Laba;Dapšioniai;Gustonys;Panevėžys;Karsakiškis;Bygailiai;Subačius;Radžiūnai;Kupiškis;Skapiškis;Kepuriškis;Panemunėlis;Tindžiuliai;Rokiškis;Obeliai;Šapeliai;Eglainė;Daugpilis
+626: 16:15 16:20/16:21 16:26/16:27 16:39/16:41 16:48/16:49 16:59/17:00 17:08/17:09 17:16/17:17 17:24/17:25 17:35/17:37 17:47/17:48 17:55/17:56 18:02/18:07 18:15/18:16 18:24/18:25 18:36/18:37 18:44/18:45 18:51/18:52 18:58/18:59 19:06/19:07 19:20/19:27 19:37/19:38 19:45/19:50 20:30
+T Daugpilis – Panevėžys – Šiauliai|p. 271
+@ Daugpilis;Eglainė;Šapeliai;Obeliai;Rokiškis;Tindžiuliai;Panemunėlis;Kepuriškis;Skapiškis;Kupiškis;Radžiūnai;Subačius;Bygailiai;Karsakiškis;Panevėžys;Gustonys;Dapšioniai;Laba;Šeduva;Linkaičiai;Radviliškis;Šilėnai;Zokniai;Šiauliai
+625: 4:30 5:05/5:06 5:13/5:14 5:24/5:26 5:37/5:41 5:50/5:51 5:57/5:58 6:04/6:05 6:12/6:15 6:25/6:26 6:34/6:35 6:43/6:44 6:50/6:51 6:58/6:59 7:09/7:12 7:22/7:24 7:30/7:31 7:38/7:39 7:47/7:48 7:59/8:00 8:08/8:11 8:21/8:22 8:29/8:30 8:35
+T Vilnius – Daugpilis|p. 272
+@ Vilnius;Pavilnys;Naujoji Vilnia;Mickūnai;Bezdonys;Skersabaliai;Santaka;Pailgis;Pabradė;Pažeimenė;Žeimena;Švenčionėliai;Pakretuonė;Ignalina;Lobiniai;Dūkštas;Gerkonys;Visaginas;Turmantas;Kurcums;Daugpilis
+6470/630: 7:10 7:19/7:20 7:25/7:27 7:36/7:37 7:45/7:46 7:52/7:53 8:00/8:01 8:06/8:07 8:15/8:17 8:25/8:26 8:33/8:34 8:43/8:45 8:57/8:58 9:05/9:10 9:19/9:20 9:35/9:37 9:42/9:43 9:50/9:52 10:01/10:02 10:08/10:09 10:25
+T Daugpilis – Vilnius|p. 272
+@ Daugpilis;Kurcums;Turmantas;Visaginas;Gerkonys;Dūkštas;Lobiniai;Ignalina;Pakretuonė;Švenčionėliai;Žeimena;Pažeimenė;Pabradė;Pailgis;Santaka;Skersabaliai;Bezdonys;Mickūnai;Naujoji Vilnia;Pavilnys;Vilnius
+635/6475: 11:00 11:17/11:18 11:24/11:25 11:34/11:37 11:45/11:46 11:51/11:53 12:04/12:05 12:17/12:20 12:27/12:28 12:41/12:43 12:51/12:52 13:00/13:01 13:10/13:12 13:19/13:20 13:25/13:26 13:32/13:33 13:40/13:41 13:49/13:50 14:00/14:02 14:07/14:08 14:15
+T Vilnius – Daugpilis|p. 273
+@ Vilnius;Pavilnys;Naujoji Vilnia;Mickūnai;Bezdonys;Skersabaliai;Santaka;Pailgis;Pabradė;Pažeimenė;Žeimena;Švenčionėliai;Pakretuonė;Ignalina;Lobiniai;Dūkštas;Gerkonys;Visaginas;Turmantas;Kurcums;Gryva;Daugpilis
+6472/632: 8:30 8:39/8:40 8:45/8:47 8:56/8:57 9:05/9:06 9:12/9:13 9:20/9:21 9:26/9:27 9:35/9:37 9:45/9:46 9:53/9:54 10:05/10:11 10:23/10:24 10:31/10:33 10:42/10:43 10:58/11:00 11:05/11:06 11:13/11:15 11:24/11:26 11:32/11:33 11:43/11:47 11:55
+T Daugpilis – Vilnius|p. 273
+@ Daugpilis;Kurcums;Turmantas;Visaginas;Gerkonys;Dūkštas;Lobiniai;Ignalina;Pakretuonė;Švenčionėliai;Žeimena;Pažeimenė;Pabradė;Pailgis;Santaka;Skersabaliai;Bezdonys;Mickūnai;Naujoji Vilnia;Pavilnys;Vilnius
+637/6477: 13:40 13:58/14:00 14:05/14:08 14:17/14:20 14:28/14:29 14:34/14:36 14:47/14:48 14:59/15:01 15:08/15:09 15:22/15:24 15:32/15:33 15:40/15:41 15:49/15:51 15:58/15:59 16:04/16:05 16:11/16:12 16:19/16:20 16:28/16:29 16:38/16:40 16:45/16:46 16:53
+T Vilnius – Daugpilis|p. 274
+@ Vilnius;Pavilnys;Naujoji Vilnia;Mickūnai;Bezdonys;Skersabaliai;Santaka;Pailgis;Pabradė;Pažeimenė;Žeimena;Švenčionėliai;Pakretuonė;Ignalina;Lobiniai;Dūkštas;Visaginas;Turmantas;Kurcums;Daugpilis
+6474/634: 11:00 11:09/11:10 11:15/11:17 11:26/11:27 11:35/11:36 11:42/11:43 11:50/11:51 11:56/11:57 12:05/12:08 12:18/12:19 12:26/12:27 12:36/12:39 12:51/12:52 13:00/13:04 13:13/13:14 13:30/13:33 13:48/13:55 14:04/14:06 14:12/14:13 14:30
+T Daugpilis – Vilnius|p. 274
+@ Daugpilis;Kurcums;Turmantas;Visaginas;Dūkštas;Lobiniai;Ignalina;Pakretuonė;Švenčionėliai;Žeimena;Pažeimenė;Pabradė;Pailgis;Santaka;Skersabaliai;Bezdonys;Mickūnai;Naujoji Vilnia;Pavilnys;Vilnius
+639/6479: 15:55 16:16/16:18 16:24/16:27 16:36/16:38 16:52/16:54 17:05/17:06 17:18/17:20 17:27/17:28 17:41/17:43 17:51/17:52 17:59/18:00 18:08/18:10 18:17/18:18 18:23/18:24 18:30/18:31 18:38/18:39 18:47/18:48 18:57/19:02 19:07/19:08 19:15
+T Vilnius – Daugpilis|p. 275
+@ Vilnius;Pavilnys;Naujoji Vilnia;Mickūnai;Bezdonys;Skersabaliai;Santaka;Pailgis;Pabradė;Pažeimenė;Žeimena;Švenčionėliai;Pakretuonė;Ignalina;Lobiniai;Dūkštas;Gerkonys;Visaginas;Turmantas;Kurcums;Daugpilis
+6476/636: 12:45 12:54/12:55 13:00/13:02 13:11/13:12 13:20/13:21 13:27/13:28 13:35/13:36 13:41/13:42 13:50/13:51 13:59/14:00 14:07/14:08 14:17/14:19 14:31/14:32 14:39/14:42 14:51/14:52 15:07/15:09 15:14/15:15 15:22/15:24 15:33/15:37 15:43/15:45 16:10
+T Daugpilis – Vilnius|p. 275
+@ Daugpilis;Kurcums;Turmantas;Visaginas;Gerkonys;Dūkštas;Lobiniai;Ignalina;Pakretuonė;Švenčionėliai;Žeimena;Pažeimenė;Pabradė;Pailgis;Santaka;Skersabaliai;Bezdonys;Mickūnai;Naujoji Vilnia;Pavilnys;Vilnius
+633/6473: 7:10 7:27/7:28 7:34/7:36 7:45/7:47 7:55/7:56 8:01/8:03 8:14/8:15 8:27/8:29 8:36/8:37 8:50/8:52 9:00/9:01 9:08/9:09 9:17/9:19 9:26/9:27 9:32/9:33 9:39/9:40 9:47/9:48 9:56/9:57 10:06/10:08 10:13/10:14 10:22
+T Vilnius – Daugpilis|p. 276
+@ Vilnius;Pavilnys;Naujoji Vilnia;Mickūnai;Bezdonys;Skersabaliai;Santaka;Pailgis;Pabradė;Pažeimenė;Žeimena;Švenčionėliai;Pakretuonė;Ignalina;Lobiniai;Dūkštas;Gerkonys;Visaginas;Turmantas;Daugpilis
+6478/638: 20:26 20:35/20:36 20:41/20:43 20:52/20:53 21:01/21:02 21:08/21:11 21:18/21:19 21:24/21:25 21:33/21:34 21:42/21:43 21:50/21:51 22:00/22:01 22:13/22:14 22:21/22:22 22:31/22:32 22:47/22:48 22:53/22:54 23:01/23:02 23:11/23:12 23:31
+T Daugpilis – Vilnius|p. 276
+@ Daugpilis;Turmantas;Visaginas;Gerkonys;Dūkštas;Lobiniai;Ignalina;Pakretuonė;Švenčionėliai;Žeimena;Pažeimenė;Pabradė;Pailgis;Santaka;Skersabaliai;Bezdonys;Mickūnai;Naujoji Vilnia;Pavilnys;Vilnius
+631/6471: 4:10 4:32/4:33 4:42/4:43 4:51/4:52 4:57/4:58 5:09/5:10 5:22/5:24 5:31/5:32 5:45/5:47 5:55/5:56 6:03/6:04 6:12/6:14 6:21/6:22 6:27/6:28 6:34/6:35 6:42/6:43 6:51/6:52 7:01/7:04 7:09/7:10 7:17
+T Vilnius – Kaunas – Šiauliai – Klaipėda|p. 299
+@ Vilnius;Kaišiadorys;Pravieniškės;Palemonas;Kaunas;Kalnėnai;Gaižiūnai;Jonava;Žeimiai;Slikiai;Kėdainiai;Dotnuva;Gudžiūnai;Baisogala;Gimbogala;Linkaičiai;Radviliškis;Šilėnai;Šiauliai;Toliočiai;Kužiai;Pavenčiai;Raudėnai;Tryškiai;Dūseikiai;Telšiai;Lieplaukė;Tarvainiai;Plungė;Šateikiai;Kūlupėnai;Kretinga;Kretingalė;Giruliai;Klaipėda
+661: 6:10 7:08/7:09 7:22/7:23 7:32/7:33 7:45/8:00 8:27/8:28 8:44/8:45 8:52/8:53 9:02/9:03 9:12/9:13 9:26/9:27 9:37/9:38 9:50/9:51 10:01/10:02 10:19/10:20 10:29/10:30 10:37/10:50 11:00/11:01 11:11/11:20 11:28/11:29 11:36/11:37 11:47/11:48 11:59/12:00 12:08/12:09 12:17/12:18 12:29/12:31 12:41/12:42 12:51/12:52 13:00/13:01 13:13/13:14 13:22/13:23 13:45/13:46 13:55/13:56 14:04/14:05 14:15
+T Klaipėda – Šiauliai – Kaunas – Vilnius|p. 299
+@ Klaipėda;Kalotė;Kretingalė;Kretinga;Kūlupėnai;Šateikiai;Plungė;Tarvainiai;Lieplaukė;Telšiai;Dūseikiai;Tryškiai;Raudėnai;Pavenčiai;Kužiai;Toliočiai;Šiauliai;Šilėnai;Radviliškis;Linkaičiai;Gimbogala;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Slikiai;Žeimiai;Jonava;Gaižiūnai;Kalnėnai;Palemonas;Kaunas;Pravieniškės;Kaišiadorys;Paneriai;Vilnius
+662: 14:45 14:59/15:00 15:06/15:07 15:15/15:17 15:32/15:33 15:45/15:46 15:58/16:00 16:10/16:11 16:20/16:21 16:31/16:34 16:45/16:46 16:54/16:55 17:03/17:06 17:17/17:18 17:29/17:30 17:37/17:38 17:45/17:58 18:07/18:08 18:20/18:30 18:38/18:39 18:46/18:47 18:57/18:58 19:08/19:09 19:21/19:22 19:33/19:36 19:48/19:49 19:58/20:00 20:09/20:15 20:23/20:24 20:40/20:41 20:54/20:55 21:07/21:32 21:54/21:55 22:08/22:09 22:58/22:59 23:13
+T Vilnius – Kaunas – Šiauliai – Klaipėda|p. 304
+@ Vilnius;Vievis;Kaišiadorys;Pravieniškės;Kaunas;Jonava;Slikiai;Kėdainiai;Dotnuva;Gudžiūnai;Baisogala;Gimbogala;Radviliškis;Šilėnai;Zokniai;Šiauliai;Kužiai;Pavenčiai;Raudėnai;Tryškiai;Dūseikiai;Telšiai;Lieplaukė;Tarvainiai;Plungė;Šateikiai;Kūlupėnai;Kretinga;Kretingalė;Kalotė;Klaipėda
+663: 21:00 21:37/21:38 22:05/22:07 22:22/22:25 22:49/23:14 0:03/0:05 0:23/0:24 0:35/0:37 0:50/0:51 1:05/1:06 1:19/1:20 1:36/1:37 1:52/2:08 2:20/2:22 2:30/2:31 2:38/2:58 3:13/3:14 3:25/3:27 3:41/3:42 3:52/3:53 4:01/4:02 4:16/4:24 4:37/4:38 4:49/4:50 4:59/5:07 5:20/5:21 5:31/5:33 5:52/6:00 6:08/6:09 6:18/6:19 6:30
+T Klaipėda – Šiauliai – Kaunas – Vilnius|p. 304
+@ Klaipėda;Kalotė;Kretingalė;Kretinga;Kūlupėnai;Šateikiai;Plungė;Tarvainiai;Lieplaukė;Telšiai;Dūseikiai;Tryškiai;Raudėnai;Pavenčiai;Kužiai;Šiauliai;Šilėnai;Radviliškis;Gimbogala;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Slikiai;Žeimiai;Jonava;Gaižiūnai;Kalnėnai;Palemonas;Kaunas;Pravieniškės;Kaišiadorys;Žasliai;Vievis;Vilnius
+664: 22:45 22:57/22:58 23:09/23:10 23:20/23:27 23:44/23:45 0:01/0:02 0:17/0:22 0:33/0:34 0:45/0:46 0:58/1:02 1:15/1:16 1:26/1:27 1:36/1:37 1:50/1:52 2:05/2:06 2:20/2:33 2:43/2:44 2:56/3:06 3:20/3:21 3:35/3:36 3:48/3:49 4:05/4:06 4:19/4:21 4:33/4:34 4:44/4:45 4:56/4:58 5:08/5:09 5:26/5:30 5:45/5:46 6:02/6:27 6:53/6:57 7:13/7:15 7:27/7:28 7:43/7:45 8:39
+T Radviliškis – Šiauliai – Klaipėda|p. 309
+@ Radviliškis;Durpynas;Kutiškiai;Mankiškiai;Šilėnai;Zokniai;Šiauliai;Toliočiai;Kužiai;Pavenčiai;Raudėnai;Tryškiai;Dūseikiai;Telšiai;Lieplaukė;Tarvainiai;Plungė;Šateikiai;Kūlupėnai;Kretinga;Kretingalė;Giruliai;Klaipėda
+667: 18:05 18:09/18:10 18:13/18:14 18:17/18:18 18:20/18:22 18:27/18:28 18:33/18:42 18:50/18:51 18:58/18:59 19:09/19:10 19:21/19:22 19:30/19:31 19:39/19:40 19:51/19:52 20:02/20:03 20:12/20:13 20:21/20:22 20:34/20:35 20:44/20:45 21:03/21:05 21:14/21:15 21:24/21:25 21:35
+T Klaipėda – Šiauliai – Radviliškis|p. 309
+@ Klaipėda;Kretingalė;Kretinga;Kūlupėnai;Šateikiai;Plungė;Tarvainiai;Lieplaukė;Telšiai;Dūseikiai;Tryškiai;Raudėnai;Pavenčiai;Kužiai;Toliočiai;Šiauliai;Zokniai;Šilėnai;Mankiškiai;Kutiškiai;Durpynas;Radviliškis
+668: 7:02 7:23/7:24 7:33/7:34 7:49/7:50 8:02/8:03 8:15/8:17 8:27/8:29 8:38/8:39 8:49/8:57 9:08/9:09 9:17/9:18 9:26/9:27 9:38/9:39 9:50/9:51 9:58/9:59 10:06/10:15 10:20/10:21 10:27/10:28 10:31/10:32 10:36/10:37 10:40/10:41 10:47
+T Karaliaučius – Klaipėda – Liepoja|p. 311
+@ Karaliaučius;Sovietskas;Pagėgiai;Stoniškiai;Šilutė;Rimkai;Klaipėda;Kretinga;Darbėnai;Medininkai;Skuodas;Priekulė (Latvija);Liepoja
+670 *: 6:13 8:36/9:04 9:11/9:12 9:24/9:32 9:52/9:53 10:28/10:29 10:39/10:44 11:10/11:15 11:27/11:29 11:44/11:57 12:10/12:11 12:31/12:49 13:40
+T Liepoja – Klaipėda – Karaliaučius|p. 311
+@ Liepoja;Priekulė (Latvija);Skuodas;Darbėnai;Kretinga;Klaipėda;Rimkai;Šilutė;Stoniškiai;Pagėgiai;Sovietskas;Karaliaučius
+669 *: 19:10 19:58/20:07 20:26/20:33 21:00/21:05 21:17/21:27 21:50/21:58 22:08/22:17 22:54/22:55 23:14/23:16 23:27/23:28 23:35/23:40 1:53
+T Vilnius – Šiauliai – Mažeikiai|p. 312
+@ Vilnius;Vievis;Kaišiadorys;Livintai;Gaižiūnai;Jonava;Žeimiai;Slikiai;Kėdainiai;Dotnuva;Gudžiūnai;Baisogala;Gimbogala;Linkaičiai;Radviliškis;Šilėnai;Šiauliai;Toliočiai;Kužiai;Papilė;Akmenė;Viekšniai;Mažeikiai
+671: 18:00 18:37/18:38 19:05/19:07 19:19/19:20 19:32/19:33 19:42/19:45 19:56/19:59 20:09/20:10 20:22/20:35 20:48/20:49 21:03/21:04 21:17/21:18 21:35/21:36 21:45/21:46 21:54/22:04 22:16/22:17 22:28/22:50 22:59/23:00 23:08/23:09 23:42/23:43 23:53/23:55 0:08/0:09 0:23
+T Mažeikiai – Šiauliai – Vilnius|p. 312
+@ Mažeikiai;Viekšniai;Akmenė;Papilė;Kuršėnai;Kužiai;Toliočiai;Šiauliai;Šilėnai;Radviliškis;Gimbogala;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Slikiai;Žeimiai;Jonava;Gaižiūnai;Livintai;Kaišiadorys;Vievis;Lentvaris;Vilnius
+672: 3:15 3:28/3:29 3:42/3:44 3:55/3:56 4:13/4:14 4:29/4:30 4:38/4:39 4:49/5:09 5:19/5:20 5:32/5:42 5:56/5:57 6:11/6:12 6:24/6:25 6:41/6:42 6:55/6:57 7:09/7:10 7:20/7:21 7:32/7:34 7:43/7:44 7:58/7:59 8:13/8:15 8:40/8:41 9:05/9:06 9:30
+T Karaliaučius – Šiauliai – Ryga|p. 314
+@ Karaliaučius;Černiachovskas;Sovietskas;Pagėgiai;Geniai;Lauksargiai;Tauragė;Batakiai;Varlaukis;Viduklė;Šienlaukis;Lyduvėnai;Tytuvėnai;Čiuteliai;Jonaitiškiai;Šilėnai;Šiauliai;Meškuičiai;Joniškis;Šarkiai;Jelgava;Ryga
+674 *: 22:36 0:25/0:35 1:44/1:57 2:07/2:09 2:22/2:23 2:35/2:36 2:47/2:50 3:06/3:07 3:18/3:19 3:33/3:37 3:52/3:53 4:03/4:04 4:16/4:17 4:40/4:41 4:50/4:51 5:00/5:01 5:12/5:23 5:52/5:54 6:12/6:17 6:28/6:29 7:13/7:30 8:09
+T Ryga – Šiauliai – Karaliaučius|p. 314
+@ Ryga;Jelgava;Šarkiai;Joniškis;Meškuičiai;Šiauliai;Šilėnai;Jonaitiškiai;Čiuteliai;Tytuvėnai;Lyduvėnai;Šienlaukis;Viduklė;Varlaukis;Batakiai;Tauragė;Lauksargiai;Geniai;Pagėgiai;Sovietskas;Černiachovskas;Karaliaučius
+673 *: 23:11 23:50/0:05 0:45/0:46 1:00/1:03 1:22/1:23 1:50/2:01 2:11/2:12 2:21/2:22 2:30/2:31 2:50/2:51 3:03/3:04 3:18/3:19 3:34/3:35 3:47/3:48 3:58/3:59 4:15/4:21 4:31/4:32 4:42/4:43 4:56/4:58 5:08/5:18 6:29/6:40 8:20
+T Radviliškis – Šiauliai – Klaipėda|p. 316
+@ Radviliškis;Durpynas;Kutiškiai;Mankiškiai;Šilėnai;Zokniai;Šiauliai;Toliočiai;Kužiai;Pavenčiai;Raudėnai;Tryškiai;Dūseikiai;Telšiai;Lieplaukė;Tarvainiai;Plungė;Šateikiai;Kūlupėnai;Kretinga;Kretingalė;Giruliai;Klaipėda
+675: 7:35 7:39/7:40 7:43/7:44 7:48/7:49 7:52/7:53 7:59/8:00 8:05/8:10 8:18/8:19 8:26/8:27 8:37/8:38 8:49/8:50 8:58/8:59 9:07/9:11 9:22/9:24 9:34/9:35 9:44/9:45 9:53/9:55 10:07/10:08 10:17/10:18 10:36/10:37 10:45/10:46 10:54/10:55 11:05
+T Klaipėda – Šiauliai – Radviliškis|p. 316
+@ Klaipėda;Giruliai;Kretingalė;Kretinga;Kūlupėnai;Šateikiai;Plungė;Tarvainiai;Lieplaukė;Telšiai;Dūseikiai;Tryškiai;Raudėnai;Pavenčiai;Kužiai;Toliočiai;Šiauliai;Zokniai;Šilėnai;Mankiškiai;Kutiškiai;Durpynas;Radviliškis
+676: 17:50 18:00/18:01 18:11/18:12 18:21/18:23 18:38/18:39 18:51/18:52 19:04/19:12 19:22/19:23 19:32/19:33 19:43/19:55 20:06/20:07 20:15/20:16 20:24/20:25 20:36/20:37 20:48/20:49 20:56/20:57 21:04/21:10 21:15/21:16 21:21/21:22 21:26/21:27 21:30/21:31 21:35/21:36 21:42
+T Daugpilis – Panevėžys – Šiauliai|p. 317
+@ Daugpilis;Eglainė;Šapeliai;Obeliai;Rokiškis;Tindžiuliai;Panemunėlis;Kepuriškis;Skapiškis;Kupiškis;Radžiūnai;Subačius;Bygailiai;Karsakiškis;Panevėžys;Gustonys;Laba;Šeduva;Linkaičiai;Radviliškis;Durpynas;Kutiškiai;Mankiškiai;Šilėnai;Zokniai;Šiauliai
+677: 16:40 17:20/17:25 17:32/17:35 17:45/17:47 17:58/18:02 18:11/18:12 18:18/18:19 18:25/18:26 18:33/18:39 18:49/18:50 18:58/18:59 19:07/19:08 19:14/19:15 19:22/19:23 19:33/19:35 19:45/19:46 20:01/20:05 20:13/20:15 20:28/20:29 20:37/20:40 20:44/20:45 20:48/20:49 20:52/20:53 20:56/20:57 21:02/21:03 21:08
+T Šiauliai – Panevėžys – Daugpilis|p. 317
+@ Šiauliai;Zokniai;Šilėnai;Mankiškiai;Kutiškiai;Durpynas;Radviliškis;Linkaičiai;Šeduva;Laba;Gustonys;Panevėžys;Karsakiškis;Bygailiai;Subačius;Radžiūnai;Kupiškis;Skapiškis;Kepuriškis;Panemunėlis;Tindžiuliai;Rokiškis;Obeliai;Šapeliai;Eglainė;Daugpilis
+678: 6:50 6:55/6:56 7:01/7:02 7:06/7:07 7:10/7:11 7:15/7:16 7:22/7:27 7:34/7:35 7:45/7:50 7:58/7:59 8:13/8:15 8:24/8:26 8:36/8:37 8:44/8:45 8:51/8:52 9:00/9:01 9:09/9:11 9:22/9:24 9:31/9:32 9:38/9:39 9:45/9:46 9:53/10:06 10:19/10:21 10:31/10:32 10:40/10:42 11:20
+T Ryga – Klaipėda|p. 319
+@ Ryga;Olaine;Jelgava;Viesturi;Dorupe;Glūda;Krimūnas;Auri;Apgulde;Penkule;Bēne;Auce;Vadakste;Reņģe;Laižuva;Mažeikiai;Venta;Lūšė;Vaiņode;Elkuzeme;Priekulė (Latvija);Purmsāti;Kalēti;Skuodas;Medininkai;Darbėnai;Kretinga;Kretingalė;Kalotė;Giruliai;Klaipėda
+681: 23:23 23:45/23:48 0:08/0:13 0:24/0:25 0:30/0:31 0:36/0:37 0:45/0:46 0:53/0:54 1:00/1:01 1:08/1:09 1:18/1:19 1:31/1:32 1:44/1:45 1:52/1:54 2:01/2:02 2:16/2:26 2:36/2:38 2:50/2:52 3:07/3:12 3:20/3:21 3:32/3:35 3:43/3:44 3:52/3:53 4:02/4:05 4:20/4:21 4:36/4:38 4:52/4:58 5:06/5:07 5:14/5:15 5:19/5:20 5:30
+T Klaipėda – Ryga|p. 319
+@ Klaipėda;Giruliai;Kretingalė;Kretinga;Darbėnai;Medininkai;Skuodas;Kalēti;Purmsāti;Priekulė (Latvija);Vaiņode;Lūšė;Venta;Mažeikiai;Laižuva;Reņģe;Vadakste;Auce;Bēne;Penkule;Apgulde;Auri;Krimūnas;Glūda;Jelgava;Olaine;Ryga
+682: 12:15 12:25/12:27 12:37/12:38 12:47/12:51 13:03/13:04 13:20/13:21 13:36/13:38 13:46/13:47 13:57/13:58 14:07/14:09 14:27/14:29 14:45/14:46 14:57/14:58 15:08/15:13 15:29/15:30 15:36/15:37 15:43/15:45 15:58/15:59 16:10/16:11 16:19/16:20 16:26/16:27 16:32/16:33 16:39/16:40 16:48/16:49 17:05/17:23 17:43/17:45 18:08
+T Karaliaučius – Šiauliai – Ryga|p. 321
+@ Karaliaučius;Sovietskas;Pagėgiai;Geniai;Lauksargiai;Tauragė;Batakiai;Viduklė;Šienlaukis;Lyduvėnai;Tytuvėnai;Čiuteliai;Jonaitiškiai;Šilėnai;Šiauliai;Joniškis;Šarkiai;Jelgava;Ryga
+684 *: 23:20 1:38/1:57 2:07/2:09 2:22/2:23 2:35/2:36 2:47/2:50 3:06/3:07 3:33/3:37 3:52/3:53 4:03/4:04 4:16/4:17 4:40/4:41 4:50/4:51 5:00/5:01 5:12/5:23 6:12/6:17 6:28/6:29 7:13/7:30 8:09
+T Ryga – Šiauliai – Karaliaučius|p. 321
+@ Ryga;Jelgava;Šarkiai;Joniškis;Šiauliai;Šilėnai;Jonaitiškiai;Čiuteliai;Tytuvėnai;Lyduvėnai;Šienlaukis;Viduklė;Batakiai;Tauragė;Lauksargiai;Geniai;Pagėgiai;Sovietskas;Karaliaučius
+683 *: 23:11 23:50/0:05 0:45/0:46 1:00/1:03 1:50/2:01 2:11/2:12 2:21/2:22 2:30/2:31 2:50/2:51 3:03/3:04 3:18/3:19 3:34/3:35 3:58/3:59 4:15/4:21 4:31/4:32 4:42/4:43 4:56/4:58 5:08/5:18 7:32
+T Šiauliai – Černiachovskas|p. 325
+@ Šiauliai;Zokniai;Šilėnai;Mankiškiai;Jonaitiškiai;Čiuteliai;Sidariai;Užpelkiai;Tytuvėnai;Lyduvėnai;Šienlaukis;Viduklė;Varlaukis;Lybiškė;Bernotiškė;Tauragė;Požerūnai;Lauksargiai;Kamščiai;Geniai;Gudai;Pagėgiai;Sovietskas;Černiachovskas
+688: 6:25 6:30/6:31 6:37/6:38 6:42/6:43 6:48/6:49 6:56/6:57 7:01/7:02 7:08/7:09 7:19/7:20 7:29/7:30 7:42/7:43 7:56/7:57 8:08/8:09 8:13/8:14 8:29/8:30 8:39/8:41 8:46/8:47 8:53/8:54 9:01/9:02 9:07/9:08 9:15/9:16 9:23/9:25 9:32/9:34 10:43
+T Černiachovskas – Šiauliai|p. 325
+@ Černiachovskas;Sovietskas;Pagėgiai;Gudai;Geniai;Kamščiai;Lauksargiai;Požerūnai;Tauragė;Bernotiškė;Lybiškė;Varlaukis;Viduklė;Šienlaukis;Lyduvėnai;Tytuvėnai;Užpelkiai;Sidariai;Čiuteliai;Jonaitiškiai;Mankiškiai;Šilėnai;Sodai;Zokniai;Šiauliai
+687: 17:29 18:36/18:38 18:45/18:46 18:53/18:54 19:00/19:01 19:06/19:07 19:13/19:15 19:20/19:21 19:26/19:28 19:36/19:37 19:51/19:52 19:57/19:58 20:10/20:11 20:24/20:25 20:33/20:34 20:43/20:44 20:55/20:56 21:02/21:03 21:10/21:11 21:18/21:19 21:24/21:25 21:28/21:31 21:34/21:35 21:39/21:40 21:45
+T Vitebskas – Vilnius|p. 328
+@ Vitebskas;Polockas;Postavai;Adutiškis;Kamaika;Razlogai;Lentupis;Maslenikai;Peskariškės;Rudnia;Geledinė;Zalavas;Pavoverė;Pabradė;Skersabaliai;Bezdonys;Naujoji Vilnia;Vilnius
+690: 20:44 23:14/23:43 5:47/5:58 6:33/6:38 6:46/6:47 6:58/6:59 7:15/7:23 7:32/7:33 7:39/7:40 7:49/7:50 8:00/8:01 8:10/8:11 8:21/8:22 8:32/8:34 8:51/8:53 9:01/9:03 9:18/9:24 9:37
+T Vilnius – Vitebskas|p. 328
+@ Vilnius;Naujoji Vilnia;Mickūnai;Bezdonys;Skersabaliai;Santaka;Pabradė;Pavoverė;Zalavas;Geledinė;Rudnia;Peskariškės;Maslenikai;Lentupis;Razlogai;Kamaika;Adutiškis;Postavai;Polockas;Vitebskas
+689: 18:22 18:35/18:37 18:45/18:46 18:54/18:56 19:05/19:07 19:14/19:15 19:28/19:33 19:43/19:44 19:54/19:55 20:04/20:05 20:14/20:15 20:24/20:25 20:32/20:33 20:43/20:53 21:05/21:06 21:16/21:17 21:28/21:38 22:13/22:25 4:33/5:00 7:17
+T Klaipėda – Skuodas|p. 372
+@ Klaipėda;Giruliai;Kalotė;Kretingalė;Bajorai;Kretinga;Tūbausiai;Darbėnai;Nausėdai;Medininkai;Paluknė;Skuodas
+6574: 8:15 8:26/8:28 8:33/8:34 8:40/8:41 8:48/8:49 8:52/8:54 9:01/9:02 9:08/9:09 9:19/9:20 9:26/9:32 9:41/9:42 9:48
+T Skuodas – Klaipėda|p. 372
+@ Skuodas;Paluknė;Medininkai;Nausėdai;Darbėnai;Tūbausiai;Kretinga;Bajorai;Kretingalė;Kalotė;Giruliai;Klaipėda
+6575: 10:00 10:06/10:07 10:17/10:18 10:24/10:25 10:35/10:36 10:42/10:43 10:51/10:55 10:58/10:59 11:05/11:07 11:13/11:14 11:18/11:19 11:30
+T Klaipėda – Skuodas|p. 372
+@ Klaipėda;Pauostis;Giruliai;Kalotė;Kretingalė;Bajorai;Kretinga;Tūbausiai;Darbėnai;Nausėdai;Medininkai;Paluknė;Skuodas
+6580: 20:10 20:16/20:17 20:21/20:23 20:27/20:28 20:34/20:35 20:42/20:43 20:46/20:48 20:55/20:56 21:01/21:03 21:12/21:13 21:19/21:20 21:29/21:30 21:36
+T Skuodas – Klaipėda|p. 372
+@ Skuodas;Paluknė;Medininkai;Nausėdai;Darbėnai;Tūbausiai;Kretinga;Bajorai;Kretingalė;Kalotė;Giruliai;Klaipėda
+6581: 21:50 21:56/21:57 22:05/22:07 22:12/22:13 22:23/22:24 22:30/22:31 22:38/22:39 22:42/22:43 22:49/22:50 22:56/22:57 23:01/23:02 23:12
+T Klaipėda – Šilutė|p. 373
+@ Klaipėda;Šilutė
+5401: 5:00 5:45
+T Šilutė – Klaipėda|p. 373
+@ Šilutė;Vilkyčiai;Priekulė;Klaipėda
+6590: 5:55 6:19/6:21 6:28/6:29 6:52
+T Klaipėda – Šilutė|p. 373
+@ Klaipėda;Rimkai;Priekulė;Vilkyčiai;Plikuriai;Kukorai;Šilutė
+6593: 16:07 16:17/16:18 16:29/16:31 16:38/16:40 16:42/16:43 16:48/16:49 17:04
+T Šilutė – Klaipėda|p. 373
+@ Šilutė;Kukorai;Plikuriai;Vilkyčiai;Priekulė;Rimkai;Klaipėda
+6594: 17:15 17:27/17:28 17:33/17:34 17:40/17:41 17:49/17:50 18:02/18:03 18:13
+T Klaipėda – Sovietskas|p. 374
+@ Klaipėda;Rimkai;Priekulė;Vilkyčiai;Plikuriai;Kukorai;Šilutė;Juknaičiai;Usėnai;Stoniškiai;Žirgynas;Anužiai;Pagėgiai;Sovietskas
+6591: 8:05 8:15/8:17 8:29/8:30 8:39/8:40 8:43/8:44 8:48/8:49 9:04/9:05 9:13/9:14 9:23/9:24 9:28/9:30 9:35/9:36 9:39/9:40 9:46/9:48 9:55
+T Sovietskas – Klaipėda|p. 374
+@ Sovietskas;Pagėgiai;Anužiai;Žirgynas;Stoniškiai;Usėnai;Juknaičiai;Šilutė;Kukorai;Vilkyčiai;Priekulė;Rimkai;Klaipėda
+6592: 10:05 10:12/10:14 10:19/10:20 10:23/10:24 10:29/10:30 10:34/10:35 10:44/10:45 10:54/10:55 11:07/11:08 11:20/11:21 11:30/11:31 11:43/11:44 11:54
+T Klaipėda – Sovietskas|p. 374
+@ Klaipėda;Rimkai;Priekulė;Vilkyčiai;Plikuriai;Šilutė;Juknaičiai;Usėnai;Stoniškiai;Žirgynas;Anužiai;Pagėgiai;Sovietskas
+6595: 18:20 18:30/18:31 18:42/18:44 18:51/18:53 18:55/18:56 19:17/19:18 19:26/19:27 19:36/19:37 19:41/19:43 19:48/19:49 19:52/19:53 19:58/20:00 20:07
+T Sovietskas – Klaipėda|p. 374
+@ Sovietskas;Pagėgiai;Žirgynas;Stoniškiai;Usėnai;Šilutė;Plikuriai;Vilkyčiai;Priekulė;Rimkai;Klaipėda
+6596: 20:30 20:37/20:38 20:47/20:48 20:54/20:55 20:59/21:00 21:20/21:22 21:40/21:41 21:47/21:48 21:57/21:58 22:10/22:12 22:22
+T Radviliškis – Šiauliai – Mažeikiai|p. 375
+@ Radviliškis;Durpynas;Kutiškiai;Mankiškiai;Šilėnai;Sodai;Zokniai;Šiauliai;Toliočiai;Kužiai;Kuršėnai;Papilė;Akmenė;Viekšniai;Mažeikiai
+6701: 6:26 6:30/6:31 6:34/6:35 6:39/6:40 6:43/6:44 6:47/6:48 6:52/6:53 6:58/7:10 7:18/7:19 7:26/7:27 7:42/7:44 8:04/8:05 8:14/8:16 8:28/8:29 8:42
+T Mažeikiai – Šiauliai – Radviliškis|p. 375
+@ Mažeikiai;Viekšniai;Akmenė;Papilė;Kuršėnai;Kužiai;Šiauliai;Zokniai;Šilėnai;Mankiškiai;Kutiškiai;Durpynas;Radviliškis
+6702: 9:00 9:14/9:15 9:26/9:28 9:38/9:39 9:58/9:59 10:13/10:14 10:29/10:35 10:40/10:41 10:47/10:48 10:51/10:52 10:56/10:57 11:00/11:01 11:07
+T Radviliškis – Šiauliai – Mažeikiai|p. 375
+@ Radviliškis;Durpynas;Kutiškiai;Mankiškiai;Šilėnai;Sodai;Zokniai;Šiauliai;Toliočiai;Kužiai;Kuršėnai;Papilė;Viekšniai;Mažeikiai
+6703: 16:26 16:30/16:31 16:34/16:35 16:39/16:40 16:43/16:44 16:47/16:48 16:52/16:53 16:58/17:08 17:16/17:17 17:24/17:25 17:39/17:40 17:56/17:57 18:20/18:21 18:34
+T Mažeikiai – Šiauliai – Radviliškis|p. 375
+@ Mažeikiai;Viekšniai;Akmenė;Papilė;Kuršėnai;Kužiai;Toliočiai;Šiauliai;Zokniai;Sodai;Šilėnai;Mankiškiai;Kutiškiai;Durpynas;Radviliškis
+6704: 18:50 19:04/19:05 19:16/19:17 19:27/19:28 19:46/19:47 20:01/20:02 20:09/20:10 20:17/20:20 20:25/20:26 20:30/20:31 20:34/20:35 20:38/20:39 20:43/20:44 20:47/20:48 20:55
+T Klaipėda – Mažeikiai|p. 376
+@ Klaipėda;Giruliai;Kalotė;Kretingalė;Bajorai;Kretinga;Tūbausiai;Darbėnai;Nausėdai;Medininkai;Paluknė;Skuodas;Kalēti;Purmsāti;Priekulė (Latvija);Elkuzeme;Vaiņode;Lūšė;Venta;Mažeikiai
+6202: 17:25 17:34/17:38 17:43/17:44 17:50/17:52 17:57/17:58 18:02/18:07 18:14/18:15 18:21/18:22 18:32/18:33 18:39/18:40 18:49/18:50 18:56/18:58 19:05/19:06 19:13/19:14 19:21/19:23 19:34/19:35 19:43/19:44 20:04/20:05 20:17/20:18 20:30
+T Mažeikiai – Klaipėda|p. 376
+@ Mažeikiai;Venta;Lūšė;Vaiņode;Elkuzeme;Priekulė (Latvija);Purmsāti;Kalēti;Skuodas;Paluknė;Medininkai;Nausėdai;Darbėnai;Tūbausiai;Kretinga;Bajorai;Kretingalė;Kalotė;Giruliai;Klaipėda
+6201: 5:50 6:02/6:03 6:15/6:16 6:34/6:35 6:43/6:44 6:54/7:02 7:09/7:10 7:17/7:18 7:25/7:30 7:36/7:37 7:46/7:47 7:53/7:54 8:04/8:10 8:16/8:17 8:27/8:32 8:35/8:36 8:42/8:43 8:49/8:50 8:54/8:55 9:05
+T Ryga – Mažeikiai|p. 377
+@ Ryga;Torņakalns;Baloži;Olaine;Dalbe;Cena;Jelgava;Viesturi;Dorupe;Glūda;Krimūnas;Auri;Apgulde;Penkule;Bēne;Auce;Avīkne;Vadakste;Reņģe;Laižuva;Mažeikiai
+6887: 18:57 19:02/19:03 19:14/19:16 19:23/19:25 19:30/19:32 19:36/19:37 19:50/19:55 20:09/20:10 20:14/20:15 20:19/20:20 20:27/20:28 20:34/20:35 20:40/20:41 20:47/20:48 20:55/20:56 21:06/21:07 21:14/21:15 21:21/21:22 21:28/21:29 21:35/21:36 21:48
+T Mažeikiai – Ryga|p. 377
+@ Mažeikiai;Laižuva;Reņģe;Vadakste;Avīkne;Auce;Bēne;Penkule;Apgulde;Auri;Krimūnas;Glūda;Dorupe;Viesturi;Jelgava;Cena;Dalbe;Olaine;Baloži;Torņakalns;Ryga
+6882: 4:50 5:04/5:05 5:11/5:12 5:18/5:19 5:25/5:26 5:33/5:34 5:44/5:45 5:52/5:53 5:59/6:00 6:05/6:06 6:11/6:12 6:19/6:20 6:24/6:25 6:29/6:30 6:43/6:47 7:01/7:03 7:07/7:08 7:14/7:16 7:26/7:27 7:40/7:42 7:46
+T Panevėžys – Biržai|p. 382
+@ Panevėžys;Bernatoniai;Skaistgiriai;Medikoniai;Mikoliškis;Pušalotas;Vaitkūnai;Joniškėlis;Migoniai;Pasvalys;Pajiešmeniai;Kraštai;Gulbinai;Daudžgiriai;Biržai
+954: 6:20 6:35/6:36 6:50/7:01 7:07/7:08 7:15/7:16 7:30/7:31 7:44/7:45 8:00/8:13 8:31/8:32 8:48/8:49 9:15/9:16 9:25/9:26 9:38/9:39 9:49/9:50 10:04
+T Biržai – Panevėžys|p. 382
+@ Biržai;Daudžgiriai;Gulbinai;Kraštai;Pajiešmeniai;Pasvalys;Migoniai;Joniškėlis;Vaitkūnai;Pušalotas;Mikoliškis;Medikoniai;Skaistgiriai;Bernatoniai;Panevėžys
+955: 17:08 17:22/17:23 17:35/17:36 17:46/17:47 18:06/18:07 18:20/18:21 18:39/18:40 18:59/19:20 19:35/19:36 19:49/19:50 19:57/19:58 20:04/20:05 20:19/20:20 20:36/20:37 20:50
+T Panevėžys – Joniškėlis|p. 382
+@ Panevėžys;Bernatoniai;Skaistgiriai;Medikoniai;Mikoliškis;Pušalotas;Vaitkūnai;Joniškėlis
+956: 17:10 17:26/17:27 17:43/17:44 17:58/17:59 18:05/18:06 18:15/18:16 18:27/18:28 18:47
+T Panevėžys – Joniškėlis|p. 383
+@ Panevėžys;Bernatoniai;Skaistgiriai;Medikoniai;Mikoliškis;Pušalotas;Vaitkūnai;Joniškėlis
+958: 4:12 4:28/4:29 4:45/4:46 5:00/5:01 5:07/5:08 5:15/5:16 5:29/5:30 5:45
+T Joniškėlis – Panevėžys|p. 383
+@ Joniškėlis;Vaitkūnai;Pušalotas;Mikoliškis;Medikoniai;Skaistgiriai;Bernatoniai;Panevėžys
+959: 6:00 6:15/6:16 6:29/6:30 6:36/6:37 6:43/6:44 6:58/6:59 7:15/7:16 7:33
+T Panevėžys – Anykščiai|p. 383
+@ Panevėžys;Taruškos;Raguvėlė;Surdegis;Vašuokėnai;Troškūnai;Pagojis;Anykščiai
+967 67: 8:40 9:09/9:10 9:37/9:38 9:52/9:53 10:06/10:07 10:19/10:20 10:45/10:46 10:59
+T Anykščiai – Panevėžys|p. 383
+@ Anykščiai;Pagojis;Troškūnai;Vašuokėnai;Surdegis;Raguvėlė;Taruškos;Panevėžys
+968 67: 17:15 17:32/17:33 17:57/17:58 18:11/18:12 18:26/18:27 18:36/18:37 19:07/19:08 19:30

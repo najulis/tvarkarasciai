@@ -1,0 +1,25 @@
+Y 1870
+S <a href="https://periodika.lv/viewerOpener?id=73347569&isArticle=true">„Libausche Zeitung“ (Liepoja), 1870 m. gegužės 26 d.; laikas – vietinis; didžiosios stotys, tarpinių laikų laikraštyje nėra|Libausche Zeitung (Libau), 26 May 1870 (O.S.); local time; main stations only, no intermediate times printed</a>
+T Ryga – Daugpilis – Virbalis|p. 1
+@ Ryga;Daugpilis;Vilnius;Kaunas;Virbalis
+–: 9:00 15:12/17:30 – – 6:50
+S <a href="https://periodika.lv/viewerOpener?id=44387393&isArticle=true">Laikraštis „Rigasche Börsen- und Handels-Zeitung“ (Ryga), 1870 m. birželio 13 d.; laikas – vietinis; didžiosios stotys, tarpinių laikų laikraštyje nėra|Rigasche Börsen- und Handels-Zeitung newspaper (Riga), 13 June 1870 (O.S.); local time; main stations only, no intermediate times printed</a>
+T Ryga – Daugpilis|p. 3
+@ Ryga;Daugpilis
+–: 18:00 0:12
+T Daugpilis – Ryga|p. 3
+@ Daugpilis;Ryga
+–: 5:10 11:00
+–: 17:40 23:30
+T Ryga – Jelgava|p. 3
+@ Ryga;Jelgava
+–: 8:45 10:00
+–: 14:00 15:00
+–: 18:00 19:15
+–: 22:15 23:15
+T Jelgava – Ryga|p. 3
+@ Jelgava;Ryga
+–: 7:00 8:00
+–: 11:45 13:00
+–: 16:00 17:00
+–: 20:15 21:30

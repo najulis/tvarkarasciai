@@ -1,0 +1,17 @@
+Y 1862
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">1862 m. rusiškas kalendorius, vasaros tvarkaraštis; laikas – kiekvienos stoties vietinis|Russian calendar for 1862, summer timetable; each station in its own local time</a>
+T Kaunas – Eitkūnai|p. 265
+@ Kaunas;Mauručiai;Kazlų Rūda;Pilviškiai;Vilkaviškis;Virbalis;Eitkūnai
+–: 5:40 6:16 6:54 7:33 7:57 8:29 9:00
+T Kaunas – Eitkūnai|p. 265
+@ Kaunas;Mauručiai;Kazlų Rūda;Pilviškiai;Vilkaviškis;Virbalis;Eitkūnai
+–: 15:00 15:35 16:12 16:50 17:12 17:45 18:10
+T Eitkūnai – Kaunas|p. 265
+@ Eitkūnai;Virbalis;Vilkaviškis;Pilviškiai;Kazlų Rūda;Mauručiai;Kaunas
+–: 9:32 11:00 11:32 11:58 12:33 13:10 13:45
+T Eitkūnai – Kaunas|p. 265
+@ Eitkūnai;Virbalis;Vilkaviškis;Pilviškiai;Kazlų Rūda;Mauručiai;Kaunas
+–: 19:15 20:50 21:22 21:48 22:23 23:06 23:35
+T Eitkūnai – Berlynas|p. 266
+@ Eitkūnai;Berlynas
+–: 10:17 5:15

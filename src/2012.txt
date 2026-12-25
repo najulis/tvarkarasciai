@@ -1,0 +1,37 @@
+Y 2012
+S <a href="https://web.archive.org/web/20120603201233/http://www.seat61.com/Lithuania.htm">seat61.com (web.archive.org)</a>
+T Vilnius – Kaunas|1
+@ Vilnius;Kaunas
+–: 11:25 12:36
+T Kaunas – Šeštokai|1
+@ Kaunas;Šeštokai
+–: 13:00 14:40
+T Šeštokai – Varšuva|1
+@ Šeštokai;Varšuva
+–: 15:02 20:20
+T Varšuva – Šeštokai|1
+@ Varšuva;Šeštokai
+–: 7:25 14:47
+T Šeštokai – Kaunas|1
+@ Šeštokai;Kaunas
+–: 15:05 16:37
+T Kaunas – Vilnius|1
+@ Kaunas;Vilnius
+–: 16:52 18:31
+T Daugpilis – Ryga|1
+@ Daugpilis;Ryga
+–: 6:15 9:12
+S <a href="https://www.miestai.net/forumas/forum/bendrosios-diskusijos/infrastrukt%C5%ABra-ir-pramon%C4%97/b%C4%97ginis-transportas/11423-naujas-2011-met%C5%B3-keleivini%C5%B3-traukini%C5%B3-eismo-tvarkara%C5%A1tis">Vilniaus ir Kauno traukinių laikai pagal miestai.net forumą, 2012 m. pavasaris|Vilnius–Kaunas times quoted on the miestai.net forum, spring 2012</a>
+T Naujoji Vilnia – Vilnius – Kaunas|
+@ Naujoji Vilnia;Vilnius;Kaunas
+811: 4:00 4:30 5:30
+–: - 6:26 7:37
+T Kaunas – Vilnius|
+@ Kaunas;Vilnius
+872 123456: 4:53 6:30
+–: 21:17 22:36
+S <a href="https://www.miestai.net/forumas/forum/bendrosios-diskusijos/infrastrukt%C5%ABra-ir-pramon%C4%97/b%C4%97ginis-transportas/14405-naujas-2013-2014-m-keleivini%C5%B3-traukini%C5%B3-tvarkara%C5%A1tis">Kauno ir Vilniaus traukinių laikai pagal miestai.net forumą, 2012–2013 m. tvarkaraštis|Kaunas–Vilnius times quoted on the miestai.net forum, 2012–2013 timetable</a>
+T Kaunas – Vilnius|
+@ Kaunas;Vilnius
+886: 17:10 19:00
+820: 17:54 19:09

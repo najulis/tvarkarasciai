@@ -1,0 +1,389 @@
+Y 1936
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&tab=2429">Lenkijos geležinkelių tvarkaraštis: Vilniaus kraštas, 1936 m. vasara|Polish State Railways timetable: Vilnius region, summer 1936</a>
+T Vilnius – Zaviasai|p. 280, 284
+@ Vilnius;Paneriai;Lentvaris;Kariotiškės;Rykantai;Zaviasai
+1422 7: 0:15 0:26 0:37/0:38 0:45 0:53 0:58
+T Vilnius – Gardinas|p. 280
+@ Vilnius;Paneriai;Lentvaris;Šklėriai;Rūdiškės;Valkininkai;Varėna;Marcinkonys;Porečjė;Rybnica;Gardinas
+740: 4:32 4:43 4:54/4:55 5:12 5:20 5:40 6:01 6:22 6:49/6:50 7:01 7:22
+T Vilnius – Lentvaris|p. 280
+@ Vilnius;Paneriai;Lentvaris
+1712: 12:10 12:22 12:33
+T Vilnius – Rūdiškės|p. 280
+@ Vilnius;Paneriai;Lentvaris;Šklėriai;Rūdiškės
+1714: 13:52 14:03 14:14/14:16 14:34 14:42
+T Vilnius – Rūdiškės|p. 280
+@ Vilnius;Paneriai;Lentvaris;Šklėriai;Rūdiškės
+1716: 16:10 16:22 16:33/16:35 16:52 16:59
+T Vilnius – Gardinas|p. 280
+@ Vilnius;Paneriai;Lentvaris;Šklėriai;Rūdiškės;Valkininkai;Varėna;Marcinkonys;Porečjė;Rybnica;Gardinas
+742: 17:15 17:26 17:37/17:38 17:55 18:03 18:23 18:44 19:05 19:32/19:33 19:44 20:05
+T Vilnius – Lentvaris|p. 280
+@ Vilnius;Paneriai;Lentvaris
+1718: 18:30 18:41 18:52
+T Vilnius – Varšuva|p. 280, 281
+@ Vilnius;Paneriai;Lentvaris;Šklėriai;Rūdiškės;Valkininkai;Varėna;Marcinkonys;Porečjė;Rybnica;Gardinas;Balstogė;Varšuva
+716: 23:40 23:54 0:05/0:06 0:24 0:32 0:50 1:12 1:33 2:00/2:03 2:14 2:34/2:42 4:21/4:34 8:07
+T Talinas – Varšuva|p. 280, 281, 303
+@ Talinas;Ryga;Daugpilis;Zemgalė;Turmantas;Dūkštas;Ignalina;Švenčionėliai;Pažeimenė;Pabradė;Bezdonys;Naujoji Vilnia;Vilnius;Lentvaris;Šklėriai;Rūdiškės;Valkininkai;Varėna;Marcinkonys;Porečjė;Rybnica;Gardinas;Balstogė;Varšuva
+712: 16:00 0:35 5:08 5:38/6:08 5:13/5:33 5:57/6:00 6:26 6:45/6:50 7:07 7:16/7:17 7:41 7:56/7:57 8:08/8:23 8:44/8:45 9:01 9:09 9:27 9:47 10:08 10:33/10:45 10:56 11:15/11:21 12:57/13:05 16:19
+T Talinas – Varšuva|p. 280, 281, 303
+@ Talinas;Ryga;Daugpilis;Zemgalė;Turmantas;Dūkštas;Ignalina;Švenčionėliai;Pažeimenė;Pabradė;Naujoji Vilnia;Vilnius;Porečjė;Gardinas;Balstogė;Varšuva
+706: 18:30 7:45 12:40 13:20/13:47 12:52/13:09 13:32/13:33 13:58 14:16/14:17 14:32 14:41/14:42 15:18 15:28/15:40 17:15 17:40/17:48 18:58/19:08 21:38
+T Talinas – Varšuva|p. 280, 281, 303
+@ Talinas;Ryga;Daugpilis;Zemgalė;Turmantas;Dūkštas;Ignalina;Švenčionėliai;Pažeimenė;Pabradė;Santaka;Bezdonys;Naujoji Vilnia;Vilnius;Lentvaris;Rūdiškės;Varėna;Marcinkonys;Porečjė;Gardinas;Balstogė;Varšuva
+714: 23:30 15:00 19:32 20:07/20:30 19:35/19:53 20:17/20:20 20:46 21:06/21:10 21:27 21:36/21:38 21:54 22:11 22:27/22:28 22:40/22:55 23:17/23:18 23:39 0:21 0:41 1:05/1:13 1:42/1:50 3:24/3:45 6:45
+T Porečjė – Druskininkai|p. 282
+@ Porečjė;Druskininkai
+1611 *: 5:35 5:57
+T Porečjė – Druskininkai|p. 282
+@ Porečjė;Druskininkai
+1613 *: 9:15 9:37
+T Porečjė – Druskininkai|p. 282
+@ Porečjė;Druskininkai
+1615: 10:50 11:12
+T Porečjė – Druskininkai|p. 282
+@ Porečjė;Druskininkai
+1617: 15:03 15:25
+T Porečjė – Druskininkai|p. 282
+@ Porečjė;Druskininkai
+1619 *: 17:25 17:47
+T Porečjė – Druskininkai|p. 282
+@ Porečjė;Druskininkai
+1621: 21:33 21:55
+T Druskininkai – Porečjė|p. 282
+@ Druskininkai;Porečjė
+1622: 0:30 0:55
+T Druskininkai – Porečjė|p. 282
+@ Druskininkai;Porečjė
+1612: 6:17 6:42
+T Druskininkai – Porečjė|p. 282
+@ Druskininkai;Porečjė
+1614 *: 10:04 10:28
+T Druskininkai – Porečjė|p. 282
+@ Druskininkai;Porečjė
+1616: 14:15 14:39
+T Druskininkai – Porečjė|p. 282
+@ Druskininkai;Porečjė
+1618 *: 16:40 17:05
+T Druskininkai – Porečjė|p. 282
+@ Druskininkai;Porečjė
+1620 *: 19:00 19:25
+T Vilnius – Zaviasai|p. 280, 284
+@ Vilnius;Paneriai;Lentvaris;Kariotiškės;Rykantai;Zaviasai
+1412 123456: 5:40 5:51 6:02/6:04 6:11 6:19 6:25
+T Vilnius – Zaviasai|p. 280, 284
+@ Vilnius;Paneriai;Lentvaris;Kariotiškės;Rykantai;Zaviasai
+1414 7: 8:00 8:12 8:23/8:25 8:32 8:40 8:46
+T Vilnius – Zaviasai|p. 280, 284
+@ Vilnius;Paneriai;Lentvaris;Kariotiškės;Rykantai;Zaviasai
+1416 67: 14:10 14:23 14:32/14:34 14:41 14:49 14:55
+T Vilnius – Zaviasai|p. 280, 284
+@ Vilnius;Paneriai;Lentvaris;Kariotiškės;Rykantai;Zaviasai
+1418 12345: 15:20 15:32 15:43/15:45 15:53 16:01 16:08
+T Vilnius – Zaviasai|p. 280, 284
+@ Vilnius;Paneriai;Lentvaris;Kariotiškės;Rykantai;Zaviasai
+1420: 21:00 21:11 21:22/21:24 21:31 21:39 21:45
+T Zaviasai – Vilnius|p. 279, 284
+@ Zaviasai;Rykantai;Kariotiškės;Lentvaris;Paneriai;Vilnius
+1423 7: 1:08 1:15 1:23 1:29/1:30 1:41 1:52
+T Zaviasai – Vilnius|p. 279, 284
+@ Zaviasai;Rykantai;Kariotiškės;Lentvaris;Paneriai;Vilnius
+1413 123456: 6:40 6:47 6:55 7:02/7:04 7:15 7:25
+T Zaviasai – Vilnius|p. 279, 284
+@ Zaviasai;Rykantai;Kariotiškės;Lentvaris;Paneriai;Vilnius
+1415 7: 8:59 9:07 9:15 9:22/9:24 9:35 9:45
+T Zaviasai – Vilnius|p. 279, 284
+@ Zaviasai;Rykantai;Kariotiškės;Lentvaris;Paneriai;Vilnius
+1417 67: 15:19 15:27 15:35 15:42/16:04 16:15 16:25
+T Zaviasai – Vilnius|p. 279, 284
+@ Zaviasai;Rykantai;Kariotiškės;Lentvaris;Paneriai;Vilnius
+1419 12345: 16:25 16:33 16:43 16:50/17:48 17:59 18:10
+T Zaviasai – Vilnius|p. 279, 284
+@ Zaviasai;Rykantai;Kariotiškės;Lentvaris;Paneriai;Vilnius
+1421: 22:04 22:12 22:20 22:27/22:29 22:40 22:50
+T Varšuva – Talinas|p. 278, 279, 303
+@ Varšuva;Balstogė;Gardinas;Rybnica;Porečjė;Marcinkonys;Varėna;Valkininkai;Rūdiškės;Lentvaris;Paneriai;Vilnius;Naujoji Vilnia;Bezdonys;Santaka;Pabradė;Pažeimenė;Švenčionėliai;Ignalina;Dūkštas;Turmantas;Zemgalė;Daugpilis;Ryga;Talinas
+713: 0:05 3:05/3:21 4:42/4:50 5:12 5:22/5:25 5:53 6:19 6:39 6:59 7:22/7:23 7:34 7:45/8:05 8:15/8:16 8:32 8:48 9:02/9:04 9:14 9:31/9:34 9:56 10:20/10:22 10:45/11:00 12:05/12:30 13:05 18:25 8:30
+T Gardinas – Vilnius|p. 279
+@ Gardinas;Rybnica;Porečjė;Marcinkonys;Varėna;Valkininkai;Rūdiškės;Šklėriai;Lentvaris;Paneriai;Vilnius
+741: 8:35 8:56 9:07/9:08 9:36 9:58 10:18 10:39 10:46 11:04/11:05 11:15 11:25
+T Varšuva – Daugpilis|p. 278, 279, 303
+@ Varšuva;Balstogė;Gardinas;Rybnica;Porečjė;Marcinkonys;Varėna;Valkininkai;Rūdiškės;Šklėriai;Lentvaris;Paneriai;Vilnius;Naujoji Vilnia;Bezdonys;Santaka;Pabradė;Pažeimenė;Švenčionėliai;Ignalina;Dūkštas;Turmantas;Zemgalė;Daugpilis
+711: 8:45 12:00/12:30 14:07/14:15 14:37 14:47/14:59 15:28 15:52 16:12 16:31 16:40 16:59/17:00 17:11 17:25/17:40 17:53/17:54 18:11 18:29 18:45/18:48 18:59 19:16/19:21 19:46 20:11/20:22 20:50/21:10 22:15/22:35 23:25
+T Varšuva – Talinas|p. 278, 279, 303
+@ Varšuva;Balstogė;Gardinas;Porečjė;Vilnius;Pabradė;Pažeimenė;Švenčionėliai;Ignalina;Dūkštas;Turmantas;Zemgalė;Daugpilis;Ryga;Talinas
+705: 16:30 19:03/19:13 20:19/20:27 20:51 22:25/22:37 23:16/23:17 23:25 23:40/23:41 0:02 0:25/0:26 0:45/1:00 2:05/2:30 3:05 7:35 18:56
+T Gardinas – Vilnius|p. 279
+@ Gardinas;Rybnica;Porečjė;Marcinkonys;Varėna;Valkininkai;Rūdiškės;Šklėriai;Lentvaris;Paneriai;Vilnius
+743: 20:55 21:16 21:27/21:28 21:56 22:18 22:38 22:59 23:06 23:24/23:25 23:35 23:45
+T Varšuva – Vilnius|p. 278, 279
+@ Varšuva;Balstogė;Gardinas;Porečjė;Varėna;Rūdiškės;Šklėriai;Lentvaris;Paneriai;Vilnius
+715: 22:40 2:12/2:29 4:07/4:15 4:45/4:46 5:34 6:13 6:21 6:40/6:41 6:52 7:05
+T Lentvaris – Vilnius|p. 279
+@ Lentvaris;Paneriai;Vilnius
+1711 123456: 8:33 8:44 8:55
+T Lentvaris – Vilnius|p. 279
+@ Lentvaris;Paneriai;Vilnius
+1713: 12:48 12:59 13:10
+T Rūdiškės – Vilnius|p. 279
+@ Rūdiškės;Šklėriai;Lentvaris;Paneriai;Vilnius
+1715: 14:57 15:04 15:23/15:25 15:37 15:50
+T Rūdiškės – Vilnius|p. 279
+@ Rūdiškės;Šklėriai;Lentvaris;Paneriai;Vilnius
+1717: 17:09 17:16 17:34/17:35 17:45 17:55
+T Lentvaris – Vilnius|p. 279
+@ Lentvaris;Paneriai;Vilnius
+1719: 19:08 19:20 19:30
+T Vilnius – Švenčionėliai|p. 303
+@ Vilnius;Pavilnys;Naujoji Vilnia;Bezdonys;Santaka;Pabradė;Pažeimenė;Švenčionėliai
+725: 15:30 15:38 15:44/15:46 16:04 16:22 16:38/16:40 16:51 17:10
+T Vilnius – Pabradė|p. 303
+@ Vilnius;Pavilnys;Naujoji Vilnia;Bezdonys;Santaka;Pabradė
+727 67: 18:55 19:01 19:07/19:08 19:26 19:44 20:00
+T Švenčionėliai – Vilnius|p. 303
+@ Švenčionėliai;Pažeimenė;Pabradė;Santaka;Bezdonys;Naujoji Vilnia;Pavilnys;Vilnius
+726: 5:40 5:59 6:09/6:10 6:27 6:46 7:04/7:06 7:13 7:20
+T Pabradė – Vilnius|p. 303
+@ Pabradė;Santaka;Bezdonys;Naujoji Vilnia;Pavilnys;Vilnius
+728 67: 20:20 20:37 20:55 21:12/21:13 21:20 21:26
+T Vilnius – Krulevščizna|p. 303, 305
+@ Vilnius;Naujoji Vilnia;Bezdonys;Pabradė;Lentupis;Adutiškis;Postavai;Varapajeva;Krulevščizna
+511: 8:38 8:50 9:05 9:28/9:29 10:24/10:26 10:59 11:22 11:53/11:55 13:00
+T Vilnius – Krulevščizna|p. 303, 305
+@ Vilnius;Pavilnys;Naujoji Vilnia;Bezdonys;Santaka;Pabradė;Lentupis;Adutiškis;Postavai;Varapajeva;Krulevščizna
+561: 12:00 12:12 12:21/12:23 12:50 13:16 13:40/13:50 15:17/15:33 16:40 17:26 18:18/18:43 20:55
+T Vilnius – Krulevščizna|p. 303, 305
+@ Vilnius;Pavilnys;Naujoji Vilnia;Bezdonys;Santaka;Pabradė;Lentupis;Adutiškis;Postavai;Varapajeva;Krulevščizna
+551: 23:55 0:05 0:12/0:15 0:38 1:00 1:20/1:24 2:33/2:49 3:37 4:09 4:51/5:21 7:05
+T Krulevščizna – Vilnius|p. 303, 305
+@ Krulevščizna;Varapajeva;Postavai;Adutiškis;Lentupis;Pabradė;Santaka;Bezdonys;Naujoji Vilnia;Pavilnys;Vilnius
+552: 7:50 9:19/9:36 10:26 11:01 12:04/12:19 13:27/13:30 13:51 14:14 14:37/14:38 14:47 14:55
+T Krulevščizna – Vilnius|p. 303, 305
+@ Krulevščizna;Varapajeva;Postavai;Adutiškis;Lentupis;Pabradė;Bezdonys;Naujoji Vilnia;Vilnius
+512: 17:20 18:26/18:28 19:00 19:23 19:59/20:02 20:58/20:59 21:24 21:40 21:52
+T Krulevščizna – Vilnius|p. 303, 304, 305
+@ Krulevščizna;Pabradė;Santaka;Bezdonys;Naujoji Vilnia;Pavilnys;Vilnius
+562: 21:00 4:27/4:45 5:10 5:42 6:08/6:14 6:25 6:35
+T Vilnius – Krulevščizna|p. 302
+@ Vilnius;Pavilnys;Naujoji Vilnia;Kyviškės;Kena;Šumskas;Gudagojis;Solai;Smurgainys;Maladečina;Krulevščizna
+411: 8:20 8:26 8:32/8:33 8:44 8:58 9:06 9:19 9:48 10:03 10:43 12:52
+T Vilnius – Maladečina|p. 302
+@ Vilnius;Pavilnys;Naujoji Vilnia;Kyviškės;Kena;Šumskas;Gudagojis;Solai;Smurgainys;Maladečina
+431: 15:07 15:15 15:21/15:22 15:32 15:46 15:53 16:06 16:36 16:50 17:29
+T Vilnius – Maladečina|p. 302
+@ Vilnius;Pavilnys;Naujoji Vilnia;Kyviškės;Kena;Šumskas;Gudagojis;Solai;Smurgainys;Maladečina
+451: 23:00 23:12 23:20/23:22 23:38 0:04 0:17 0:41 1:41 2:11 3:19
+T Maladečina – Vilnius|p. 302
+@ Maladečina;Smurgainys;Solai;Gudagojis;Šumskas;Kena;Kyviškės;Naujoji Vilnia;Pavilnys;Vilnius
+452: 2:28 3:49 4:15 5:22 5:42 6:02 6:23 6:38/6:41 6:51 7:00
+T Krulevščizna – Vilnius|p. 302
+@ Krulevščizna;Maladečina;Smurgainys;Solai;Gudagojis;Šumskas;Kena;Kyviškės;Naujoji Vilnia;Pavilnys;Vilnius
+412: 13:15 15:15 15:55 16:08 16:47 17:01 17:09 17:23 17:32/17:33 17:39 17:45
+T Maladečina – Vilnius|p. 302
+@ Maladečina;Smurgainys;Solai;Gudagojis;Šumskas;Kena;Kyviškės;Naujoji Vilnia;Pavilnys;Vilnius
+432: 19:28 20:12 20:27 21:06 21:21 21:30 21:45 21:57/21:58 22:05 22:11
+T Gardinas – Suvalkai|p. 285
+@ Gardinas;Augustavas;Suvalkai
+212: 5:28 7:10 7:50
+T Gardinas – Suvalkai|p. 285
+@ Gardinas;Augustavas;Suvalkai
+252: 20:37 22:54 23:50
+T Suvalkai – Gardinas|p. 285
+@ Suvalkai;Augustavas;Gardinas
+211: 8:45 9:30 11:05
+T Suvalkai – Gardinas|p. 285
+@ Suvalkai;Augustavas;Gardinas
+251: 21:35 22:45 0:50
+T Suvalkai – Trakiškė|p. 285
+@ Suvalkai;Trakiškė
+1151: 8:15 8:57
+T Suvalkai – Trakiškė|p. 285
+@ Suvalkai;Trakiškė
+1155 257: 18:00 18:45
+T Trakiškė – Suvalkai|p. 285
+@ Trakiškė;Suvalkai
+1152: 9:07 9:50
+T Trakiškė – Suvalkai|p. 285
+@ Trakiškė;Suvalkai
+1156 257: 18:55 19:40
+T Vilnius – Jašiūnai|p. 298
+@ Vilnius;Kirtimai;Valčiūnai;Jašiūnai
+347 *: 0:01 0:11 0:19 0:34
+T Vilnius – Lyda|p. 298
+@ Vilnius;Kirtimai;Valčiūnai;Jašiūnai;Stasylos;Benekainys;Voranavas;Bastūnai;Lyda
+333 *: 0:10 0:20 0:28 0:44 0:59 1:15 1:27 1:38 2:00
+T Vilnius – Rivnė|p. 298, 299
+@ Vilnius;Kirtimai;Valčiūnai;Jašiūnai;Stasylos;Benekainys;Voranavas;Bastūnai;Lyda;Baranovičiai;Luninecas;Sarny;Rivnė
+311: 7:30 7:42 7:50 8:07 8:23 8:40 8:52 9:03 9:25/9:44 12:10/13:05 16:40/17:15 19:53/20:09 22:21
+T Vilnius – Jašiūnai|p. 298
+@ Vilnius;Kirtimai;Valčiūnai;Jašiūnai
+341: 8:45 8:55 9:03 9:18
+T Vilnius – Jašiūnai|p. 298
+@ Vilnius;Kirtimai;Valčiūnai;Jašiūnai
+343: 13:30 13:40 13:48 14:05
+T Vilnius – Lyda|p. 298
+@ Vilnius;Kirtimai;Valčiūnai;Jašiūnai;Stasylos;Benekainys;Voranavas;Bastūnai;Lyda
+331: 14:00 14:10 14:18 14:34 14:49 15:05 15:17 15:28 15:50
+T Vilnius – Lyda|p. 298
+@ Vilnius;Kirtimai;Valčiūnai;Jašiūnai;Stasylos;Benekainys;Voranavas;Bastūnai;Lyda
+321: 15:35 15:48 15:57 16:15 16:32 17:00 17:12 17:23 17:45
+T Vilnius – Lvivas|p. 298, 299
+@ Vilnius;Kirtimai;Valčiūnai;Jašiūnai;Stasylos;Benekainys;Voranavas;Bastūnai;Lyda;Baranovičiai;Luninecas;Sarny;Rivnė;Lvivas
+313: 18:20 18:32 18:40 18:58 19:15 19:34 19:47 19:58 20:21/20:41 22:58/23:18 1:43/2:02 4:13/4:45 7:15 13:30
+T Vilnius – Jašiūnai|p. 298
+@ Vilnius;Kirtimai;Valčiūnai;Jašiūnai
+345: 20:20 20:30 20:38 20:53
+T Jašiūnai – Vilnius|p. 298
+@ Jašiūnai;Valčiūnai;Kirtimai;Vilnius
+348 *: 0:43 1:00 1:09 1:15
+T Lyda – Vilnius|p. 298
+@ Lyda;Bastūnai;Voranavas;Benekainys;Stasylos;Jašiūnai;Valčiūnai;Kirtimai;Vilnius
+334 *: 2:20 2:44 2:54 3:07 3:24 3:38 3:55 4:04 4:10
+T Lyda – Vilnius|p. 298
+@ Lyda;Bastūnai;Voranavas;Benekainys;Stasylos;Jašiūnai;Valčiūnai;Kirtimai;Vilnius
+322: 5:22 5:48 5:59 6:12 6:30 6:45 7:02 7:13 7:20
+T Jašiūnai – Vilnius|p. 298
+@ Jašiūnai;Valčiūnai;Kirtimai;Vilnius
+342: 9:28 9:45 9:54 10:00
+T Jašiūnai – Vilnius|p. 298
+@ Jašiūnai;Valčiūnai;Kirtimai;Vilnius
+344: 14:35 14:51 14:59 15:05
+T Lyda – Vilnius|p. 298
+@ Lyda;Bastūnai;Voranavas;Benekainys;Stasylos;Jašiūnai;Valčiūnai;Kirtimai;Vilnius
+332: 16:10 16:34 16:44 16:57 17:14 17:28 17:45 17:54 18:00
+T Jašiūnai – Vilnius|p. 298
+@ Jašiūnai;Valčiūnai;Kirtimai;Vilnius
+346: 21:09 21:25 21:34 21:40
+T Rivnė – Vilnius|p. 298, 299
+@ Rivnė;Sarny;Luninecas;Baranovičiai;Lyda;Bastūnai;Voranavas;Benekainys;Stasylos;Jašiūnai;Valčiūnai;Kirtimai;Vilnius
+312: 8:08 10:03/10:15 12:50/13:30 17:15/17:45 20:09/20:26 20:53 21:04 21:19 21:39 21:55 22:12 22:23 22:30
+T Lvivas – Vilnius|p. 298, 299
+@ Lvivas;Rivnė;Sarny;Luninecas;Baranovičiai;Lyda;Bastūnai;Voranavas;Benekainys;Stasylos;Jašiūnai;Valčiūnai;Kirtimai;Vilnius
+314: 17:15 23:29 1:25/1:35 4:00/4:20 6:43/6:58 9:05/9:30 9:59 10:11 10:27 10:47 11:03 11:23 11:35 11:43
+T Švenčionėliai – Švenčionys|p. 300
+@ Švenčionėliai;Švenčionys
+3351 123456: 7:00 7:33
+T Švenčionėliai – Lentupis|p. 300
+@ Švenčionėliai;Švenčionys;Lentupis
+3353: 9:45 10:18/14:31 15:10
+T Švenčionėliai – Švenčionys|p. 300
+@ Švenčionėliai;Švenčionys
+3355: 17:20 17:53
+T Švenčionėliai – Švenčionys|p. 300
+@ Švenčionėliai;Švenčionys
+3357: 19:26 19:59
+T Lentupis – Švenčionėliai|p. 300
+@ Lentupis;Švenčionys;Švenčionėliai
+3354: 5:12 5:51/5:57 6:30
+T Švenčionys – Švenčionėliai|p. 300
+@ Švenčionys;Švenčionėliai
+3352 123456: 14:30 15:03
+T Švenčionys – Švenčionėliai|p. 300
+@ Švenčionys;Švenčionėliai
+3356: 18:32 19:05
+T Švenčionys – Švenčionėliai|p. 300
+@ Švenčionys;Švenčionėliai
+3358: 20:22 20:55
+T Dūkštas – Druja|p. 301
+@ Dūkštas;Rimšė;Opsa;Braslavas;Slabodka;Druja
+3411: 10:35 10:55 12:13 13:08 13:48 14:40
+T Dūkštas – Druja|p. 301
+@ Dūkštas;Rimšė;Opsa;Braslavas;Slabodka;Druja
+3451: 20:40 21:04 22:50 0:05 0:51 1:54
+T Druja – Dūkštas|p. 301
+@ Druja;Slabodka;Braslavas;Opsa;Rimšė;Dūkštas
+3452: 23:50 0:55 1:46 2:56 4:30 4:55
+T Druja – Dūkštas|p. 301
+@ Druja;Slabodka;Braslavas;Opsa;Rimšė;Dūkštas
+3412: 15:30 16:21 17:00 17:54 19:11 19:30
+T Vilnius – Naujoji Vilnia|p. 304
+@ Vilnius;Pavilnys;Naujoji Vilnia
+1721 123456: 4:50 4:57 5:03
+T Vilnius – Naujoji Vilnia|p. 304
+@ Vilnius;Pavilnys;Naujoji Vilnia
+1723 123456: 5:35 5:43 5:50
+T Vilnius – Naujoji Vilnia|p. 304
+@ Vilnius;Pavilnys;Naujoji Vilnia
+1725: 7:30 7:38 7:45
+T Vilnius – Naujoji Vilnia|p. 304
+@ Vilnius;Pavilnys;Naujoji Vilnia
+1727: 9:15 9:22 9:28
+T Vilnius – Naujoji Vilnia|p. 304
+@ Vilnius;Pavilnys;Naujoji Vilnia
+1729: 10:20 10:27 10:33
+T Vilnius – Naujoji Vilnia|p. 304
+@ Vilnius;Pavilnys;Naujoji Vilnia
+1731: 11:35 11:42 11:48
+T Vilnius – Naujoji Vilnia|p. 304
+@ Vilnius;Pavilnys;Naujoji Vilnia
+1733: 12:30 12:37 12:43
+T Vilnius – Naujoji Vilnia|p. 304
+@ Vilnius;Pavilnys;Naujoji Vilnia
+1735: 13:20 13:27 13:33
+T Vilnius – Naujoji Vilnia|p. 304
+@ Vilnius;Pavilnys;Naujoji Vilnia
+1737: 14:25 14:33 14:40
+T Vilnius – Naujoji Vilnia|p. 304
+@ Vilnius;Pavilnys;Naujoji Vilnia
+1739: 16:00 16:08 16:15
+T Vilnius – Naujoji Vilnia|p. 304
+@ Vilnius;Pavilnys;Naujoji Vilnia
+1741: 17:00 17:08 17:15
+T Vilnius – Naujoji Vilnia|p. 304
+@ Vilnius;Pavilnys;Naujoji Vilnia
+1743: 18:25 18:32 18:38
+T Vilnius – Naujoji Vilnia|p. 304
+@ Vilnius;Pavilnys;Naujoji Vilnia
+1745: 19:20 19:27 19:33
+T Vilnius – Naujoji Vilnia|p. 304
+@ Vilnius;Pavilnys;Naujoji Vilnia
+1747: 20:17 20:24 20:30
+T Vilnius – Naujoji Vilnia|p. 304
+@ Vilnius;Pavilnys;Naujoji Vilnia
+1749: 21:30 21:38 21:45
+T Naujoji Vilnia – Vilnius|p. 304
+@ Naujoji Vilnia;Pavilnys;Vilnius
+1722 123456: 5:17 5:24 5:30
+T Naujoji Vilnia – Vilnius|p. 304
+@ Naujoji Vilnia;Pavilnys;Vilnius
+1724 123456: 7:25 7:33 7:40
+T Naujoji Vilnia – Vilnius|p. 304
+@ Naujoji Vilnia;Pavilnys;Vilnius
+1726: 8:22 8:30 8:37
+T Naujoji Vilnia – Vilnius|p. 304
+@ Naujoji Vilnia;Pavilnys;Vilnius
+1728: 9:42 9:49 9:55
+T Naujoji Vilnia – Vilnius|p. 304
+@ Naujoji Vilnia;Pavilnys;Vilnius
+1730: 10:47 10:54 11:00
+T Naujoji Vilnia – Vilnius|p. 304
+@ Naujoji Vilnia;Pavilnys;Vilnius
+1732: 12:05 12:12 12:18
+T Naujoji Vilnia – Vilnius|p. 304
+@ Naujoji Vilnia;Pavilnys;Vilnius
+1734: 12:55 13:02 13:08
+T Naujoji Vilnia – Vilnius|p. 304
+@ Naujoji Vilnia;Pavilnys;Vilnius
+1736: 13:45 13:52 13:58
+T Naujoji Vilnia – Vilnius|p. 304
+@ Naujoji Vilnia;Pavilnys;Vilnius
+1738: 15:35 15:43 15:50
+T Naujoji Vilnia – Vilnius|p. 304
+@ Naujoji Vilnia;Pavilnys;Vilnius
+1740: 16:35 16:43 16:50
+T Naujoji Vilnia – Vilnius|p. 304
+@ Naujoji Vilnia;Pavilnys;Vilnius
+1742: 18:00 18:08 18:15
+T Naujoji Vilnia – Vilnius|p. 304
+@ Naujoji Vilnia;Pavilnys;Vilnius
+1744: 18:50 18:57 19:03
+T Naujoji Vilnia – Vilnius|p. 304
+@ Naujoji Vilnia;Pavilnys;Vilnius
+1746: 19:45 19:52 19:58
+T Naujoji Vilnia – Vilnius|p. 304
+@ Naujoji Vilnia;Pavilnys;Vilnius
+1748: 20:42 20:49 20:55
+T Naujoji Vilnia – Vilnius|p. 304
+@ Naujoji Vilnia;Pavilnys;Vilnius
+1750: 23:00 23:08 23:15

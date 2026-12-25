@@ -1,0 +1,122 @@
+Y 1923
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&tab=628">Lenkijos geležinkelių tvarkaraštis: Vilniaus kraštas, 1923 m. vasara|Polish State Railways timetable: Vilnius region, summer 1923</a>
+T Varšuva – Zemgalė|p. 235, 236, 237
+@ Varšuva;Balstogė;Gardinas;Varėna;Vilnius;Švenčionėliai;Dūkštas;Turmantas;Zemgalė
+701: 23:20 3:04/3:14 4:59/5:07 7:03 9:00/9:20 10:50/10:58 11:50/11:51 12:31 13:40
+T Varšuva – Vilnius|p. 235, 236
+@ Varšuva;Balstogė;Gardinas;Porečjė;Varėna;Vilnius
+703: 19:45 23:32/23:43 1:38/1:48 2:33 3:53 6:05
+T Varšuva – Vilnius|p. 235, 236
+@ Varšuva;Balstogė;Gardinas;Porečjė;Marcinkonys;Varėna;Valkininkai;Rūdiškės;Šklėriai;Lentvaris;Paneriai;Vilnius
+711: 0:20 5:33/6:03 8:46/8:58 9:50 10:31 11:13 11:48 12:23 12:36 13:11 13:30 13:50
+T Varšuva – Zemgalė|p. 235, 236, 237
+@ Varšuva;Balstogė;Gardinas;Porečjė;Marcinkonys;Varėna;Valkininkai;Rūdiškės;Lentvaris;Vilnius;Pavilnys;Naujoji Vilnia;Bezdonys;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Turmantas;Zemgalė
+713: 8:30 12:53/13:08 15:29/15:41 16:28 17:08 17:49 18:24 18:59 19:39 20:10/20:35 20:47 20:56/20:58 21:24 22:04/22:07 22:47/22:57 23:34 0:10/0:14 1:05 2:15
+T Varšuva – Suvalkai|p. 235, 236, 241
+@ Varšuva;Balstogė;Gardinas;Augustavas;Suvalkai
+731: 21:10 1:48/2:03 4:25/5:15 7:51 8:50
+T Suvalkai – Varšuva|p. 235, 236, 241
+@ Suvalkai;Augustavas;Gardinas;Balstogė;Varšuva
+732: 23:30 0:42 3:10/3:40 6:00/7:20 12:25
+T Gardinas – Suvalkai|p. 241
+@ Gardinas;Augustavas;Suvalkai
+255: 16:00 18:44 19:50
+T Suvalkai – Gardinas|p. 241
+@ Suvalkai;Augustavas;Gardinas
+256: 9:45 10:55 13:30
+T Zemgalė – Varšuva|p. 235, 236, 237
+@ Zemgalė;Turmantas;Dūkštas;Švenčionėliai;Vilnius;Varėna;Gardinas;Balstogė;Varšuva
+702: 19:40 19:03 19:28/19:29 20:21/20:29 21:57/22:17 0:20 2:05/2:13 4:03/4:13 8:00
+T Vilnius – Varšuva|p. 235, 236
+@ Vilnius;Varėna;Porečjė;Gardinas;Balstogė;Varšuva
+704: 0:15 2:35 3:47 4:31/4:39 6:40/6:50 10:43
+T Vilnius – Varšuva|p. 235, 236
+@ Vilnius;Paneriai;Lentvaris;Šklėriai;Rūdiškės;Valkininkai;Varėna;Marcinkonys;Porečjė;Gardinas;Balstogė;Varšuva
+712: 0:50 1:11 1:31 2:05 2:18 2:54 3:37 4:13 4:58 5:45/5:57 8:42/8:57 14:00
+T Zemgalė – Varšuva|p. 235, 236, 237
+@ Zemgalė;Turmantas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Bezdonys;Naujoji Vilnia;Pavilnys;Vilnius;Lentvaris;Rūdiškės;Valkininkai;Varėna;Marcinkonys;Porečjė;Gardinas;Balstogė;Varšuva
+714: 5:15 4:42 5:15/5:19 5:58 6:32/6:42 7:22/7:25 8:04 8:28/8:30 8:40 8:50/9:15 9:52 10:29 11:04 11:47 12:23 13:04 13:48/14:00 16:21/16:36 21:05
+T Vilnius – Krulevščizna|p. 236, 241
+@ Vilnius;Naujoji Vilnia;Bezdonys;Santaka;Pabradė;Lentupis;Adutiškis;Postavai;Varapajeva;Krulevščizna
+511: 16:40 17:00/17:03 17:30 17:54 18:15/18:25 20:02/20:17 21:20 22:04 23:07 1:10
+T Krulevščizna – Vilnius|p. 236, 241
+@ Krulevščizna;Varapajeva;Postavai;Adutiškis;Lentupis;Pabradė;Santaka;Bezdonys;Naujoji Vilnia;Vilnius
+512: 4:35 6:38 7:31 8:12 9:12/9:27 11:01/11:11 11:32 11:56 12:22/12:25 12:45
+T Vilnius – Maladečina|p. 236, 240
+@ Vilnius;Naujoji Vilnia;Kena;Gudagojis;Solai;Smurgainys;Maladečina
+411: 10:00 10:20/10:28 11:11 11:47 12:25 13:10 14:35
+T Vilnius – Maladečina|p. 236, 240
+@ Vilnius;Pavilnys;Naujoji Vilnia;Kena;Gudagojis;Solai;Smurgainys;Maladečina
+451: 18:25 18:37 18:46/18:52 19:41 20:21 21:07 22:05 23:40
+T Maladečina – Vilnius|p. 236, 240
+@ Maladečina;Smurgainys;Solai;Gudagojis;Kena;Naujoji Vilnia;Pavilnys;Vilnius
+452: 5:40 7:20 8:24 9:03 9:45 10:25/10:34 10:44 10:55
+T Maladečina – Vilnius|p. 236, 240
+@ Maladečina;Smurgainys;Solai;Gudagojis;Kena;Naujoji Vilnia;Pavilnys;Vilnius
+412: 18:30 20:01 20:58 21:31 22:07 22:46/22:49 22:59 23:10
+T Vilnius – Luninecas|p. 221
+@ Vilnius;Kirtimai;Jašiūnai;Benekainys;Bastūnai;Lyda;Baranovičiai;Luninecas
+311: 13:05 13:20 13:58 14:50 15:33 16:09/16:19 19:45/20:15 23:40
+T Luninecas – Rivnė|p. 220
+@ Luninecas;Sarny;Rivnė
+1621: 23:55 2:54/3:09 6:00
+T Vilnius – Luninecas|p. 221
+@ Vilnius;Kirtimai;Valčiūnai;Jašiūnai;Stasylos;Benekainys;Voranavas;Bastūnai;Lyda;Baranovičiai;Luninecas
+313: 1:00 1:24 1:38 2:21 2:55 3:37 4:02 4:29 5:15/5:30 9:45/11:00 14:35
+T Luninecas – Rivnė|p. 220
+@ Luninecas;Sarny;Rivnė
+1623: 14:55 17:54/18:09 21:00
+T Vilnius – Varšuva|p. 221, 231, 232
+@ Vilnius;Kirtimai;Valčiūnai;Jašiūnai;Stasylos;Benekainys;Voranavas;Bastūnai;Lyda;Varšuva
+817: 19:10 19:25 19:36 20:02 20:23 20:53 21:14 21:31 22:08/22:28 10:00
+T Rivnė – Luninecas|p. 220
+@ Rivnė;Sarny;Luninecas
+1624: 8:24 11:15/11:51 14:50
+T Luninecas – Vilnius|p. 221
+@ Luninecas;Baranovičiai;Lyda;Bastūnai;Voranavas;Benekainys;Stasylos;Jašiūnai;Valčiūnai;Kirtimai;Vilnius
+314: 15:40 19:50/21:10 1:35/1:55 2:49 3:08 3:47 4:14 4:47 5:22 5:38 5:55
+T Rivnė – Luninecas|p. 220
+@ Rivnė;Sarny;Luninecas
+1622: 0:08 2:59/3:14 6:15
+T Luninecas – Vilnius|p. 221
+@ Luninecas;Baranovičiai;Lyda;Bastūnai;Benekainys;Jašiūnai;Kirtimai;Vilnius
+312: 7:00 10:30/11:18 14:40/14:52 15:37 16:24 17:10 17:49 18:00
+T Varšuva – Vilnius|p. 221, 231, 232
+@ Varšuva;Lyda;Bastūnai;Voranavas;Benekainys;Stasylos;Jašiūnai;Valčiūnai;Kirtimai;Vilnius
+818: 21:45 9:25/9:35 10:19 10:34 11:00 11:20 11:42 12:08 12:19 12:30
+T Varšuva – Lyda|p. 231, 232
+@ Varšuva;Lyda
+811: 8:00 19:20
+T Lyda – Varšuva|p. 231, 232
+@ Lyda;Varšuva
+812: 10:35 22:19
+T Švenčionėliai – Švenčionys|p. 250
+@ Švenčionėliai;Švenčionys
+3353: 7:00 7:45
+T Švenčionėliai – Švenčionys|p. 250
+@ Švenčionėliai;Švenčionys
+3355: 11:15 12:00
+T Švenčionėliai – Lentupis|p. 250
+@ Švenčionėliai;Švenčionys;Lentupis
+3357: 18:00 18:55 19:40
+T Švenčionėliai – Švenčionys|p. 250
+@ Švenčionėliai;Švenčionys
+3351: 23:15 0:00
+T Švenčionys – Švenčionėliai|p. 250
+@ Švenčionys;Švenčionėliai
+3352: 5:15 6:00
+T Švenčionys – Švenčionėliai|p. 250
+@ Švenčionys;Švenčionėliai
+3354: 9:15 10:00
+T Lentupis – Švenčionėliai|p. 250
+@ Lentupis;Švenčionys;Švenčionėliai
+3358: 9:25 10:20 11:05
+T Švenčionys – Švenčionėliai|p. 250
+@ Švenčionys;Švenčionėliai
+3356: 15:10 15:55
+T Dūkštas – Druja|p. 250
+@ Dūkštas;Rimšė;Opsa;Braslavas;Slabodka;Druja
+3451: 1:00 2:00 4:52 6:35 7:36 9:20
+T Druja – Dūkštas|p. 250
+@ Druja;Slabodka;Braslavas;Opsa;Rimšė;Dūkštas
+3452: 15:57 17:40 18:50 20:30 23:10 0:00

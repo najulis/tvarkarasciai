@@ -1,0 +1,21 @@
+Y 1977
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Estijos skyriaus keleivinių traukinių tvarkaraštis nuo 1977-05-22|Estonian division passenger timetable from 22 May 1977</a>
+T Talinas – Šiauliai – Vilnius – Minskas|p. 29
+@ Talinas;Tapa;Tamsalu;Jõgeva;Tartu;Elva;Valga;Strenči;Valmiera;Cėsis;Sigulda;Ryga;Jelgava;Meitenė;Joniškis;Šiauliai;Radviliškis;Baisogala;Dotnuva;Kėdainiai;Jonava;Livintai;Kaišiadorys;Vilnius;Gudagojis;Maladečina;Minskas
+188/187: 6:45 7:50/8:00 8:21/8:27 9:04/9:10 9:47/9:56 10:17/10:18 11:07/11:17 11:41/11:42 12:00/12:03 12:30/12:33 13:06/13:10 13:58/14:22 15:01/15:04 15:28/15:29 15:47/15:48 16:23/16:30 16:49/16:51 17:14/17:16 17:38/17:40 17:52/17:57 18:24/18:26 18:47/18:48 19:01/19:03 20:01/20:21 21:07/21:08 22:22/22:27 23:36
+T Minskas – Vilnius – Šiauliai – Talinas|p. 29
+@ Minskas;Maladečina;Gudagojis;Vilnius;Kaišiadorys;Jonava;Kėdainiai;Dotnuva;Baisogala;Radviliškis;Šiauliai;Joniškis;Meitenė;Jelgava;Ryga;Sigulda;Cėsis;Valmiera;Strenči;Valga;Elva;Tartu;Jõgeva;Tamsalu;Tapa;Talinas
+187/188: 6:30 7:33/7:40 9:03/9:05 9:50/10:08 11:02/11:03 11:33/11:35 12:00/12:02 12:15/12:16 12:40/12:41 13:07/13:09 13:29/13:36 14:10/14:11 14:29/14:30 14:54/14:58 15:37/16:07 16:57/17:02 17:36/17:40 18:05/18:08 18:28/18:29 18:51/19:00 19:48/19:49 20:11/20:19 20:54/20:57 21:35/21:36 21:50/21:55 23:00
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=13">Lenkijos geležinkelių tvarkaraštis, 1977–1978 m. (Lenkijos laikai pagal žiemos laiką), 530 lentelė|Polish State Railways timetable, 1977–1978 (Polish times in winter time), table 530</a>
+T Varšuva – Vilnius – Sankt Peterburgas|p. 854–857
+@ Varšuva;Balstogė;Kuźnica;Gardinas;Vilnius;Sankt Peterburgas
+26: 8:51 12:09/12:14 13:31/15:40 18:28/19:07 22:03 9:15
+T Varšuva – Vilnius|p. 854–857
+@ Varšuva;Balstogė;Kuźnica;Gardinas;Vilnius
+28: 16:42 19:58/20:10 21:22/23:13 2:06/3:10 6:25
+T Vilnius – Varšuva|p. 858–861
+@ Vilnius;Gardinas;Kuźnica;Balstogė;Varšuva
+27: 23:58 2:58/3:58 2:52/5:20 6:48/7:50 11:02
+T Sankt Peterburgas – Vilnius – Varšuva|p. 858–861
+@ Sankt Peterburgas;Vilnius;Gardinas;Kuźnica;Balstogė;Varšuva
+25: 23:58 12:08 15:04/15:42 14:31/16:53 18:05/18:10 21:12

@@ -1,0 +1,44 @@
+Y 1871
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Geležinkelių vadovas „Frum“ (Указатель путешествия по России), 1871 m. sausis; laikas – kiekvienos stoties vietinis|Froom’s Railway Guide, January 1871; each station in its own local time</a>
+T Sankt Peterburgas – Varšuva|p. 12, 13, 16
+@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Dūkštas;Švenčionėliai;Vilnius;Lentvaris;Rūdiškės;Valkininkai;Varėna;Marcinkonys;Porečjė;Gardinas;Balstogė;Varšuva
+–: 11:00 18:44 0:33 2:55/3:21 4:44 5:50/5:55 7:38/8:20 8:45 9:13 9:38 10:06 10:35 11:07/11:22 12:05 14:07 18:35
+T Sankt Peterburgas – Varšuva|p. 12, 13, 16
+@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Kalkūnai;Turmantas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Bezdonys;Vilnius;Lentvaris;Rūdiškės;Valkininkai;Varėna;Marcinkonys;Porečjė;Gardinas;Balstogė;Varšuva
+–: 16:00 0:19/0:34 6:30 9:10/9:50 10:13 10:48 11:21 11:58 12:35/12:45 13:27 14:06 14:42/16:10 16:42 17:18 17:51 18:29 19:06 19:49/20:04 21:00 23:35 4:50
+T Sankt Peterburgas – Vilnius|p. 12, 13
+@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Kalkūnai;Turmantas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Bezdonys;Vilnius
+–: 21:30 6:19/6:49 12:27 15:15/19:05 19:31 20:09 21:01 21:47 22:32/22:54 23:50 0:39 1:25
+T Vilnius – Sankt Peterburgas|p. 14, 15
+@ Vilnius;Pabradė;Švenčionėliai;Dūkštas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+–: 12:15 13:28 14:04/14:10 15:26 16:45/17:30 20:21 2:00/2:20 10:40
+T Varšuva – Sankt Peterburgas|p. 14, 15, 17
+@ Varšuva;Balstogė;Gardinas;Porečjė;Marcinkonys;Varėna;Valkininkai;Rūdiškės;Lentvaris;Vilnius;Bezdonys;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Turmantas;Kalkūnai;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+–: 22:30 3:59 6:29 7:22/7:37 8:21 9:01 9:37 10:11 10:46 11:16/15:27 16:15 17:02 17:48/17:54 18:40 19:28 20:10 20:45 21:05/21:35 0:36 6:01/6:31 15:50
+T Varšuva – Sankt Peterburgas|p. 14, 15, 17
+@ Varšuva;Balstogė;Gardinas;Porečjė;Marcinkonys;Varėna;Valkininkai;Rūdiškės;Lentvaris;Vilnius;Pabradė;Švenčionėliai;Dūkštas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+–: 10:30 15:16 17:28 18:14/18:29 19:07 19:42 20:13 20:43 21:13 21:40/22:33 23:49 0:27/0:37 1:55 3:18/3:43 6:32 11:35/12:00 20:00
+T Vilnius – Kaunas – Virbalis|p. 18
+@ Vilnius;Lentvaris;Kaunas;Virbalis
+–: 7:53 8:18 10:15 12:40
+T Vilnius – Kaunas – Virbalis|p. 18
+@ Vilnius;Lentvaris;Kaunas;Virbalis
+–: 15:07 15:34 17:38 20:30
+T Lentvaris – Kaunas – Virbalis|p. 16
+@ Lentvaris;Kaunas;Virbalis
+–: 2:24 5:04 8:10
+T Virbalis – Kaunas – Vilnius|p. 19
+@ Virbalis;Kaunas;Vilnius
+–: 7:10 9:10 11:50
+T Virbalis – Kaunas – Vilnius|p. 17, 19
+@ Virbalis;Kaunas;Lentvaris;Vilnius
+–: 8:40 11:32 14:21 14:54
+T Virbalis – Kaunas – Vilnius|p. 17, 19
+@ Virbalis;Kaunas;Lentvaris;Vilnius
+–: 17:30 19:41 21:46 22:13
+T Berlynas – Virbalis|p. 19
+@ Berlynas;Virbalis
+–: 9:00 5:53
+T Berlynas – Virbalis|p. 19
+@ Berlynas;Virbalis
+–: 23:00 15:59

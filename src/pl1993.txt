@@ -1,0 +1,65 @@
+Y 1993
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=90">1993–94 m. žiema, p. 720–727</a>
+T Varšuva – Sankt Peterburgas|
+@ Varšuva;Balstogė;Gardinas;Vilnius;Sankt Peterburgas
+58: 0:44 3:15/4:45 11:06/11:46 15:00 7:20
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=90">1993–94 m. žiema, p. 720–727</a>
+T Varšuva – Sankt Peterburgas|
+@ Varšuva;Balstogė;Gardinas;Vilnius;Sankt Peterburgas
+26: 8:06 10:45/10:54 16:49/17:29 20:38 12:50
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=90">1993–94 m. žiema, p. 720–727</a>
+T Balstogė – Vilnius|
+@ Balstogė;Gardinas;Vilnius
+36: 18:12 23:46/0:26 3:44
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=90">1993–94 m. žiema, p. 720–727</a>
+T Varšuva – Vilnius|
+@ Varšuva;Balstogė;Gardinas;Vilnius
+28: 20:42 23:41/23:59 5:26/6:01 9:35
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=90">1993–94 m. žiema, p. 720–727</a>
+T Vilnius – Varšuva|
+@ Vilnius;Gardinas;Balstogė;Varšuva
+27: 17:26 20:56/21:36 1:12/1:45 4:47
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=90">1993–94 m. žiema, p. 720–727</a>
+T Vilnius – Balstogė|
+@ Vilnius;Gardinas;Balstogė
+35: 0:24 3:32/4:12 7:46
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=90">1993–94 m. žiema, p. 720–727</a>
+T Sankt Peterburgas – Varšuva|
+@ Sankt Peterburgas;Vilnius;Gardinas;Balstogė;Varšuva
+57: 14:10 5:02 8:18/8:55 11:48/12:05 15:13
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=90">1993–94 m. žiema, p. 720–727</a>
+T Vilnius – Varšuva|
+@ Vilnius;Gardinas;Balstogė;Varšuva
+25: 10:42 13:54/14:34 18:09/18:28 21:14
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=90">1993–94 m. žiema, p. 722–731</a>
+T Varšuva – Šeštokai|
+@ Varšuva;Balstogė;Augustavas;Suvalkai;Mockava;Šeštokai
+79011: 14:32 17:00/17:15 18:47/18:51 19:14/19:30 21:45 22:05
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=90">1993–94 m. žiema, p. 722–731</a>
+T Varšuva – Šeštokai|
+@ Varšuva;Balstogė;Suvalkai;Mockava;Šeštokai
+79017: 21:32 23:55/0:20 3:33/3:53 6:10 6:30
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=90">1993–94 m. žiema, p. 722–731</a>
+T Suvalkai – Šeštokai|
+@ Suvalkai;Mockava;Šeštokai
+99011: 8:50 11:05 11:25
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=90">1993–94 m. žiema, p. 722–731</a>
+T Šeštokai – Suvalkai|
+@ Šeštokai;Mockava;Suvalkai
+99014: 12:20 12:55 13:05
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=90">1993–94 m. žiema, p. 722–731</a>
+T Šeštokai – Varšuva|
+@ Šeštokai;Mockava;Suvalkai;Augustavas;Balstogė;Varšuva
+79014: 7:50 8:25 8:35/9:01 9:25/9:30 11:12/11:22 14:22
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=90">1993–94 m. žiema, p. 722–731</a>
+T Šeštokai – Varšuva|
+@ Šeštokai;Mockava;Suvalkai;Balstogė;Varšuva
+79012: 22:35 23:25 23:45/0:45 3:29/3:45 7:52
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=90">1993–94 m. žiema, p. 722–731</a>
+T Šeštokai – Talinas|
+@ Šeštokai;Ryga;Talinas
+–: 22:30 5:35 13:10
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=90">1993–94 m. žiema, p. 722–731</a>
+T Talinas – Šeštokai|
+@ Talinas;Ryga;Šeštokai
+–: 17:10 0:30 7:20

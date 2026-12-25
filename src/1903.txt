@@ -1,0 +1,20 @@
+Y 1903
+S <a href="https://periodika.lv/viewerOpener?id=15803614&isArticle=true">Laikraštis „Düna Zeitung“ (Ryga), 1903 m. spalio 15 d. ir gruodžio 19 d.; žiemos tvarkaraštis nuo spalio 15 d.; Sankt Peterburgo laikas; didžiosios stotys, tarpinių laikų laikraštyje nėra|Düna Zeitung newspaper (Riga), 15 October and 19 December 1903 (O.S.); winter timetable from 15 October; St Petersburg time; main stations only, no intermediate times printed</a>
+T Ryga – Mažeikiai – Liepoja|p. 4
+@ Ryga;Mažeikiai;Liepoja
+–: 9:00 – 16:33
+–: 23:15 – 7:30
+T Liepoja – Mažeikiai – Ryga|p. 4
+@ Liepoja;Mažeikiai;Jelgava;Ryga
+–: 23:57 – 7:40 8:48
+–: 9:40 – 16:23 17:35
+–: 16:45 – 23:21 0:30
+T Jelgava – Ryga|p. 4
+@ Jelgava;Ryga
+–: 13:55 15:05
+T Daugpilis – Ryga|p. 4
+@ Daugpilis;Ryga
+–: 1:50 7:40
+–: 5:00 11:00
+–: 8:55 14:00
+–: 15:45 21:20

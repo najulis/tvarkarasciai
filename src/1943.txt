@@ -1,0 +1,158 @@
+Y 1943
+S <a href="https://www.deutsches-kursbuch.de/1943/1_98.htm">Deutsches Kursbuch: Klaipėdos kraštas ir tolimieji okupuotos Lietuvos traukiniai, nuo 1943-05-17|Deutsches Kursbuch: Klaipėda region and long-distance trains of occupied Lithuania, from 17 May 1943</a>
+T Tilžė – Klaipėda|p. 98
+@ Tilžė;Pagėgiai;Anužiai;Rukai;Stoniškiai;Usėnai;Kūgeliai;Juknaičiai;Gaideliai;Šilutė;Žemaitkiemis;Kukorai;Sakutėliai;Vilkyčiai;Priekulė;Dituva;Mickai;Rimkai;Lypkiai;Klaipėda
+401: 5:07 5:20/5:21 5:29 5:35 5:41 5:47 5:56 6:06 6:12 6:24 6:41 6:49 6:56 7:01 7:13 7:19 7:26 7:35 7:41 7:48
+T Černiachovskas – Klaipėda|p. 98
+@ Černiachovskas;Tilžė;Pagėgiai;Anužiai;Stoniškiai;Usėnai;Kūgeliai;Juknaičiai;Šilutė;Žemaitkiemis;Kukorai;Vilkyčiai;Priekulė;Mickai;Rimkai;Klaipėda
+403: 6:16 7:30/7:52 8:06/8:07 8:17 8:25 8:32 8:40 8:48 8:59 9:10 9:18 9:27 9:38 9:50 9:57 10:07
+T Berlynas – Klaipėda|p. 98
+@ Berlynas;Karaliaučius;Černiachovskas;Tilžė;Šilutė;Klaipėda
+17: 21:57 7:20/7:35 8:49/9:04 9:52/10:00 10:57 11:57
+T Černiachovskas – Klaipėda|p. 98
+@ Černiachovskas;Tilžė;Pagėgiai;Anužiai;Rukai;Stoniškiai;Usėnai;Kūgeliai;Juknaičiai;Gaideliai;Šilutė;Žemaitkiemis;Kukorai;Sakutėliai;Vilkyčiai;Priekulė;Dituva;Mickai;Rimkai;Lypkiai;Klaipėda
+417: 11:53 13:07/13:32 13:46/13:47 13:55 14:01 14:07 14:15 14:23 14:31 14:37 14:49 15:00 15:08 15:15 15:20 15:33 15:39 15:46 15:55 16:01 16:08
+T Tilžė – Klaipėda|p. 98
+@ Tilžė;Pagėgiai;Anužiai;Rukai;Stoniškiai;Usėnai;Kūgeliai;Juknaičiai;Gaideliai;Šilutė;Žemaitkiemis;Kukorai;Sakutėliai;Vilkyčiai;Priekulė;Dituva;Mickai;Rimkai;Lypkiai;Klaipėda
+425: 17:45 17:59/18:00 18:08 18:14 18:20 18:29 18:37 18:46 18:52 19:12 19:25 19:34 19:40 19:50 20:01 20:07 20:21 20:28 20:34 20:41
+T Berlynas – Klaipėda|p. 99
+@ Berlynas;Karaliaučius;Černiachovskas;Tilžė;Šilutė;Klaipėda
+9: 9:37 19:09/19:24 20:38/20:48 21:36/21:48 22:45 23:43
+T Klaipėda – Tilžė|p. 100
+@ Klaipėda;Lypkiai;Rimkai;Mickai;Dituva;Priekulė;Vilkyčiai;Sakutėliai;Kukorai;Žemaitkiemis;Šilutė;Gaideliai;Juknaičiai;Kūgeliai;Usėnai;Stoniškiai;Rukai;Anužiai;Pagėgiai;Tilžė
+406: 5:03 5:10 5:15 5:23 5:29 5:37 5:47 5:52 5:59 6:06 6:25 6:32 6:38 6:48 6:55 7:01 7:07 7:14 7:21/7:22 7:35
+T Klaipėda – Berlynas|p. 100
+@ Klaipėda;Šilutė;Tilžė;Černiachovskas;Karaliaučius;Berlynas
+4: 5:51 6:51 7:47/7:59 8:47/8:57 10:12/10:26 20:23
+T Tilžė – Lauksargiai|p. 103
+@ Tilžė;Pagėgiai;Gudai;Geniai;Kamščiai;Griežpelkiai;Lauksargiai
+481: 5:16 5:30/5:32 5:41 5:53 6:00 6:06 6:11
+T Tilžė – Lauksargiai|p. 103
+@ Tilžė;Pagėgiai;Gudai;Geniai;Kamščiai;Griežpelkiai;Lauksargiai
+485: 13:15 13:29/13:30 13:40 14:01 14:08 14:12 14:19
+T Tilžė – Lauksargiai|p. 103
+@ Tilžė;Pagėgiai;Gudai;Geniai;Kamščiai;Griežpelkiai;Lauksargiai
+491: 18:23 18:37/18:39 18:49 19:01 19:09 19:14 19:20
+T Lauksargiai – Tilžė|p. 103
+@ Lauksargiai;Griežpelkiai;Kamščiai;Geniai;Gudai;Pagėgiai;Tilžė
+482: 6:53 6:59 7:04 7:12 7:32 7:40/7:42 7:54
+T Lauksargiai – Tilžė|p. 103
+@ Lauksargiai;Griežpelkiai;Kamščiai;Geniai;Gudai;Pagėgiai;Tilžė
+486: 16:14 16:20 16:25 16:38 16:47 16:55/16:57 17:10
+T Lauksargiai – Tilžė|p. 103
+@ Lauksargiai;Griežpelkiai;Kamščiai;Geniai;Gudai;Pagėgiai;Tilžė
+492: 20:32 20:38 20:43 20:50 20:59 21:07/21:09 21:22
+T Tilžė – Šiauliai – Ryga|p. 94, 103
+@ Tilžė;Lauksargiai;Tauragė;Šiauliai;Jelgava;Ryga
+151: 13:44 14:32 14:50/16:40 22:42 3:31 5:06
+T Ryga – Šiauliai – Tilžė|p. 94, 103
+@ Ryga;Jelgava;Šiauliai;Tauragė;Lauksargiai;Tilžė
+110: 13:28 14:52 20:23 1:58/4:03 4:25 5:08
+T Klaipėda – Bajorai|p. 103
+@ Klaipėda;Giruliai;Kalotė;Kopūstai;Kretingalė;Bajorai
+451 123456: 5:43 5:56 6:02 6:09 6:17 6:25
+T Klaipėda – Bajorai|p. 103
+@ Klaipėda;Giruliai;Kalotė;Kopūstai;Kretingalė;Bajorai
+455 7: 8:00 8:11 8:17 8:24 8:32 8:40
+T Klaipėda – Kretinga|p. 103
+@ Klaipėda;Giruliai;Kalotė;Kopūstai;Kretingalė;Bajorai;Kretinga
+461: 13:24 13:37 13:43 13:50 13:58 14:10 14:14
+T Klaipėda – Giruliai|p. 103
+@ Klaipėda;Giruliai
+467 7: 17:10 17:21
+T Klaipėda – Bajorai|p. 103
+@ Klaipėda;Giruliai;Kalotė;Kopūstai;Kretingalė;Bajorai
+471: 19:07 19:21 19:27 19:34 19:45 19:53
+T Klaipėda – Giruliai|p. 103
+@ Klaipėda;Giruliai
+475 7: 21:45 21:56
+T Klaipėda – Ryga|p. 103, 94
+@ Klaipėda;Bajorai;Kretinga;Jelgava;Ryga
+109: 0:15 0:47 0:52/1:54 11:45 13:06
+T Klaipėda – Liepoja|p. 103, 94
+@ Klaipėda;Bajorai;Kretinga;Liepoja
+109a: 0:15 0:47 0:52/1:54 7:20
+T Bajorai – Klaipėda|p. 103
+@ Bajorai;Kretingalė;Kopūstai;Kalotė;Giruliai;Klaipėda
+452 123456: 7:06 7:13 7:19 7:25 7:31 7:40
+T Bajorai – Klaipėda|p. 103
+@ Bajorai;Kretingalė;Kopūstai;Kalotė;Giruliai;Klaipėda
+456 7: 9:27 9:34 9:40 9:46 9:52 10:01
+T Kretinga – Klaipėda|p. 103
+@ Kretinga;Bajorai;Kretingalė;Kopūstai;Kalotė;Giruliai;Klaipėda
+462: 14:52 15:02 15:11 15:17 15:27 15:35 15:44
+T Giruliai – Klaipėda|p. 103
+@ Giruliai;Klaipėda
+468 7: 17:40 17:49
+T Bajorai – Klaipėda|p. 103
+@ Bajorai;Kretingalė;Kopūstai;Kalotė;Giruliai;Klaipėda
+472: 20:40 20:49 20:55 21:02 21:09 21:18
+T Giruliai – Klaipėda|p. 103
+@ Giruliai;Klaipėda
+476 7: 22:10 22:19
+T Ryga – Klaipėda|p. 94, 103
+@ Ryga;Jelgava;Kretinga;Bajorai;Klaipėda
+118: 4:08 5:22 14:51/16:58 17:06 17:34
+T Liepoja – Klaipėda|p. 94, 103
+@ Liepoja;Kretinga;Bajorai;Klaipėda
+118a: 10:09 14:51/16:58 17:06 17:34
+T Berlynas – Virbalis|p. 94, 98
+@ Berlynas;Karaliaučius;Černiachovskas;Eitkūnai;Virbalis
+7: 22:36 8:33/8:48 10:02/10:12 11:19/11:31 11:36
+T Virbalis – Berlynas|p. 94
+@ Virbalis;Eitkūnai;Černiachovskas;Karaliaučius;Berlynas
+8: 20:00 20:05/20:22 21:33/21:45 23:00 8:55
+T Eitkūnai – Kaunas – Vilnius|p. 94
+@ Eitkūnai;Virbalis;Kaunas;Vilnius
+507: 13:44 13:49/14:00 16:38/17:18 20:38
+T Vilnius – Kaunas – Eitkūnai|p. 94
+@ Vilnius;Kaunas;Virbalis;Eitkūnai
+508: 11:45 15:03/15:23 18:10/18:15 18:20
+T Vilnius – Minskas|p. 94
+@ Vilnius;Maladečina;Minskas
+307: 21:38 3:40 8:17
+T Minskas – Vilnius|p. 94
+@ Minskas;Maladečina;Vilnius
+308: 20:00 23:33 6:05
+T Vilnius – Pskovas|p. 94
+@ Vilnius;Daugpilis;Pskovas
+8507: 22:13 4:13 15:16
+T Pskovas – Vilnius|p. 94
+@ Pskovas;Daugpilis;Vilnius
+8508: 13:35 0:28 5:50
+T Klaipėda – Černiachovskas|p. 101
+@ Klaipėda;Lypkiai;Rimkai;Mickai;Dituva;Priekulė;Vilkyčiai;Sakutėliai;Kukorai;Žemaitkiemis;Šilutė;Gaideliai;Juknaičiai;Kūgeliai;Usėnai;Stoniškiai;Rukai;Anužiai;Pagėgiai;Tilžė;Černiachovskas
+414: 10:17 10:24 10:35 10:50 10:58 11:06 11:24 11:29 11:36 11:44 11:59 12:06 12:12 12:21 12:28 12:35 12:41 12:48 12:55/12:58 13:11/13:30 14:46
+T Klaipėda – Tilžė|p. 101
+@ Klaipėda;Lypkiai;Rimkai;Mickai;Dituva;Priekulė;Vilkyčiai;Sakutėliai;Kukorai;Žemaitkiemis;Šilutė;Gaideliai;Juknaičiai;Kūgeliai;Usėnai;Stoniškiai;Rukai;Anužiai;Pagėgiai;Tilžė
+418: 13:29 13:36 13:41 13:49 13:55 14:03 14:17 14:22 14:29 14:37 14:58 15:05 15:12 15:22 15:30 15:37 15:43 15:50 15:58/16:03 16:16
+T Klaipėda – Tilžė|p. 101
+@ Klaipėda;Lypkiai;Rimkai;Mickai;Dituva;Priekulė;Vilkyčiai;Sakutėliai;Kukorai;Žemaitkiemis;Šilutė;Gaideliai;Juknaičiai;Kūgeliai;Usėnai;Stoniškiai;Rukai;Anužiai;Pagėgiai;Tilžė
+430: 17:09 17:16 17:21 17:29 17:35 17:43 17:53 17:58 18:05 18:12 18:28 18:35 18:47 18:57 19:05 19:11 19:17 19:24 19:31/19:32 19:45
+T Klaipėda – Berlynas|p. 101
+@ Klaipėda;Šilutė;Tilžė;Černiachovskas;Karaliaučius;Berlynas
+18: 18:04 19:04 20:00/20:12 21:00/21:10 22:25/22:39 8:41
+T Gardinas – Druskininkai|p. 112
+@ Gardinas;Porečjė;Druskininkai
+1951: 9:23 10:05/10:15 10:45
+T Gardinas – Druskininkai|p. 112
+@ Gardinas;Porečjė;Druskininkai
+1953: 18:23 19:05/19:15 19:45
+T Druskininkai – Gardinas|p. 112
+@ Druskininkai;Porečjė;Gardinas
+1950: 11:47 12:16/12:26 13:10
+T Druskininkai – Gardinas|p. 112
+@ Druskininkai;Porečjė;Gardinas
+1952: 20:15 20:44/20:54 21:36
+T Gardinas – Varėna|p. 112
+@ Gardinas;Porečjė;Marcinkonys;Varėna
+9813: 10:46 11:43/13:18 14:27 15:02
+T Gardinas – Varėna|p. 112
+@ Gardinas;Porečjė;Marcinkonys;Varėna
+1925: 14:31 15:13/15:14 16:10 16:35
+T Varėna – Gardinas|p. 112
+@ Varėna;Marcinkonys;Porečjė;Gardinas
+1922: 12:35 13:25 13:54/13:55 14:39
+T Varėna – Gardinas|p. 112
+@ Varėna;Marcinkonys;Porečjė;Gardinas
+9812: 16:31 18:02 18:41/19:09 19:59

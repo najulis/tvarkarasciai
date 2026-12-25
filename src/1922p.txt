@@ -1,0 +1,116 @@
+Y 1922
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&tab=378">Lenkijos geležinkelių tvarkaraštis: Vilniaus kraštas, 1922 m. vasara|Polish State Railways timetable: Vilnius region, summer 1922</a>
+T Varšuva – Lyda|p. 229, 230
+@ Varšuva;Lyda
+1601: 18:30 5:18
+T Lyda – Vilnius|p. 230
+@ Lyda;Vilnius
+1604: 5:33 7:50
+T Vilnius – Kalkūnai|p. 230, 231
+@ Vilnius;Švenčionėliai;Turmantas;Kalkūnai
+1605: 8:20 10:09/10:19 11:55 12:40
+T Varšuva – Lyda|p. 229, 230
+@ Varšuva;Lyda
+1615: 12:00 3:43
+T Lyda – Vilnius|p. 230
+@ Lyda;Bastūnai;Voranavas;Benekainys;Stasylos;Jašiūnai;Kirtimai;Vilnius
+1618: 3:58 4:43 5:00 5:32 5:53 6:17 6:58 7:10
+T Varšuva – Lyda|p. 229, 230
+@ Varšuva;Lyda
+1611: 22:40 12:50
+T Lyda – Vilnius|p. 230
+@ Lyda;Bastūnai;Voranavas;Benekainys;Jašiūnai;Kirtimai;Vilnius
+1614: 13:20 14:10 14:27 15:03 15:48 16:28 16:40
+T Varšuva – Gardinas|p. 229, 230, 238
+@ Varšuva;Gardinas
+1711: 20:40 12:05
+T Gardinas – Varėna|p. 238
+@ Gardinas;Porečjė;Marcinkonys;Varėna
+1715: 12:25 13:37 14:34 15:15
+T Varėna – Gardinas|p. 238
+@ Varėna;Marcinkonys;Porečjė;Gardinas
+1716: 18:40 19:24 20:25 21:27
+T Gardinas – Varšuva|p. 229, 230, 238
+@ Gardinas;Varšuva
+1712: 21:47 13:00
+T Vilnius – Lyda|p. 230
+@ Vilnius;Lyda
+1603: 18:55 21:03
+T Lyda – Varšuva|p. 229, 230
+@ Lyda;Varšuva
+1602: 21:18 8:00
+T Vilnius – Lyda|p. 230
+@ Vilnius;Jašiūnai;Benekainys;Voranavas;Bastūnai;Lyda
+1613: 23:50 0:48 1:42 2:03 2:21 2:59
+T Lyda – Varšuva|p. 229, 230
+@ Lyda;Varšuva
+1612: 3:14 17:15
+T Vilnius – Lyda|p. 230
+@ Vilnius;Kirtimai;Jašiūnai;Stasylos;Benekainys;Voranavas;Bastūnai;Lyda
+1617: 11:30 11:49 12:29 12:51 13:26 13:49 14:12 14:50
+T Lyda – Varšuva|p. 229, 230
+@ Lyda;Varšuva
+1616: 15:20 7:00
+T Vilnius – Kalkūnai|p. 230, 231
+@ Vilnius;Naujoji Vilnia;Bezdonys;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Turmantas;Kalkūnai
+1013: 19:05 19:25/19:35 20:05 20:45/20:48 21:34/21:49 22:32 23:13/23:33 0:10 0:55
+T Kalkūnai – Vilnius|p. 230, 231
+@ Kalkūnai;Turmantas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Bezdonys;Naujoji Vilnia;Vilnius
+1014: 4:15 5:00 5:38/5:48 6:33 7:12/7:27 8:12/8:17 9:07 9:35/9:50 10:10
+T Kalkūnai – Vilnius|p. 230, 231
+@ Kalkūnai;Turmantas;Švenčionėliai;Vilnius
+1606: 14:15 15:00 16:38/16:48 18:35
+T Vilnius – Krulevščizna|p. 230, 231, 239
+@ Vilnius;Naujoji Vilnia;Bezdonys;Pabradė;Lentupis;Adutiškis;Varapajeva;Krulevščizna
+2651: 15:00 15:20/15:28 15:58 16:48/16:58 18:36/18:51 19:56 22:00 0:05
+T Krulevščizna – Vilnius|p. 230, 231, 239
+@ Krulevščizna;Varapajeva;Postavai;Adutiškis;Lentupis;Pabradė;Bezdonys;Naujoji Vilnia;Vilnius
+2652: 1:55 4:11 5:17 6:04 7:04/7:19 8:57/9:07 9:59 10:27/10:37 10:55
+T Vilnius – Maladečina|p. 230, 238
+@ Vilnius;Naujoji Vilnia;Kena;Gudagojis;Solai;Smurgainys;Maladečina
+2551: 14:15 14:40/14:50 15:50 16:41 17:37 18:48 20:45
+T Vilnius – Maladečina|p. 230, 238
+@ Vilnius;Naujoji Vilnia;Kena;Gudagojis;Solai;Smurgainys;Maladečina
+2511: 23:55 0:15/0:27 1:15 1:53 2:38 3:40 5:15
+T Maladečina – Vilnius|p. 230, 238
+@ Maladečina;Smurgainys;Solai;Gudagojis;Kena;Naujoji Vilnia;Vilnius
+2552: 1:35 3:42 5:07 5:53 6:48 7:35/7:50 8:15
+T Maladečina – Vilnius|p. 230, 238
+@ Maladečina;Smurgainys;Solai;Gudagojis;Kena;Naujoji Vilnia;Vilnius
+2512: 10:10 11:50 12:55 13:27 14:05 14:45/14:55 15:15
+T Vilnius – Rūdiškės|p. 239
+@ Vilnius;Lentvaris;Rūdiškės
+1054: 15:25 16:11 16:51
+T Rūdiškės – Vilnius|p. 239
+@ Rūdiškės;Lentvaris;Vilnius
+1053: 17:11 18:03 18:40
+T Varšuva – Suvalkai|p. 234, 235
+@ Varšuva;Balstogė;Augustavas;Suvalkai
+1111: 0:50 6:30/6:45 12:54 14:00
+T Suvalkai – Varšuva|p. 234, 235
+@ Suvalkai;Augustavas;Balstogė;Varšuva
+1112: 18:30 19:45 2:31/2:51 8:05
+T Balstogė – Suvalkai|p. 235
+@ Balstogė;Augustavas;Suvalkai
+1051: 18:40 0:47 1:50
+T Suvalkai – Balstogė|p. 235
+@ Suvalkai;Augustavas;Balstogė
+1052: 4:00 5:12 11:05
+T Švenčionėliai – Lentupis|p. 247
+@ Švenčionėliai;Švenčionys;Lentupis
+3353: 15:40 16:50 18:00
+T Švenčionėliai – Lentupis|p. 247
+@ Švenčionėliai;Švenčionys;Lentupis
+3351: 22:30 23:40 0:40
+T Lentupis – Švenčionėliai|p. 247
+@ Lentupis;Švenčionys;Švenčionėliai
+3352: 3:00 4:20 5:20
+T Lentupis – Švenčionėliai|p. 247
+@ Lentupis;Švenčionys;Švenčionėliai
+3354: 7:10 8:20 9:20
+T Dūkštas – Druja|p. 247
+@ Dūkštas;Rimšė;Opsa;Braslavas;Slabodka;Druja
+3451: 6:00 7:20 12:30 14:55 16:05 18:05
+T Druja – Dūkštas|p. 247
+@ Druja;Slabodka;Braslavas;Opsa;Rimšė;Dūkštas
+3452: 6:20 8:30 10:00 12:25 17:00 18:10

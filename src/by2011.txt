@@ -1,0 +1,73 @@
+Y 2011
+S <a href="https://railwayz.info/filez/by2011.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Vilnius – Maskva|
+@ Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Maskva
+6: 17:00 17:31/18:06 18:25/19:05 20:08/20:11 21:40/22:09 03:08/03:12 08:58
+S <a href="https://railwayz.info/filez/by2011.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Maskva – Vilnius|
+@ Maskva;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius
+5: 18:55 00:09/00:14 03:08/03:33 04:41/04:44 05:49/06:29 06:48/07:28 08:00
+S <a href="https://railwayz.info/filez/by2011.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Minskas – Vilnius|
+@ Minskas;Maladečina;Gudagojis;Kena;Vilnius
+15: 07:45 08:45/08:47 09:34/09:49 10:03/10:22 10:45
+S <a href="https://railwayz.info/filez/by2011.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Vilnius – Minskas|
+@ Vilnius;Kena;Gudagojis;Maladečina;Minskas
+16: 19:05 19:28/19:43 19:58/20:17 21:03/21:05 22:05
+S <a href="https://railwayz.info/filez/by2011.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Minskas – Vilnius|
+@ Minskas;Maladečina;Gudagojis;Kena;Vilnius
+37: 18:49 19:49/19:51 20:38/20:53 21:07/21:26 21:49
+S <a href="https://railwayz.info/filez/by2011.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Vilnius – Minskas|
+@ Vilnius;Kena;Gudagojis;Maladečina;Minskas
+38: 07:05 07:28/07:43 07:58/08:17 09:03/09:05 10:05
+S <a href="https://railwayz.info/filez/by2011.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Maskva|
+@ Karaliaučius;Černiachovskas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Maskva
+30: 11:48 13:08/13:16 14:17/15:02 17:29/17:46 18:18/18:53 19:12/19:52 20:52/20:54 22:15/22:39 03:37/03:42 09:27
+S <a href="https://railwayz.info/filez/by2011.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Maskva – Karaliaučius|
+@ Maskva;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Černiachovskas;Karaliaučius
+29: 13:54 19:47/20:00 23:27/23:49 00:58/01:01 02:09/02:49 03:08/03:48 04:19/04:36 07:01/07:41 10:29/10:39 11:59
+S <a href="https://railwayz.info/filez/by2011.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Sankt Peterburgas|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Polockas;Vitebskas;Sankt Peterburgas
+80: 09:53 11:15/11:20 11:44/11:46 12:18/13:03 15:30/15:47 16:18/16:53 17:12/17:52 18:59/19:13 22:11/22:48 00:25/00:47 11:09
+S <a href="https://railwayz.info/filez/by2011.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Sankt Peterburgas – Karaliaučius|
+@ Sankt Peterburgas;Vitebskas;Polockas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+79: 18:14 03:23/03:45 05:20/05:54 09:00/09:17 10:41/11:21 11:40/12:20 12:52/13:07 15:30/16:10 18:33/18:35 18:58/19:03 20:26
+S <a href="https://railwayz.info/filez/by2011.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Maskva|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Maskva
+148: 16:37 18:01/18:06 18:31/18:33 19:08/19:53 22:20/22:37 23:09/23:44 00:04/00:44 01:45/01:47 02:58/03:23 08:46/08:56 15:21
+S <a href="https://railwayz.info/filez/by2011.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Maskva – Karaliaučius|
+@ Maskva;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+147: 20:10 01:55/01:57 05:14/05:45 06:57/07:00 08:18/08:58 09:17/09:57 10:29/10:46 13:11/13:51 16:13/16:15 16:40/16:45 18:16
+S <a href="https://railwayz.info/filez/by2011.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Charkivas|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Kaunas;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Gomelis;Charkivas
+312 *: 14:01 15:24/15:29 15:53/15:55 16:29/17:09 18:16/18:18 19:38/19:58 20:29/21:04 21:23/22:03 23:10/23:13 00:30/00:59 05:53/06:19 19:21
+S <a href="https://railwayz.info/filez/by2011.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Charkivas – Karaliaučius|
+@ Charkivas;Gomelis;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kaunas;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+311 *: 00:50 13:48/14:18 19:19/19:51 21:07/21:10 22:45/23:25 23:44/00:24 00:55/01:15 02:33/02:35 03:42/04:17 06:39/06:41 07:05/07:10 08:36
+S <a href="https://railwayz.info/filez/by2011.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Adleris|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Brianskas;Kurskas;Voronežas;Krasnodaras;Sočis;Adleris
+360 *: 18:04 19:27/19:32 19:56/19:58 20:32/21:17 23:42/23:59 00:32/01:07 01:27/02:07 03:12/03:14 04:23/04:45 10:22/10:55 15:54/16:35 22:40/23:25 04:10/04:50 00:39/00:51 07:19/07:28 08:10
+S <a href="https://railwayz.info/filez/by2011.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Adleris – Karaliaučius|
+@ Adleris;Sočis;Krasnodaras;Voronežas;Kurskas;Brianskas;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+359 *: 14:36 15:11/15:19 21:13/21:19 15:35/16:15 22:05/22:35 04:35/05:05 12:27/14:22 18:17/18:59 20:19/20:22 21:27/22:07 22:26/23:06 23:37/23:54 02:17/02:57 05:19/05:21 05:45/05:50 07:16
+S <a href="https://railwayz.info/filez/by2011.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Čeliabinskas|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Suchiničiai;Tula;Penza;Samara;Ufa;Čeliabinskas
+426 *: 08:56 10:18/10:23 10:47/10:49 11:23/12:08 14:33/14:50 15:21/15:56 16:15/16:55 18:04/18:07 19:32/19:54 01:30/02:00 07:10/07:38 12:25/12:51 02:30/03:13 10:48/11:27 20:29/20:52 06:10
+S <a href="https://railwayz.info/filez/by2011.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Čeliabinskas – Karaliaučius|
+@ Čeliabinskas;Ufa;Samara;Penza;Tula;Suchiničiai;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+425 *: 20:05 05:04/05:40 14:58/15:37 22:55/23:41 13:05/13:30 18:10/18:38 23:52/00:35 04:01/04:29 05:43/05:45 06:45/07:25 07:44/08:24 08:55/09:12 11:35/12:15 14:36/14:38 15:01/15:06 16:29

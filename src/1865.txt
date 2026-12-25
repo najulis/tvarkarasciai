@@ -1,0 +1,32 @@
+Y 1865
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">1865 m. rusiškas kalendorius, vasaros tvarkaraštis; tik pagrindinės stotys, Kaunas nenurodytas; laikas – kiekvienos stoties vietinis|Russian calendar for 1865, summer timetable; main stations only, Kaunas not listed; each station in its own local time</a>
+T Sankt Peterburgas – Eitkūnai|p. 310
+@ Sankt Peterburgas;Pskovas;Daugpilis;Vilnius;Eitkūnai
+–: 11:00 17:46 0:20 4:57 10:20
+T Sankt Peterburgas – Eitkūnai|p. 310
+@ Sankt Peterburgas;Pskovas;Daugpilis;Vilnius;Eitkūnai
+–: 18:00 2:00 9:16 14:38 21:10
+T Eitkūnai – Berlynas|p. 310
+@ Eitkūnai;Berlynas
+–: 12:12 5:40
+T Eitkūnai – Berlynas|p. 310
+@ Eitkūnai;Berlynas
+–: 22:24 20:30
+T Berlynas – Virbalis|p. 311
+@ Berlynas;Virbalis
+–: 9:05 8:42
+T Berlynas – Virbalis|p. 311
+@ Berlynas;Virbalis
+–: 22:45 17:44
+T Virbalis – Sankt Peterburgas|p. 311
+@ Virbalis;Vilnius;Daugpilis;Pskovas;Sankt Peterburgas
+–: 10:00 16:30 22:17 5:57 14:45
+T Virbalis – Sankt Peterburgas|p. 311
+@ Virbalis;Vilnius;Daugpilis;Pskovas;Sankt Peterburgas
+–: 19:00 0:13 4:57 11:30 19:00
+T Vilnius – Varšuva|p. 311
+@ Vilnius;Varšuva
+–: 6:00 18:10
+T Varšuva – Vilnius|p. 311
+@ Varšuva;Vilnius
+–: 9:30 23:10

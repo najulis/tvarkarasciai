@@ -1,0 +1,29 @@
+Y 1911
+S <a href="https://timetableworld.com/">Tarptautinės miegamųjų vagonų bendrovės traukiniai, 1911 m.; tik tolimieji traukiniai, daug tarpinių stočių laikų knygoje nėra; Kaišiadorių–Rygos traukiniai iš laikraščio „Baltische Post“, 1911 m. spalio 8 d.|International Sleeping Car Company guide, 1911; long-distance trains only, most intermediate stops are not listed; Kaišiadorys–Riga trains from the newspaper Baltische Post, 8 October 1911</a>
+T Berlynas – Kaunas – Sankt Peterburgas („Nord-Express“)|p. 31
+@ Berlynas;Eitkūnai;Sankt Peterburgas
+Nord 47: 7:58 19:11 14:25
+T Sankt Peterburgas – Kaunas – Berlynas („Nord-Express“)|p. 31
+@ Sankt Peterburgas;Virbalis;Eitkūnai;Berlynas
+Nord 36: 18:00 11:15 11:00 22:53
+T Sankt Peterburgas – Kaunas – Virbalis – Berlynas|p. 39
+@ Sankt Peterburgas;Virbalis;Berlynas
+–: 11:30 5:39 19:13
+–: 22:15 16:27 5:59
+T Berlynas – Virbalis – Kaunas – Sankt Peterburgas|p. 39
+@ Berlynas;Virbalis;Sankt Peterburgas
+–: 23:26 15:00 8:45
+–: 9:15 1:00 19:05
+T Ryga – Vilnius – Varšuva|p. 39
+@ Ryga;Daugpilis;Vilnius;Varšuva
+–: 19:30 3:10 9:27 20:50
+T Varšuva – Vilnius – Ryga|p. 39
+@ Varšuva;Vilnius;Daugpilis;Ryga
+–: 10:40 21:50 3:50 11:20
+T Ryga – Vilnius – Kaunas – Virbalis|p. 40
+@ Ryga;Virbalis
+–: 21:55 15:32
+T Kaišiadorys – Mažeikiai – Ryga|„Baltische Post“ 1911-10-08
+@ Kaišiadorys;Mažeikiai;Ryga
+–: 7:43 13:33/14:50 18:23
+–: 20:52 2:42/4:00 8:27

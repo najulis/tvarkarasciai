@@ -1,0 +1,10 @@
+Y 1861
+S <a href="https://timetableworld.com/">Bradshaw’s Continental Railway Guide, 1861 m. lapkritis; laikas – kiekvienos stoties vietinis; knygoje Vilkaviškio laikai atspausdinti prie Virbalio (Wierzbolow)|Bradshaw’s Continental Railway Guide, November 1861; each station in its own local time; Vilkaviškis times are printed under Virbalis (Wierzbolow) in the book</a>
+T Eitkūnai – Kaunas|p. 118
+@ Eitkūnai;Vilkaviškis;Pilviškiai;Kazlų Rūda;Mauručiai;Kaunas
+–: 9:32 11:32 11:58 12:33 13:10 13:45
+–: 19:15 21:22 21:48 22:23 23:06 23:35
+T Kaunas – Eitkūnai|p. 119
+@ Kaunas;Mauručiai;Kazlų Rūda;Pilviškiai;Vilkaviškis;Eitkūnai
+–: 5:40 6:16 6:54 7:33 7:57 10:22
+–: 15:00 15:35 16:12 16:50 17:12 19:39

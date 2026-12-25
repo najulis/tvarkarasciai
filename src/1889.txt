@@ -1,0 +1,51 @@
+Y 1889
+S <a href="https://periodika.lv/viewerOpener?id=55817141&isArticle=true">Laikraštis „Libausche Zeitung“ (Liepoja), 1889 m. balandžio 15 d.; Sankt Peterburgo laikas; didžiosios stotys, tarpinių laikų laikraštyje nėra|Libausche Zeitung newspaper (Libau), 15 April 1889 (O.S.); St Petersburg time; main stations only, no intermediate times printed</a>
+T Liepoja – Mažeikiai|p. 3
+@ Liepoja;Mažeikiai
+–: 15:25 19:42
+–: 22:10 1:19
+T Mažeikiai – Ryga|p. 3
+@ Mažeikiai;Ryga
+–: 20:40 0:48
+–: 5:19 9:55
+T Ryga – Mažeikiai|p. 3
+@ Ryga;Mažeikiai
+–: 14:05 18:32
+–: 20:35 0:54
+T Mažeikiai – Liepoja|p. 3
+@ Mažeikiai;Liepoja
+–: 20:20 23:10
+–: 2:50 7:00
+T Liepoja – Mažeikiai – Radviliškis|p. 3
+@ Liepoja;Mažeikiai;Radviliškis
+–: 22:10 – 5:08
+T Radviliškis – Kalkūnai|p. 3
+@ Radviliškis;Kalkūnai
+–: 6:35 13:40
+T Kalkūnai – Sankt Peterburgas|p. 3
+@ Kalkūnai;Sankt Peterburgas
+–: 14:45 7:55
+T Sankt Peterburgas – Kalkūnai|p. 3
+@ Sankt Peterburgas;Kalkūnai
+–: 17:30 8:57
+T Kalkūnai – Radviliškis|p. 3
+@ Kalkūnai;Radviliškis
+–: 9:20 16:05
+T Radviliškis – Mažeikiai – Liepoja|p. 3
+@ Radviliškis;Mažeikiai;Liepoja
+–: 16:50 – 23:10
+T Liepoja – Mažeikiai – Kaišiadorys|p. 3
+@ Liepoja;Mažeikiai;Radviliškis;Kaišiadorys
+–: 22:10 – – 9:35
+T Kaišiadorys – Virbalis|p. 3
+@ Kaišiadorys;Virbalis
+–: 10:22 13:14
+T Virbalis – Berlynas|p. 3
+@ Virbalis;Berlynas
+–: 13:42 7:19
+T Virbalis – Kaišiadorys|p. 3
+@ Virbalis;Kaišiadorys
+–: 8:05 11:15
+T Kaišiadorys – Radviliškis – Liepoja|p. 3
+@ Kaišiadorys;Radviliškis;Mažeikiai;Liepoja
+–: 12:15 – – 23:10

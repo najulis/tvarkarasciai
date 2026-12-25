@@ -1,0 +1,49 @@
+Y 1902
+S <a href="https://periodika.lv/viewerOpener?id=72648994&isArticle=true">Laikraštis „Libausche Zeitung“ (Liepoja), 1902 m. sausio 12 d.; žiemos tvarkaraštis nuo 1901 m. spalio 15 d.; Eitkūnuose ir Berlyne Vidurio Europos laikas, kitur Sankt Peterburgo; didžiosios stotys, tarpinių laikų laikraštyje nėra|Libausche Zeitung newspaper (Libau), 12 January 1902 (O.S.), winter timetable from 15 October 1901; Eydtkuhnen and Berlin in Central European Time, others St Petersburg time; main stations only, no intermediate times printed</a>
+T Liepoja – Mažeikiai – Ryga|p. 3
+@ Liepoja;Mažeikiai;Ryga
+–: 9:25 12:05/12:38 17:02
+–: 23:20 2:50/4:35 8:48
+T Liepoja – Mažeikiai|p. 3
+@ Liepoja;Mažeikiai
+–: 17:00 19:40
+T Mažeikiai – Ryga|p. 3
+@ Mažeikiai;Ryga
+–: 20:35 1:15
+T Ryga – Mažeikiai – Liepoja|p. 3
+@ Ryga;Mažeikiai;Liepoja
+–: 11:15 15:50/16:15 19:31
+–: 22:42 2:51/4:50 7:40
+T Ryga – Mažeikiai|p. 3
+@ Ryga;Mažeikiai
+–: 14:37 19:06
+T Mažeikiai – Liepoja|p. 3
+@ Mažeikiai;Liepoja
+–: 20:05 22:57
+T Liepoja – Mažeikiai – Kaišiadorys|p. 3
+@ Liepoja;Mažeikiai;Radviliškis;Kaišiadorys
+–: 23:20 – – 11:20
+–: 17:00 – – 2:20
+T Kaišiadorys – Virbalis|p. 3
+@ Kaišiadorys;Virbalis
+–: 12:17 15:30
+–: 14:06 16:30
+–: 2:59 5:12
+T Eitkūnai – Berlynas|p. 3
+@ Eitkūnai;Berlynas
+–: 17:31 5:54
+–: 6:20 19:33
+T Berlynas – Eitkūnai|p. 3
+@ Berlynas;Eitkūnai
+–: 23:03 11:03
+–: 11:50 6:14
+–: 9:18 22:17
+T Virbalis – Kaišiadorys|p. 3
+@ Virbalis;Kaišiadorys
+–: 15:15 18:35
+–: 8:45 12:03
+–: 1:00 3:20
+T Kaišiadorys – Radviliškis – Liepoja|p. 3
+@ Kaišiadorys;Radviliškis;Mažeikiai;Liepoja
+–: 21:30 – – 7:40
+–: 12:30 – – 22:57

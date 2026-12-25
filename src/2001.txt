@@ -1,0 +1,310 @@
+Y 2001
+S <a href="https://web.archive.org/web/20020502042151/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=6.8">litrail.lt</a>
+T Vilnius – Klaipėda|
+@ Vilnius;Lentvaris;Vievis;Kaišiadorys;Pravieniškės;Kaunas;Jonava;Kėdainiai;Dotnuva;Baisogala;Radviliškis;Šilėnai;Šiauliai;Kužiai;Pavenčiai;Raudėnai;Tryškiai;Dūseikiai;Telšiai;Lieplaukė;Tarvainiai;Plungė;Šateikiai;Kūlupėnai;Kretinga;Kretingalė;Giruliai;Klaipėda
+019: 17:00 - - 17:54/17:56 - - 18:21/18:23 18:45/18:47 - - 19:33/19:35 - 19:52/19:57 - - - - - 20:51/20:53 - - 21:13/21:15 - - 21:43/21:46 - - 22:07
+481 *: 22:23 22:42/22:43 23:00/23:01 23:26/23:28 23:41/23:46 00:09/00:29 01:23/01:25 01:52/01:54 02:05/02:06 02:27/02:28 02:54/03:00 03:13/03:14 03:25/03:40 03:57/03:58 04:12/04:13 04:25/04:26 04:35/04:36 04:45/04:46 04:58/05:01 05:12/05:13 05:22/05:23 05:32/05:35 05:47/05:48 05:58/05:59 06:13/06:25 06:35/06:36 06:48/06:49 06:58
+S <a href="https://web.archive.org/web/20020211141118/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=6">litrail.lt</a>
+T Klaipėda – Vilnius|
+@ Klaipėda;Pauostis;Giruliai;Kalotė;Kretingalė;Bajorai;Kretinga;Kūlupėnai;Šateikiai;Plungė;Tarvainiai;Lieplaukė;Telšiai;Dūseikiai;Tryškiai;Raudėnai;Pavenčiai;Kužiai;Šiauliai;Zokniai;Sodai;Šilėnai;Mankiškiai;Kutiškiai;Durpynas;Radviliškis;Kėdainiai;Jonava;Kaišiadorys;Vilnius
+018: 06:40 - - - - - 07:01/07:04 - - 07:33/07:35 - - 07:56/07:58 - - - - - 08:45/08:50 - - - - - - 09:07/09:09 09:57/09:59 10:23/10:25 10:50/10:52 11:43
+D612: - - - - - - - - - - - - - - - - - - 07:12 07:17/07:18 07:22/07:23 07:27/07:28 07:33/07:34 07:38/07:39 07:42/07:43 07:48 - - - -
+D662: 07:23 07:28/07:29 07:34/07:35 07:38/07:39 07:45/07:46 07:52/07:53 07:57/08:00 08:15/08:16 08:26/08:27 08:39/08:41 08:50/08:51 09:00/09:01 09:11/09:14 09:26/09:27 09:35/09:36 09:44/09:45 09:57/09:58 10:10/10:11 10:25/10:28 10:33/10:34 10:38/10:39 10:43/10:44 10:49/10:50 10:54/10:55 10:58/10:59 11:04 - - - -
+D614: - - - - - - - - - - - - - - - - - - 09:10 09:15/09:16 09:20/09:21 09:25/09:26 09:31/09:32 09:36/09:37 09:40/09:41 09:46 - - - -
+D616: - - - - - - - - - - - - - - - - - - 13:30 13:35/13:36 13:40/13:41 13:45/13:46 13:51/13:52 13:56/13:57 14:00/14:01 14:06 - - - -
+D664: 17:27 - 17:35/17:36 17:39/17:40 17:46/17:47 17:53/17:54 17:58/18:00 18:15/18:16 18:26/18:30 18:42/18:44 18:53/18:54 19:03/19:04 19:14/19:15 19:27/19:28 19:36/19:37 19:45/19:46 19:56/19:57 20:08/20:09 20:23/20:28 20:33/20:34 20:38/20:39 20:43/20:44 20:49/20:50 20:54/20:55 20:58/20:59 21:04 - - - -
+S <a href="https://web.archive.org/web/20020211143814/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=6.3">litrail.lt</a>
+T Rokiškis – Šiauliai|
+@ Rokiškis;Tindžiuliai;Panemunėlis;Kepuriškis;Skapiškis;Kupiškis;Radžiūnai;Subačius;Bygailiai;Karsakiškis;Kaubariškis;Panevėžys;Gustonys;Dapšioniai;Labučiai;Laba;Šeduva;Linkaičiai;Radviliškis;Durpynas;Kutiškiai;Mankiškiai;Šilėnai;Sodai;Zokniai;Šiauliai
+D629: 05:35 05:46/05:47 05:54/05:55 06:01/06:02 06:10/06:11 06:22/06:23 06:32/06:33 06:42/06:43 06:49/06:50 06:57/06:58 07:03/07:04 07:12/07:16 07:26/07:27 07:34/07:35 07:40/07:41 07:46/07:47 07:56/07:57 08:09/08:10 08:19/08:21 08:26/08:27 08:31/08:32 08:36/08:37 08:42/08:43 08:47/08:48 08:52/08:53 08:57
+D611: - - - - - - - - - - - - - - - - - - 06:05 06:10/06:11 06:15/06:16 06:20/06:21 06:26/06:27 06:31/06:32 06:36/06:37 06:41
+D613 12346: - - - - - - - - - - - - - - - - - - 12:00 12:05/12:06 12:10/12:11 12:15/12:16 12:21/12:22 12:26/12:27 12:31/12:32 12:36
+D615: - - - - - - - - - - - - - - - - - - 15:45 15:50/15:51 15:54/15:55 16:00/16:01 16:06/16:07 16:11/16:12 16:16/16:17 16:21
+D627 67: 16:10 16:21/16:22 16:29/16:30 16:36/16:37 16:45/16:46 16:57/16:58 17:07/17:08 17:17/17:18 17:24/17:25 17:32/17:33 17:38/17:39 17:47/17:51 18:05/18:06 18:13/18:14 18:19/18:20 18:25/18:26 18:35/18:36 18:48/18:49 18:56/18:59 19:04/19:05 19:09/19:10 19:14/19:15 19:20/19:21 19:25/19:26 19:30/19:31 19:35
+S <a href="https://web.archive.org/web/20020211143814/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=6.3">litrail.lt</a>
+T Šiauliai – Rokiškis|
+@ Šiauliai;Zokniai;Sodai;Šilėnai;Mankiškiai;Kutiškiai;Durpynas;Radviliškis;Linkaičiai;Šeduva;Laba;Labučiai;Dapšioniai;Gustonys;Panevėžys;Kaubariškis;Karsakiškis;Bygailiai;Subačius;Radžiūnai;Kupiškis;Skapiškis;Kepuriškis;Panemunėlis;Tindžiuliai;Rokiškis
+D626 67: 05:55 06:00/06:01 06:05/06:06 06:10/06:11 06:16/06:17 06:21/06:22 06:25/06:26 06:31/06:33 06:42/06:43 06:54/06:55 07:03/07:04 07:09/07:10 07:15/07:16 07:23/07:28 07:39/07:42 07:50/07:51 07:55/07:56 08:03/08:04 08:10/08:11 08:20/08:21 08:30/08:31 08:42/08:43 08:50/08:51 08:57/08:58 09:04/09:05 09:15
+D628: 16:35 16:40/16:41 16:45/16:46 16:50/16:51 16:56/16:57 17:01/17:02 17:05/17:06 17:11/17:13 17:22/17:23 17:34/17:35 17:43/17:44 17:49/17:50 17:55/17:56 18:03/18:04 18:15/18:20 18:28/18:29 18:33/18:34 18:41/18:42 18:48/18:49 18:58/18:59 19:08/19:09 19:20/19:21 19:28/19:29 19:35/19:36 19:42/19:43 19:53
+S <a href="https://web.archive.org/web/20020221055854/http://www.litrail.lt:80/Kel.nsf/WebStop?OpenView&Count=500&RestrictToCategory=471">litrail.lt</a>
+T Vilnius – Mažeikiai|
+@ Vilnius;Lentvaris;Vievis;Kaišiadorys;Livintai;Gaižiūnai;Jonava;Žeimiai;Lukšiai;Šilainiai;Kėdainiai;Dotnuva;Gudžiūnai;Baisogala;Gimbogala;Radviliškis;Kutiškiai;Šilėnai;Šiauliai;Kužiai;Kuršėnai;Papilė;Akmenė;Viekšniai;Mažeikiai
+471: 17:10 17:28/17:29 17:47/17:48 18:12/18:13 18:25/18:26 18:37/18:38 18:46/18:47 18:57/18:58 19:07/19:08 19:14/19:15 19:23/19:24 19:36/19:37 19:48/19:49 19:59/20:00 20:10/20:11 20:26/20:36 20:46/20:47 20:53/20:54 21:05/21:08 21:25/21:26 21:36/21:37 21:54/21:55 22:07/22:08 22:24/22:25 22:38
+S <a href="https://web.archive.org/web/20020211141118/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=6">litrail.lt</a>
+T Radviliškis – Mažeikiai|
+@ Radviliškis;Durpynas;Kutiškiai;Mankiškiai;Šilėnai;Sodai;Zokniai;Šiauliai;Kužiai;Pavenčiai;Raudėnai;Tryškiai;Dūseikiai;Telšiai;Lieplaukė;Tarvainiai;Plungė;Šateikiai;Kūlupėnai;Kretinga;Bajorai;Kretingalė;Kalotė;Giruliai;Pauostis;Klaipėda;Kuršėnai;Papilė;Akmenė;Viekšniai;Mažeikiai
+D641 12345: 06:05 06:10/06:11 06:15/06:16 06:20/06:21 06:26/06:27 06:31/06:32 06:36/06:37 06:41/06:51 07:07/07:08 - - - - - - - - - - - - - - - - - 07:18/07:19 07:39/07:40 07:50/07:51 08:06/08:07 08:20
+D603 12345: - - - - - - - - - - - - - - - - - - - 06:45 06:48/06:49 06:56/06:57 07:04/07:05 07:09/07:10 07:15/07:16 07:20 - - - - -
+D661: 07:10 07:15/07:16 07:20/07:21 07:25/07:26 07:31/07:32 07:36/07:37 07:41/07:42 07:46/07:47 08:06/08:07 08:19/08:25 08:36/08:37 08:44/08:45 08:53/08:54 09:06/09:15 09:26/09:27 09:35/09:36 09:44/09:47 09:59/10:00 10:10/10:11 10:25/10:28 10:31/10:32 10:38/10:39 10:46/10:47 10:51/10:52 - 11:00 - - - - -
+D663: 16:15 16:20/16:21 16:25/16:26 16:30/16:31 16:36/16:37 16:41/16:42 16:46/16:47 16:51/16:54 17:09/17:10 17:22/17:23 17:34/17:35 17:42/17:43 17:51/17:52 18:04/18:06 18:17/18:24 18:32/18:33 18:41/18:45 18:57/18:58 19:08/19:09 19:23/19:25 19:28/19:29 19:35/19:36 19:43/19:44 19:48/19:49 - 19:57 - - - - -
+S <a href="https://web.archive.org/web/20020211141118/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=6">litrail.lt</a>
+T Vilnius – Šiauliai|
+@ Vilnius;Paneriai;Vokė;Lentvaris;Vievis;Žasliai;Kaišiadorys;Livintai;Gaižiūnai;Jonava;Žeimiai;Lukšiai;Šilainiai;Kėdainiai;Dotnuva;Gudžiūnai;Baisogala;Gimbogala;Radviliškis;Durpynas;Kutiškiai;Mankiškiai;Šilėnai;Sodai;Zokniai;Šiauliai
+D493 57: 08:25 08:37/08:38 - 08:46/08:47 09:05/09:06 09:19/09:20 09:30/09:31 09:42/09:43 09:54/09:55 10:03/10:04 10:13/10:17 10:26/10:27 10:33/10:34 10:41/10:42 10:53/10:54 11:06/11:07 11:17/11:18 11:31/11:32 11:46/12:00 12:05/12:06 12:10/12:11 12:15/12:16 12:21/12:22 12:26/12:27 12:31/12:32 12:36
+E415: 21:43 21:54/21:55 21:58/21:59 22:07 - - - - - - - - - - - - - - - - - - - - - -
+S <a href="https://web.archive.org/web/20020221055854/http://www.litrail.lt:80/Kel.nsf/WebStop?OpenView&Count=500&RestrictToCategory=472">litrail.lt</a>
+T Mažeikiai – Vilnius|
+@ Mažeikiai;Viekšniai;Akmenė;Papilė;Kuršėnai;Kužiai;Šiauliai;Šilėnai;Radviliškis;Baisogala;Dotnuva;Kėdainiai;Jonava;Kaunas;Pravieniškės;Kaišiadorys;Vievis;Lentvaris;Vilnius
+472: 23:12 23:27/23:28 23:44/23:45 23:57/23:58 00:15/00:16 00:26/00:27 00:42 01:35/01:36 01:48/02:04 02:30/02:31 02:50/02:51 03:04/03:05 03:32/03:33 04:23/04:43 05:06/05:11 05:27/05:29 05:51/05:52 06:11/06:13 06:30
+S <a href="https://web.archive.org/web/20020502031046/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=5">litrail.lt</a>
+T Naujoji Vilnia – Trakai|
+@ Naujoji Vilnia;Pavilnys;Vilnius;Paneriai;Vokė;Lentvaris;Kariotiškės;Sausiai;Rykantai;Lazdėnai;Baltamiškis;Vievis;Kaugonys;Žasliai;Kaišiadorys;Pagiriai;Pamieris;Pravieniškės;Karčiupis;Palemonas;Amaliai;Kaunas;Senieji Trakai;Trakai
+E441 12345: 04:18 - 04:30/04:40 - - - - - - - - 05:10/05:11 - 05:21/05:22 05:34/05:35 - - 05:46/05:47 05:51/05:52 05:57/05:58 06:03/06:04 06:12 - -
+E401 12345: 04:27 - 04:39/04:40 05:03/05:04 05:07/05:08 05:16/05:17 - - - - - - - - - - - - - - - - 05:24/05:25 05:33
+E403: 05:39 05:44/05:45 05:52/06:06 06:17/06:18 06:21/06:22 06:30/06:31 - - - - - - - - - - - - - - - - 06:38/06:39 06:47
+E445 12345: 06:12 06:17/06:18 06:25/06:38 - - - - - - - - - - 07:16/07:17 07:28/07:29 - - 07:40/07:41 - - - 08:00 - -
+E447: 07:04 07:09/07:10 07:17/07:32 07:43/07:44 07:47/07:48 07:53/07:54 07:58/07:59 - 08:02/08:03 08:05/08:06 08:14/08:15 08:20/08:21 08:26/08:27 08:33/08:34 08:43/08:44 - - 08:55/08:56 09:01/09:02 09:07/09:08 - 09:18 - -
+E405: - - 08:08 08:19/08:20 08:23/08:24 08:32/08:33 - - - - - - - - - - - - - - - - 08:40/08:41 08:49
+E407: 11:38 11:43/11:44 11:51/12:09 12:20/12:21 12:24/12:25 12:33/12:34 - - - - - - - - - - - - - - - - 12:41/12:42 12:50
+M433 12345: - - - - - - - - - - - - - - 13:52 14:00/14:01 14:08/14:09 14:14/14:15 14:21/14:22 14:28/14:29 14:35/14:36 14:44 - -
+E409: - - 15:10 15:21/15:22 15:25/15:26 15:34/15:35 - - - - - - - - - - - - - - - - 15:42/15:43 15:51
+E453: 15:27 15:32/15:33 15:40/15:48 15:59/16:00 - 16:06/16:07 - - - - - 16:22/16:23 - 16:33/16:34 16:43/16:44 - - 16:54/16:55 - 17:03/17:04 - 17:16 - -
+E455: 16:12 16:17/16:18 16:25/16:30 16:41/16:42 16:45/16:46 16:51/16:52 16:56/16:57 17:00/17:01 17:03/17:04 17:07/17:08 17:12/17:13 17:18/17:19 - 17:28/17:29 17:38/17:39 - - 17:49/17:50 17:56/17:57 18:02/18:03 18:08/18:09 18:17 - -
+E413: 19:10 19:15/19:16 19:23/19:28 19:39/19:40 19:43/19:44 19:52/19:53 - - - - - - - - - - - - - - - - 20:00/20:01 20:09
+S <a href="https://web.archive.org/web/20020211145206/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=5.1">litrail.lt</a>
+T Šeštokai – Kaunas|
+@ Šeštokai;Naujiena;Miliai;Suvalkėliai;Kalvarija;Turgalaukis;Meškučiai;Marijampolė;Būdviečiai;Vinčai;Bebruliškė;Kazlų Rūda;Jūrė;Pabališkiai;Mauručiai;Garliava;Jiesia;Kaunas
+D530: 05:05 05:13/05:14 05:19/05:20 05:27/05:28 05:32/05:33 05:42/05:43 05:46/05:47 05:56/05:57 06:08/06:09 06:18/06:19 06:24/06:25 06:33/06:34 06:42/06:43 06:50/06:51 06:57/06:58 07:07/07:08 07:11/07:12 07:21
+S <a href="https://web.archive.org/web/20020211145206/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=5.1">litrail.lt</a>
+T Kaunas – Šeštokai|
+@ Kaunas;Jiesia;Garliava;Mauručiai;Pabališkiai;Jūrė;Kazlų Rūda;Bebruliškė;Vinčai;Būdviečiai;Marijampolė;Meškučiai;Turgalaukis;Kalvarija;Suvalkėliai;Miliai;Naujiena;Šeštokai
+D521: 06:00 06:12/06:13 06:16/06:17 06:26/06:27 06:33/06:34 06:41/06:42 06:51/06:56 07:04/07:05 07:10/07:11 07:19/07:20 07:30 - - - - - - -
+D527 123457: 16:50 - 17:03/17:04 17:13/17:14 17:20/17:21 17:28/17:29 17:38/17:39 17:47/17:48 17:53/17:54 18:02/18:03 18:14 - - - - - - -
+D535: 19:00 19:12/19:13 19:16/19:17 19:26/19:27 19:33/19:34 19:42/19:43 19:52/19:53 20:01/20:02 20:07/20:08 20:16/20:17 20:28/20:29 20:37/20:38 20:42/20:43 20:53/20:54 20:58/20:59 21:06/21:07 21:12/21:13 21:21
+S <a href="https://web.archive.org/web/20020502031046/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=5">litrail.lt</a>
+T Kaunas – Naujoji Vilnia|
+@ Kaunas;Amaliai;Palemonas;Karčiupis;Pravieniškės;Pamieris;Pagiriai;Kaišiadorys;Žasliai;Kaugonys;Vievis;Kariotiškės;Baltamiškis;Lazdėnai;Rykantai;Sausiai;Trakai;Senieji Trakai;Lentvaris;Vokė;Paneriai;Vilnius;Pavilnys;Naujoji Vilnia
+E402 12345: - - - - - - - - - - - - - - - - 06:00 06:08/06:09 06:16/06:17 06:25/06:26 06:31/06:32 06:47/06:52 06:59/07:00 07:05
+E404: - - - - - - - - - - - - - - - - 07:03 07:11/07:12 07:19/07:20 07:28/07:29 07:34/07:35 07:48 - -
+E450: 07:47 07:55/07:56 08:01/08:02 08:07/08:08 08:16/08:17 08:21/08:22 08:28/08:29 08:38/08:39 08:49/08:50 - 09:03/09:04 - - - - - - - 09:21/09:22 - - 09:40/09:45 09:52/09:53 09:58
+E452: 09:07 - 09:19/09:20 - 09:31/09:32 - - 09:47/09:48 09:58/09:59 10:06/10:07 10:14/10:15 - 10:21/10:22 10:26/10:27 10:30/10:31 10:33/10:34 - - 10:41/10:42 - 10:50/10:51 11:04 - -
+E406: - - - - - - - - - - - - - - - - 09:09 09:17/09:18 09:25/09:26 09:34/09:35 09:40/09:41 09:54/10:00 10:07/10:08 10:13
+E454: 11:25 - 11:37/11:38 11:43/11:44 11:52/11:53 11:57/11:58 12:04/12:05 12:14/12:15 12:25/12:26 12:33/12:34 12:41/12:42 12:56/12:57 - - - - - - 13:01/13:02 13:07/13:08 13:13/13:14 13:27/13:35 13:42/13:43 13:48
+M432 12345: 12:46 12:54/12:55 13:01/13:02 13:08/13:09 13:18/13:19 13:23/13:24 13:31/13:32 13:42 - - - - - - - - - - - - - - - -
+E408: - - - - - - - - - - - - - - - - 13:10 13:18/13:19 13:26/13:27 13:35/13:36 13:41/13:42 13:55 - -
+E410: - - - - - - - - - - - - - - - - 16:38 16:46/16:47 16:54/16:55 17:03/17:04 17:09/17:10 17:23 - -
+E412 12345: - - - - - - - - - - - - - - - - 18:31 18:39/18:40 18:47/18:48 18:56/18:57 19:02/19:03 19:16/19:21 19:28/19:29 19:34
+E414: - - - - - - - - - - - - - - - - 20:40 20:48/20:49 20:56/20:57 21:05/21:06 21:11/21:12 21:25 - -
+E416: - - - - - - - - - - - - - - - - - - 22:22 22:30/22:31 22:36/22:37 22:50/22:55 23:02/23:03 23:08
+S <a href="https://web.archive.org/web/20020221055854/http://www.litrail.lt:80/Kel.nsf/WebStop?OpenView&Count=500&RestrictToCategory=D423">litrail.lt</a>
+T Vilnius – Marcinkonys|
+@ Vilnius;Paneriai;Vokė;Lentvaris;Senieji Trakai;Miškiniai;Šklėriai;Rūdiškės;Klepočiai;Kalviai;Valkininkai;Pamerkiai;Matuizos;Varėna;Zervynos;Marcinkonys
+D423: 05:45 05:57/05:58 06:02/06:03 06:12/06:13 06:20/06:21 06:25/06:26 06:34/06:35 06:42/06:43 06:53/06:54 07:02/07:03 07:10/07:11 07:17/07:18 07:23/07:24 07:35/07:36 07:49/07:50 08:01
+D425: 08:54 09:06/09:07 09:11/09:12 09:21/09:22 09:29/09:30 09:34/09:35 09:43/09:44 09:51/09:54 10:04/10:05 10:13/10:14 10:21/10:22 10:28/10:29 10:34/10:35 10:46/10:47 11:00/11:01 11:12
+D427: 14:21 14:33/14:34 14:37/14:38 14:47/14:48 14:55/14:56 15:00/15:01 15:09/15:10 15:17/15:18 15:28/15:29 15:37/15:38 15:45/15:46 15:52/15:53 15:58/15:59 16:10/16:11 16:24/16:25 16:36
+S <a href="https://web.archive.org/web/20020211142239/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=20.1">litrail.lt</a>
+T Vilnius – Varšuva|
+@ Vilnius;Lentvaris;Kaišiadorys;Kaunas;Jūrė;Kazlų Rūda;Vinčai;Marijampolė;Kalvarija;Šeštokai;Mockava;Suvalkai;Augustavas;Balstogė;Varšuva
+093: 10:25 10:44/10:46 11:27/11:29 11:59/12:02 12:32/12:33 12:42/12:44 12:57/12:58 13:15/13:17 13:36/13:38 14:00/14:15 - 15:10/15:40 16:07/16:12 17:57/18:12 20:42
+91020: - - - - - - - - - 15:32 - 16:30 - - -
+027 *: 20:30 - 21:30/21:32 22:03/22:05 - - - 23:08/23:09 - 23:48/23:50 00:07/00:37 01:00/01:10 - 03:10/03:12 05:47
+S <a href="https://web.archive.org/web/20020211144046/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=5.1.3">litrail.lt</a>
+T Kybartai – Kaunas|
+@ Kybartai;Alvitas;Vilkaviškis;Alksnėnai;Pilviškiai;Bagotoji;Kazlų Rūda;Jūrė;Pabališkiai;Mauručiai;Garliava;Jiesia;Kaunas
+D502: 04:30 04:41/04:42 04:54/04:55 05:03/05:04 05:09/05:10 05:18/05:19 05:28/05:29 05:36/05:37 05:44/05:45 05:51/05:52 06:01/06:02 06:05/06:06 06:15
+D506: 11:32 11:43/11:44 11:56/11:57 12:05/12:06 12:11/12:12 12:20/12:21 12:30/12:31 12:38/12:39 12:46/12:47 12:53/12:54 13:03/13:04 - 13:15
+D508: 15:50 16:01/16:02 16:14/16:15 16:23/16:24 16:29/16:30 16:38/16:39 16:48/16:49 16:56/16:57 17:04/17:05 17:11/17:12 17:21/17:22 17:25/17:26 17:35
+S <a href="https://web.archive.org/web/20020211142239/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=20.1">litrail.lt</a>
+T Varšuva – Vilnius|
+@ Varšuva;Balstogė;Augustavas;Suvalkai;Mockava;Šeštokai;Kalvarija;Marijampolė;Kazlų Rūda;Jūrė;Kaunas;Kaišiadorys;Lentvaris;Vilnius
+094: 07:15 09:49/10:01 11:45/11:47 12:14/12:24 - 15:00/15:15 15:37/15:39 15:58/16:01 16:32/16:34 16:43/16:44 17:14/17:17 17:59/18:01 18:40/18:42 19:00
+028 *: 22:10 00:28/00:30 - 02:27/02:35 04:58/05:28 05:45/05:47 - 06:26/06:28 - - 07:31/07:33 08:15/08:17 - 09:12
+S <a href="https://web.archive.org/web/20020221055854/http://www.litrail.lt:80/Kel.nsf/WebStop?OpenView&Count=500&RestrictToCategory=349">litrail.lt</a>
+T Novorosijskas – Karaliaučius|
+@ Novorosijskas;Charkivas;Gomelis;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+349 *: 20:32 14:56/15:16 03:25 08:28/09:07 10:56/11:11 12:30/13:10 13:28/13:48 14:25/14:45 17:33/17:38 19:26/19:28 20:00/20:05 21:38
+S <a href="https://web.archive.org/web/20020221055854/http://www.litrail.lt:80/Kel.nsf/WebStop?OpenView&Count=500&RestrictToCategory=350">litrail.lt</a>
+T Karaliaučius – Novorosijskas|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Gomelis;Charkivas;Novorosijskas
+350 *: 06:42 08:11/08:16 08:50/08:52 10:25/10:45 13:42/14:02 14:33/14:38 14:55/15:25 16:57/17:04 18:55/19:19 00:22/00:40 12:32/12:52 09:08
+S <a href="https://web.archive.org/web/20020211144046/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=5.1.3">litrail.lt</a>
+T Kaunas – Kybartai|
+@ Kaunas;Garliava;Mauručiai;Pabališkiai;Jūrė;Kazlų Rūda;Bagotoji;Pilviškiai;Alksnėnai;Vilkaviškis;Alvitas;Kybartai
+D503 123456: 05:05 05:18/05:19 05:28/05:29 05:35/05:36 05:43/05:44 05:51/05:52 06:01/06:02 06:10/06:11 06:16/06:17 06:25/06:26 06:35/06:36 06:47
+D507: 13:43 13:56/13:57 14:06/14:07 14:13/14:14 14:21/14:22 14:29/14:30 14:39/14:40 14:48/14:49 14:54/14:55 15:03/15:04 15:13/15:14 15:25
+S <a href="https://web.archive.org/web/20020221055854/http://www.litrail.lt:80/Kel.nsf/WebStop?OpenView&Count=500&RestrictToCategory=191">litrail.lt</a>
+T Sankt Peterburgas – Vilnius|
+@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Turmantas;Visaginas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Vilnius
+191 *: 20:28 01:11/01:35 04:16/04:21 05:38/06:00 06:28/06:53 07:06/07:11 07:22/07:25 07:44/07:47 08:06/08:09 08:31/08:33 09:20
+S <a href="https://web.archive.org/web/20020221055854/http://www.litrail.lt:80/Kel.nsf/WebStop?OpenView&Count=500&RestrictToCategory=D633">litrail.lt</a>
+T Klaipėda – Šilutė|
+@ Klaipėda;Rimkai;Laistai;Gružeikiai;Dituva;Priekulė;Vilkyčiai;Plikuriai;Kukorai;Žemaitkiemis;Šilutė
+D633: 07:50 08:03/08:04 08:07/08:08 08:12/08:13 08:19/08:21 08:25/08:26 08:34/08:35 08:39/08:40 08:45/08:46 08:52/08:53 09:02
+S <a href="https://web.archive.org/web/20020211142438/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=6.10">litrail.lt</a>
+T Mažeikiai – Radviliškis|
+@ Mažeikiai;Viekšniai;Akmenė;Papilė;Kuršėnai;Kužiai;Šiauliai;Šilėnai;Kutiškiai;Radviliškis
+D642 12345: 08:30 08:44/08:45 09:00/09:01 09:11/09:12 09:30/09:31 09:41/09:42 09:56/09:58 10:08/10:09 10:15/10:16 10:24
+S <a href="https://web.archive.org/web/20020211142018/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=3.1">litrail.lt</a>
+T Stasylos – Vilnius|
+@ Stasylos;Kidarai;Jašiūnai;Terešiškės;Parudaminys;Valčiūnai;Vaidotai;Pušynas;Paneriai;Juodšiliai;Kirtimai;Vilnius
+D382: 05:14 05:21/05:22 05:30/05:31 05:37/05:38 05:43/05:44 05:50/05:51 - - - 05:55/05:56 06:09/06:10 06:20
+D364 123456: - - - - - 07:06 - - - 07:10/07:11 07:24/07:25 07:35
+D384: 10:16 10:24/10:25 10:33/10:34 10:40/10:41 10:46/10:47 10:53/10:54 - - - 10:58/10:59 11:12/11:13 11:23
+D386: 17:04 17:12/17:13 17:21/17:22 17:28/17:29 17:34/17:35 17:41/17:42 17:53/17:54 18:05/18:06 18:12/18:13 - - 18:27
+D366 12345: - - - - - 17:13 - - - 17:17/17:18 17:31/17:32 17:42
+S <a href="https://web.archive.org/web/20020211142018/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=3.1">litrail.lt</a>
+T Vilnius – Stasylos|
+@ Vilnius;Paneriai;Pušynas;Vaidotai;Kirtimai;Juodšiliai;Valčiūnai;Parudaminys;Terešiškės;Jašiūnai;Kidarai;Stasylos
+D381: 03:55 04:07/04:08 - 04:20/04:21 - - 04:30/04:31 - - 04:45/04:46 - 04:59
+D361 12345: 05:59 - - - 06:09/06:11 06:23/06:24 06:28 - - - - -
+D365 12345: 16:35 - - - 16:45/16:46 16:58/16:59 17:03 - - - - -
+D387 12345: 17:52 - - - 18:02/18:03 18:15/18:16 18:20/18:21 18:27/18:28 18:33/18:34 18:41/18:42 18:49/18:50 18:58
+D389: 19:37 19:49/19:50 19:56/19:57 20:05/20:06 - - 20:17/20:18 20:24/20:25 20:30/20:31 20:38/20:39 20:46/20:47 20:55
+S <a href="https://web.archive.org/web/20020211141839/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=2">litrail.lt</a>
+T Gudagojis – Vilnius|
+@ Gudagojis;Šumskas;Kena;Pakenė;Kyviškės;Elektrodepas;Naujoji Vilnia;Pavilnys;Vilnius
+D241 12345: 04:37 04:48/04:49 04:56/05:16 05:22/05:23 05:31/05:32 05:38/05:39 05:44/05:46 05:51/05:52 06:00
+D333 123456: - - 06:40 06:47/06:48 06:56/06:57 07:03/07:04 07:09/07:10 07:16/07:17 07:25
+D337: - - 17:32 17:40/17:41 17:49/17:50 17:56/17:57 18:02/18:03 18:09/18:10 18:18
+D245: 20:16 20:27/20:28 20:35/20:50 20:56/20:57 21:05/21:06 21:12/21:13 21:18/21:19 21:25/21:26 21:34
+S <a href="https://web.archive.org/web/20020211141839/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=2">litrail.lt</a>
+T Vilnius – Gudagojis|
+@ Vilnius;Pavilnys;Naujoji Vilnia;Elektrodepas;Kyviškės;Pakenė;Kena;Šumskas;Gudagojis
+D240 12345: 03:07 - 03:19/03:20 - 03:28/03:29 - 03:40/03:50 03:56/03:57 04:07
+D332 123456: 05:43 05:51/05:52 05:58/05:59 06:03/06:04 06:10/06:11 06:17/06:18 06:25 - -
+D242: 09:04 09:12/09:13 09:19/09:20 09:24/09:25 09:31/09:32 09:38/09:39 09:46/09:56 10:02/10:03 10:13
+D334 12345: 13:10 13:18/13:19 13:24/13:25 13:29/13:30 13:36/13:37 13:44/13:45 13:52 - -
+D336: 16:35 16:43/16:44 16:49/16:50 16:54/16:55 17:01/17:02 17:09/17:10 17:17 - -
+S <a href="https://web.archive.org/web/20020211141118/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=6">litrail.lt</a>
+T Šiauliai – Kėdainiai|
+@ Šiauliai;Šilėnai;Radviliškis;Gimbogala;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai
+D494 57: 16:06 16:16/16:17 16:30/16:47 17:00/17:01 17:13/17:14 17:24/17:25 17:38/17:39 17:51/17:52
+S <a href="https://web.archive.org/web/20020211145132/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=15.1">litrail.lt</a>
+T Sankt Peterburgas – Karaliaučius|
+@ Sankt Peterburgas;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+079 *: 12:48 06:31/06:51 09:42/09:47 11:16/11:18 11:50/11:55 13:30
+S <a href="https://web.archive.org/web/20020211144518/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=18.5">litrail.lt</a>
+T Lyda – Stasylos|
+@ Lyda;Šalčininkai;Stasylos
+210: 16:15 17:38/17:39 17:46
+S <a href="https://web.archive.org/web/20020211141839/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=2">litrail.lt</a>
+T Gudagojis – Vilnius|
+@ Gudagojis;Vilnius
+D243: 10:41 11:59
+S <a href="https://web.archive.org/web/20020211141839/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=2">litrail.lt</a>
+T Kena – Vilnius|
+@ Kena;Vilnius
+D335 12345: 14:07 14:53
+S <a href="https://web.archive.org/web/20020211141839/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=2">litrail.lt</a>
+T Vilnius – Gudagojis|
+@ Vilnius;Gudagojis
+D244: 18:47 19:55
+S <a href="https://web.archive.org/web/20020211142414/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=3">litrail.lt</a>
+T Stasylos – Vilnius|
+@ Stasylos;Vilnius
+D388 12345: 19:23 20:46
+D390: 21:06 22:17
+S <a href="https://web.archive.org/web/20020502031046/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=5">litrail.lt</a>
+T Kaunas – Vilnius|
+@ Kaunas;Vilnius
+D442 12345: 03:46 06:08
+S <a href="https://web.archive.org/web/20020502031046/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=5">litrail.lt</a>
+T Naujoji Vilnia – Kaunas|
+@ Naujoji Vilnia;Kaunas
+E443: 05:09 07:27
+E451: 13:57 16:08
+E459: 18:24 20:34
+S <a href="https://web.archive.org/web/20020502031046/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=5">litrail.lt</a>
+T Kaunas – Naujoji Vilnia|
+@ Kaunas;Naujoji Vilnia
+E444 12345: 05:37 07:39
+E446: 05:46 08:25
+E448 12345: 06:55 08:54
+E456 67: 14:53 17:11
+E458: 16:32 18:53
+E460: 17:45 19:57
+E462: 19:51 22:05
+S <a href="https://web.archive.org/web/20020502031046/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=5">litrail.lt</a>
+T Vilnius – Kaunas|
+@ Vilnius;Kaunas
+E449: 11:45 13:11
+E457: 17:42 19:08
+D461 12345: 20:47 22:33
+S <a href="https://web.archive.org/web/20020211141118/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=6">litrail.lt</a>
+T Vilnius – Klaipėda|
+@ Vilnius;Klaipėda
+017: 08:00 13:07
+S <a href="https://web.archive.org/web/20020211141118/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=6">litrail.lt</a>
+T Klaipėda – Vilnius|
+@ Klaipėda;Vilnius
+020: 17:15 22:15
+482 *: 21:48 06:15
+S <a href="https://web.archive.org/web/20020211141448/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=6.1">litrail.lt</a>
+T Kaunas – Klaipėda|
+@ Kaunas;Klaipėda
+D690: 06:40 12:55
+S <a href="https://web.archive.org/web/20020211141448/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=6.1">litrail.lt</a>
+T Kaunas – Jonava|
+@ Kaunas;Jonava
+M554: 09:20 10:22
+M558: 17:06 18:10
+S <a href="https://web.archive.org/web/20020211141448/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=6.1">litrail.lt</a>
+T Jonava – Kaunas|
+@ Jonava;Kaunas
+M556: 10:35 11:38
+M560: 18:47 19:50
+S <a href="https://web.archive.org/web/20020211141448/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=6.1">litrail.lt</a>
+T Klaipėda – Kaunas|
+@ Klaipėda;Kaunas
+D692: 14:46 21:21
+S <a href="https://web.archive.org/web/20020211145206/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=5.1">litrail.lt</a>
+T Marijampolė – Kaunas|
+@ Marijampolė;Kaunas
+D522: 07:40 09:00
+D524: 16:53 18:17
+D528 123457: 18:24 19:36
+S <a href="https://web.archive.org/web/20020211145206/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=5.1">litrail.lt</a>
+T Kaunas – Šeštokai|
+@ Kaunas;Šeštokai
+D531: 08:08 10:23
+S <a href="https://web.archive.org/web/20020211145206/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=5.1">litrail.lt</a>
+T Šeštokai – Kaunas|
+@ Šeštokai;Kaunas
+D532: 14:10 16:24
+S <a href="https://web.archive.org/web/20020211144046/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=5.1.3">litrail.lt</a>
+T Kybartai – Kaunas|
+@ Kybartai;Kaunas
+D504 123456: 07:06 08:45
+D510: 19:42 21:25
+S <a href="https://web.archive.org/web/20020211144046/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=5.1.3">litrail.lt</a>
+T Kaunas – Kybartai|
+@ Kaunas;Kybartai
+D505: 07:37 09:22
+D509: 17:45 19:30
+D511: 20:20 22:05
+S <a href="https://web.archive.org/web/20020211142338/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=6.7.1">litrail.lt</a>
+T Klaipėda – Kretinga|
+@ Klaipėda;Kretinga
+D602 12345: 06:00 06:23
+S <a href="https://web.archive.org/web/20020211144518/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=18.5">litrail.lt</a>
+T Lyda – Stasylos|
+@ Lyda;Stasylos
+208: 08:28 10:01
+S <a href="https://web.archive.org/web/20020211144518/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=18.5">litrail.lt</a>
+T Stasylos – Lyda|
+@ Stasylos;Lyda
+207: 10:21 11:50
+209: 18:09 19:36
+S <a href="https://web.archive.org/web/20020211144954/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=4.2">litrail.lt</a>
+T Vilnius – Trakai|
+@ Vilnius;Trakai
+E411 12345: 17:26 18:07
+S <a href="https://web.archive.org/web/20020211143547/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=20.2">litrail.lt</a>
+T Suvalkai – Šeštokai|
+@ Suvalkai;Šeštokai
+91021: 07:42 10:36
+S <a href="https://web.archive.org/web/20020211142018/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=3.1">litrail.lt</a>
+T Vilnius – Valčiūnai|
+@ Vilnius;Valčiūnai
+D363 123456: 06:16 06:56
+D367 12345: 18:24 19:04
+S <a href="https://web.archive.org/web/20020211142018/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=3.1">litrail.lt</a>
+T Valčiūnai – Vilnius|
+@ Valčiūnai;Vilnius
+D362 12345: 06:40 07:25
+D368 12345: 19:14 19:59
+S <a href="https://web.archive.org/web/20020211142018/http://www.litrail.lt:80/Kel.nsf/WebTrain?OpenView&RestrictToCategory=3.1">litrail.lt</a>
+T Vilnius – Stasylos|
+@ Vilnius;Stasylos
+D383: 07:25 08:43
+D385: 15:30 16:49

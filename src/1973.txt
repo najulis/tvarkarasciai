@@ -1,0 +1,20 @@
+Y 1973
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=31">Lenkijos geležinkelių tvarkaraštis, 1973-06-03–1974-05-25, 530 lentelė|Polish State Railways timetable, 3 June 1973–25 May 1974, table 530</a>
+T Varšuva – Vilnius – Sankt Peterburgas|p. 826–829
+@ Varšuva;Balstogė;Gardinas;Vilnius;Sankt Peterburgas
+26: 6:23 9:15/9:20 14:22/15:03 17:52 6:00
+T Balstogė – Gardinas – Vilnius|p. 826–827
+@ Balstogė;Gardinas;Vilnius
+28 *: 10:10 15:12/15:55 18:55
+T Kuźnica – Gardinas – Vilnius|p. 828–829
+@ Kuźnica;Gardinas;Vilnius
+32 *: 14:10 17:15/18:15 21:20
+T Vilnius – Gardinas – Balstogė|p. 830–831
+@ Vilnius;Gardinas;Balstogė
+27: 23:54 3:00/4:08 5:57
+T Vilnius – Gardinas|p. 830–831
+@ Vilnius;Gardinas
+31 *: 6:35 9:32
+T Sankt Peterburgas – Vilnius – Varšuva|p. 832–833
+@ Sankt Peterburgas;Vilnius;Gardinas;Kuźnica;Balstogė;Varšuva
+25: 0:08 12:47 15:50/16:48 15:40/16:53 17:45/17:47 20:44

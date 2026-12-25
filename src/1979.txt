@@ -1,0 +1,103 @@
+Y 1979
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Latvijos traukinių tvarkaraštis nuo 1979-05-27|Latvian train timetable from 27 May 1979</a>
+T Ryga – Šiauliai – Vilnius – Sočis|p. 18
+@ Ryga;Jelgava;Šiauliai;Radviliškis;Jonava;Vilnius;Maladečina;Minskas;Žlobinas;Gomelis;Charkivas;Rostovas;Krasnodaras;Tuapsė;Sočis
+57 *: 17:33 18:13/18:22 19:40/19:50 20:18/20:20 21:53/21:55 23:29/23:59 01:43/01:48 02:52/03:05 06:21/06:31 08:02/08:17 19:52/20:14 05:01/05:13 11:35/11:56 15:58/16:08 20:11
+T Sočis – Vilnius – Šiauliai – Ryga|p. 18
+@ Sočis;Tuapsė;Krasnodaras;Rostovas;Charkivas;Gomelis;Žlobinas;Minskas;Maladečina;Vilnius;Jonava;Radviliškis;Šiauliai;Jelgava;Ryga
+58 *: 23:45 01:52/02:04 06:13/06:28 12:49/12:59 21:56/22:11 07:58/08:08 09:28/09:38 12:53/13:08 14:18/14:23 16:05/16:20 17:43/18:10 19:34/19:36 19:58/20:03 21:13/21:15 21:53
+T Talinas – Šiauliai – Vilnius – Minskas|p. 19
+@ Talinas;Tapa;Tamsalu;Jõgeva;Tartu;Elva;Valga;Strenči;Valmiera;Cėsis;Sigulda;Ryga;Jelgava;Meitenė;Joniškis;Šiauliai;Radviliškis;Baisogala;Dotnuva;Kėdainiai;Jonava;Kaišiadorys;Vilnius;Maladečina;Minskas
+187: 06:32 07:44/07:50 08:05/08:10 08:47/08:53 09:32/09:48 10:10/10:12 11:07/11:17 11:41/11:42 12:00/12:03 12:30/12:33 13:11/13:14 14:06/14:22 15:01/15:04 15:28/15:29 15:47/15:48 16:23/16:31 16:56/16:58 17:21/17:22 17:43/17:44 17:56/17:58 18:25/18:27 19:01/19:03 20:05/20:20 22:24/22:28 23:36
+T Minskas – Vilnius – Šiauliai – Talinas|p. 19
+@ Minskas;Maladečina;Vilnius;Kaišiadorys;Jonava;Kėdainiai;Dotnuva;Baisogala;Radviliškis;Šiauliai;Joniškis;Meitenė;Jelgava;Ryga;Sigulda;Cėsis;Valmiera;Strenči;Valga;Elva;Tartu;Jõgeva;Tamsalu;Tapa;Talinas
+188: 06:30 07:31/07:58 09:45/10:00 10:55/10:57 11:28/11:30 11:56/11:58 12:11/12:13 12:37/12:39 13:05/13:07 13:29/13:37 14:11/14:12 14:30/14:31 14:55/14:59 15:37/15:59 16:55/16:58 17:36/17:40 18:05/18:07 18:27/18:28 18:52/19:02 19:53/19:55 20:21/20:35 21:08/21:12 21:50/21:52 22:08/22:14 23:25
+T Ryga – Šiauliai – Kaunas – Vilnius|p. 22
+@ Ryga;Jelgava;Meitenė;Joniškis;Šiauliai;Radviliškis;Jonava;Kaunas;Vilnius
+621: 23:58 00:40/00:46 01:10/01:11 01:29/01:31 02:06/02:17 02:42/02:47 04:20/04:22 05:15/05:52 07:55
+T Ryga – Šiauliai – Vilnius – Lvivas|p. 22
+@ Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Jonava;Vilnius;Baranovičiai;Luninecas;Sarny;Rivnė;Brody;Lvivas
+157: 21:12 21:50/21:53 22:32/22:33 23:08/23:20 23:48/23:54 01:26/01:28 03:06/03:41 07:14/07:32 09:37/09:56 11:36/11:43 13:08/13:15 14:58/15:01 16:40
+T Lvivas – Vilnius – Šiauliai – Ryga|p. 22
+@ Lvivas;Brody;Rivnė;Sarny;Luninecas;Baranovičiai;Vilnius;Jonava;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+158: 19:31 21:02/21:05 22:59/23:09 01:03/01:10 02:50/03:00 05:11/05:21 09:46/10:20 11:52/11:55 13:34/13:36 13:58/14:08 14:44/14:47 15:33/15:37 16:16
+T Vilnius – Kaunas – Šiauliai – Ryga|p. 22
+@ Vilnius;Kaunas;Jonava;Radviliškis;Šiauliai;Joniškis;Meitenė;Jelgava;Ryga
+622: 23:30 01:13/01:33 02:26/02:28 04:13/04:20 04:42/04:54 05:30/05:32 05:50/05:51 06:18/06:21 07:00
+T Ryga – Šiauliai – Vilnius – Simferopolis|p. 23
+@ Ryga;Jelgava;Šiauliai;Radviliškis;Vilnius;Baranovičiai;Sarny;Dnipro;Zaporižia;Simferopolis
+555 *: 00:49 01:29/01:45 03:28/03:34 03:59/04:03 07:07/07:39 11:47/12:01 16:42/16:53 11:29/11:39 13:28/13:32 18:52
+T Simferopolis – Vilnius – Šiauliai – Ryga|p. 23
+@ Simferopolis;Zaporižia;Dnipro;Sarny;Baranovičiai;Vilnius;Radviliškis;Šiauliai;Jelgava;Ryga
+556 *: 22:55 04:30/04:36 06:44/06:57 01:16/01:26 05:40/05:57 10:49/11:20 14:16/14:18 14:40/14:49 16:32/16:34 17:12
+T Ryga – Šiauliai – Vilnius – Simferopolis|p. 24
+@ Ryga;Jelgava;Meitenė;Šiauliai;Radviliškis;Vilnius;Minskas;Gomelis;Kyjivas;Mykolajivas;Chersonas;Simferopolis
+181: 16:38 17:17/17:22 17:47/17:48 18:42/18:52 19:17/19:24 22:52/23:18 02:40/03:15 09:05/09:25 15:21/15:46 01:46/02:06 02:57/03:20 09:16
+T Ryga – Šiauliai – Vilnius – Kyjivas|p. 24
+@ Ryga;Jelgava;Šiauliai;Radviliškis;Vilnius;Minskas;Kyjivas
+75: 15:20 15:58/16:03 17:18/17:25 17:50/17:52 21:00/21:22 00:23/00:44 12:00
+T Ryga – Šiauliai – Vilnius – Gomelis|p. 24
+@ Ryga;Jelgava;Meitenė;Šiauliai;Radviliškis;Vilnius;Minskas;Gomelis
+345 *: 21:47 22:28/22:34 22:58/22:59 23:53/00:05 00:30/00:33 03:36/04:03 07:24/07:40 13:07
+T Simferopolis – Vilnius – Šiauliai – Ryga|p. 25
+@ Simferopolis;Chersonas;Mykolajivas;Kyjivas;Gomelis;Minskas;Vilnius;Radviliškis;Šiauliai;Jelgava;Ryga
+182: 20:55 02:05/02:26 03:24/03:41 14:16/14:26 20:40/20:59 02:20/02:42 05:52/06:16 09:35/09:40 10:02/10:10 11:25/11:30 12:10
+T Kyjivas – Vilnius – Šiauliai – Ryga|p. 25
+@ Kyjivas;Minskas;Vilnius;Radviliškis;Šiauliai;Jelgava;Ryga
+76: 12:46 23:44/23:59 03:04/03:30 07:06/07:10 07:32/07:40 08:55/09:00 09:38
+T Gomelis – Vilnius – Šiauliai – Ryga|p. 25
+@ Gomelis;Minskas;Vilnius;Radviliškis;Šiauliai;Jelgava;Ryga
+346 *: 13:02 17:52/18:06 22:03/22:18 01:10/01:13 01:35/01:45 04:11/04:15 04:55
+T Ryga – Klaipėda|p. 32
+@ Ryga;Torņakalns;Olaine;Jelgava;Glūda;Krimūnas;Auri;Apgulde;Penkule;Bēne;Auce;Reņģe;Laižuva;Mažeikiai;Venta;Lūšė;Vaiņode;Elkuzeme;Priekulė (Latvija);Purmsāti;Kalēti;Skuodas;Kretinga;Klaipėda
+681: 23:11 23:17/23:18 23:35/23:38 00:02/00:06 00:38/00:39 00:47/00:48 00:55/00:56 01:02/01:03 01:10/01:11 01:20/01:21 01:33/01:34 01:57/01:58 02:05/02:06 02:20/02:30 02:40/02:41 02:55/02:56 03:13/03:19 03:27/03:28 03:39/03:42 03:50/03:51 03:59/04:00 04:09/04:11 05:08/05:10 05:41
+T Klaipėda – Ryga|p. 32
+@ Klaipėda;Kretinga;Skuodas;Kalēti;Purmsāti;Priekulė (Latvija);Elkuzeme;Vaiņode;Lūšė;Venta;Mažeikiai;Laižuva;Reņģe;Auce;Bēne;Penkule;Apgulde;Auri;Krimūnas;Glūda;Jelgava;Olaine;Ryga
+682: 12:15 12:46/12:48 13:41/13:43 13:51/13:52 14:02/14:03 14:12/14:14 14:26/14:27 14:36/14:37 14:52/14:53 15:06/15:07 15:17/15:21 15:37/15:38 15:44/15:46 16:10/16:11 16:22/16:23 16:31/16:32 16:38/16:40 16:45/16:46 16:52/16:53 17:01/17:04 17:20/17:24 17:44/17:45 18:08
+T Ryga – Šiauliai – Karaliaučius|p. 33
+@ Ryga;Jelgava;Meitenė;Joniškis;Meškuičiai;Šiauliai;Čiuteliai;Lyduvėnai;Tauragė;Sovietskas;Černiachovskas;Karaliaučius
+673 *: 22:25 23:04/23:08 23:45/23:46 00:09/00:10 00:29/00:30 00:55/01:04 01:39/01:40 02:14/02:15 03:31/03:37 04:27/04:41 05:52/06:03 07:43
+T Ryga – Šiauliai – Karaliaučius|p. 33
+@ Ryga;Jelgava;Meitenė;Joniškis;Meškuičiai;Šiauliai;Čiuteliai;Lyduvėnai;Tauragė;Sovietskas;Karaliaučius
+683 *: 22:25 23:04/23:08 23:45/23:46 00:09/00:10 00:29/00:30 00:55/01:04 01:39/01:40 02:14/02:15 03:31/03:37 04:27/04:41 06:46
+T Karaliaučius – Šiauliai – Ryga|p. 33
+@ Karaliaučius;Černiachovskas;Sovietskas;Tauragė;Lyduvėnai;Čiuteliai;Šiauliai;Meškuičiai;Joniškis;Meitenė;Jelgava;Ryga
+674 *: 22:37 00:26/00:36 01:43/01:57 02:45/02:52 04:06/04:07 04:40/04:41 05:18/05:28 05:54/05:56 06:15/06:20 06:43/06:44 07:24/07:31 08:09
+T Karaliaučius – Šiauliai – Ryga|p. 33
+@ Karaliaučius;Sovietskas;Tauragė;Lyduvėnai;Čiuteliai;Šiauliai;Meškuičiai;Joniškis;Meitenė;Jelgava;Ryga
+684 *: 23:36 01:43/01:57 02:45/02:52 04:06/04:07 04:40/04:41 05:18/05:28 05:54/05:56 06:15/06:20 06:43/06:44 07:24/07:31 08:09
+T Daugpilis – Šiauliai|p. 34
+@ Daugpilis;Eglainė;Obeliai;Rokiškis;Skapiškis;Subačius;Panevėžys;Radviliškis;Šiauliai
+677: 16:50 17:25/17:27 17:45/17:46 17:58/18:00 18:34/18:35 19:06/19:12 19:37/19:43 20:47/20:49 21:20
+T Šiauliai – Daugpilis|p. 34
+@ Šiauliai;Radviliškis;Panevėžys;Subačius;Skapiškis;Rokiškis;Obeliai;Eglainė;Daugpilis
+678: 06:50 07:26/07:27 08:26/08:33 08:58/09:00 09:32/09:33 10:05/10:12 10:23/10:24 10:42/10:43 11:20
+T Daugpilis – Vilnius|p. 35
+@ Daugpilis;Kurcums;Turmantas;Pasmalvės;Gerkonys;Dūkštas;Ignalina;Švenčionėliai;Žeimena;Pabradė;Santoka;Skersabaliai;Bezdonys;Vilnius
+631: 04:20 – 04:41/04:42 04:51/04:56 05:04/05:05 05:11/05:12 05:34/05:35 05:56/05:57 06:05/06:06 06:22/06:23 06:36/06:37 06:43/06:44 06:50/06:51 07:21
+633: 07:26 07:43/07:44 07:50/08:00 08:09/08:10 08:18/08:19 08:25/08:30 08:52/08:53 09:14/09:16 09:24/09:25 09:41/09:43 09:56/09:57 10:03/10:04 10:10/10:11 10:42
+635: 16:06 16:23/16:24 16:30/16:33 16:42/16:43 16:51/16:52 16:58/17:01 17:22/17:25 17:46/17:49 17:57/17:58 18:14/18:16 18:29/18:30 18:36/18:37 18:43/18:44 19:15
+T Vilnius – Daugpilis|p. 35
+@ Vilnius;Bezdonys;Skersabaliai;Santoka;Pabradė;Žeimena;Švenčionėliai;Ignalina;Dūkštas;Gerkonys;Pasmalvės;Turmantas;Kurcums;Daugpilis
+630: 08:38 09:08/09:09 09:15/09:16 09:22/09:23 09:36/09:38 09:54/09:55 10:03/10:06 10:26/10:29 10:51/10:54 10:59/11:00 11:08/11:09 11:18/11:20 11:26/11:27 11:50
+632: 13:17 13:47/13:48 13:54/13:55 14:01/14:02 14:15/14:16 14:32/14:33 14:41/14:43 15:03/15:04 15:26/15:27 15:33/15:34 15:42/15:43 15:52/15:54 16:00/16:01 16:25
+634: 20:30 21:00/21:01 21:07/21:08 21:14/21:15 21:28/21:30 21:46/21:47 21:55/21:57 22:17/22:22 22:44/22:45 22:51/22:52 23:00/23:01 23:10/23:11 – 23:32
+T Ryga – Mažeikiai|p. 56
+@ Ryga;Torņakalns;Baloži;Olaine;Dalbe;Cena;Jelgava;Viesturi;Dorupe;Glūda;Krimūnas;Auri;Apgulde;Penkule;Bēne;Auce;Avīkne;Vadakste;Reņģe;Laižuva;Mažeikiai
+6883: 18:56 19:01 19:13 19:23 19:30 19:35 19:56 20:09 20:14 20:28 20:35 20:42 20:48 20:55 21:03 21:14 21:21 21:28 21:35 21:42 21:54
+T Mažeikiai – Ryga|p. 56
+@ Mažeikiai;Laižuva;Reņģe;Vadakste;Avīkne;Auce;Bēne;Penkule;Apgulde;Auri;Krimūnas;Glūda;Dorupe;Viesturi;Jelgava;Cena;Dalbe;Olaine;Baloži;Torņakalns;Ryga
+6874: 04:52 05:07 05:14 05:20 05:27 05:35 05:46 05:54 06:01 06:06 06:12 06:20 06:24 06:29 06:50 07:07 07:12 07:19 07:29 07:42 07:46
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=53">Lenkijos geležinkelių tvarkaraštis, 1979–1980 m. (Lenkijos laikai pagal žiemos laiką), 530 lentelė|Polish State Railways timetable, 1979–1980 (Polish times in winter time), table 530</a>
+T Varšuva – Vilnius – Sankt Peterburgas|p. 862, 863
+@ Varšuva;Balstogė;Kuźnica;Gardinas;Vilnius;Sankt Peterburgas
+26: 8:18 11:02/11:07 12:04/14:43 17:32/18:12 21:10 8:45
+T Varšuva – Vilnius|p. 864, 865
+@ Varšuva;Balstogė;Kuźnica;Gardinas;Vilnius
+28: 16:23 19:49/19:54 20:53/23:16 2:10/3:12 6:20
+T Vilnius – Varšuva|p. 866, 867
+@ Vilnius;Gardinas;Kuźnica;Balstogė;Varšuva
+27: 23:55 2:50/3:58 2:52/6:23 7:48/7:53 11:16
+T Sankt Peterburgas – Vilnius – Varšuva|p. 868, 869
+@ Sankt Peterburgas;Vilnius;Gardinas;Kuźnica;Balstogė;Varšuva
+25: 23:58 12:05 15:04/15:44 14:34/17:20 18:11/18:16 20:50

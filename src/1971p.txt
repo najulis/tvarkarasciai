@@ -1,0 +1,10 @@
+Y 1971
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=45">Lenkijos geležinkelių tvarkaraštis, 1971-05-23–1972-05-27, 530 lentelė|Polish State Railways timetable, 23 May 1971–27 May 1972, table 530</a>
+T Kuźnica – Gardinas – Vilnius|p. 788–791
+@ Kuźnica;Gardinas;Vilnius
+114 *: 10:25 – 17:00
+116 *: 17:30 20:22/22:10 1:05
+T Vilnius – Gardinas – Kuźnica|p. 792–795
+@ Vilnius;Gardinas;Kuźnica
+115 *: 6:38 9:35/10:13 9:05
+113 *: 12:15 15:08/15:46 14:38

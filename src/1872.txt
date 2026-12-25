@@ -1,0 +1,44 @@
+Y 1872
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Rusijos geležinkelių vadovas (Путеводитель по российским железным дорогам), 1872 m. kovas; laikas – kiekvienos stoties vietinis|Guide to Russian Railways, March 1872; each station in its own local time</a>
+T Sankt Peterburgas – Varšuva|p. 68, 69
+@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Dūkštas;Švenčionėliai;Vilnius;Lentvaris;Rūdiškės;Valkininkai;Varėna;Marcinkonys;Porečjė;Gardinas;Balstogė;Varšuva
+–: 12:00 19:25/19:40 0:33 3:21 4:44 5:50/5:55 7:32/8:20 8:45 9:13 9:39 10:06 10:35 11:07/11:22 12:05 14:05 18:35
+T Sankt Peterburgas – Varšuva|p. 68, 69
+@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Kalkūnai;Turmantas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Vilnius;Lentvaris;Rūdiškės;Valkininkai;Varėna;Marcinkonys;Porečjė;Gardinas;Balstogė;Varšuva
+–: 16:00 0:04/0:34 6:30 9:50 10:13 10:42 11:22 12:01 12:44/12:50 13:33 14:28/16:10 16:42 17:18 17:51 18:29 19:07 19:49/20:04 21:00 23:35 4:50
+T Sankt Peterburgas – Vilnius|p. 68, 69
+@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Kalkūnai;Turmantas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Bezdonys;Vilnius
+–: 21:30 6:14/6:49 12:27 16:20/18:05 18:17 18:51 19:41 20:26 21:11/21:31 22:21 23:16 0:03
+T Varšuva – Sankt Peterburgas|p. 70, 71
+@ Varšuva;Balstogė;Gardinas;Porečjė;Marcinkonys;Varėna;Valkininkai;Rūdiškės;Lentvaris;Vilnius;Bezdonys;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Turmantas;Kalkūnai;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+6: 22:30 3:59 6:29 7:22/7:37 8:21 9:01 9:37 10:11 10:46 15:27 16:15 17:02 17:54 18:40 19:33 20:12 20:45 21:05/21:35 0:36 6:06/6:26 15:50
+T Varšuva – Sankt Peterburgas|p. 70, 71
+@ Varšuva;Balstogė;Gardinas;Porečjė;Marcinkonys;Varėna;Valkininkai;Lentvaris;Vilnius;Pabradė;Švenčionėliai;Dūkštas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+8: 10:30 15:14 17:24 18:15/18:30 19:08 19:42 20:13 21:13 21:55/22:39 23:49 0:37 1:55 2:58/3:43 6:32 11:35/11:55 20:00
+T Vilnius – Sankt Peterburgas|p. 70, 71
+@ Vilnius;Pabradė;Švenčionėliai;Dūkštas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+4: 12:24 13:14 14:14 15:27 17:10/17:30 20:29 2:00/2:20 10:40
+T Vilnius – Kaunas – Eitkūnai|p. 72
+@ Vilnius;Lentvaris;Žasliai;Kaišiadorys;Pravieniškės;Kaunas;Mauručiai;Kazlų Rūda;Vilkaviškis;Virbalis;Eitkūnai
+–: 7:53 8:18 9:11 9:32 9:56 10:25 10:51 11:16 11:58 12:35 12:40
+T Vilnius – Kaunas – Eitkūnai|p. 72
+@ Vilnius;Lentvaris;Vievis;Žasliai;Kaišiadorys;Pravieniškės;Kaunas;Mauručiai;Kazlų Rūda;Vilkaviškis;Virbalis;Eitkūnai
+–: 15:07 15:33 16:07 16:34 16:56 17:21 17:57 18:25 18:55 19:42 20:25 20:30
+T Vilnius – Kaunas – Virbalis|p. 72
+@ Vilnius;Lentvaris;Vievis;Žasliai;Kaišiadorys;Pravieniškės;Kaunas;Mauručiai;Kazlų Rūda;Pilviškiai;Vilkaviškis;Virbalis
+–: 12:28 13:01 13:44 14:16 14:36 15:07 15:51 16:27 17:03 17:39 18:04 18:35
+T Virbalis – Kaunas – Vilnius|p. 72
+@ Virbalis;Vilkaviškis;Kazlų Rūda;Mauručiai;Kaunas;Pravieniškės;Kaišiadorys;Žasliai;Lentvaris;Vilnius
+–: 7:10 7:35 8:21 8:48 9:22 9:55 10:29 10:43 11:39 12:24
+T Virbalis – Kaunas – Vilnius|p. 72
+@ Virbalis;Vilkaviškis;Pilviškiai;Kazlų Rūda;Mauručiai;Kaunas;Pravieniškės;Kaišiadorys;Žasliai;Vievis;Lentvaris;Vilnius
+–: 8:40 9:10 9:34 10:15 10:50 11:33 12:10 12:49 13:08 13:37 14:21 14:54
+T Virbalis – Kaunas – Vilnius|p. 72
+@ Virbalis;Vilkaviškis;Kazlų Rūda;Kaunas;Kaišiadorys;Žasliai;Lentvaris;Vilnius
+–: 17:35 18:01 18:51 19:47 20:43 20:57 21:54 22:19
+T Liepoja – Šiauliai – Kaišiadorys|p. 72, 73
+@ Liepoja;Gavieze;Priekulė (Latvija);Lūšė;Mažeikiai;Viekšniai;Dabikinė;Papilė;Kuršėnai;Šiauliai;Radviliškis;Baisogala;Dotnuva;Kėdainiai;Žeimiai;Jonava;Kaišiadorys
+–: 19:30 20:15 21:15 22:35 23:15/23:30 0:08 0:40 1:01 1:46 2:39/2:59 3:52 4:50 5:47 6:26 7:15 8:16 9:00
+T Kaišiadorys – Šiauliai – Liepoja|p. 73
+@ Kaišiadorys;Jonava;Žeimiai;Kėdainiai;Dotnuva;Baisogala;Radviliškis;Šiauliai;Kuršėnai;Papilė;Dabikinė;Viekšniai;Mažeikiai;Lūšė;Gavieze;Liepoja
+–: 18:00 18:54 19:54 20:56 21:30 22:32 23:35 0:23/0:43 1:41 2:20 2:46 3:18 3:46/4:01 4:46 6:56 7:30

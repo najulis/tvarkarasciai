@@ -1,0 +1,251 @@
+Y 2006
+S <a href="https://web.archive.org/web/20061008/http://www.litrail.lt/Kel.nsf/WebMarsrutai">litrail.lt</a>
+T Ignalina – Vilnius|1
+@ Ignalina;Vilnius
+657: 4:22 6:03
+659 12345: 19:53 21:07
+T Turmantas – Vilnius|1
+@ Turmantas;Vilnius
+661: 4:58 7:11
+663: 8:40 11:09
+665: 11:46 14:10
+667: 15:24 17:53
+669 123457: 18:25 20:51
+T Vilnius – Turmantas|1
+@ Vilnius;Turmantas
+662: 5:13 7:48
+664: 8:19 10:48
+666: 12:10 14:41
+668 123457: 15:03 17:32
+670: 18:05 20:33
+T Vilnius – Ignalina|1
+@ Vilnius;Ignalina
+658: 16:55 18:38
+660: 20:34 22:07
+T Vilnius – Kena|1
+@ Vilnius;Kena
+672 12345: 4:46 5:16
+674: 5:34 6:12
+676: 7:45 8:24
+678 12345: 13:05 13:44
+680: 16:37 17:16
+682: 18:26 19:05
+T Kena – Vilnius|1
+@ Kena;Vilnius
+671 12345: 5:31 6:10
+673: 6:27 7:05
+675: 8:46 9:25
+677 12345: 13:59 14:38
+679: 17:29 18:08
+681: 19:20 19:59
+T Vilnius – Stasylos|1
+@ Vilnius;Stasylos
+633: 4:14 5:05
+635: 16:53 17:54
+T Stasylos – Vilnius|1
+@ Stasylos;Vilnius
+634: 5:20 6:20
+638: 19:46 20:46
+T Valčiūnai – Vilnius|1
+@ Valčiūnai;Vilnius
+642 12345: 16:08 16:34
+T Rūdiškės – Vilnius|1
+@ Rūdiškės;Vilnius
+652: 5:05 6:00
+T Varėna – Vilnius|1
+@ Varėna;Vilnius
+654: 5:19 6:55
+656 12345: 18:31 20:07
+T Vilnius – Marcinkonys|1
+@ Vilnius;Marcinkonys
+645: 6:00 8:00
+647: 9:32 11:27
+649: 14:45 16:40
+T Marcinkonys – Vilnius|1
+@ Marcinkonys;Vilnius
+646: 8:20 10:20
+648: 12:40 14:38
+650: 17:07 19:07
+T Vilnius – Varėna|1
+@ Vilnius;Varėna
+651 12345: 16:40 18:15
+653: 18:26 20:01
+T Vilnius – Rūdiškės|1
+@ Vilnius;Rūdiškės
+655: 20:30 21:20
+T Naujoji Vilnia – Kaunas|1
+@ Naujoji Vilnia;Pavilnys;Vilnius;Paneriai;Vokė;Lentvaris;Kariotiškės;Sausiai;Rykantai;Lazdėnai;Baltamiškis;Vievis;Kaugonys;Žasliai;Kaišiadorys;Pagiriai;Pamieris;Pravieniškės;Karčiupis;Palemonas;Amaliai;Kaunas
+871 12345: 4:55 5:00/5:01 5:07/5:12 - - - - - - - - 5:38/5:39 - 5:49/5:50 5:56/5:57 - - 6:07/6:08 6:12/6:13 6:17/6:18 6:22/6:23 6:30
+873 12345: 5:31 5:36/5:37 5:43/5:48 5:56/5:57 6:00/6:01 6:05/6:06 6:09/6:10 6:13/6:14 6:16/6:17 6:20/6:21 6:24/6:25 6:29/6:30 6:35/6:36 6:42/6:43 6:49/6:50 6:55/6:56 7:00/7:01 7:04/7:05 7:09/7:10 7:15/7:16 7:20/7:21 7:28
+811: 6:18 - 6:28/6:33 - - - - - - - - - - 7:08/7:09 7:15/7:16 - - 7:26/7:27 - 7:33/7:34 - 7:45
+875: 7:28 7:33/7:34 7:40/7:46 7:54/7:55 7:58/7:59 8:03/8:04 8:07/8:08 8:12/8:13 8:14/8:15 8:18/8:19 8:22/8:23 8:27/8:28 8:33/8:34 8:40/8:41 8:47/8:48 - 8:56/8:57 9:00/9:01 9:05/9:06 9:11/9:12 - 9:22
+877: 9:38 9:43/9:44 9:50/9:55 - - 10:09/10:10 - - - - - 10:24/10:25 - 10:35/10:36 10:42/10:43 - - 10:53/10:54 10:58/10:59 11:04/11:05 - 11:15
+879: 13:48 13:53/13:54 14:00/14:05 14:14/14:15 14:18/14:19 14:23/14:24 14:28/14:29 14:32/14:33 14:35/14:36 14:39/14:40 14:43/14:44 14:48/14:49 14:54/14:55 15:01/15:02 15:08/15:09 15:14/15:15 15:19/15:20 15:23/15:24 15:28/15:29 15:33/15:34 15:38/15:39 15:46
+881: 14:53 14:58/14:59 15:05/15:10 15:18/15:19 - 15:25/15:26 - - - - - 15:40/15:41 - 15:51/15:52 15:58/15:59 - - 16:09/16:10 - 16:17/16:18 - 16:28
+813 12345: 16:13 16:18/16:19 16:25/16:30 - - - - - - - - 16:56/16:57 - - 17:12/17:13 - - - - - - 17:38
+883: 16:20 - 16:30/16:35 16:44/16:45 16:48/16:49 16:53/16:54 16:58/16:59 17:02/17:03 17:05/17:06 17:09/17:10 17:13/17:14 17:18/17:19 17:24/17:25 17:31/17:32 17:38/17:39 17:44/17:45 17:49/17:50 17:53/17:54 17:58/17:59 18:03/18:04 18:08/18:09 18:16
+885 12345: 17:28 17:33/17:34 17:40/17:50 - - 18:04/18:05 - - - - - 18:19/18:20 - 18:30/18:31 18:37/18:38 - - 18:48/18:49 - - - 19:05
+887: - - 18:40 - - 18:55/18:56 - - - - - 19:10/19:11 - 19:21/19:22 19:28/19:29 - - 19:39/19:40 - 19:47/19:48 - 19:58
+889: - - 19:27 19:35/19:36 19:39/19:40 19:44/19:45 19:48/19:49 19:52/19:53 19:55/19:56 19:59/20:00 20:03/20:04 20:08/20:09 20:14/20:15 20:21/20:22 20:28/20:29 - 20:37/20:38 20:41/20:42 20:46/20:47 20:52/20:53 - 21:02
+891 12345: - - 20:20 20:31/20:32 20:36/20:37 20:43/20:44 - - - - - 21:00/21:01 - 21:13/21:14 21:22/21:23 - - 21:35/21:36 - 21:45/21:46 - 21:57
+T Kaunas – Naujoji Vilnia|1
+@ Kaunas;Naujoji Vilnia
+872 12345: 4:12 6:26
+874 12345: 6:00 7:41
+876: 6:05 8:06
+878 12345: 6:50 8:37
+880: 8:00 10:09
+882: 10:47 12:44
+884: 12:23 14:17
+812 12345: 17:27 18:56
+890: 18:40 20:53
+892: 19:47 21:38
+814 12345: 20:30 22:00
+T Kaunas – Vilnius|1
+@ Kaunas;Vilnius
+886: 15:00 16:27
+888: 16:47 18:32
+T Radviliškis – Klaipėda|1
+@ Radviliškis;Klaipėda
+629: 6:25 9:45
+631: 16:30 19:56
+T Klaipėda – Vilnius|1
+@ Klaipėda;Vilnius
+18: 6:45 11:33
+20: 17:00 21:48
+T Vilnius – Klaipėda|1
+@ Vilnius;Klaipėda
+17: 6:45 11:26
+19: 17:00 21:41
+T Klaipėda – Radviliškis|1
+@ Klaipėda;Radviliškis
+630: 7:16 10:45
+632: 15:05 18:35
+T Vilnius – Šiauliai|1
+@ Vilnius;Šiauliai
+601 57: 8:13 11:56
+T Šiauliai – Vilnius|1
+@ Šiauliai;Vilnius
+602 57: 15:30 19:14
+T Minskas – Vilnius|1
+@ Minskas;Vilnius
+305 367: 6:30 11:00
+301: 18:16 21:58
+T Vilnius – Minskas|1
+@ Vilnius;Minskas
+302: 6:42 10:32
+306 367: 15:20 19:47
+T Karaliaučius – Maskva|1
+@ Karaliaučius;Maskva
+148*: 16:31 15:48
+T Maskva – Karaliaučius|1
+@ Maskva;Karaliaučius
+147*: 19:05 18:02
+T Vilnius – Maskva|1
+@ Vilnius;Maskva
+6: 17:07 9:05
+T Maskva – Vilnius|1
+@ Maskva;Vilnius
+5: 18:55 8:38
+T Gomelis – Karaliaučius|1
+@ Gomelis;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kaunas;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+385*: 16:43 22:06/22:26 23:42/23:45 0:50/1:25 1:44/2:24 2:53/3:13 4:29/4:31 5:34/6:09 8:30/8:32 8:56/9:01 10:27
+T Karaliaučius – Gomelis|1
+@ Karaliaučius;Gomelis
+386*: 20:12 11:37
+T Charkivas – Karaliaučius|1
+@ Charkivas;Gomelis;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kaunas;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+311*: 0:38 13:39/14:02 19:17/19:37 21:12/21:17 22:40/23:20 23:39/0:19 0:48/1:08 2:24/2:26 3:29/4:04 6:25/6:27 6:51/6:56 8:22
+T Vilnius – Sankt Peterburgas|1
+@ Vilnius;Sankt Peterburgas
+392*: 17:55 8:33
+T Sankt Peterburgas – Vilnius|1
+@ Sankt Peterburgas;Vilnius
+391*: 19:45 8:52
+T Vilnius – Varšuva|1
+@ Vilnius;Lentvaris;Kaišiadorys;Kaunas;Jūrė;Kazlų Rūda;Marijampolė;Kalvarija;Šeštokai;Mockava;Suvalkai;Balstogė;Varšuva
+193/91002: 11:45 12:01/12:02 12:31/12:32 12:59/13:01 13:22/13:23 13:30/13:31 13:55/13:56 14:11/14:12 14:30/15:18 15:28/15:31 15:33/16:27 18:48/19:05 21:30
+T Varšuva – Vilnius|1
+@ Varšuva;Vilnius
+91001/194: 7:00 17:42
+T Vilnius – Valčiūnai|1
+@ Vilnius;Valčiūnai
+639: 6:10 6:45
+641 12345: 15:20 15:58
+T Valčiūnai – Vilnius|1
+@ Valčiūnai;Vilnius
+640: 6:55 7:32
+T Stasylos – Vilnius|1
+@ Stasylos;Vilnius
+636: 18:08 19:20
+T Vilnius – Stasylos|1
+@ Vilnius;Stasylos
+637: 18:18 19:31
+T Naujoji Vilnia – Trakai|1
+@ Naujoji Vilnia;Trakai
+851 12345: 4:19 5:08
+853 12345: 5:23 6:12
+855: 6:36 7:31
+861: 12:03 12:56
+863: 15:09 16:11
+T Trakai – Vilnius|1
+@ Trakai;Vilnius
+852 12345: 5:33 6:14
+854 12345: 6:31 7:10
+864: 16:58 17:37
+T Trakai – Naujoji Vilnia|1
+@ Trakai;Naujoji Vilnia
+856: 7:45 8:43
+858: 8:55 9:51
+862: 13:11 14:07
+866: 18:46 19:43
+T Vilnius – Trakai|1
+@ Vilnius;Trakai
+857: 8:00 8:37
+865: 17:29 18:06
+T Šeštokai – Kaunas|1
+@ Šeštokai;Kaunas
+684: 5:09 7:05
+T Kaunas – Marijampolė|1
+@ Kaunas;Marijampolė
+685: 6:11 7:22
+687: 15:55 17:05
+T Marijampolė – Kaunas|1
+@ Marijampolė;Kaunas
+686: 7:40 8:50
+688: 17:22 18:32
+T Kaunas – Šeštokai|1
+@ Kaunas;Šeštokai
+683: 18:47 20:42
+T Kybartai – Kaunas|1
+@ Kybartai;Kaunas
+692 123456: 5:00 6:30
+694: 7:10 8:35
+696: 12:05 13:30
+698: 17:35 19:09
+T Kaunas – Kybartai|1
+@ Kaunas;Kybartai
+695: 7:55 9:26
+697: 15:15 16:46
+869 123457: 17:20 18:50
+691: 19:24 20:56
+T Rokiškis – Šiauliai|1
+@ Rokiškis;Šiauliai
+619: 5:30 8:30
+621 67: 16:05 19:10
+T Šiauliai – Rokiškis|1
+@ Šiauliai;Rokiškis
+620 67: 7:13 10:09
+622: 16:30 19:30
+T Kaunas – Šiauliai|1
+@ Kaunas;Šiauliai
+604/5 57: 16:11 18:30
+T Šiauliai – Kaunas|1
+@ Šiauliai;Kaunas
+606/7 57: 18:50 21:11
+T Karaliaučius – Maskva|1
+@ Karaliaučius;Maskva
+30: 11:45 9:31
+T Maskva – Karaliaučius|1
+@ Maskva;Karaliaučius
+29: 14:06 11:59

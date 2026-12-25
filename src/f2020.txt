@@ -1,0 +1,21 @@
+Y 2020
+S <a href="https://www.miestai.net/forumas/forum/bendrosios-diskusijos/infrastrukt%C5%ABra-ir-pramon%C4%97/b%C4%97ginis-transportas/1762000-naujas-2019-2020-m-keleivini%C5%B3-traukini%C5%B3-eismo-tvarkara%C5%A1tis">miestai.net</a>
+T Kaunas – Šiauliai|
+@ Kaunas;Šiauliai
+– 567: 17:25 19:54
+T Šiauliai – Kaunas|
+@ Šiauliai;Kaunas
+– 567: 20:45 23:25
+T Kaunas – Balstogė|
+@ Kaunas;Balstogė
+– 67: 9:58 13:31
+T Balstogė – Kaunas|
+@ Balstogė;Kaunas
+– 67: 15:47 21:26
+T Vilnius – Klaipėda|
+@ Vilnius;Klaipėda
+– 6: 8:00 11:58
+– 5: 13:00 16:53
+T Klaipėda – Vilnius|
+@ Klaipėda;Vilnius
+– 7: 18:55 22:49

@@ -1,0 +1,20 @@
+Y 1948
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Latvijos geležinkelio keleivinių traukinių schema, 1948 m. vasara; tik didžiausios stotys|Latvian Railway passenger train diagram, summer 1948; main stations only</a>
+T Vilnius – Daugpilis|p. 1
+@ Vilnius;Daugpilis
+76: 5:40 11:10
+T Daugpilis – Vilnius|p. 1
+@ Daugpilis;Vilnius
+75: 18:00 23:40
+T Vilnius – Daugpilis – Sankt Peterburgas|p. 1
+@ Vilnius;Daugpilis;Rėzeknė;Sankt Peterburgas
+58: 14:53 19:15/20:00 22:03/22:23 13:25
+T Sankt Peterburgas – Daugpilis – Vilnius|p. 1
+@ Sankt Peterburgas;Rėzeknė;Daugpilis;Vilnius
+57: 11:25 2:16/2:41 4:40/5:25 10:04
+T Klaipėda – Daugpilis|p. 1
+@ Klaipėda;Eglainė;Daugpilis
+78: 20:20 9:00/9:05 10:10
+T Daugpilis – Klaipėda|p. 1
+@ Daugpilis;Eglainė;Klaipėda
+77: 21:55 23:00/23:05 11:25

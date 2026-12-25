@@ -1,0 +1,48 @@
+Y 1880
+S <a href="https://timetableworld.com/">Bradshaw’s Continental Railway Guide, 1880 m. gegužė; laikas – kiekvienos stoties vietinis (Liepojos, Romnų ir Rygos linijos perskaičiuotos)|Bradshaw’s Continental Railway Guide, May 1880; local time at each station (Libau, Romny and Riga lines converted)</a>
+T Sankt Peterburgas – Kaunas – Eitkūnai|p. 287
+@ Sankt Peterburgas;Pskovas;Daugpilis;Kalkūnai;Švenčionėliai;Naujoji Vilnia;Vilnius;Kaišiadorys;Kaunas;Virbalis;Eitkūnai
+–: 17:30 0:57 8:05/8:30 8:50 11:24 13:11 13:25/14:05 16:06 17:09 19:30/20:00 20:03
+–: 13:30 20:52 3:03/3:37 3:42 5:54 7:39 7:51/8:16 10:01 10:53 13:24 13:27
+–: 23:00 7:06 14:51/15:21 15:41 18:19 20:11 20:35/21:38 23:48 0:57 3:30/4:00 4:05
+T Eitkūnai – Kaunas – Sankt Peterburgas|p. 287
+@ Eitkūnai;Virbalis;Kaunas;Kaišiadorys;Vilnius;Naujoji Vilnia;Švenčionėliai;Kalkūnai;Daugpilis;Pskovas;Sankt Peterburgas
+–: 16:13 16:18/17:50 20:10 21:11 23:01/23:26 23:41 1:35 4:00 4:10/4:35 11:00 18:00
+–: – 2:30 5:22 6:40 8:48/9:18 9:34 11:45 14:34 14:45/15:15 23:51 8:00
+–: 6:24 6:29/7:45 10:14 11:22 13:13/13:38 13:53 15:51 18:24 18:34/19:09 2:40 11:15
+T Vilnius – Varšuva|p. 287
+@ Vilnius;Porečjė;Gardinas;Balstogė;Varšuva
+–: 15:00 18:55 19:50 22:11 3:53
+–: 20:42 23:50 0:38 2:40 7:33
+–: 21:05 0:51 1:50 4:28 10:20
+T Varšuva – Vilnius|p. 287
+@ Varšuva;Balstogė;Gardinas;Porečjė;Vilnius
+–: 9:30 15:10 17:31 18:46 22:00
+–: 18:43 0:47 3:21 4:27 8:18
+–: 23:20 4:53 7:44 9:07 12:40
+T Liepoja – Šiauliai – Gomelis|p. 287
+@ Liepoja;Mažeikiai;Radviliškis;Kaišiadorys;Vilnius;Naujoji Vilnia;Minskas;Gomelis
+–: 20:13 23:53/0:23 4:44 8:56/10:06 13:55 14:40 21:29/23:34 10:31
+T Liepoja – Mažeikiai|p. 287
+@ Liepoja;Mažeikiai
+–: 14:13 18:58
+T Gomelis – Šiauliai – Liepoja|p. 287
+@ Gomelis;Minskas;Naujoji Vilnia;Vilnius;Kaišiadorys;Radviliškis;Mažeikiai;Liepoja
+–: 13:33 23:32/0:29 7:57 8:12/9:10 11:06/11:56 16:23 19:29/19:54 22:48
+T Mažeikiai – Liepoja|p. 287
+@ Mažeikiai;Liepoja
+–: 1:43 6:23
+T Vilnius – Minskas|p. 287
+@ Vilnius;Naujoji Vilnia;Minskas
+–: 0:10 0:45 7:14
+T Minskas – Vilnius|p. 287
+@ Minskas;Naujoji Vilnia;Vilnius
+–: 12:04 18:12 18:45
+T Ryga – Mažeikiai|p. 287
+@ Ryga;Mažeikiai
+–: 14:00 18:28
+–: 19:10 23:12
+T Mažeikiai – Ryga|p. 287
+@ Mažeikiai;Ryga
+–: 4:40 9:30
+–: 20:21 0:43

@@ -1,0 +1,35 @@
+Y 1866
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">1866 m. rusiškas kalendorius, žiemos tvarkaraštis; tik pagrindinės stotys, Kaunas nenurodytas; laikas – kiekvienos stoties vietinis|Russian calendar for 1866, winter timetable; main stations only, Kaunas not listed; each station in its own local time</a>
+T Sankt Peterburgas – Eitkūnai|p. 318
+@ Sankt Peterburgas;Pskovas;Daugpilis;Vilnius;Eitkūnai
+–: 11:00 18:57 1:49 6:26 11:35
+T Sankt Peterburgas – Eitkūnai|p. 318
+@ Sankt Peterburgas;Pskovas;Daugpilis;Vilnius;Eitkūnai
+–: 17:00 1:20 8:33 13:47 20:00
+T Eitkūnai – Berlynas|p. 318
+@ Eitkūnai;Berlynas
+–: 13:21 5:30
+T Berlynas – Virbalis|p. 319
+@ Berlynas;Virbalis
+–: 9:10 7:37
+T Berlynas – Virbalis|p. 319
+@ Berlynas;Virbalis
+–: 22:45 16:45
+T Virbalis – Sankt Peterburgas|p. 319
+@ Virbalis;Vilnius;Daugpilis;Pskovas;Sankt Peterburgas
+–: 8:45 14:36 20:01 3:20 12:10
+T Virbalis – Sankt Peterburgas|p. 319
+@ Virbalis;Vilnius;Daugpilis;Pskovas;Sankt Peterburgas
+–: 18:00 23:14 4:01 11:12 19:00
+T Vilnius – Varšuva|p. 319
+@ Vilnius;Varšuva
+–: 7:00 17:20
+T Vilnius – Varšuva|p. 319
+@ Vilnius;Varšuva
+–: 15:10 4:10
+T Varšuva – Vilnius|p. 319
+@ Varšuva;Vilnius
+–: 23:00 13:30
+T Varšuva – Vilnius|p. 319
+@ Varšuva;Vilnius
+–: 11:00 22:10

@@ -1,0 +1,87 @@
+S <a href="https://www.ltglink.lt/">LTG Link metinis tvarkaraštis, galioja nuo 2026-12-13</a>
+T Vilnius – Šiauliai – Klaipėda|vilnius-siauliai-klaipeda
+@ Vilnius;Kaišiadorys;Jonava;Kėdainiai;Baisogala;Radviliškis;Šiauliai;Telšiai;Plungė;Kretinga;Klaipėda
+15: 06:45 07:28 07:47 08:08 - 08:49 09:09 09:55 10:15 10:41 10:58
+781: 10:15 - 11:14 - - - 12:30 13:16 13:36 14:02 14:19
+17: 13:25 14:08 14:27 14:48 - 15:29 15:49 16:35 16:55 17:21 17:38
+21 1234: 15:14 15:57 16:16 16:37 17:02 17:21 17:41 - - - -
+787 57: 15:14 15:57 16:16 16:37 17:02 17:21 17:41 18:26 18:46 19:18 19:35
+783: 17:11 - - - - - 19:24 20:11 20:31 20:57 21:14
+19: 19:15 19:58 20:17 20:38 - 21:19 21:39 22:25 22:45 23:11 23:28
+T Klaipėda – Šiauliai – Vilnius|vilnius-siauliai-klaipeda
+@ Klaipėda;Kretinga;Plungė;Telšiai;Šiauliai;Radviliškis;Baisogala;Kėdainiai;Jonava;Kaišiadorys;Vilnius
+22 2345: - - - - 07:16 07:33 07:52 08:17 08:39 - 09:39
+16 16: 05:23 05:41 06:08 06:28 07:17 07:33 07:52 08:17 08:39 - 09:39
+780: 07:19 07:37 08:05 08:25 09:13 09:29 - 10:08 10:30 10:50 11:32
+786: 09:00 - - - 10:46 - - - - - 12:56
+18: 12:19 12:37 13:05 13:25 14:13 14:29 - 15:08 15:30 15:50 16:32
+782: 15:25 15:43 16:11 16:31 17:19 17:35 - 18:14 18:36 18:56 19:38
+24 7: - - - - 19:52 20:08 - 21:02 21:25 21:48 22:31
+20: 18:23 18:41 19:09 19:29 20:17 20:33 - 21:12 21:34 21:54 22:36
+S <a href="https://ltglinklivev1.blob.core.windows.net/cms/media/2026/11/vilnius-ryga-nuo-2026-12-13.pdf">LTG Link</a>, <a href="https://elron.ee/sites/default/files/2026-12/Elron_Tallinn-Riia-Vilnius_EST-ENG_13dets.pdf">Elron, 2026-12-13</a>
+T Vilnius – Šiauliai – Ryga – Valga|vilnius-ryga
+@ Vilnius;Kaišiadorys;Jonava;Kėdainiai;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga;Sigulda;Cėsis;Valmiera;Valga
+889/890: 07:30 08:11 08:30 08:50 09:29 09:46 10:23 11:00 11:34/11:45 12:33 13:04 13:29 14:05
+S <a href="https://www.ltglink.lt/">LTG Link metinis tvarkaraštis, galioja nuo 2026-12-13</a>
+S <a href="https://ltglinklivev1.blob.core.windows.net/cms/media/2026/11/vilnius-ryga-nuo-2026-12-13.pdf">LTG Link</a>, <a href="https://elron.ee/sites/default/files/2026-12/Elron_Tallinn-Riia-Vilnius_EST-ENG_13dets.pdf">Elron, 2026-12-13</a>
+T Valga – Ryga – Šiauliai – Vilnius|vilnius-ryga
+@ Valga;Valmiera;Cėsis;Sigulda;Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Kėdainiai;Jonava;Kaišiadorys;Vilnius
+891/892: 14:26 15:03 15:27 15:57 16:46/16:55 17:30 18:04 18:41 18:57 19:38 20:00 20:20 21:01
+S <a href="https://ltglinklivev1.blob.core.windows.net/cms/media/2026/11/vilnius-ryga-nuo-2026-12-13.pdf">LTG Link</a>, <a href="https://elron.ee/sites/default/files/2026-12/Elron_Tallinn-Riia-Vilnius_EST-ENG_13dets.pdf">Elron, 2026-12-13</a>
+T Vilnius – Šiauliai – Ryga – Valga|vilnius-ryga
+T Kaunas – Radviliškis – Šiauliai|kaunas-siauliai
+@ Kaunas;Palemonas;Jonava;Kėdainiai;Baisogala;Radviliškis;Durpynas;Kutiškiai;Mankiškiai;Šilėnai;Sodai;Šiauliai
+601: - - - - - 06:48 06:54 06:59 07:04 07:09 07:13 07:20
+42/41: 10:35 - 11:20 11:51 12:16 12:39 12:44 12:49 - 12:59 12:59 13:07
+44/43 56: 15:15 - 15:50 16:11 16:36 16:55 - - - 17:05 - 17:14
+46/47: 17:11 17:23 17:49 18:10 18:36 18:55 - - - - - 19:11
+48/49 567: 20:06 - 20:41 21:02 21:27 21:46 - - - - - 22:02
+T Šiauliai – Radviliškis – Kaunas|kaunas-siauliai
+@ Šiauliai;Sodai;Šilėnai;Kutiškiai;Durpynas;Radviliškis;Baisogala;Kėdainiai;Jonava;Palemonas;Kaunas
+52/51: 07:43 - 07:54 - - 08:05 08:24 08:50 09:15 09:40 09:49
+54/53 56: 11:25 - - - - 11:44 12:03 12:29 12:54 - 13:27
+56/55: 14:24 14:34 14:38 14:44 - 14:52 15:11 15:36 15:58 - 16:36
+58/59 567: 17:40 - - - - 17:59 18:18 18:43 19:06 - 19:40
+602 123456: 19:26 - 19:36 19:42 - 19:48 - - - - -
+T Klaipėda – Telšiai – Šiauliai – Radviliškis|klaipeda-radviliskis
+@ Klaipėda;Giruliai;Kretinga;Kūlupėnai;Šateikiai;Plungė;Tarvainiai;Lieplaukė;Telšiai;Dūseikiai;Tryškiai;Raudėnai;Pavenčiai;Kužiai;Šiauliai;Sodai;Šilėnai;Mankiškiai;Kutiškiai;Durpynas;Radviliškis
+632 56: 09:57 10:05 10:18 10:32 10:41 10:52 11:00 11:09 11:18 11:29 11:37 11:45 11:56 12:05 12:17 12:25 12:29 - 12:35 12:40 12:44
+634: 16:59 17:07 17:21 17:35 17:45 17:56 18:04 18:14 18:23 18:36 18:45 18:54 19:08 19:18 19:32 19:40 19:44 19:49 19:54 19:59 20:03
+T Radviliškis – Šiauliai – Telšiai – Klaipėda|klaipeda-radviliskis
+@ Radviliškis;Durpynas;Kutiškiai;Mankiškiai;Šilėnai;Sodai;Šiauliai;Kužiai;Pavenčiai;Raudėnai;Tryškiai;Dūseikiai;Telšiai;Lieplaukė;Tarvainiai;Plungė;Šateikiai;Kūlupėnai;Kretinga;Giruliai;Klaipėda
+629 123456: 05:45 05:50 05:55 05:59 06:04 06:08 06:16 06:30 06:40 06:51 06:59 07:06 07:18 07:27 - 07:41 07:59 08:09 08:23 08:38 08:45
+633 567: 13:21 13:26 13:31 13:36 13:41 13:45 13:54 14:07 14:17 14:28 14:36 14:44 14:56 15:05 15:14 15:29 15:40 15:49 16:02 16:16 16:23
+T Kretinga – Klaipėda – Šilutė|silute-klaipeda-kretinga
+@ Kretinga;Kretingalė;Giruliai;Klaipėda;Rimkai;Gružeikiai;Dituva;Priekulė;Vilkyčiai;Kukorai;Šilutė
+501: 07:51 07:59 - 08:17 08:30 08:37 08:44 08:50 09:00 09:09 09:23
+503: 13:35 13:43 13:52 14:04 14:16 14:23 14:30 14:36 14:46 14:55 15:09
+505: 17:30 17:38 17:47 17:56 18:09 18:16 18:23 18:29 18:39 18:48 19:02
+T Šilutė – Klaipėda – Kretinga|silute-klaipeda-kretinga
+@ Šilutė;Kukorai;Vilkyčiai;Priekulė;Dituva;Gružeikiai;Rimkai;Klaipėda;Giruliai;Kretingalė;Kretinga
+502 12345: 06:07 06:22 06:31 06:41 06:46 06:54 07:01 07:13 - - 07:32
+504: 09:56 10:11 10:20 10:30 - 10:41 10:48 11:00 11:10 11:19 11:26
+506: 15:25 15:40 15:49 15:59 16:04 16:12 16:20 16:32 16:42 16:51 16:58
+508 567: 19:20 19:35 19:44 19:54 - 20:05 20:12 20:24 20:34 20:43 20:50
+T Panevėžys – Radviliškis – Šiauliai|panevezys-siauliai
+@ Panevėžys;Gustonys;Labučiai;Laba;Šeduva;Radviliškis;Durpynas;Kutiškiai;Mankiškiai;Šilėnai;Sodai;Šiauliai
+617: 07:00 07:13 07:23 07:28 07:36 07:51 07:56 08:01 08:06 08:11 08:15 08:23
+619: 14:00 14:13 14:23 - 14:34 14:49 14:54 14:59 15:04 15:09 15:13 15:21
+621: 17:40 17:53 18:03 - 18:14 18:29 18:34 18:39 18:44 18:49 18:53 19:01
+T Šiauliai – Radviliškis – Panevėžys|panevezys-siauliai
+@ Šiauliai;Sodai;Šilėnai;Mankiškiai;Kutiškiai;Durpynas;Radviliškis;Šeduva;Laba;Labučiai;Gustonys;Panevėžys
+616: 11:05 11:13 11:17 11:21 11:25 11:30 11:36 11:54 12:02 12:08 12:18 12:32
+618: 16:00 16:08 16:12 16:16 16:20 16:25 16:30 16:48 - 16:59 17:09 17:23
+622: 17:50 17:58 18:02 18:06 18:10 18:15 18:20 18:41 - 18:52 19:02 19:16
+S <a href="https://elron.ee/sites/default/files/2026-12/Elron_Tallinn-Riia-Vilnius_EST-ENG_13dets.pdf">Elron, 2026-12-13</a>, <a href="https://elron.ee/en/elronist/uudised/direct-passenger-train-service-launched-between-tallinn-and-daugavpils">Elron, 2026-12-14</a>
+T Daugpilis – Ryga – Valga – Tartu – Talinas|pdf
+@ Daugpilis;Ryga;Sigulda;Cėsis;Valmiera;Valga;Elva;Tartu;Jõgeva;Tamsalu;Tapa;Talinas
+–: 4:10 7:45 8:27 8:54 9:15 9:44/9:47 10:33 11:01 11:38 12:35 12:46 13:35
+– 67: - 9:30 10:38 11:17 11:45 12:24
+– 67: - - - - - 12:40 13:26 14:07 14:44 15:32 15:47 16:36
+–: - - - - - 14:32 15:08 15:52 16:31 17:19 17:31 18:20
+T Talinas – Tartu – Valga – Ryga – Daugpilis|pdf
+@ Talinas;Tapa;Tamsalu;Jõgeva;Tartu;Elva;Valga;Valmiera;Cėsis;Sigulda;Ryga;Daugpilis
+–: 10:32 11:21 11:31 12:28 13:07 13:26 14:02
+– 67: 12:57 13:45 13:55 14:44 15:28 15:55 16:41
+– 67: - - - - - - 17:31 18:11 18:46 19:17 20:18
+–: 14:43 15:32 15:42 16:29 17:17 17:44 18:30/18:47 19:16 19:36 20:04 20:48/21:01 23:49

@@ -1,0 +1,18 @@
+Y 2011
+S <a href="https://web.archive.org/web/20110827104658/http://www.seat61.com/Lithuania.htm">seat61.com (web.archive.org)</a>
+T Vilnius – Kaunas – Šeštokai|1
+@ Vilnius;Kaunas;Šeštokai
+–: 11:50 13:07 14:38
+T Šeštokai – Varšuva|1
+@ Šeštokai;Varšuva
+–: 14:59 20:10
+T Varšuva – Šeštokai|1
+@ Varšuva;Šeštokai
+–: 7:35 14:44
+T Šeštokai – Kaunas – Vilnius|1
+@ Šeštokai;Kaunas;Vilnius
+–: 15:05 16:36 17:53
+T Daugpilis – Ryga|1
+@ Daugpilis;Ryga
+–: 6:15 9:12
+–: 7:17 10:58

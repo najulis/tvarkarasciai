@@ -1,0 +1,81 @@
+Y 2014
+S <a href="https://railwayz.info/filez/by2014.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Vilnius – Maskva|
+@ Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Maskva
+6: 16:55 17:29/18:09 18:29/19:23 20:28/20:32 21:47/22:09 03:10/03:14 09:01
+S <a href="https://railwayz.info/filez/by2014.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Maskva – Vilnius|
+@ Maskva;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius
+5: 18:55 00:07/00:12 03:09/03:33 04:40/04:43 05:47/06:27 06:47/07:27 08:00
+S <a href="https://railwayz.info/filez/by2014.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Maskva|
+@ Karaliaučius;Černiachovskas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Maskva
+30: 13:14 14:35/14:39 15:28/16:13 18:45/19:02 19:36/20:16 20:36/21:21 22:12/22:15 23:21/23:47 04:36/04:40 09:27
+S <a href="https://railwayz.info/filez/by2014.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Maskva – Karaliaučius|
+@ Maskva;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Černiachovskas;Karaliaučius
+29: 14:20 19:45/19:51 23:00/23:23 00:30/00:33 01:37/02:17 02:36/03:16 03:49/04:06 06:33/07:13 10:05/10:09 11:29
+S <a href="https://railwayz.info/filez/by2014.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Sankt Peterburgas|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Polockas;Vitebskas;Sankt Peterburgas
+80 2467: 10:18 11:36/11:40 12:05/12:07 12:30/13:15 15:42/15:59 16:32/17:12 17:32/18:12 19:07/19:20 22:11/22:40 00:19/00:44 11:07
+S <a href="https://railwayz.info/filez/by2014.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Sankt Peterburgas – Karaliaučius|
+@ Sankt Peterburgas;Vitebskas;Polockas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+79 1357: 16:40 00:42/01:06 02:30/03:00 05:41/05:55 06:55/07:35 07:54/08:34 09:07/09:24 11:49/12:29 14:59/15:01 15:24/15:28 16:50
+S <a href="https://railwayz.info/filez/by2014.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Maskva|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Maskva
+148 2457: 16:56 18:19/18:23 18:49/18:51 19:13/19:58 22:28/22:45 23:19/23:59 00:19/00:59 01:57/02:00 03:05/03:31 08:46/08:56 15:26
+S <a href="https://railwayz.info/filez/by2014.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Maskva – Karaliaučius|
+@ Maskva;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+147 1356: 21:44 03:26/03:43 06:45/07:11 08:26/08:28 09:40/10:20 10:39/11:19 11:52/12:09 14:36/15:16 17:46/17:48 18:12/18:16 19:40
+S <a href="https://railwayz.info/filez/by2014.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Adleris|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Brianskas;Kurskas;Voronežas;Krasnodaras;Sočis
+360 *: 18:59 20:22/20:26 20:52/20:54 21:16/22:01 00:31/00:48 01:22/02:02 02:22/03:02 04:01/04:03 05:10/05:31 10:33/11:05 15:54/16:34 22:35/23:05 03:35/04:20 00:32/00:37 07:30/07:40
+S <a href="https://railwayz.info/filez/by2014.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Adleris – Karaliaučius|
+@ Sočis;Krasnodaras;Voronežas;Kurskas;Brianskas;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+359 *: 21:30/21:40 04:02/04:11 23:10/23:59 04:17/04:48 10:00/10:54 16:18/16:57 20:13/20:34 21:43/21:45 23:02/23:42 00:01/00:41 01:14/01:31 03:58/04:38 07:08/07:10 07:34/07:38 09:02
+S <a href="https://railwayz.info/filez/by2014.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Čeliabinskas|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Suchiničiai;Tula;Penza;Samara;Ufa;Čeliabinskas
+426 *: 08:48 10:05/10:09 10:34/10:36 10:59/11:44 14:14/14:31 15:05/15:45 16:05/16:45 18:00/18:04 19:29/19:53 01:28/01:58 07:10/07:38 12:24/12:51 03:20/03:50 10:38/11:17 20:27/20:53 06:07
+S <a href="https://railwayz.info/filez/by2014.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Čeliabinskas – Karaliaučius|
+@ Čeliabinskas;Ufa;Samara;Penza;Tula;Suchiničiai;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+425 *: 20:20 06:06/06:43 15:31/16:12 23:33/00:13 13:17/13:44 18:10/18:38 23:36/00:43 04:04/04:29 05:50/05:55 06:55/07:35 07:54/08:34 09:07/09:24 11:49/12:29 14:59/15:01 15:24/15:28 16:50
+S <a href="https://railwayz.info/filez/by2014.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Minskas – Vilnius|
+@ Minskas;Maladečina;Gudagojis;Kena;Vilnius
+801 67: 08:45 09:49/09:51 10:51/11:10 11:29/12:09 12:38
+S <a href="https://railwayz.info/filez/by2014.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Vilnius – Minskas|
+@ Vilnius;Kena;Gudagojis;Maladečina;Minskas
+802 67: 20:07 20:37/21:17 21:36/21:55 22:51/22:53 23:54
+S <a href="https://railwayz.info/filez/by2014.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Vilnius – Minskas|
+@ Vilnius;Gudagojis;Maladečina;Minskas
+804: 07:00 07:39/07:41 08:28/08:30 09:30
+S <a href="https://railwayz.info/filez/by2014.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Minskas – Vilnius|
+@ Minskas;Maladečina;Gudagojis;Vilnius
+803: 10:10 11:07/11:09 12:03/12:18 12:57
+S <a href="https://railwayz.info/filez/by2014.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Minskas – Vilnius|
+@ Minskas;Maladečina;Gudagojis;Vilnius
+805: 07:40 08:38/08:40 09:29/09:31 10:10
+S <a href="https://railwayz.info/filez/by2014.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Vilnius – Minskas|
+@ Vilnius;Gudagojis;Maladečina;Minskas
+806: 18:14 18:53/18:55 19:42/19:44 20:44
+S <a href="https://railwayz.info/filez/by2014.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Vilnius – Minskas|
+@ Vilnius;Gudagojis;Maladečina;Minskas
+808: 14:58 15:37/15:56 16:46/16:48 17:45
+S <a href="https://railwayz.info/filez/by2014.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Minskas – Vilnius|
+@ Minskas;Maladečina;Gudagojis;Vilnius
+807: 18:50 19:50/19:52 20:39/20:41 21:20

@@ -1,0 +1,89 @@
+Y 2020
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Maskva|
+@ Karaliaučius;Černiachovskas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Maskva
+30: 14:03 15:00/15:05 15:33/16:33 18:53/19:03 19:35/20:30 21:46/22:26 23:17/23:20 00:23/00:37 04:32/04:37 08:53
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Maskva – Karaliaučius|
+@ Maskva;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Černiachovskas;Karaliaučius
+29: 17:47 22:45/22:50 02:49/03:03 04:04/04:06 05:00/05:40 04:58/05:58 06:29/06:39 08:57/09:57 12:34/12:39 13:47
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Kyjivas – Minskas – Vilnius – Ryga|
+@ Kyjivas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Šiauliai;Jelgava;Ryga
+31 *: 13:10 23:35/00:05 01:08/01:10 02:06/02:46 02:05/02:55 03:25/03:30 05:48/05:51 07:07/07:32 08:08
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Ryga – Vilnius – Minskas – Kyjivas|
+@ Ryga;Jelgava;Šiauliai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Kyjivas
+32 *: 19:40 20:19/20:44 21:58/22:01 00:30/00:35 01:08/02:03 03:19/03:59 04:52/04:54 05:52/06:18 15:52
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Sankt Peterburgas|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Sankt Peterburgas
+80 *: 10:20 11:29/11:32 11:51/11:53 12:13/13:13 15:38/15:43 16:14/17:14 18:33/19:13 20:16/20:36 14:09
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Sankt Peterburgas – Karaliaučius|
+@ Sankt Peterburgas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+79 *: 13:25 05:19/05:38 06:52/07:32 06:51/07:51 08:23/08:29 10:56/11:56 14:23/14:25 14:44/14:47 16:04
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Maskva|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Maskva
+148 *: 17:03 18:14/18:18 18:40/18:42 19:04/20:04 22:24/22:29 22:59/23:59 01:19/01:59 02:59/03:01 04:10/04:35 08:59/09:04 15:23
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Maskva – Karaliaučius|
+@ Maskva;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+147 *: 22:58 04:21/04:26 08:30/08:52 09:56/09:58 10:53/11:33 10:53/11:43 12:14/12:19 14:31/15:20 17:49/17:51 18:11/18:15 19:34
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Adleris|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Brianskas;Kurskas;Sočis;Adleris
+360 *: 19:07 20:18/20:22 20:43/20:45 21:07/22:07 00:26/00:31 01:03/02:03 03:19/03:59 04:52/04:54 05:52/06:15 11:10/11:45 16:00/16:49 22:34/23:05 05:54/06:00 06:32
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Adleris – Karaliaučius|
+@ Adleris;Krasnodaras;Kurskas;Brianskas;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+359 *: 20:39 04:50/05:52 04:00/04:44 10:31/11:19 16:29/17:04 21:25/21:50 22:53/22:55 00:02/00:42 00:01/01:01 01:33/01:38 03:55/04:55 07:24/07:26 07:46/07:50 09:08
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Čeliabinskas|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Suchiničiai;Tula;Samara;Ufa;Čeliabinskas
+426 *: 10:20 11:29/11:32 11:51/11:53 12:13/13:13 15:38/15:43 16:14/17:14 18:33/19:13 20:16/20:22 21:32/21:55 02:53/03:36 08:12/08:58 13:08/13:33 08:57/09:35 18:48/19:27 04:18
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Čeliabinskas – Karaliaučius|
+@ Čeliabinskas;Ufa;Samara;Tula;Suchiničiai;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+425 *: 20:56 06:00/06:43 15:17/16:05 13:13/13:42 17:43/18:13 22:59/23:41 04:03/04:26 05:32/05:38 06:52/07:32 06:51/07:51 08:23/08:29 10:56/11:56 14:23/14:25 14:44/14:47 16:04
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Minskas – Vilnius|
+@ Minskas;Maladečina;Gudagojis;Kena;Vilnius
+801 *: 08:12 09:10/09:11 10:03/10:33 09:48/10:28 10:50
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Vilnius – Minskas|
+@ Vilnius;Kena;Gudagojis;Maladečina;Minskas
+802 *: 20:15 20:37/21:17 22:32/23:02 23:50/23:51 00:45
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Vilnius – Minskas|
+@ Vilnius;Gudagojis;Maladečina;Minskas
+804: 06:20 07:52/08:17 09:00/09:01 09:53
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Minskas – Vilnius|
+@ Minskas;Maladečina;Gudagojis;Vilnius
+803: 10:30 11:24/11:25 12:17/12:57 12:30
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Minskas – Vilnius|
+@ Minskas;Maladečina;Gudagojis;Vilnius
+805: 07:35 08:26/08:27 09:07/09:32 09:05
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Vilnius – Minskas|
+@ Vilnius;Gudagojis;Maladečina;Minskas
+806: 18:30 20:02/20:27 21:10/21:11 22:00
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Vilnius – Minskas|
+@ Vilnius;Gudagojis;Maladečina;Minskas
+808: 15:05 16:37/17:17 18:05/18:06 19:00
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Minskas – Vilnius|
+@ Minskas;Maladečina;Gudagojis;Vilnius
+807: 19:30 20:21/20:22 21:05/21:30 21:03
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Minskas – Vilnius|
+@ Minskas;Maladečina;Gudagojis;Vilnius
+809 *: 13:50 14:51/14:53 15:45/16:25 16:00
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Vilnius – Minskas|
+@ Vilnius;Gudagojis;Maladečina;Minskas
+810 *: 11:40 13:12/13:52 14:45/14:47 15:50

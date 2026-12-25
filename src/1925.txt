@@ -1,0 +1,602 @@
+Y 1925
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Lietuvos geležinkelių traukinių tvarkaraštis nuo 1925-06-05|Lithuanian Railways timetable from 5 June 1925</a>
+T Klaipėda – Šiauliai – Kaunas|p. 28, 29, 30, 31, 48, 49, 50, 51
+@ Klaipėda;Giruliai;Kalotė;Kopūstai;Kretingalė;Bajorai;Kretinga;Darbėnai;Paluknė;Skuodas;Kalēti;Priekulė (Latvija);Vaiņode;Lūšė;Venta;Mažeikiai;Viekšniai;Dabikinė;Papilė;Kuršėnai;Kužiai;Šiauliai;Šilėnai;Radviliškis;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Žeimiai;Jonava;Gaižiūnai;Dumsiai;Kalnėnai;Palemonas;Kaunas
+6: 19:00 19:14/19:15 19:21/19:22 19:29/19:30 19:37/19:38 19:48/19:50 19:56/19:59 20:23/20:25 21:07/21:08 21:22/21:37 22:56/23:11 23:37/23:47 0:24/0:29 23:51/23:54 0:13/0:15 0:33/1:27 1:47/1:49 2:10/2:15 2:30/2:32 2:56/2:59 3:16/3:17 3:40/3:50 4:04/4:05 4:19/4:29 5:00/5:02 5:18/5:19 5:37/5:39 5:56/6:04 6:36/6:38 6:53/6:56 7:12/7:13 7:22/7:23 7:34/7:35 7:55/7:56 8:10
+T Ryga – Šiauliai – Kaunas – Eitkūnai|p. 28, 29, 30, 31, 32, 33, 38, 39
+@ Ryga;Meitenė;Joniškis;Niūraičiai;Mekiai;Meškuičiai;Kėbliai;Gubernija;Šiauliai;Šilėnai;Radviliškis;Linkaičiai;Gimbogala;Baisogala;Gudžiūnai;Montviliškis;Dotnuva;Kėdainiai;Slikiai;Žeimiai;Jonava;Gaižiūnai;Kalnėnai;Palemonas;Kaunas;Garliava;Mauručiai;Jūrė;Kazlų Rūda;Bagotoji;Pilviškiai;Vilkaviškis;Virbalis;Eitkūnai
+4: 0:30 2:50/3:50 3:30/4:05 4:19/4:20 4:37/4:38 4:52/4:57 5:10/5:11 5:27/5:32 5:45/6:00 6:14/6:15 6:29/6:39 6:49/6:50 6:58/6:59 7:15/7:18 7:34/7:36 7:47/7:48 7:57/8:00 8:17/8:27 8:45/8:46 9:01/9:03 9:18/9:22 9:38/9:39 9:59/10:00 10:20/10:21 10:35/10:55 11:10/11:11 11:28/11:30 11:44/11:45 11:53/11:57 12:10/12:11 12:23/12:26 12:43/12:48 13:10/13:25 13:30
+T Eitkūnai – Berlynas|p. 33
+@ Eitkūnai;Černiachovskas;Berlynas
+–: 16:40 17:45/18:07 6:20
+T Ryga – Šiauliai – Kaunas – Berlynas|p. 28, 29, 30, 31, 32, 33, 38, 39
+@ Ryga;Meitenė;Joniškis;Meškuičiai;Gubernija;Šiauliai;Šilėnai;Radviliškis;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Žeimiai;Jonava;Gaižiūnai;Kalnėnai;Palemonas;Kaunas;Mauručiai;Jūrė;Kazlų Rūda;Pilviškiai;Vilkaviškis;Virbalis;Eitkūnai;Černiachovskas;Karaliaučius;Berlynas
+2: 8:00 10:03/10:35 10:15/10:45 11:25/11:26 11:53 12:03/12:13 12:27 12:39/12:41 13:08 13:22 13:39/13:45 14:01/14:09 14:39 14:52/14:53 15:07 15:26 15:44 15:56/16:09 16:37 16:49 16:56/16:57 17:17/17:18 17:34/17:35 17:55/18:05 18:10/19:06 20:05/20:10 21:32/21:40 9:19
+T Mažeikiai – Šiauliai – Kaunas – Virbalis|p. 28, 29, 30, 31, 32, 48, 49
+@ Mažeikiai;Viekšniai;Dabikinė;Papilė;Žiliai;Kuršėnai;Kužiai;Šiauliai;Šilėnai;Radviliškis;Linkaičiai;Gimbogala;Baisogala;Gudžiūnai;Montviliškis;Dotnuva;Kėdainiai;Slikiai;Žeimiai;Jonava;Gaižiūnai;Dumsiai;Kalnėnai;Raistas;Palemonas;Kaunas;Garliava;Mauručiai;Skriaudžiai;Jūrė;Kazlų Rūda;Bagotoji;Pilviškiai;Mažučiai;Vilkaviškis;Alvitas;Virbalis
+8: 8:05 8:29/8:32 8:57/8:59 9:18/9:23 9:39/9:40 9:57/10:03 10:22/10:24 10:50/13:45 14:03/14:04 14:23/14:50 15:02/15:03 15:13/15:14 15:33/15:36 15:54/15:56 16:09/16:10 16:23/16:26 16:48/17:03 17:23/17:24 17:42/17:44 18:01/18:11 18:28/18:29 18:41/18:42 18:56/18:57 19:07/19:08 19:23/19:24 19:40/20:10 20:27/20:28 20:46/20:48 21:01/21:02 21:09/21:10 21:21/21:29 21:44/21:45 22:00/22:05 22:18/22:19 22:30/22:35 22:49/22:50 23:05
+T Radviliškis – Šiauliai|p. 34
+@ Radviliškis;Mankiškiai;Šilėnai;Šiauliai
+43: 5:50 6:05/6:06 6:20/6:21 6:45
+T Radviliškis – Šiauliai|p. 34
+@ Radviliškis;Mankiškiai;Šilėnai;Šiauliai
+45 6: 12:20 12:35/12:36 12:50/12:51 13:15
+T Radviliškis – Šiauliai|p. 34
+@ Radviliškis;Mankiškiai;Šilėnai;Šiauliai
+47 123457: 13:35 13:50/13:51 14:05/14:06 14:30
+T Šiauliai – Radviliškis|p. 35
+@ Šiauliai;Šilėnai;Mankiškiai;Radviliškis
+44: 8:00 8:24/8:25 8:38/8:39 8:52
+T Šiauliai – Radviliškis|p. 35
+@ Šiauliai;Šilėnai;Mankiškiai;Radviliškis
+46 6: 14:20 14:44/14:45 14:58/14:59 15:12
+T Šiauliai – Radviliškis|p. 35
+@ Šiauliai;Šilėnai;Mankiškiai;Radviliškis
+48 123457: 16:20 16:44/16:45 16:58/16:59 17:12
+T Šiauliai – Klaipėda|p. 36, 37, 56, 57, 60
+@ Šiauliai;Šilėnai;Dvarininkai;Sidariai;Užpelkiai;Tytuvėnai;Lyduvėnai;Šienlaukis;Kūtininkai;Viduklė;Nemakščiai;Varlaukis;Lybiškė;Batakiai;Juodpetriai;Bernotiškė;Tauragė;Požerūnai;Lauksargiai;Griežpelkiai;Kamščiai;Geniai;Gudai;Pavilkiai;Pagėgiai;Anužiai;Stoniškiai;Usėnai;Kūgeliai;Juknaičiai;Šilutė;Žemaitkiemis;Kukorai;Vilkyčiai;Priekulė;Mickai;Rimkai;Klaipėda
+40: 16:50 17:08/17:09 17:28/17:31 17:46/17:47 18:03/18:09 18:38/18:44 18:59/19:09 19:30/19:34 19:42/19:44 20:01/20:04 20:15/20:17 20:37/20:38 20:47/20:49 21:01/21:03 21:15/21:16 21:26/21:27 21:40/2:40 2:49/2:59 3:11/3:15 3:24/3:27 3:33/3:34 3:44/3:47 4:00/4:05 4:10/4:11 4:20/4:50 5:00/5:01 5:12/5:14 5:22/5:23 5:32/5:33 5:43/5:44 5:56/6:01 6:12/6:13 6:22/6:23 6:34/6:36 6:49/6:52 7:02/7:04 7:15/7:17 7:30
+T Klaipėda – Šiauliai|p. 36, 37, 54, 55, 58, 59
+@ Klaipėda;Rimkai;Mickai;Priekulė;Vilkyčiai;Kukorai;Žemaitkiemis;Šilutė;Juknaičiai;Kūgeliai;Usėnai;Stoniškiai;Anužiai;Pagėgiai;Pavilkiai;Gudai;Geniai;Kamščiai;Griežpelkiai;Lauksargiai;Požerūnai;Tauragė;Bernotiškė;Juodpetriai;Batakiai;Lybiškė;Varlaukis;Nemakščiai;Viduklė;Kūtininkai;Šienlaukis;Lyduvėnai;Tytuvėnai;Užpelkiai;Sidariai;Dvarininkai;Šilėnai;Šiauliai
+39: 17:30 17:44/17:45 17:57/17:58 18:09/18:12 18:24/18:25 18:37/18:38 18:48/18:49 19:01/19:06 19:20/19:21 19:31/19:32 19:41/19:42 19:50/19:52 20:03/20:04 20:15/20:45 20:54/20:55 21:00/21:05 21:19/21:22 21:32/21:33 21:39/21:42 21:51/21:57 22:10/22:20 22:30/5:45 6:01/6:02 6:12/6:13 6:29/6:32 6:47/6:49 6:57/6:58 7:25/7:27 7:40/7:42 8:02/8:04 8:12/8:15 8:33/8:43 9:00/9:06 9:37/9:43 9:59/10:00 10:16/10:21 10:40/10:41 11:00
+T Kaunas – Alytus|p. 40, 41
+@ Kaunas;Garliava;Mauručiai;Skriaudžiai;Jūrė;Kazlų Rūda;Vinčai;Marijampolė;Turgalaukis;Kalvarija;Šeštokai;Krosna;Simnas;Pošnia;Alytus
+12: 17:05 17:22/17:23 17:41/17:42 17:54/17:55 18:02/18:03 18:13/18:28 18:52/18:53 19:27/19:32 19:55/19:56 20:22/20:24 21:22/21:37 21:52/21:54 22:12/22:16 22:34/22:35 23:05
+T Kaunas – Marijampolė|p. 40, 41
+@ Kaunas;Garliava;Mauručiai;Skriaudžiai;Jūrė;Kazlų Rūda;Vinčai;Marijampolė
+14: 7:20 7:37/7:38 7:56/7:57 8:09/8:10 8:17/8:18 8:28/8:43 9:07/9:08 9:42
+T Alytus – Kaunas|p. 40, 41
+@ Alytus;Pošnia;Simnas;Krosna;Šeštokai;Kalvarija;Turgalaukis;Marijampolė;Vinčai;Kazlų Rūda;Jūrė;Mauručiai;Kaunas
+11: 2:55 3:33/3:34 3:52/3:58 4:17/4:21 4:37/4:52 5:50/5:52 6:12/6:13 6:35/6:45 7:19/7:20 7:44/7:59 8:09/8:10 8:30/8:31 9:00
+T Marijampolė – Kaunas|p. 40, 41
+@ Marijampolė;Vinčai;Kazlų Rūda;Jūrė;Skriaudžiai;Mauručiai;Garliava;Kaunas
+13: 15:46 16:20/16:21 16:45/17:00 17:10/17:12 17:18/17:19 17:32/17:35 17:49/17:50 18:05
+T Berlynas – Kaunas – Šiauliai – Ryga|p. 22, 23, 24, 25, 26, 38, 39
+@ Berlynas;Karaliaučius;Černiachovskas;Eitkūnai;Virbalis;Vilkaviškis;Pilviškiai;Kazlų Rūda;Jūrė;Mauručiai;Kaunas;Palemonas;Kalnėnai;Gaižiūnai;Jonava;Žeimiai;Kėdainiai;Dotnuva;Gudžiūnai;Baisogala;Radviliškis;Šilėnai;Šiauliai;Gubernija;Meškuičiai;Joniškis;Meitenė;Ryga
+1: 19:12 5:54/6:02 7:23/7:27 8:30/8:35 8:40/9:35 9:56/9:57 10:12/10:13 10:35/10:36 10:43 10:56 11:17/11:32 11:48 12:07 12:25 12:37/12:38 12:51 13:18/13:24 13:42/13:43 14:01 14:15 14:45/14:47 15:00 15:11/15:21 15:29 15:53/15:54 16:30/16:50 18:30/19:00 21:00
+T Virbalis – Kaunas – Šiauliai – Ryga|p. 22, 23, 24, 25, 26, 38, 39
+@ Virbalis;Vilkaviškis;Pilviškiai;Bagotoji;Kazlų Rūda;Jūrė;Mauručiai;Garliava;Kaunas;Palemonas;Kalnėnai;Dumsiai;Gaižiūnai;Jonava;Žeimiai;Slikiai;Kėdainiai;Dotnuva;Montviliškis;Gudžiūnai;Baisogala;Gimbogala;Linkaičiai;Radviliškis;Šilėnai;Šiauliai;Gubernija;Kėbliai;Meškuičiai;Mekiai;Niūraičiai;Joniškis;Meitenė;Ryga
+3: 15:05 15:27/15:32 15:49/15:52 16:05/16:06 16:21/16:26 16:35/16:36 16:52/16:54 17:06/17:07 17:20/17:45 18:06/18:07 18:26/18:27 18:40/18:41 18:50/18:51 19:06/19:11 19:26/19:28 19:42/19:43 20:01/20:11 20:31/20:34 20:47/20:48 20:59/21:01 21:18/21:21 21:39/21:40 21:48/21:49 21:59/22:14 22:29/22:30 22:43/23:08 23:19/23:25 23:39/23:40 23:55/0:01 0:13/0:14 0:30/0:31 0:45/1:20 3:00/4:20 6:30
+T Virbalis – Kaunas – Šiauliai – Mažeikiai|p. 22, 23, 24, 25, 26, 48, 49
+@ Virbalis;Alvitas;Vilkaviškis;Mažučiai;Pilviškiai;Bagotoji;Kazlų Rūda;Jūrė;Skriaudžiai;Mauručiai;Garliava;Kaunas;Palemonas;Raistas;Kalnėnai;Dumsiai;Gaižiūnai;Jonava;Žeimiai;Slikiai;Kėdainiai;Dotnuva;Montviliškis;Gudžiūnai;Baisogala;Gimbogala;Linkaičiai;Radviliškis;Šilėnai;Šiauliai;Kužiai;Kuršėnai;Žiliai;Papilė;Dabikinė;Viekšniai;Mažeikiai
+7: 4:55 5:09/5:10 5:25/5:30 5:39/5:40 5:52/5:56 6:11/6:12 6:29/6:39 6:50/6:51 6:58/6:59 7:13/7:15 7:29/7:30 7:45/8:25 8:48/8:49 9:03/9:04 9:15/9:16 9:30/9:31 9:42/9:43 10:00/10:15 10:32/10:37 10:54/10:55 11:15/11:35 11:56/12:06 12:20/12:21 12:34/12:41 13:00/13:10 13:31/13:32 13:43/13:44 13:55/14:19 14:37/14:38 14:55/15:45 16:10/16:12 16:30/16:36 16:53/16:54 17:10/17:15 17:31/17:33 17:57/18:01 18:25
+T Kaunas – Šiauliai – Klaipėda|p. 24, 25, 26, 48, 49, 50, 51
+@ Kaunas;Palemonas;Kalnėnai;Gaižiūnai;Jonava;Žeimiai;Kėdainiai;Dotnuva;Gudžiūnai;Baisogala;Radviliškis;Šilėnai;Šiauliai;Kužiai;Kuršėnai;Papilė;Dabikinė;Viekšniai;Mažeikiai;Venta;Lūšė;Vaiņode;Priekulė (Latvija);Kalēti;Skuodas;Paluknė;Darbėnai;Kretinga;Bajorai;Kretingalė;Kopūstai;Kalotė;Giruliai;Klaipėda
+5: 20:15 20:34/20:35 20:54/20:55 21:16/21:17 21:31/21:33 21:47/21:48 22:19/22:24 22:44/22:45 23:06/23:07 23:24/23:25 23:59/0:09 0:24/0:25 0:38/0:48 1:10/1:11 1:28/1:31 1:56/1:58 2:12/2:14 2:36/2:38 3:00/3:15 3:31/3:32 3:55/3:58 5:24/5:39 6:06/6:16 6:40/6:45 6:02/6:18 6:33/6:34 7:12/7:14 7:36/7:39 7:44/7:46 7:55/7:56 8:01/8:02 8:08/8:09 8:14/8:15 8:25
+T Berlynas – Virbalis|p. 22
+@ Berlynas;Černiachovskas;Eitkūnai;Virbalis
+–: 22:50 10:35/11:04 12:12/12:25 12:30
+T Ryga – Liepoja|p. 49, 50
+@ Ryga;Mažeikiai;Priekulė (Latvija);Liepoja
+3: 22:55 2:33/2:43 5:36/6:20 7:35
+T Liepoja – Ryga|p. 49, 50
+@ Liepoja;Priekulė (Latvija);Mažeikiai;Ryga
+4: 22:50 0:08/0:27 1:14/1:24 7:15
+T Radviliškis – Panevėžys|p. 44, 45
+@ Radviliškis;Linkaičiai;Šeduva;Laba;Gustonys;Panevėžys
+51: 6:45 6:58/6:59 7:23/7:33 7:50/7:55 8:20/8:22 8:45
+T Panevėžys – Radviliškis|p. 44, 45
+@ Panevėžys;Gustonys;Laba;Šeduva;Linkaičiai;Radviliškis
+52: 19:20 19:45/19:46 20:20/20:23 20:48/21:01 21:27/21:28 21:40
+T Radviliškis – Gryva|p. 44, 45, 46
+@ Radviliškis;Linkaičiai;Šeduva;Laba;Gustonys;Panevėžys;Karsakiškis;Bygailiai;Subačius;Radžiūnai;Kupiškis;Skapiškis;Panemunėlis;Rokiškis;Obeliai;Eglainė;Gryva
+49: 22:25 22:38/22:39 23:03/23:13 23:30/23:33 23:58/23:59 0:22/0:49 1:16/1:17 1:36/1:37 1:50/2:05 2:24/2:25 2:49/3:04 3:32/3:47 4:14/4:24 4:58/5:13 5:40/6:25 8:10/8:40 9:35
+T Gryva – Radviliškis|p. 44, 45, 46
+@ Gryva;Eglainė;Obeliai;Rokiškis;Panemunėlis;Skapiškis;Kupiškis;Radžiūnai;Subačius;Bygailiai;Karsakiškis;Panevėžys;Gustonys;Laba;Šeduva;Linkaičiai;Radviliškis
+50: 18:25 19:13/19:28 19:12/19:52 20:22/20:42 21:06/21:26 21:51/22:11 22:37/22:57 23:18/23:19 23:35/23:55 0:07/0:08 0:23/0:24 0:46/1:16 1:41/1:42 2:16/2:19 2:44/2:56 3:22/3:23 3:35
+T Gryva – Daugpilis|p. 46
+@ Gryva;Daugpilis
+–: 9:55 10:12
+T Daugpilis – Gryva|p. 46
+@ Daugpilis;Gryva
+–: 16:55 17:11
+T Alytus – Artilerija|p. 42
+@ Alytus;Pataronys;Pavartonys;Daugai;Artilerija
+16 25: 6:00 6:32/6:36 7:06/7:09 7:50/7:55 8:15
+T Artilerija – Alytus|p. 42
+@ Artilerija;Daugai;Pavartonys;Pataronys;Alytus
+15 25: 8:45 9:09/9:14 9:59/10:02 10:27/10:32 11:00
+T Kaunas – Vievis|p. 43
+@ Kaunas;Palemonas;Pravieniškės;Pamieris;Kaišiadorys;Žasliai;Vievis
+17: 15:00 15:23/15:24 15:43/15:49 15:57/15:58 16:19/16:59 17:19/17:25 18:00
+T Vievis – Kaunas|p. 43
+@ Vievis;Žasliai;Kaišiadorys;Pamieris;Pravieniškės;Palemonas;Kaunas
+18: 4:35 5:05/5:15 5:35/6:15 6:36/6:37 6:45/6:55 7:13/7:14 7:30
+T Kretinga – Klaipėda|p. 52
+@ Kretinga;Bajorai;Kretingalė;Kopūstai;Kalotė;Giruliai;Klaipėda
+19: 6:55 7:00/7:02 7:11/7:12 7:18/7:19 7:26/7:27 7:33/7:34 7:45
+T Kretinga – Klaipėda|p. 52
+@ Kretinga;Bajorai;Kretingalė;Kopūstai;Kalotė;Giruliai;Klaipėda
+21: 11:04 11:09/11:11 11:20/11:21 11:26/11:27 11:33/11:34 11:39/11:40 11:50
+T Kretinga – Klaipėda|p. 52
+@ Kretinga;Bajorai;Kretingalė;Kopūstai;Kalotė;Giruliai;Klaipėda
+23: 16:30 16:35/16:38 16:47/16:49 16:54/16:55 17:01/17:03 17:08/17:10 17:20
+T Kalotė – Klaipėda|p. 52
+@ Kalotė;Giruliai;Klaipėda
+25: 20:33 20:38/20:40 20:50
+T Klaipėda – Kretinga|p. 53
+@ Klaipėda;Giruliai;Kalotė;Kopūstai;Kretingalė;Bajorai;Kretinga
+20: 5:50 6:02/6:03 6:09/6:10 6:17/6:18 6:24/6:25 6:34/6:36 6:41
+T Klaipėda – Kretinga|p. 53
+@ Klaipėda;Giruliai;Kalotė;Kopūstai;Kretingalė;Bajorai;Kretinga
+22: 10:00 10:12/10:13 10:19/10:20 10:27/10:28 10:34/10:35 10:44/10:46 10:51
+T Klaipėda – Kretinga|p. 53
+@ Klaipėda;Giruliai;Kalotė;Kopūstai;Kretingalė;Bajorai;Kretinga
+24: 15:15 15:28/15:30 15:37/15:39 15:47/15:48 15:55/15:57 16:07/16:09 16:15
+T Klaipėda – Kalotė|p. 53
+@ Klaipėda;Giruliai;Kalotė
+26: 20:00 20:12/20:14 20:20
+T Klaipėda – Tauragė|p. 54, 55, 58, 59
+@ Klaipėda;Rimkai;Mickai;Priekulė;Vilkyčiai;Kukorai;Žemaitkiemis;Šilutė;Juknaičiai;Kūgeliai;Usėnai;Stoniškiai;Anužiai;Pagėgiai;Pavilkiai;Gudai;Geniai;Kamščiai;Griežpelkiai;Lauksargiai;Požerūnai;Tauragė
+37: 5:45 5:57/5:58 6:07/6:08 6:17/6:20 6:31/6:35 6:45/6:47 6:55/6:56 7:07/7:12 7:25/7:27 7:35/7:36 7:44/7:45 7:52/7:55 8:04/8:05 8:15/10:50 10:57/10:58 11:02/11:03 11:14/11:15 11:24/11:25 11:30/11:31 11:38/11:40 11:52/11:53 12:03
+T Klaipėda – Černiachovskas|p. 54, 55
+@ Klaipėda;Rimkai;Mickai;Priekulė;Vilkyčiai;Kukorai;Žemaitkiemis;Šilutė;Juknaičiai;Kūgeliai;Usėnai;Stoniškiai;Anužiai;Pagėgiai;Tilžė;Černiachovskas
+31: 10:35 10:47/10:48 10:57/10:58 11:07/11:09 11:20/11:21 11:31/11:32 11:40/11:41 11:52/11:57 12:10/12:11 12:19/12:20 12:28/12:29 12:36/12:38 12:47/12:48 12:58/13:15 13:32/13:52 15:10
+T Klaipėda – Berlynas|p. 54, 55
+@ Klaipėda;Rimkai;Priekulė;Vilkyčiai;Kukorai;Žemaitkiemis;Šilutė;Juknaičiai;Kūgeliai;Usėnai;Stoniškiai;Anužiai;Pagėgiai;Tilžė;Černiachovskas;Berlynas
+29: 14:02 14:13 14:27/14:29 14:39 14:46 14:51 15:01/15:05 15:16 15:23 15:29 15:35 15:44 15:52/16:11 16:27/16:57 17:47/18:07 6:20
+T Pagėgiai – Černiachovskas|p. 55
+@ Pagėgiai;Tilžė;Černiachovskas
+–: 8:40 8:57/9:20 10:40
+T Pagėgiai – Černiachovskas|p. 55
+@ Pagėgiai;Tilžė;Černiachovskas
+–: 20:25 20:42/21:12 22:31
+T Pagėgiai – Tilžė|p. 61
+@ Pagėgiai;Tilžė
+–: 11:20 11:37
+T Berlynas – Pagėgiai|p. 58
+@ Berlynas;Karaliaučius;Tilžė;Pagėgiai
+–: 19:12 5:54/6:06 10:01/10:13 10:30
+T Karaliaučius – Tilžė|p. 56
+@ Karaliaučius;Tilžė
+–: 13:00 16:51
+T Berlynas – Klaipėda|p. 56, 57
+@ Berlynas;Černiachovskas;Tilžė;Pagėgiai;Anužiai;Stoniškiai;Usėnai;Kūgeliai;Juknaičiai;Šilutė;Žemaitkiemis;Kukorai;Vilkyčiai;Priekulė;Rimkai;Klaipėda
+30: 22:50 10:35/11:18 12:07/12:14 12:30/13:05 13:12 13:20 13:26 13:32 13:39 13:48/13:52 14:02 14:08 14:16 14:25/14:28 14:43 14:52
+T Tauragė – Klaipėda|p. 56, 57, 60
+@ Tauragė;Požerūnai;Lauksargiai;Griežpelkiai;Kamščiai;Geniai;Gudai;Pavilkiai;Pagėgiai;Anužiai;Stoniškiai;Usėnai;Kūgeliai;Juknaičiai;Šilutė;Žemaitkiemis;Kukorai;Vilkyčiai;Priekulė;Mickai;Rimkai;Klaipėda
+38: 12:15 12:23/12:38 12:50/12:52 12:59/13:00 13:05/13:06 13:14/13:15 13:26/13:28 13:32/13:33 13:40/14:25 14:35/14:36 14:45/14:47 14:54/14:55 15:03/15:04 15:13/15:18 15:29/15:34 15:45/15:46 15:54/15:55 16:04/16:05 16:16/16:19 16:28/16:29 16:38/16:40 16:50
+T Černiachovskas – Klaipėda|p. 56, 57
+@ Černiachovskas;Tilžė;Pagėgiai;Anužiai;Stoniškiai;Usėnai;Kūgeliai;Juknaičiai;Šilutė;Žemaitkiemis;Kukorai;Vilkyčiai;Priekulė;Mickai;Rimkai;Klaipėda
+32: 14:05 15:31/17:15 17:32/18:05 18:14/18:15 18:24/18:26 18:33/18:34 18:42/18:43 18:52/18:53 19:04/19:10 19:21/19:22 19:30/19:31 19:40/19:41 19:52/19:55 20:04/20:05 20:14/20:15 20:25
+T Pagėgiai – Tauragė|p. 58, 59
+@ Pagėgiai;Pavilkiai;Gudai;Geniai;Kamščiai;Griežpelkiai;Lauksargiai;Požerūnai;Tauragė
+33 6: 4:40 4:47/4:48 4:52/4:53 5:04/5:05 5:14/5:15 5:20/5:21 5:28/5:31 5:43/5:45 5:55
+T Pagėgiai – Tauragė|p. 58, 59
+@ Pagėgiai;Pavilkiai;Gudai;Geniai;Kamščiai;Griežpelkiai;Lauksargiai;Požerūnai;Tauragė
+35 14: 6:40 6:47/6:48 6:52/6:53 7:04/7:05 7:14/7:15 7:20/7:21 7:28/7:31 7:43/7:45 7:55
+T Tauragė – Pagėgiai|p. 60
+@ Tauragė;Požerūnai;Lauksargiai;Griežpelkiai;Kamščiai;Geniai;Gudai;Pavilkiai;Pagėgiai
+34 6: 6:15 6:23/6:38 6:50/6:53 7:00/7:01 7:06/7:07 7:15/7:16 7:27/7:28 7:32/7:33 7:40
+T Tauragė – Pagėgiai|p. 60
+@ Tauragė;Požerūnai;Lauksargiai;Griežpelkiai;Kamščiai;Geniai;Gudai;Pavilkiai;Pagėgiai
+36 14: 8:15 8:23/8:38 8:50/8:53 9:00/9:01 9:06/9:07 9:15/9:16 9:27/9:28 9:32/9:33 9:40
+T Panevėžys – Utena|p. 65, 66
+@ Panevėžys;Taruškos;Bajoraičiai;Raguvėlė;Surdegis;Vašuokėnai;Troškūnai;Pagojis;Anykščiai;Bičionys;Rubikiai;Trumbatiškis;Utena
+71: 2:00 2:35/2:36 2:52/2:53 3:11/3:15 3:32/3:34 3:49/3:50 4:04/4:14 4:44/4:45 5:01/5:11 5:51/5:52 6:11/6:12 6:29/6:31 7:15
+T Panevėžys – Utena|p. 65, 66
+@ Panevėžys;Taruškos;Bajoraičiai;Raguvėlė;Surdegis;Vašuokėnai;Troškūnai;Pagojis;Anykščiai;Bičionys;Rubikiai;Trumbatiškis;Utena
+73: 17:05 17:44/17:46 18:03/18:04 18:24/18:29 18:48/18:50 19:06/19:07 19:23/19:38 20:10/20:11 20:28/20:43 21:23/21:24 21:43/21:44 22:01/22:05 22:55
+T Utena – Panevėžys|p. 65, 66
+@ Utena;Trumbatiškis;Rubikiai;Bičionys;Anykščiai;Pagojis;Troškūnai;Vašuokėnai;Surdegis;Raguvėlė;Bajoraičiai;Taruškos;Panevėžys
+74: 2:35 3:25/3:30 3:49/3:50 4:07/4:08 4:48/5:03 5:20/5:21 5:53/6:08 6:23/6:24 6:40/6:42 7:01/7:06 7:26/7:27 7:44/7:46 8:25
+T Utena – Panevėžys|p. 65, 66
+@ Utena;Trumbatiškis;Rubikiai;Bičionys;Anykščiai;Pagojis;Troškūnai;Vašuokėnai;Surdegis;Raguvėlė;Bajoraičiai;Taruškos;Panevėžys
+72: 18:15 19:00/19:02 19:21/19:22 19:39/19:40 20:20/20:30 20:46/20:47 21:17/21:27 21:41/21:42 21:57/21:59 22:16/22:20 22:38/22:39 22:55/22:56 23:30
+T Utena – Kiauneliškis|p. 67
+@ Utena;Kuktiškės;Saldutiškis;Kiauneliškis
+77 4: 3:30 4:25/4:30 5:05/5:35 6:00
+T Utena – Saldutiškis|p. 67
+@ Utena;Kuktiškės;Saldutiškis
+75 123567: 12:00 12:55/13:00 13:35
+T Utena – Kiauneliškis|p. 67
+@ Utena;Kuktiškės;Saldutiškis;Kiauneliškis
+79 4: 16:00 16:55/17:00 17:35/18:05 18:30
+T Kiauneliškis – Utena|p. 67
+@ Kiauneliškis;Saldutiškis;Kuktiškės;Utena
+78 4: 6:30 6:55/7:25 8:00/8:05 9:00
+T Saldutiškis – Utena|p. 67
+@ Saldutiškis;Kuktiškės;Utena
+76 123567: 15:25 16:00/16:05 17:00
+T Kiauneliškis – Utena|p. 67
+@ Kiauneliškis;Saldutiškis;Kuktiškės;Utena
+80 4: 19:00 19:25/19:55 20:30/20:35 21:30
+T Kazlų Rūda – Pavilkijys|p. 68, 69
+@ Kazlų Rūda;Kazlai;Rumkiai;Garankščiai;Kardokai;Braziukai;Kelmerai;Lekėčiai;Tirmianai;Pavilkijys
+99 1234: 18:40 19:00/19:01 20:01/20:03 20:38/20:48 21:08/21:09 21:21/21:23 22:23/22:24 22:59/23:09 23:24/23:25 23:45
+T Pavilkijys – Kazlų Rūda|p. 68, 69
+@ Pavilkijys;Tirmianai;Lekėčiai;Kelmerai;Braziukai;Kardokai;Garankščiai;Rumkiai;Kazlai;Kazlų Rūda
+100 2345: 1:25 1:45/1:46 2:01/2:11 2:46/2:47 3:47/3:49 4:01/4:02 4:22/4:32 5:07/5:09 6:09/6:10 6:30
+T Jonava – Ukmergė|p. 70, 71
+@ Jonava;Jadvygava;Ilgabradai;Pageležiai;Bernotiškis;Laibiškiai;Ukmergė
+87: 10:40 11:25/11:35 12:00/12:01 12:31/12:33 12:57/13:07 13:30/13:31 13:55
+T Jonava – Ukmergė|p. 70, 71
+@ Jonava;Jadvygava;Ilgabradai;Pageležiai;Bernotiškis;Laibiškiai;Ukmergė
+89: 19:30 20:15/20:25 20:50/20:51 21:21/21:23 21:47/21:57 22:20/22:21 22:45
+T Ukmergė – Jonava|p. 70, 71
+@ Ukmergė;Laibiškiai;Bernotiškis;Pageležiai;Ilgabradai;Jadvygava;Jonava
+90: 5:30 5:54/5:55 6:18/6:28 6:52/6:54 7:24/7:34 7:59/8:00 8:45
+T Ukmergė – Jonava|p. 70, 71
+@ Ukmergė;Laibiškiai;Bernotiškis;Pageležiai;Ilgabradai;Jadvygava;Jonava
+88: 14:25 14:49/14:50 15:13/15:23 15:47/15:49 16:19/16:29 16:54/16:55 17:40
+T Joniškis – Žeimelis|p. 72
+@ Joniškis;Skakai;Kriukai;Lieporai;Žeimelis
+95 14: 4:20 5:15/5:16 5:36/5:41 5:56/5:57 6:30
+T Joniškis – Žeimelis|p. 72
+@ Joniškis;Skakai;Kriukai;Lieporai;Žeimelis
+97: 17:20 18:15/18:16 18:36/18:41 18:56/18:57 19:30
+T Žeimelis – Joniškis|p. 72
+@ Žeimelis;Lieporai;Kriukai;Skakai;Joniškis
+96 14: 7:00 7:33/7:34 7:49/7:54 8:14/8:15 9:10
+T Žeimelis – Joniškis|p. 72
+@ Žeimelis;Lieporai;Kriukai;Skakai;Joniškis
+98: 20:00 20:33/20:34 20:49/20:54 21:14/21:15 22:10
+T Šiauliai – Biržai|p. 73, 74, 75, 76
+@ Šiauliai;Gubernija;Mamaičiai;Stačiūnai;Šukioniai;Pakruojis;Petrašiūnai;Gailioniai;Joniškėlis;Pasvalys;Pajiešmeniai;Gulbinai;Biržai
+81: 3:55 4:15/4:23 5:13/5:14 6:01/6:09 6:37/6:39 7:29/7:37 8:07/8:30 9:10/9:12 9:37/9:45 10:45/10:53 11:35/11:43 12:08/12:10 12:55
+T Šiauliai – Biržai|p. 73, 74, 75, 76
+@ Šiauliai;Gubernija;Mamaičiai;Stačiūnai;Šukioniai;Poškiečiai;Pakruojis;Petrašiūnai;Titoniai;Gailioniai;Joniškėlis;Gojelis;Pasvalys;Popievėsiai;Pajiešmeniai;Kraštai;Gulbinai;Daudžgiriai;Biržai
+83: 15:30 15:52/16:02 16:58/17:00 17:52/18:00 18:36/18:38 18:58/18:59 19:34/19:43 20:15/22:10 22:30/22:31 22:52/22:54 23:21/23:29 23:53/23:54 0:35/0:45 1:07/1:08 1:29/1:39 1:57/1:58 2:08/2:10 2:25/2:26 3:00
+T Biržai – Šiauliai|p. 73, 74, 75, 76
+@ Biržai;Daudžgiriai;Gulbinai;Kraštai;Pajiešmeniai;Popievėsiai;Pasvalys;Gojelis;Joniškėlis;Gailioniai;Titoniai;Petrašiūnai;Pakruojis;Poškiečiai;Šukioniai;Stačiūnai;Mamaičiai;Gubernija;Šiauliai
+84: 15:30 16:02/16:03 16:17/16:19 16:30/16:31 16:49/16:57 17:18/17:19 17:40/17:50 18:30/18:31 18:56/19:04 19:31/19:33 19:53/19:54 20:13/22:15 22:47/22:57 23:42/23:43 0:03/0:05 0:37/0:45 1:35/1:37 2:43/2:53 3:15
+T Biržai – Šiauliai|p. 73, 74, 75, 76
+@ Biržai;Gulbinai;Pajiešmeniai;Pasvalys;Joniškėlis;Gailioniai;Petrašiūnai;Pakruojis;Šukioniai;Stačiūnai;Mamaičiai;Gubernija;Šiauliai
+82: 3:45 4:30/4:31 4:56/5:04 5:46/5:54 6:54/7:02 7:27/7:29 8:09/8:29 8:59/9:07 10:07/10:09 10:37/10:45 11:32/11:33 12:34/12:40 13:00
+T Petrašiūnai – Linkuva|p. 77
+@ Petrašiūnai;Linkuva
+85: 20:25 21:05
+T Linkuva – Petrašiūnai|p. 77
+@ Linkuva;Petrašiūnai
+86: 21:25 22:05
+T Skapiškis – Suvainiškis|p. 78, 79
+@ Skapiškis;Skapiškis II;Sirbiškiai;Pandėlys;Panemunis;Naujasodė;Suvainiškis
+93: 4:00 4:18/4:19 5:01/5:02 5:26/5:36 6:12/6:17 6:33/6:34 7:10
+T Suvainiškis – Skapiškis|p. 78, 79
+@ Suvainiškis;Naujasodė;Panemunis;Pandėlys;Sirbiškiai;Skapiškis II;Skapiškis
+94: 17:30 18:09/18:10 18:28/18:31 19:07/19:17 19:47/19:48 20:34/20:35 20:55
+T Klaipėda – Dovilai|p. 82
+@ Klaipėda;Klemiškė;Jakai;Dovilai
+4 123456: 6:24 6:45 6:54 7:24
+T Klaipėda – Dovilai|p. 82
+@ Klaipėda;Klemiškė;Jakai;Dovilai
+4a 7: 9:30 9:51 10:00 10:29
+T Klaipėda – Dovilai|p. 82
+@ Klaipėda;Klemiškė;Jakai;Dovilai
+2: 14:00 14:21 14:30 14:59
+T Klaipėda – Dovilai|p. 82
+@ Klaipėda;Klemiškė;Jakai;Dovilai
+6: 16:00 16:22 16:31 16:59
+T Dovilai – Klaipėda|p. 83
+@ Dovilai;Jakai;Klemiškė;Klaipėda
+1 123456: 6:34 7:06 7:16 7:36
+T Dovilai – Klaipėda|p. 83
+@ Dovilai;Jakai;Klemiškė;Klaipėda
+3: 8:04 8:34 8:44 9:05
+T Dovilai – Klaipėda|p. 83
+@ Dovilai;Jakai;Klemiškė;Klaipėda
+5: 17:42 18:09 18:19 18:40
+T Dovilai – Laukgaliai|p. 84
+@ Dovilai;Laukgaliai
+14: 7:26 7:38
+T Dovilai – Laukgaliai|p. 84
+@ Dovilai;Laukgaliai
+4a 7: 10:31 10:46
+T Dovilai – Laukgaliai|p. 84
+@ Dovilai;Laukgaliai
+8 7: 15:02 15:14
+T Dovilai – Laukgaliai|p. 84
+@ Dovilai;Laukgaliai
+6 123456: 17:04 17:16
+T Laukgaliai – Dovilai|p. 84
+@ Laukgaliai;Dovilai
+13: 7:44 7:56
+T Laukgaliai – Dovilai|p. 84
+@ Laukgaliai;Dovilai
+7 7: 14:42 14:54
+T Laukgaliai – Dovilai|p. 84
+@ Laukgaliai;Dovilai
+5 123456: 5:22 5:34
+T Dovilai – Pėžaičiai|p. 85
+@ Dovilai;Stučiai;Aglonėnai;Pėžaičiai
+2: 15:07 15:19 15:37 15:51
+T Pėžaičiai – Dovilai|p. 85
+@ Pėžaičiai;Aglonėnai;Stučiai;Dovilai
+1 123456: 5:43 5:59 6:15 6:26
+T Pėžaičiai – Dovilai|p. 85
+@ Pėžaičiai;Aglonėnai;Stučiai;Dovilai
+3 7: 6:37 6:53 7:10 7:21
+T Klaipėda – Plikiai|p. 86
+@ Klaipėda;Klemiškė;Karališkiai;Plikiai
+10a 7: 9:10 9:31 9:48 10:00
+T Klaipėda – Plikiai|p. 86
+@ Klaipėda;Klemiškė;Karališkiai;Plikiai
+10 123456: 14:15 14:36 14:53 15:05
+T Klaipėda – Plikiai|p. 86
+@ Klaipėda;Klemiškė;Karališkiai;Plikiai
+12 7: 18:20 18:41 18:58 19:10
+T Plikiai – Klaipėda|p. 86
+@ Plikiai;Karališkiai;Klemiškė;Klaipėda
+9 123456: 6:35 6:47 7:04 7:24
+T Plikiai – Klaipėda|p. 86
+@ Plikiai;Karališkiai;Klemiškė;Klaipėda
+9a 7: 7:27 7:39 7:57 8:17
+T Plikiai – Klaipėda|p. 86
+@ Plikiai;Karališkiai;Klemiškė;Klaipėda
+11 7: 17:00 17:12 17:30 17:50
+T Šilutės kaimas – Kulėšiai|p. 87
+@ Šilutės kaimas;Šilutė;Verdainė;Kulėšiai
+2: 7:30 7:36/7:46 7:50 8:19
+T Šilutės kaimas – Kulėšiai|p. 87
+@ Šilutės kaimas;Šilutė;Verdainė;Kulėšiai
+4: 15:40 15:46/15:55 15:59 16:28
+T Šilutės kaimas – Kulėšiai|p. 87
+@ Šilutės kaimas;Šilutė;Verdainė;Kulėšiai
+6: 19:14 19:20/19:28 19:32 20:03
+T Kulėšiai – Šilutės kaimas|p. 87
+@ Kulėšiai;Verdainė;Šilutė;Šilutės kaimas
+1: 5:14 5:44 5:47/6:05 6:11
+T Kulėšiai – Šilutės kaimas|p. 87
+@ Kulėšiai;Verdainė;Šilutė;Šilutės kaimas
+3: 13:50 14:20 14:23/14:48 14:54
+T Kulėšiai – Šilutės kaimas|p. 87
+@ Kulėšiai;Verdainė;Šilutė;Šilutės kaimas
+5: 17:50 18:20 18:23/18:34 18:40
+T Pagėgiai – Smalininkai|p. 88, 89
+@ Pagėgiai;Mikytai;Vilkyškiai;Mociškiai;Viešvilė;Smalininkai
+2: 9:10 9:20/9:30 10:11/10:16 10:26/10:30 11:35/11:38 12:20
+T Pagėgiai – Smalininkai|p. 88, 89
+@ Pagėgiai;Mikytai;Vilkyškiai;Mociškiai;Viešvilė;Smalininkai
+4: 14:30 14:40/14:50 15:31/15:33 15:43/15:47 16:44/16:47 17:30
+T Pagėgiai – Smalininkai|p. 88, 89
+@ Pagėgiai;Mikytai;Vilkyškiai;Mociškiai;Viešvilė;Smalininkai
+6: 20:25 20:35/20:45 21:26/21:28 21:38/21:42 22:39/22:42 23:25
+T Smalininkai – Pagėgiai|p. 88, 89
+@ Smalininkai;Viešvilė;Mociškiai;Vilkyškiai;Mikytai;Pagėgiai
+1: 4:30 5:08/5:10 6:00/6:05 6:16/6:18 7:03/7:13 7:25
+T Smalininkai – Pagėgiai|p. 88, 89
+@ Smalininkai;Viešvilė;Mociškiai;Vilkyškiai;Mikytai;Pagėgiai
+3: 10:20 10:59/11:02 11:57/12:02 12:14/12:16 13:01/13:11 13:23
+T Smalininkai – Pagėgiai|p. 88, 89
+@ Smalininkai;Viešvilė;Mociškiai;Vilkyškiai;Mikytai;Pagėgiai
+5: 14:10 14:49/14:51 15:41/15:48 16:00/16:02 16:48/16:58 17:10
+T Tilžė – Mikytai|p. 90
+@ Tilžė;Mikytai
+51: 6:30 7:04
+T Tilžė – Mikytai|p. 90
+@ Tilžė;Mikytai
+53: 8:45 9:24
+T Tilžė – Mikytai|p. 90
+@ Tilžė;Mikytai
+55: 12:25 13:00
+T Tilžė – Mikytai|p. 90
+@ Tilžė;Mikytai
+57: 14:05 14:44
+T Tilžė – Mikytai|p. 90
+@ Tilžė;Mikytai
+59: 16:15 16:49
+T Tilžė – Mikytai|p. 90
+@ Tilžė;Mikytai
+61: 20:00 20:37
+T Mikytai – Tilžė|p. 90
+@ Mikytai;Tilžė
+52: 7:09 7:45
+T Mikytai – Tilžė|p. 90
+@ Mikytai;Tilžė
+54: 9:30 10:08
+T Mikytai – Tilžė|p. 90
+@ Mikytai;Tilžė
+56: 13:11 13:43
+T Mikytai – Tilžė|p. 90
+@ Mikytai;Tilžė
+58: 14:50 15:22
+T Mikytai – Tilžė|p. 90
+@ Mikytai;Tilžė
+60: 16:58 17:36
+T Mikytai – Tilžė|p. 90
+@ Mikytai;Tilžė
+62: 20:47 21:25
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+1 123456: 6:20 6:26 6:29 6:32 6:36 6:40 6:43 6:47 6:49 6:51 6:54 6:56
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+2 123456: 7:08 7:10 7:13 7:15 7:17 7:21 7:24 7:28 7:32 7:35 7:38 7:44
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+3 123456: 6:50 6:56 6:59 7:02 7:06 7:10 7:13 7:17 7:19 7:21 7:24 7:26
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+4 123456: 7:38 7:40 7:43 7:45 7:47 7:51 7:54 7:58 8:02 8:05 8:08 8:14
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+5: 7:20 7:26 7:29 7:32 7:36 7:40 7:43 7:47 7:49 7:51 7:54 7:56
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+6: 8:08 8:10 8:13 8:15 8:17 8:21 8:24 8:28 8:32 8:35 8:38 8:44
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+7: 7:50 7:56 7:59 8:02 8:06 8:10 8:13 8:17 8:19 8:21 8:24 8:26
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+8: 8:38 8:40 8:43 8:45 8:47 8:51 8:54 8:58 9:02 9:05 9:08 9:14
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+9: 8:20 8:26 8:29 8:32 8:36 8:40 8:43 8:47 8:49 8:51 8:54 8:56
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+10: 9:08 9:10 9:13 9:15 9:17 9:21 9:24 9:28 9:32 9:35 9:38 9:44
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+11: 8:50 8:56 8:59 9:02 9:06 9:10 9:13 9:17 9:19 9:21 9:24 9:26
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+12: 9:38 9:40 9:43 9:45 9:47 9:51 9:54 9:58 10:02 10:05 10:08 10:14
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+13: 9:20 9:26 9:29 9:32 9:36 9:40 9:43 9:47 9:49 9:51 9:54 9:56
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+14: 10:08 10:10 10:13 10:15 10:17 10:21 10:24 10:28 10:32 10:35 10:38 10:44
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+15: 9:50 9:56 9:59 10:02 10:06 10:10 10:13 10:17 10:19 10:21 10:24 10:26
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+16: 10:38 10:40 10:43 10:45 10:47 10:51 10:54 10:58 11:02 11:05 11:08 11:14
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+17: 10:20 10:26 10:29 10:32 10:36 10:40 10:43 10:47 10:49 10:51 10:54 10:56
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+18: 11:08 11:10 11:13 11:15 11:17 11:21 11:24 11:28 11:32 11:35 11:38 11:44
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+19: 10:50 10:56 10:59 11:02 11:06 11:10 11:13 11:17 11:19 11:21 11:24 11:26
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+20: 11:38 11:40 11:43 11:45 11:47 11:51 11:54 11:58 12:02 12:05 12:08 12:14
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+21: 11:20 11:26 11:29 11:32 11:36 11:40 11:43 11:47 11:49 11:51 11:54 11:56
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+22: 12:08 12:10 12:13 12:15 12:17 12:21 12:24 12:28 12:32 12:35 12:38 12:44
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+23: 11:50 11:56 11:59 12:02 12:06 12:10 12:13 12:17 12:19 12:21 12:24 12:26
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+24: 12:38 12:40 12:43 12:45 12:47 12:51 12:54 12:58 13:02 13:05 13:08 13:14
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+25: 12:20 12:26 12:29 12:32 12:36 12:40 12:43 12:47 12:49 12:51 12:54 12:56
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+26: 13:08 13:10 13:13 13:15 13:17 13:21 13:24 13:28 13:32 13:35 13:38 13:44
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+27: 12:50 12:56 12:59 13:02 13:06 13:10 13:13 13:17 13:19 13:21 13:24 13:26
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+28: 13:38 13:40 13:43 13:45 13:47 13:51 13:54 13:58 14:02 14:05 14:08 14:14
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+29: 13:20 13:26 13:29 13:32 13:36 13:40 13:43 13:47 13:49 13:51 13:54 13:56
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+30: 14:08 14:10 14:13 14:15 14:17 14:21 14:24 14:28 14:32 14:35 14:38 14:44
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+31: 13:50 13:56 13:59 14:02 14:06 14:10 14:13 14:17 14:19 14:21 14:24 14:26
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+32: 14:38 14:40 14:43 14:45 14:47 14:51 14:54 14:58 15:02 15:05 15:08 15:14
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+33: 14:20 14:26 14:29 14:32 14:36 14:40 14:43 14:47 14:49 14:51 14:54 14:56
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+34: 15:08 15:10 15:13 15:15 15:17 15:21 15:24 15:28 15:32 15:35 15:38 15:44
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+35: 14:50 14:56 14:59 15:02 15:06 15:10 15:13 15:17 15:19 15:21 15:24 15:26
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+36: 15:38 15:40 15:43 15:45 15:47 15:51 15:54 15:58 16:02 16:05 16:08 16:14
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+37: 15:20 15:26 15:29 15:32 15:36 15:40 15:43 15:47 15:49 15:51 15:54 15:56
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+38: 16:08 16:10 16:13 16:15 16:17 16:21 16:24 16:28 16:32 16:35 16:38 16:44
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+39: 15:50 15:56 15:59 16:02 16:06 16:10 16:13 16:17 16:19 16:21 16:24 16:26
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+40: 16:38 16:40 16:43 16:45 16:47 16:51 16:54 16:58 17:02 17:05 17:08 17:14
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+41: 16:20 16:26 16:29 16:32 16:36 16:40 16:43 16:47 16:49 16:51 16:54 16:56
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+42: 17:08 17:10 17:13 17:15 17:17 17:21 17:24 17:28 17:32 17:35 17:38 17:44
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+43: 16:50 16:56 16:59 17:02 17:06 17:10 17:13 17:17 17:19 17:21 17:24 17:26
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+44: 17:38 17:40 17:43 17:45 17:47 17:51 17:54 17:58 18:02 18:05 18:08 18:14
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+45: 17:20 17:26 17:29 17:32 17:36 17:40 17:43 17:47 17:49 17:51 17:54 17:56
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+46: 18:08 18:10 18:13 18:15 18:17 18:21 18:24 18:28 18:32 18:35 18:38 18:44
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+47: 17:50 17:56 17:59 18:02 18:06 18:10 18:13 18:17 18:19 18:21 18:24 18:26
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+48: 18:38 18:40 18:43 18:45 18:47 18:51 18:54 18:58 19:02 19:05 19:08 19:14
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+49: 18:20 18:26 18:29 18:32 18:36 18:40 18:43 18:47 18:49 18:51 18:54 18:56
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+50: 19:08 19:10 19:13 19:15 19:17 19:21 19:24 19:28 19:32 19:35 19:38 19:44
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+51: 18:50 18:56 18:59 19:02 19:06 19:10 19:13 19:17 19:19 19:21 19:24 19:26
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+52: 19:38 19:40 19:43 19:45 19:47 19:51 19:54 19:58 20:02 20:05 20:08 20:14
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+53: 19:20 19:26 19:29 19:32 19:36 19:40 19:43 19:47 19:49 19:51 19:54 19:56
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+54: 20:08 20:10 20:13 20:15 20:17 20:21 20:24 20:28 20:32 20:35 20:38 20:44
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+55: 19:50 19:56 19:59 20:02 20:06 20:10 20:13 20:17 20:19 20:21 20:24 20:26
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+56: 20:38 20:40 20:43 20:45 20:47 20:51 20:54 20:58 21:02 21:05 21:08 21:14
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+57: 20:20 20:26 20:29 20:32 20:36 20:40 20:43 20:47 20:49 20:51 20:54 20:56
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+58: 21:08 21:10 21:13 21:15 21:17 21:21 21:24 21:28 21:32 21:35 21:38 21:44
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+59: 20:50 20:56 20:59 21:02 21:06 21:10 21:13 21:17 21:19 21:21 21:24 21:26
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+60: 21:38 21:40 21:43 21:45 21:47 21:51 21:54 21:58 22:02 22:05 22:08 22:14
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+61: 21:20 21:26 21:29 21:32 21:36 21:40 21:43 21:47 21:49 21:51 21:54 21:56
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+62: 22:08 22:10 22:13 22:15 22:17 22:21 22:24 22:28 22:32 22:35 22:38 22:44
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+63: 21:50 21:56 21:59 22:02 22:06 22:10 22:13 22:17 22:19 22:21 22:24 22:26
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+64: 22:38 22:40 22:43 22:45 22:47 22:51 22:54 22:58 23:02 23:05 23:08 23:14
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+65 7: 22:20 22:26 22:29 22:32 22:36 22:40 22:43 22:47 22:49 22:51 22:54 22:56
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+66 7: 23:08 23:10 23:13 23:15 23:17 23:21 23:24 23:28 23:32 23:35 23:38 23:44
+T Aukštoji Panemunė – Kauno senamiestis|p. 80
+@ Aukštoji Panemunė;Technikos mokykla;Šančių kareivinės;Šmito dirbtuvės;Geležinkelių dirbtuvės;Čiurlionio gatvė;Karmelitai;Daukanto gatvė;Maironio gatvė;Kanto gatvė;Birštono gatvė;Kauno senamiestis
+67 7: 22:50 22:56 22:59 23:02 23:06 23:10 23:13 23:17 23:19 23:21 23:24 23:26
+T Kauno senamiestis – Aukštoji Panemunė|p. 81
+@ Kauno senamiestis;Birštono gatvė;Kanto gatvė;Maironio gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
+68 7: 23:38 23:40 23:43 23:45 23:47 23:51 23:54 23:58 0:02 0:05 0:08 0:14

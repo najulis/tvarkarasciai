@@ -1,0 +1,14 @@
+Y 1957
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=71">Lenkijos geležinkelių tvarkaraštis, 1957-06-02–1958-05-31, C lentelė|Polish State Railways timetable, 2 June 1957–31 May 1958, table C</a>
+T Kuźnica – Vilnius – Sankt Peterburgas|p. 75
+@ Kuźnica;Gardinas;Vilnius;Daugpilis;Pskovas;Sankt Peterburgas
+26: 2:55 4:40/5:34 8:44/9:10 12:37/12:47 18:30/18:45 0:10
+T Sankt Peterburgas – Vilnius – Kuźnica|p. 75
+@ Sankt Peterburgas;Pskovas;Daugpilis;Vilnius;Gardinas;Kuźnica
+25: 8:40 14:22/14:37 20:37/20:53 0:26/0:51 4:02/6:00 5:50
+T Berlynas – Varšuva – Kuźnica|p. 75
+@ Berlynas;Poznanė;Varšuva;Balstogė;Kuźnica
+7002: 9:00 15:17/15:19 21:35/21:50 0:52/1:10 2:10
+T Kuźnica – Varšuva – Berlynas|p. 75
+@ Kuźnica;Balstogė;Varšuva;Poznanė;Berlynas
+0702: 6:50 7:48/8:08 11:01/11:26 16:51/16:52 20:57

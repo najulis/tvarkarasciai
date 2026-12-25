@@ -1,0 +1,47 @@
+Y 1899
+S <a href="https://periodika.lv/viewerOpener?id=13524345&isArticle=true">Laikraštis „Libausche Zeitung“ (Liepoja), 1899 m. birželio 28 d.; vasaros tvarkaraštis nuo gegužės 6 d.; Eitkūnuose ir Berlyne Vidurio Europos laikas, kitur Sankt Peterburgo; didžiosios stotys, tarpinių laikų laikraštyje nėra|Libausche Zeitung newspaper (Libau), 28 June 1899 (O.S.), summer timetable from 6 May; Eydtkuhnen and Berlin in Central European Time, others St Petersburg time; main stations only, no intermediate times printed</a>
+T Liepoja – Mažeikiai – Ryga|p. 3
+@ Liepoja;Mažeikiai;Ryga
+–: 8:35 12:30/12:53 17:40
+–: 1:00 3:57/5:42 9:50
+T Liepoja – Mažeikiai|p. 3
+@ Liepoja;Mažeikiai
+–: 17:00 19:40
+T Mažeikiai – Ryga|p. 3
+@ Mažeikiai;Ryga
+–: 21:00 1:51
+T Ryga – Mažeikiai – Liepoja|p. 3
+@ Ryga;Mažeikiai;Liepoja
+–: 11:23 16:18/17:10 21:15
+T Ryga – Mažeikiai|p. 3
+@ Ryga;Mažeikiai
+–: 14:39 19:16
+–: 22:55 3:10
+T Mažeikiai – Liepoja|p. 3
+@ Mažeikiai;Liepoja
+–: 20:20 23:15
+–: 5:27 8:00
+T Liepoja – Mažeikiai – Kaišiadorys|p. 3
+@ Liepoja;Mažeikiai;Radviliškis;Kaišiadorys
+–: 1:00 – – 11:19
+–: 17:00 – – 2:30
+T Kaišiadorys – Virbalis|p. 3
+@ Kaišiadorys;Virbalis
+–: 12:17 15:30
+–: 2:44 4:59
+T Eitkūnai – Berlynas|p. 3
+@ Eitkūnai;Berlynas
+–: 17:31 5:54
+–: 6:26 19:24
+T Berlynas – Eitkūnai|p. 3
+@ Berlynas;Eitkūnai
+–: 23:03 11:03
+–: 11:37 6:13
+T Virbalis – Kaišiadorys|p. 3
+@ Virbalis;Kaišiadorys
+–: 15:15 18:35
+–: 8:45 12:13
+T Kaišiadorys – Radviliškis – Liepoja|p. 3
+@ Kaišiadorys;Radviliškis;Mažeikiai;Liepoja
+–: 23:07 – – 8:00
+–: 12:30 – – 23:15

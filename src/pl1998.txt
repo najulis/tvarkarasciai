@@ -1,0 +1,37 @@
+Y 1998
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=38">1998–99 m., p. 610–621</a>
+T Varšuva – Vilnius|
+@ Varšuva;Balstogė;Gardinas;Vilnius
+28: 21:22 23:55/0:01 3:54/4:14 6:39
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=38">1998–99 m., p. 610–621</a>
+T Vilnius – Balstogė|
+@ Vilnius;Gardinas;Balstogė
+27: 21:07 1:17/1:37 5:24
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=38">1998–99 m., p. 610–621</a>
+T Balstogė – Varšuva|
+@ Balstogė;Varšuva
+79100: 6:12 8:32
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=38">1998–99 m., p. 610–621</a>
+T Varšuva – Šeštokai|
+@ Varšuva;Balstogė;Augustavas;Suvalkai;Mockava;Šeštokai
+91001: 7:53 10:30/10:36 12:33/12:34 12:59/13:10 14:30 15:00
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=38">1998–99 m., p. 610–621</a>
+T Šeštokai – Varšuva|
+@ Šeštokai;Mockava;Suvalkai;Augustavas;Balstogė;Varšuva
+91002: 11:15 11:45 13:05/13:25 13:51/13:52 16:02/16:20 18:47
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=38">1998–99 m., p. 610–621</a>
+T Suvalkai – Šeštokai|
+@ Suvalkai;Mockava;Šeštokai
+91021: 8:45 10:05 10:45
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=38">1998–99 m., p. 610–621</a>
+T Šeštokai – Suvalkai|
+@ Šeštokai;Mockava;Suvalkai
+91022: 16:40 17:20 19:00
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=38">1998–99 m., p. 610–621</a>
+T Šeštokai – Talinas|
+@ Šeštokai;Ryga;Talinas
+– *: 15:15 23:00 5:25
+S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=38">1998–99 m., p. 610–621</a>
+T Talinas – Šeštokai|
+@ Talinas;Ryga;Šeštokai
+– *: 22:16 5:35 11:00

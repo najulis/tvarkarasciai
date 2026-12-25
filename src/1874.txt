@@ -1,0 +1,34 @@
+Y 1874
+S <a href="https://periodika.lv/viewerOpener?id=52693938&isArticle=true">Laikraštis „Rigasche Zeitung“ (Ryga), 1874 m. liepos 16 d.; vietos laikas; didžiosios stotys, tarpinių laikų laikraštyje nėra|Rigasche Zeitung newspaper (Riga), 16 July 1874 (O.S.); local times; main stations only, no intermediate times printed</a>
+T Ryga – Jelgava – Mažeikiai|p. 6
+@ Ryga;Jelgava;Mažeikiai
+–: 13:20 14:29 18:58
+–: 19:20 20:19 23:48
+T Mažeikiai – Liepoja|p. 6
+@ Mažeikiai;Liepoja
+–: 19:45 22:33
+T Liepoja – Mažeikiai|p. 6
+@ Liepoja;Mažeikiai
+–: 14:23 19:11
+T Mažeikiai – Jelgava – Ryga|p. 6
+@ Mažeikiai;Jelgava;Ryga
+–: 20:05 23:40 0:42
+T Mažeikiai – Kaišiadorys|p. 6
+@ Mažeikiai;Kaišiadorys
+–: 0:38 8:19
+T Kaišiadorys – Virbalis|p. 6
+@ Kaišiadorys;Virbalis
+–: 9:26 12:40
+T Eitkūnai – Berlynas|p. 6
+@ Eitkūnai;Berlynas
+–: 14:27 5:15
+T Berlynas – Virbalis|p. 6
+@ Berlynas;Virbalis
+–: 23:05 16:15
+–: 9:00 0:50
+T Virbalis – Kaišiadorys|p. 6
+@ Virbalis;Kaišiadorys
+–: 7:45 11:14
+T Kaišiadorys – Mažeikiai|p. 6
+@ Kaišiadorys;Mažeikiai
+–: 12:05 19:30

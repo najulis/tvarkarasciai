@@ -1,0 +1,42 @@
+Y 1884
+S <a href="https://periodika.lv/viewerOpener?id=55479188&isArticle=true">Laikraštis „Libausche Zeitung“ (Liepoja), 1884 m. gegužės 30 d.; Sankt Peterburgo laikas; didžiosios stotys, tarpinių laikų laikraštyje nėra|Libausche Zeitung newspaper (Libau), 30 May 1884 (O.S.); St Petersburg time; main stations only, no intermediate times printed</a>
+T Liepoja – Mažeikiai|p. 3
+@ Liepoja;Mažeikiai
+–: 15:18 19:23
+T Mažeikiai – Liepoja|p. 3
+@ Mažeikiai;Liepoja
+–: 3:00 7:04
+T Liepoja – Mažeikiai – Romnai|p. 3
+@ Liepoja;Mažeikiai;Radviliškis;Vilnius;Romnai
+–: 23:10 – – – 21:25
+T Romnai – Vilnius – Liepoja|p. 3
+@ Romnai;Vilnius;Radviliškis;Mažeikiai;Liepoja
+–: 2:00 – – – 22:05
+T Radviliškis – Kalkūnai|p. 3
+@ Radviliškis;Kalkūnai
+–: 7:00 13:50
+S <a href="https://periodika.lv/viewerOpener?id=79716584&isArticle=true">„Rigasche Börsen- und Handels-Zeitung“ (Ryga), 1884 m. rugpjūčio 17 d.; laikraštyje vietinis laikas, čia perskaičiuotas į Sankt Peterburgo; didžiosios stotys, tarpinių laikų laikraštyje nėra|Rigasche Börsen- und Handels-Zeitung (Riga), 17 August 1884 (O.S.); printed in local time, converted here to St Petersburg time; main stations only, no intermediate times printed</a>
+T Ryga – Jelgava – Mažeikiai|p. 4
+@ Ryga;Jelgava;Mažeikiai
+–: 14:05 15:16/15:31 18:47
+–: 20:20 21:30/21:46 0:40
+T Mažeikiai – Jelgava – Ryga|p. 4
+@ Mažeikiai;Jelgava;Ryga
+–: 5:19 8:22/8:40 9:55
+–: 20:13 22:57/23:12 0:25
+T Ryga – Jelgava|p. 4
+@ Ryga;Jelgava
+–: 10:35 11:45
+T Jelgava – Ryga|p. 4
+@ Jelgava;Ryga
+–: 16:18 17:31
+T Ryga – Daugpilis|p. 4
+@ Ryga;Daugpilis
+–: 7:10 13:35
+–: 11:40 17:40
+–: 19:25 1:25
+T Daugpilis – Ryga|p. 4
+@ Daugpilis;Ryga
+–: 6:00 12:00
+–: 17:15 23:20
+–: 20:55 2:55

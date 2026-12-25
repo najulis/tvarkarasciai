@@ -1,0 +1,38 @@
+Y 1868
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Geležinkelių vadovas „Frum“ (Указатель путешествия по России), 1868 m. gruodis; laikas – kiekvienos stoties vietinis|Froom’s Railway Guide, December 1868; each station in its own local time</a>
+T Sankt Peterburgas – Vilnius|p. 10, 11
+@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Kalkūnai;Turmantas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Bezdonys;Vilnius
+–: 7:00 18:01/19:42 3:14 6:33/6:58 7:22 7:59 8:49 9:37 10:25/10:35 11:27 12:20 13:10
+T Sankt Peterburgas – Varšuva|p. 10, 11, 14
+@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Turmantas;Dūkštas;Švenčionėliai;Bezdonys;Vilnius;Lentvaris;Rūdiškės;Valkininkai;Varėna;Marcinkonys;Porečjė;Gardinas;Balstogė;Varšuva
+–: 11:00 18:34/18:54 23:29 1:48/2:08 2:55 3:35 4:42/4:49 6:00 6:34/7:15 7:42 8:10 8:35 9:05 9:35 10:06/10:21 11:05 13:06 17:30
+T Sankt Peterburgas – Varšuva|p. 10, 11, 14
+@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Kalkūnai;Turmantas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Bezdonys;Vilnius;Lentvaris;Rūdiškės;Valkininkai;Varėna;Marcinkonys;Porečjė;Gardinas;Balstogė;Varšuva
+–: 16:00 0:38/0:58 6:30 8:54/9:19 9:40 10:07 10:44 11:19 11:54/12:00 12:39 13:19 13:56/15:10 15:44 16:20 16:53 17:36 18:13 18:55/19:20 20:18 22:49 4:10
+T Vilnius – Kaunas – Eitkūnai|p. 16
+@ Vilnius;Lentvaris;Žasliai;Kaunas;Mauručiai;Kazlų Rūda;Vilkaviškis;Virbalis;Eitkūnai
+–: 6:49 7:15 8:15 9:14/9:24 9:54 10:22 11:02 11:25/11:35 11:50
+T Vilnius – Kaunas – Eitkūnai|p. 16
+@ Vilnius;Lentvaris;Vievis;Žasliai;Pravieniškės;Kaunas;Mauručiai;Kazlų Rūda;Pilviškiai;Vilkaviškis;Virbalis;Eitkūnai
+–: 14:26 14:58 15:36 16:07 16:46 17:14/17:24 17:54 18:25 18:55 19:15 19:43/20:05 20:10
+T Varšuva – Sankt Peterburgas|p. 12, 13, 15
+@ Varšuva;Balstogė;Gardinas;Porečjė;Marcinkonys;Varėna;Valkininkai;Rūdiškės;Lentvaris;Vilnius;Bezdonys;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Turmantas;Kalkūnai;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+–: 23:00 4:50 7:28 8:26/8:51 9:36 10:22 10:58 11:32 12:09 12:40/13:58 14:40 15:21 16:01/16:08 16:48 17:30 18:06 18:37 18:56/19:26 22:04 3:52/4:12 12:50
+T Varšuva – Sankt Peterburgas|p. 12, 13, 15
+@ Varšuva;Balstogė;Gardinas;Porečjė;Marcinkonys;Varėna;Valkininkai;Rūdiškės;Lentvaris;Vilnius;Bezdonys;Švenčionėliai;Dūkštas;Turmantas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+–: 11:00 15:59 18:03 18:47/19:02 19:40 20:15 20:45 21:14 21:46 22:14/23:12 23:49 0:58/1:05 2:22 2:56 3:43/4:03 6:32 11:31/11:56 20:00
+T Vilnius – Sankt Peterburgas|p. 12, 13
+@ Vilnius;Bezdonys;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Turmantas;Kalkūnai;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+–: 14:40 15:35 16:29 17:22/17:32 18:25 19:19 20:07 20:47 21:09/21:39 1:11 8:26/9:01 22:10
+T Eitkūnai – Kaunas – Vilnius|p. 18
+@ Eitkūnai;Virbalis;Vilkaviškis;Pilviškiai;Kazlų Rūda;Mauručiai;Kaunas;Pravieniškės;Žasliai;Vievis;Lentvaris;Vilnius
+–: 6:47 6:52/8:00 8:27 8:49 9:23 9:55 10:24/10:34 11:08 11:52 12:18 12:58 13:28
+T Eitkūnai – Kaunas – Vilnius|p. 18
+@ Eitkūnai;Virbalis;Vilkaviškis;Kazlų Rūda;Kaunas;Žasliai;Lentvaris;Vilnius
+–: 16:35 16:40/18:10 18:36 19:25 20:16/20:24 21:32 22:31 22:57
+T Berlynas – Eitkūnai|p. 18
+@ Berlynas;Eitkūnai
+–: 9:10 6:32
+T Berlynas – Eitkūnai|p. 18
+@ Berlynas;Eitkūnai
+–: 23:15 16:10

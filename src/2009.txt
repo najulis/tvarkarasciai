@@ -1,0 +1,24 @@
+Y 2009
+S <a href="https://web.archive.org/web/20090709063951/http://www.seat61.com/Lithuania.htm">seat61.com (web.archive.org)</a>
+T Vilnius – Šeštokai|1
+@ Vilnius;Šeštokai
+–: 11:40 14:43
+T Šeštokai – Varšuva|1
+@ Šeštokai;Varšuva
+–: 15:08 20:30
+T Varšuva – Šeštokai|1
+@ Varšuva;Šeštokai
+–: 7:25 14:48
+T Šeštokai – Vilnius|1
+@ Šeštokai;Vilnius
+–: 15:03 17:56
+T Kaunas – Marijampolė|1
+@ Kaunas;Marijampolė
+–: 12:35 13:45
+T Marijampolė – Kaunas|1
+@ Marijampolė;Kaunas
+–: 16:00 17:10
+T Daugpilis – Ryga|1
+@ Daugpilis;Ryga
+–: 6:12 9:00
+–: 7:18 10:58

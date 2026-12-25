@@ -1,0 +1,8 @@
+Y 1904
+S <a href="https://periodika.lv/viewerOpener?id=54663667&isArticle=true">Laikraštis „Düna Zeitung“ (Ryga), 1904 m. spalio 13 d.; žiemos tvarkaraščio tiesioginiai vagonai; Sankt Peterburgo laikas; didžiosios stotys, tarpinių laikų laikraštyje nėra|Düna Zeitung newspaper (Riga), 13 October 1904 (O.S.); through carriages, winter timetable; St Petersburg time; main stations only, no intermediate times printed</a>
+T Ryga – Jelgava – Virbalis|p. 3
+@ Ryga;Jelgava;Mažeikiai;Kaišiadorys;Virbalis
+–: 23:15 0:32 – – 15:30
+T Virbalis – Kaišiadorys – Ryga|p. 3
+@ Virbalis;Kaišiadorys;Mažeikiai;Jelgava;Ryga
+–: 15:15 – – 7:42 8:50
