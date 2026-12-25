@@ -1,5 +1,11 @@
 # Laikraščių žinutės, kuriose nurodytas tik išvykimo arba tik atvykimo laikas
 # S nuoroda|LT|EN|nuotrauka;  numeris[*]: stotis atvykimas/išvykimas; ...  (* – ne kasdien, S – sekmadieniais)
+Y 1867
+S https://periodika.lv/viewerOpener?id=54691719&isArticle=true|„Rigasche Zeitung“, 1867 m. sausio 16 d.: nuo 1866 m. lapkričio pakeistas tvarkaraštis; nurodyti tik Sankt Peterburgo laikai|Rigasche Zeitung, 16 January 1867|n1867
+–: Sankt Peterburgas -/13:00; Daugpilis -/-; Vilnius -/-; Kaunas -/-; Eitkūnai -/-
+–: Sankt Peterburgas -/13:00; Daugpilis -/-; Vilnius -/-; Varšuva -/-
+–: Eitkūnai -/-; Kaunas -/-; Vilnius -/-; Daugpilis -/-; Sankt Peterburgas 17:30/-
+–: Varšuva -/-; Vilnius -/-; Daugpilis -/-; Sankt Peterburgas 17:30/-
 Y 1920
 S https://www.epaveldas.lt/preview?id=C1B0004637807-1920-42|„Głos Litwy“, 1920 m. Nr. 42|Głos Litwy, 1920 No. 42|n1920
 Y 1948
