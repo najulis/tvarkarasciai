@@ -58,16 +58,16 @@ T Karaliaučius – Gomelis|
 S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Rusijos geležinkelių tvarkaraštis nuo 1995-05-28|Russian Railways timetable from 28 May 1995</a>
 T Čeliabinskas – Karaliaučius|
 @ Čeliabinskas;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Nesterovas;Černiachovskas;Karaliaučius
-525 *: 12:10 19:11/20:11 2:47/3:04 4:23/4:28 6:24 6:47 7:22/8:06 11:20 12:40 13:32/13:35 15:37
+525 *: 12:10 ++19:11/20:11 2:47/3:04 4:23/4:28 6:24 6:47 7:22/8:06 11:20 12:40 13:32/13:35 15:37
 S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Rusijos geležinkelių tvarkaraštis nuo 1995-05-28|Russian Railways timetable from 28 May 1995</a>
 T Karaliaučius – Čeliabinskas|
 @ Karaliaučius;Černiachovskas;Nesterovas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Čeliabinskas
-526 *: 6:45 8:42/8:47 10:30 10:50 14:08/14:40 15:10 15:58 17:10/17:14 18:49/19:04 2:00/2:30 9:45
+526 *: 6:45 8:42/8:47 10:30 10:50 14:08/14:40 15:10 15:58 17:10/17:14 18:49/19:04 2:00/2:30 ++9:45
 S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Rusijos geležinkelių tvarkaraštis nuo 1995-05-28|Russian Railways timetable from 28 May 1995</a>
 T Adleris – Ryga|
 @ Adleris;Charkivas;Gomelis;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Radviliškis;Šiauliai;Jelgava;Ryga
-137 *: 21:05 22:16 12:13 18:07/18:19 19:45/19:50 21:33 22:21 22:55/23:15 1:50 2:17 4:40 5:50
+137 *: 21:05 +22:16 12:13 18:07/18:19 19:45/19:50 21:33 22:21 22:55/23:15 1:50 2:17 4:40 5:50
 S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Rusijos geležinkelių tvarkaraštis nuo 1995-05-28|Russian Railways timetable from 28 May 1995</a>
 T Ryga – Adleris|
 @ Ryga;Jelgava;Šiauliai;Radviliškis;Vilnius;Gudagojis;Maladečina;Minskas;Gomelis;Charkivas;Adleris
-138 *: 8:05 8:52 11:24 11:48 14:48/15:11 17:04 18:09/18:13 19:49/20:01 2:24 15:35 18:16
+138 *: 8:05 8:52 11:24 11:48 14:48/15:11 17:04 18:09/18:13 19:49/20:01 2:24 15:35 +18:16

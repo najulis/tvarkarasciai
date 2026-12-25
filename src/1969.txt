@@ -65,7 +65,7 @@ T Adleris – Vilnius – Šiauliai – Ryga|p. 174, 175, 193
 58/57 *: 23:53 22:16 8:12 13:17/13:32 14:43/14:48 16:38/16:51 18:29 18:55 19:46/19:48 20:06/20:09 20:46 21:29/21:35 22:15
 T Ryga – Šiauliai – Vilnius – Adleris|p. 188, 178, 179
 @ Ryga;Jelgava;Šiauliai;Radviliškis;Gimbogala;Gudžiūnai;Dotnuva;Kėdainiai;Jonava;Vilnius;Maladečina;Minskas;Gomelis;Adleris
-57/58 *: 16:52 17:35/17:41 18:56/18:58 19:16/19:17 19:36 20:05 20:27 20:40 21:10 22:49/23:07 1:00/1:05 2:17/2:30 8:08 17:18
+57/58 *: 16:52 17:35/17:41 18:56/18:58 19:16/19:17 19:36 20:05 20:27 20:40 21:10 22:49/23:07 1:00/1:05 2:17/2:30 8:08 +17:18
 T Simferopolis – Vilnius – Šiauliai – Ryga|p. 174, 175, 193
 @ Simferopolis;Chersonas;Kyjivas;Gomelis;Minskas;Maladečina;Vilnius;Kaišiadorys;Livintai;Jonava;Kėdainiai;Dotnuva;Baisogala;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
 82/81: 15:55 22:25 13:30 20:04 2:12/2:27 3:38/3:52 5:47/6:05 7:08/7:10 7:24 7:53 8:21 8:36 9:05 9:29/9:40 9:58/10:08 10:43 11:26/11:31 12:11

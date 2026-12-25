@@ -50,11 +50,11 @@ T Maskva – Karaliaučius|
 S <a href="https://railwayz.info/filez/by2012/p1.doc">Baltarusijos geležinkelis (railwayz.info)</a>
 T Karaliaučius – Adleris|
 @ Karaliaučius;Černiachovskas;Gusevas;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Kurskas;Sočis;Adleris
-360 *: 18:04 19:31/19:36 20:00/20:02 23:42/23:59 00:32/01:07 01:27/02:07 03:12/03:14 04:23/04:45 22:50/23:28 07:42/07:51 08:23
+360 *: 18:04 19:31/19:36 20:00/20:02 23:42/23:59 00:32/01:07 01:27/02:07 03:12/03:14 04:23/04:45 22:50/23:28 +07:42/07:51 08:23
 S <a href="https://railwayz.info/filez/by2012/p1.doc">Baltarusijos geležinkelis (railwayz.info)</a>
 T Adleris – Karaliaučius|
 @ Adleris;Sočis;Krasnodaras;Kurskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Gusevas;Černiachovskas;Karaliaučius
-359 *: 14:25 15:06/15:17 21:28/21:34 22:09/22:35 18:38/19:01 20:21/20:23 21:27/22:07 22:26/23:06 23:39/23:56 05:25/05:27 05:51/05:56 07:12
+359 *: 14:25 15:06/15:17 21:28/21:34 +22:09/22:35 18:38/19:01 20:21/20:23 21:27/22:07 22:26/23:06 23:39/23:56 05:25/05:27 05:51/05:56 07:12
 S <a href="https://railwayz.info/filez/by2012/p1.doc">Baltarusijos geležinkelis (railwayz.info)</a>
 T Karaliaučius – Čeliabinskas|
 @ Karaliaučius;Černiachovskas;Gusevas;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Suchiničiai;Tula;Samara;Ufa;Čeliabinskas

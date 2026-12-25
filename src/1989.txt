@@ -52,8 +52,8 @@ T Sankt Peterburgas – Vilnius – Sofija|p. 110
 @ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Kurcums;Visaginas;Vilnius;Stasylos;Bastūnai;Baranovičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Lvivas;Ivano-Frankivskas;Černivcai;Bukareštas;Sofija
 81: 19:00 23:17/23:27 1:15/1:20 2:30/2:50 3:15/3:20 3:39/3:41 5:40/5:55 6:37/6:43 8:11/8:22 10:25/10:35 12:02/12:22 13:52/13:58 15:10/15:18 15:33/15:48 18:25/18:50 21:16/21:32 23:40/0:00 10:55/11:32 23:00
 T Sofija – Vilnius – Sankt Peterburgas|p. 110
-@ Sofija;Černivcai;Bukareštas;Lvivas;Zdolbunivas;Rivnė;Sarny;Luninecas;Baranovičiai;Lyda;Vilnius;Visaginas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
-82: 8:30 9:30/9:50 19:19/20:00 14:28/14:52 17:24/17:38 17:54/18:00 19:10/19:14 20:51/21:06 23:00/23:10 0:30/0:34 0:56/1:11 3:02/3:04 3:45/4:10 5:45/5:55 10:28/10:38 15:20
+@ Sofija;Bukareštas;Černivcai;Lvivas;Zdolbunivas;Rivnė;Sarny;Luninecas;Baranovičiai;Lyda;Vilnius;Visaginas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+82: 8:30 19:19/20:00 9:30/9:50 14:28/14:52 17:24/17:38 17:54/18:00 19:10/19:14 20:51/21:06 23:00/23:10 0:30/0:34 0:56/1:11 3:02/3:04 3:45/4:10 5:45/5:55 10:28/10:38 15:20
 T Maskva – Vilnius|p. 117
 @ Maskva;Smolenskas;Minskas;Maladečina;Vilnius
 87: 14:30 19:47/19:55 2:55/3:09 4:13/4:15 5:11

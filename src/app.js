@@ -14,7 +14,7 @@ const ntH=(a,b,y)=>nts(a,b,y).map(([g,l])=>`<div class="nw"><h3>${L('IÅ¡ laikraÅ
 const TR={};
 for(const y of YRS){TR[y]=[];const oy=O[y]||{};
  Y[y].forEach((t,ti)=>{const of=t.of?{...oy,...t.of}:oy;t.tr.forEach((r,ri)=>{let p=null;const st=[];
-  const pl=new Set;r[2].forEach((c,i)=>{if(!c)return;const s=t.st[i],q=c.split('/').map(v=>{let m=mm(v)+(of[s]||0);if(p==null)p=m;while(m<p)m+=1440;if(r[3]&&!pl.has(i)&&r[3].includes(i)){pl.add(i);m+=1440}p=m;return m});st.push([s,q[0],q[q.length-1],c,0,of[s]||0])});
+  const pl=new Set;r[2].forEach((c,i)=>{if(!c)return;const s=t.st[i],q=c.split('/').map(v=>{let m=mm(v)+(of[s]||0);if(p==null)p=m;while(m<p)m+=1440;if(r[3]&&!pl.has(i)&&r[3].includes(i)){pl.add(i);m+=1440*r[3].filter(k=>k==i).length}p=m;return m});st.push([s,q[0],q[q.length-1],c,0,of[s]||0])});
   /* trains timed only at Naujoji Vilnia also answer a search for Vilnius */
   if(st.length>1&&st.some(s=>s[0]=='Kaunas')&&!st.some(s=>s[0]=='Vilnius')){const z=st.length-1,g=i=>['Vilnius',st[i][1],st[i][2],st[i][3],1,st[i][5]];if(st[0][0]=='Naujoji Vilnia')st.splice(1,0,g(0));else if(st[z][0]=='Naujoji Vilnia')st.splice(z,0,g(z))}
   const sp=r[1].includes('*');TR[y].push({no:r[0],sp,d:r[1].replace('*','')||'1234567',st,ti,ri,dp:t.dp})})})}

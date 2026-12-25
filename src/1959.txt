@@ -264,7 +264,7 @@ T Maskva – Vilnius – Kaunas – Kaliningradas|p. 13, 16
 67: 2:00 16:59/17:12 21:43/22:02 - 0:06/0:21 2:07/2:22 6:19
 T Maskva – Panevėžys – Šiauliai – Klaipėda|p. 13
 @ Maskva;Panevėžys;Radviliškis;Šiauliai;Klaipėda
-55: 11:30 12:30/12:35 13:54/14:10 14:35/14:45 18:20
+55: 11:30 +12:30/12:35 13:54/14:10 14:35/14:45 18:20
 T Radviliškis – Šiauliai (vietiniai)|p. 38
 @ Radviliškis;Šiauliai
 201: 6:42 7:22
