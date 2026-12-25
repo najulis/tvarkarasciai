@@ -6,6 +6,28 @@ S https://periodika.lv/viewerOpener?id=54691719&isArticle=true|„Rigasche Zeitu
 –: Sankt Peterburgas -/13:00; Daugpilis -/-; Vilnius -/-; Varšuva -/-
 –: Eitkūnai -/-; Kaunas -/-; Vilnius -/-; Daugpilis -/-; Sankt Peterburgas 17:30/-
 –: Varšuva -/-; Vilnius -/-; Daugpilis -/-; Sankt Peterburgas 17:30/-
+Y 1905
+S https://periodika.lv/viewerOpener?id=86851584&isArticle=true|„Düna Zeitung“, 1905 m. gegužės 3 d.: vasaros tvarkaraštis; Sankt Peterburgo laikas|Düna Zeitung, 3 May 1905|n1905
+–: Ryga -/22:25; Mažeikiai -/2:40; Kaišiadorys -/-; Kaunas -/-; Eitkūnai -/-
+–: Ryga -/16:48; Mažeikiai 21:25/-
+–: Ryga -/19:30; Daugpilis -/-; Vilnius -/-; Kaunas -/-; Eitkūnai -/-
+Y 1906
+S https://periodika.lv/viewerOpener?id=81548102&isArticle=true|„Baltische Post“, 1906 m. balandžio 27 d.: vasaros tvarkaraštis; Sankt Peterburgo laikas|Baltische Post, 27 April 1906|n1906
+–: Ryga -/19:30; Daugpilis -/-; Vilnius -/-; Kaunas -/-; Eitkūnai -/-
+–: Ryga -/23:05; Mažeikiai -/-; Kaišiadorys -/-; Kaunas -/-; Eitkūnai -/-
+–: Ryga -/15:19; Mažeikiai -/-
+–: Daugpilis -/22:23; Vilnius -/-; Kaunas -/-; Eitkūnai -/-
+Y 1911
+S https://periodika.lv/viewerOpener?id=85583255&isArticle=true|„Baltische Post“, 1911 m. vasario 23 d.: vasaros tvarkaraštis nuo balandžio 18 d.; Sankt Peterburgo laikas|Baltische Post, 23 February 1911|n1911
+–: Ryga -/20:00; Daugpilis -/-; Vilnius -/-; Kaunas -/-; Kybartai -/-
+–: Kybartai -/-; Kaunas -/-; Vilnius -/-; Daugpilis -/-; Ryga 11:05/-
+–: Ryga -/20:00; Daugpilis -/-; Vilnius -/-; Varšuva -/-
+–: Varšuva -/-; Vilnius -/-; Daugpilis -/-; Ryga 11:05/-
+–: Eitkūnai -/-; Kaunas -/-; Kaišiadorys -/-; Mažeikiai -/-; Ryga 8:35/-
+1: Ryga -/9:45; Mažeikiai -/-; Liepoja -/-
+5: Ryga -/21:35; Mažeikiai -/-; Liepoja -/-
+4: Liepoja -/-; Mažeikiai -/-; Ryga 8:35/-
+6: Liepoja -/-; Mažeikiai -/-; Ryga 18:24/-
 Y 1920
 S https://www.epaveldas.lt/preview?id=C1B0004637807-1920-42|„Głos Litwy“, 1920 m. Nr. 42|Głos Litwy, 1920 No. 42|n1920
 Y 1948

@@ -6,3 +6,19 @@ T Ryga – Jelgava – Virbalis|p. 3
 T Virbalis – Kaišiadorys – Ryga|p. 3
 @ Virbalis;Kaišiadorys;Mažeikiai;Jelgava;Ryga
 –: 15:15 – – 7:42 8:50
+S <a href="https://periodika.lv/viewerOpener?id=59689759&isArticle=true">Laikraštis „Düna Zeitung“ (Ryga), 1904 m. spalio 12 d.; žiemos tvarkaraštis nuo spalio 15 d.; Sankt Peterburgo laikas; didžiosios stotys, tarpinių laikų laikraštyje nėra|Düna Zeitung newspaper (Riga), 12 October 1904 (O.S.); winter timetable from 15 October; St Petersburg time; main stations only, no intermediate times printed</a>
+T Ryga – Daugpilis – Virbalis|p. 3
+@ Ryga;Daugpilis;Vilnius;Kaunas;Virbalis
+6: 19:30 ? ? ? 15:30
+T Virbalis – Daugpilis – Ryga|p. 3
+@ Virbalis;Kaunas;Vilnius;Daugpilis;Ryga
+5: 15:15 ? ? ? 11:00
+S <a href="https://periodika.lv/viewerOpener?id=66732622&isArticle=true">Laikraštis „Düna Zeitung“ (Ryga), 1904 m. balandžio 13 d.; vasaros tvarkaraštis nuo balandžio 18 d.; Sankt Peterburgo laikas; didžiosios stotys, tarpinių laikų laikraštyje nėra|Düna Zeitung newspaper (Riga), 13 April 1904 (O.S.); summer timetable from 18 April; St Petersburg time; main stations only, no intermediate times printed</a>
+T Ryga – Mažeikiai – Liepoja|p. 5
+@ Ryga;Jelgava;Mažeikiai;Liepoja
+5: 10:10 11:30 ? 17:42
+1: 23:15 0:31 ? 7:30
+T Liepoja – Mažeikiai – Ryga|p. 5
+@ Liepoja;Mažeikiai;Jelgava;Ryga
+6: 9:40 ? 16:13 17:25
+4: 23:55 ? 7:38 8:45

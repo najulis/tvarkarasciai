@@ -1,0 +1,40 @@
+Y 1901
+S <a href="https://periodika.lv/viewerOpener?id=71389704&isArticle=true">Laikraštis „Libausche Zeitung“ (Liepoja), 1901 m. liepos 14 d.; vasaros tvarkaraštis nuo gegužės 6 d.; Eitkūnuose ir Berlyne Vidurio Europos laikas, kitur Sankt Peterburgo; didžiosios stotys, tarpinių laikų laikraštyje nėra|Libausche Zeitung newspaper (Libau), 14 July 1901 (O.S.); summer timetable from 6 May; Central European time in Eydtkuhnen and Berlin, St Petersburg time elsewhere; main stations only, no intermediate times printed</a>
+T Liepoja – Mažeikiai – Ryga|p. 5
+@ Liepoja;Mažeikiai;Ryga
+–: 9:25 12:05/12:38 17:20
+–: 23:20 2:50/4:55 9:04
+T Mažeikiai – Ryga|p. 5
+@ Mažeikiai;Ryga
+–: 20:45 1:27
+T Ryga – Mažeikiai – Liepoja|p. 5
+@ Ryga;Mažeikiai;Liepoja
+–: 11:17 15:50/16:10 19:32
+–: 22:42 2:55/4:50 7:40
+T Ryga – Mažeikiai|p. 5
+@ Ryga;Mažeikiai
+–: 14:30 18:55
+T Liepoja – Kaišiadorys|p. 5
+@ Liepoja;Mažeikiai;Radviliškis;Kaišiadorys
+–: 23:20 2:50 ? 11:20
+T Kaišiadorys – Virbalis|p. 5
+@ Kaišiadorys;Kaunas;Virbalis
+–: 2:59 ? 5:12
+–: 12:17 ? 15:30
+–: 14:06 ? 16:30
+T Virbalis – Kaišiadorys|p. 5
+@ Virbalis;Kaunas;Kaišiadorys
+–: 1:00 ? 3:20
+–: 8:45 ? 12:05
+–: 15:15 ? 18:35
+T Kaišiadorys – Liepoja|p. 5
+@ Kaišiadorys;Radviliškis;Mažeikiai;Liepoja
+–: 3:40 ? ? 19:32
+T Liepoja – Romnai – Kremenčukas|p. 5
+@ Liepoja;Mažeikiai;Radviliškis;Kaišiadorys;Vilnius;Minskas;Romnai;Kremenčukas
+–: 17:00 19:40 ? 2:20 ? ? +9:23/10:00 17:48
+–: 9:25 12:05 ? ? ? ? +2:52/3:21 10:05
+T Kremenčukas – Romnai – Liepoja|p. 5
+@ Kremenčukas;Romnai;Minskas;Vilnius;Kaišiadorys;Radviliškis;Mažeikiai;Liepoja
+–: 11:30 20:16/21:10 ? ? +21:30 ? ? 7:40
+–: 20:00 2:50/3:10 ? ? +12:30 ? ? 23:15

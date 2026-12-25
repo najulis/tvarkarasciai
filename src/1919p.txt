@@ -24,3 +24,10 @@ T Gardinas – Suvalkai|p. 22
 T Suvalkai – Gardinas|p. 22
 @ Suvalkai;Augustavas;Gardinas
 622: 6:20 7:40 10:48
+S <a href="https://periodika.lv/viewerOpener?id=65872363&isArticle=true">Laikraštis „Libausche Zeitung“ (Liepoja), 1919 m. lapkričio 29 d.; traukiniai nuo lapkričio 30 d.|Libausche Zeitung newspaper (Libau), 29 November 1919; trains from 30 November</a>
+T Liepoja – Skuodas|p. 2
+@ Liepoja;Priekulė (Latvija);Skuodas
+–: 9:30 11:04 14:10
+T Skuodas – Liepoja|p. 2
+@ Skuodas;Priekulė (Latvija);Liepoja
+–: 14:29 ? 17:57

@@ -27,3 +27,13 @@ T Kaišiadorys – Mažeikiai – Ryga|„Baltische Post“ 1911-10-08
 @ Kaišiadorys;Mažeikiai;Ryga
 –: 7:43 13:33/14:50 18:23
 –: 20:52 2:42/4:00 8:27
+S <a href="https://periodika.lv/viewerOpener?id=85583255&isArticle=true">Laikraštis „Baltische Post“ (Ryga), 1911 m. vasario 23 d., ir „Rigasche Rundschau“, 1911 m. balandžio 6 d.; vasaros tvarkaraštis nuo balandžio 18 d.; Sankt Peterburgo laikas; didžiosios stotys, tarpinių laikų laikraštyje nėra|Baltische Post newspaper (Riga), 23 February 1911, and Rigasche Rundschau, 6 April 1911 (O.S.); summer timetable from 18 April; St Petersburg time; main stations only, no intermediate times printed</a>
+T Ryga – Daugpilis – Virbalis|p. 3
+@ Ryga;Daugpilis;Vilnius;Kaunas;Virbalis
+–: 17:25 21:40 ? ? 5:25
+T Ryga – Mažeikiai – Virbalis|p. 3
+@ Ryga;Jelgava;Mažeikiai;Kaišiadorys;Kaunas;Virbalis
+–: 16:00 17:15 21:54 ? ? 5:25
+T Mažeikiai – Ryga|p. 3
+@ Mažeikiai;Ryga
+2: 20:20 0:01
