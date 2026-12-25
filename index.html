@@ -397,7 +397,7 @@ for(const k of['a','b']){const I=$('i'+k),B=$('l'+k);let v=[],at=0;
  const hide=()=>{B.hidden=true;I.setAttribute('aria-expanded',false);I.removeAttribute('aria-activedescendant')},
  mark=()=>{[...B.children].forEach((e,i)=>e.setAttribute('aria-selected',i==at));const e=B.children[at];if(v.length&&e){I.setAttribute('aria-activedescendant',e.id);e.scrollIntoView({block:'nearest'})}},
  set=s=>{nx=0;if(k=='a')a=s;else b=s;hide();draw()},
- show=()=>{v=sug(I.value,k=='b'?rs(a):null);at=0;if(!nr(I.value))return hide();B.innerHTML=v.length?v.map((s,i)=>{const c=CC.find(q=>q[2].includes(s));return`<div role="option" id="l${k}${i}" data-i="${i}">${N(s)}${c?`<small>${c[0]}</small>`:''}</div>`}).join(''):`<p>${k=='b'&&sug(I.value).length?`Iš čia (${N(a)}) ten traukiniai nevažiavo`:'Tokios stoties nėra'}</p>`;B.hidden=false;I.setAttribute('aria-expanded',true);mark()};
+ show=()=>{v=sug(I.value,k=='b'?rs(a):null);at=0;if(!nr(I.value))return hide();B.innerHTML=v.length?v.map((s,i)=>{const c=CC.find(q=>q[2].includes(s));return`<div role="option" id="l${k}${i}" data-i="${i}">${N(s)}${c?`<small>${c[0]}</small>`:''}</div>`}).join(''):`<p>${k=='b'&&sug(I.value).length?`${N(sug(I.value)[0])}: kelionių nerasta`:'Stotis nerasta'}</p>`;B.hidden=false;I.setAttribute('aria-expanded',true);mark()};
  I.addEventListener('focus',()=>setTimeout(()=>document.activeElement==I&&I.select(),0));
  I.addEventListener('input',show);
  I.addEventListener('keydown',e=>{if(e.key=='Escape'){hide();I.value=N(k=='a'?a:b)}else if(e.key=='Enter'){if(!B.hidden&&v.length){e.preventDefault();set(v[at])}I.blur()}else if((e.key=='ArrowDown'||e.key=='ArrowUp')&&!B.hidden&&v.length){e.preventDefault();at=(at+(e.key=='ArrowDown'?1:v.length-1))%v.length;mark()}});
