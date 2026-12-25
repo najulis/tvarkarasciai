@@ -224,3 +224,145 @@
 2019|426|pirmadieniais nuo gegužės 27 d. iki rugsėjo 23 d.|on Mondays from 27 May to 23 September
 2019|425|ketvirtadieniais nuo gegužės 30 d. iki rugsėjo 26 d.|on Thursdays from 30 May to 26 September
 2019|31 32|tik tam tikromis datomis|on set dates only
+# 1990: Baltic staff book from 27 May 1990
+1990|*101 102|vasarą kasdien nuo gegužės 19 d. iki rugsėjo 19 d., dar per šventes ir mokinių atostogas|daily in summer, 19 May to 19 September, and on holidays and school breaks
+1990|*102/114 113/101|tiesioginis vagonas, tik atskiru nurodymu|through carriage, by special order only
+1990|*113 114|vasarą kasdien nuo birželio 8 d. iki rugsėjo 1 d.|daily in summer, 8 June to 1 September
+1990|*121|vasarą nuo birželio 7 d. iki rugpjūčio 31 d., nelyginėmis dienomis|in summer, 7 June to 31 August, on odd dates
+1990|*122|vasarą nuo birželio 8 d. iki rugsėjo 1 d., lyginėmis dienomis|in summer, 8 June to 1 September, on even dates
+1990|*137|nuo gegužės 29 d. iki spalio 29 d. nelyginėmis dienomis|29 May to 29 October, on odd dates
+1990|*138|nuo gegužės 31 d. iki spalio 31 d. nelyginėmis dienomis|31 May to 31 October, on odd dates
+1990|*80/137|nuo gegužės 29 d. iki rugpjūčio 29 d. nelyginėmis dienomis, tiesioginis vagonas|29 May to 29 August, on odd dates, through carriage
+1990|*191|iš Leningrado nelyginėmis dienomis, kasdien nuo liepos 9 d. iki rugsėjo 1 d. ir per šventes|from Leningrad on odd dates, daily 9 July to 1 September and around holidays
+1990|*192|iš Vilniaus lyginėmis dienomis, kasdien nuo liepos 8 d. iki rugpjūčio 31 d. ir per šventes|from Vilnius on even dates, daily 8 July to 31 August and around holidays
+1990|*259|iš Rygos nelyginėmis dienomis, kasdien nuo liepos 15 d. iki rugpjūčio 31 d.|from Riga on odd dates, daily 15 July to 31 August
+1990|*260|iš Simferopolio lyginėmis dienomis, kasdien nuo liepos 16 d. iki rugsėjo 1 d.|from Simferopol on even dates, daily 16 July to 1 September
+1990|*194/259 260/193|kas antrą dieną, nuo liepos vidurio iki rugsėjo 1 d. kasdien, tiesioginis vagonas|every other day, daily from mid-July to 1 September, through carriage
+1990|*287|iš Rygos nelyginėmis dienomis, visus metus|from Riga on odd dates, all year
+1990|*288|iš Gomelio lyginėmis dienomis, visus metus|from Gomel on even dates, all year
+1990|*349 350|kasdien nuo gegužės 18 d. iki rugsėjo 11 d., spalio 20 d. – lapkričio 9 d., gruodžio 15 d. – sausio 11 d., kovo 16 d. – balandžio 3 d. ir balandžio 20 d. – gegužės 10 d.|daily 18 May to 11 September, 20 October to 9 November, 15 December to 11 January, 16 March to 3 April and 20 April to 10 May
+1990|*351|vasarą nuo birželio 26 d. iki rugsėjo 26 d., lyginėmis dienomis|in summer, 26 June to 26 September, on even dates
+1990|*352|vasarą nuo birželio 29 d. iki rugsėjo 29 d., nelyginėmis dienomis|in summer, 29 June to 29 September, on odd dates
+1990|*525|vasarą nuo birželio 22 d. iki rugsėjo 1 d., lyginėmis dienomis|in summer, 22 June to 1 September, on even dates
+1990|*526|vasarą nuo birželio 19 d. iki rugpjūčio 29 d., nelyginėmis dienomis|in summer, 19 June to 29 August, on odd dates
+1990|*53|vasarą kasdien nuo gegužės 27 d. iki spalio 26 d.|daily in summer, 27 May to 26 October
+1990|*54|vasarą kasdien nuo gegužės 30 d. iki spalio 29 d.|daily in summer, 30 May to 29 October
+1990|*559|kas ketvirtą dieną nuo liepos 1 d. iki rugpjūčio 31 d.|every fourth day, 1 July to 31 August
+1990|*560|kas ketvirtą dieną nuo liepos 3 d. iki rugsėjo 2 d.|every fourth day, 3 July to 2 September
+1990|622/25 26/621 189/7 8/184|tiesioginis vagonas, kasdien visus metus|through carriage, daily all year
+1990|*79/6335|vasarą kasdien nuo gegužės 27 d. iki rugsėjo 29 d., tiesioginis vagonas|daily in summer, 27 May to 29 September, through carriage
+1990|*6338/80|vasarą kasdien nuo gegužės 28 d. iki rugsėjo 30 d., tiesioginis vagonas|daily in summer, 28 May to 30 September, through carriage
+1990|*53/15|vasarą, kol važiuoja traukinys Nr. 53 (gegužės 27 d. – spalio 26 d.), tiesioginis vagonas|in summer, while train 53 runs (27 May to 26 October), through carriage
+1990|*16/54|vasarą, kol važiuoja traukinys Nr. 54 (gegužės 30 d. – spalio 29 d.), tiesioginis vagonas|in summer, while train 54 runs (30 May to 29 October), through carriage
+1990|25 26|kasdien visus metus|daily all year
+# 1986: Baltic staff book from 1 June 1986
+1986|*101 102|vasarą kasdien nuo gegužės 22 d. iki rugsėjo 2 d., dar per šventes ir mokinių atostogas|daily in summer, 22 May to 2 September, and on holidays and school breaks
+1986|*103 104|tik atskiru nurodymu|by special order only
+1986|*109|vasarą nuo birželio 2 d. iki rugsėjo 28 d., lyginėmis dienomis|in summer, 2 June to 28 September, on even dates
+1986|*110|vasarą nuo birželio 4 d. iki rugsėjo 30 d., lyginėmis dienomis|in summer, 4 June to 30 September, on even dates
+1986|*113 114|vasarą kasdien nuo birželio 6 d. iki rugsėjo 1 d.|daily in summer, 6 June to 1 September
+1986|*117|kas antrą dieną nuo birželio 14 d. iki rugsėjo 1 d., dar per šventes ir mokinių atostogas|every other day, 14 June to 1 September, and around holidays and school breaks
+1986|*118|kas antrą dieną nuo birželio 13 d. iki rugpjūčio 31 d., dar per šventes ir mokinių atostogas|every other day, 13 June to 31 August, and around holidays and school breaks
+1986|*121|vasarą nuo birželio 7 d. iki rugpjūčio 31 d., nelyginėmis dienomis|in summer, 7 June to 31 August, on odd dates
+1986|*122|vasarą nuo birželio 8 d. iki rugsėjo 1 d., lyginėmis dienomis|in summer, 8 June to 1 September, on even dates
+1986|*137|nuo gegužės 29 d. iki spalio 29 d. nelyginėmis dienomis|29 May to 29 October, on odd dates
+1986|*138|nuo gegužės 31 d. iki spalio 31 d. nelyginėmis dienomis|31 May to 31 October, on odd dates
+1986|*191|kasdien nuo liepos 9 d. iki rugsėjo 1 d. ir per šventes, kitu metu nelyginėmis dienomis|daily 9 July to 1 September and around holidays, otherwise on odd dates
+1986|*192|kasdien nuo liepos 8 d. iki rugpjūčio 31 d. ir per šventes, kitu metu lyginėmis dienomis|daily 8 July to 31 August and around holidays, otherwise on even dates
+1986|*259|iš Rygos nuo birželio 12 d. lyginėmis dienomis, nuo liepos 12 d. iki rugpjūčio 31 d. kasdien|from Riga on even dates from 12 June, daily 12 July to 31 August
+1986|*260|iš Simferopolio nuo birželio 13 d. nelyginėmis dienomis, nuo liepos 13 d. iki rugsėjo 1 d. kasdien|from Simferopol on odd dates from 13 June, daily 13 July to 1 September
+1986|*343|vasarą nuo birželio 5 d. iki rugpjūčio 29 d., nelyginėmis dienomis|in summer, 5 June to 29 August, on odd dates
+1986|*344|vasarą nuo birželio 6 d. iki rugpjūčio 30 d., lyginėmis dienomis|in summer, 6 June to 30 August, on even dates
+1986|*346|vasarą nuo birželio 28 d. iki rugpjūčio 30 d. lyginėmis dienomis ir kelis kartus per šventes|in summer, 28 June to 30 August, on even dates, and a few times around holidays
+1986|*345|vasarą nuo birželio 29 d. iki rugpjūčio 31 d. nelyginėmis dienomis ir kelis kartus per šventes|in summer, 29 June to 31 August, on odd dates, and a few times around holidays
+1986|*349 350|kasdien nuo gegužės 25 d. iki rugsėjo 8 d., spalio 23 d. – lapkričio 10 d., gruodžio 18 d. – sausio 11 d., kovo 18 d. – balandžio 1 d. ir balandžio 23 d. – gegužės 10 d.|daily 25 May to 8 September, 23 October to 10 November, 18 December to 11 January, 18 March to 1 April and 23 April to 10 May
+1986|*350/257 258/349|vasarą kasdien nuo gegužės 30 d. iki rugsėjo 1 d., tiesioginis vagonas|daily in summer, 30 May to 1 September, through carriage
+1986|*351|vasarą nuo birželio 26 d. iki rugsėjo 26 d., lyginėmis dienomis|in summer, 26 June to 26 September, on even dates
+1986|*352|vasarą nuo birželio 29 d. iki rugsėjo 29 d., nelyginėmis dienomis|in summer, 29 June to 29 September, on odd dates
+1986|*417|tik atskiru nurodymu|by special order only
+1986|*525|vasarą nuo birželio 22 d. iki rugsėjo 1 d., lyginėmis dienomis|in summer, 22 June to 1 September, on even dates
+1986|*526|vasarą nuo birželio 19 d. iki rugpjūčio 29 d., nelyginėmis dienomis|in summer, 19 June to 29 August, on odd dates
+1986|*559|vasarą nuo birželio 7 d. iki rugsėjo 1 d., nelyginėmis dienomis|in summer, 7 June to 1 September, on odd dates
+1986|*560|vasarą nuo birželio 9 d. iki rugsėjo 3 d., nelyginėmis dienomis|in summer, 9 June to 3 September, on odd dates
+1986|*673|iš Rygos nelyginėmis dienomis|from Riga on odd dates
+1986|*674|iš Kaliningrado lyginėmis dienomis|from Kaliningrad on even dates
+1986|*683|iš Rygos lyginėmis dienomis|from Riga on even dates
+1986|*684|iš Kaliningrado nelyginėmis dienomis|from Kaliningrad on odd dates
+1986|*669 670|tik atskiru nurodymu|by special order only
+# 1981: Baltic staff book
+1981|*57|nuo gegužės 29 d. iki spalio 29 d. nelyginėmis dienomis|29 May to 29 October, on odd dates
+1981|*58|nuo gegužės 31 d. iki spalio 31 d. nelyginėmis dienomis|31 May to 31 October, on odd dates
+1981|*343|vasarą nuo birželio 21 d. iki rugpjūčio 29 d., nelyginėmis dienomis|in summer, 21 June to 29 August, on odd dates
+1981|*344|vasarą nuo birželio 22 d. iki rugpjūčio 30 d., lyginėmis dienomis|in summer, 22 June to 30 August, on even dates
+1981|*346|vasarą nuo birželio 20 d. iki rugpjūčio 30 d. lyginėmis dienomis, dar per šventes ir mokinių atostogas|in summer, 20 June to 30 August, on even dates, and around holidays and school breaks
+1981|*345|vasarą nuo birželio 21 d. iki rugpjūčio 31 d. nelyginėmis dienomis, dar per šventes ir mokinių atostogas|in summer, 21 June to 31 August, on odd dates, and around holidays and school breaks
+1981|*351|vasarą nuo birželio 20 d. iki rugpjūčio 28 d., lyginėmis dienomis|in summer, 20 June to 28 August, on even dates
+1981|*352|vasarą nuo birželio 23 d. iki rugpjūčio 31 d., nelyginėmis dienomis|in summer, 23 June to 31 August, on odd dates
+1981|*526|vasarą nuo birželio 13 d. iki rugpjūčio 29 d., nelyginėmis dienomis|in summer, 13 June to 29 August, on odd dates
+1981|*525|vasarą nuo birželio 17 d. iki rugsėjo 3 d., nelyginėmis dienomis|in summer, 17 June to 3 September, on odd dates
+1981|*555|iš Rygos nuo birželio 12 d. lyginėmis dienomis, nuo liepos 12 d. iki rugpjūčio 31 d. kasdien|from Riga on even dates from 12 June, daily 12 July to 31 August
+1981|*556|iš Simferopolio nuo birželio 13 d. nelyginėmis dienomis, nuo liepos 13 d. iki rugsėjo 1 d. kasdien|from Simferopol on odd dates from 13 June, daily 13 July to 1 September
+1981|*591|kasdien nuo liepos 11 d. iki rugsėjo 1 d., dar lapkričio 5, 7, 9 d. ir kas antrą dieną gruodžio 27 d. – sausio 11 d.|daily 11 July to 1 September, also 5, 7, 9 November and every other day 27 December to 11 January
+1981|*592|kasdien nuo liepos 10 d. iki rugpjūčio 31 d., dar lapkričio 4, 6, 8 d. ir kas antrą dieną gruodžio 26 d. – sausio 10 d.|daily 10 July to 31 August, also 4, 6, 8 November and every other day 26 December to 10 January
+1981|*624 5401|tik atskiru nurodymu|by special order only
+1981|*673|iš Rygos nelyginėmis dienomis|from Riga on odd dates
+1981|*674|iš Kaliningrado lyginėmis dienomis|from Kaliningrad on even dates
+1981|*683|iš Rygos lyginėmis dienomis|from Riga on even dates
+1981|*684|iš Kaliningrado nelyginėmis dienomis|from Kaliningrad on odd dates
+1981|*669 670|tik atskiru nurodymu|by special order only
+# 1984: USSR passenger timetable 1984-85. Its footnotes: 1) June to August, 2) July and August
+1984|*27 28 349 350|vasarą (birželį–rugpjūtį) kasdien, vėliau pagal keleivių srautą|daily in summer (June to August), later depending on demand
+1984|*55 56 591 592|vasarą (birželį–rugpjūtį) kasdien, vėliau pagal keleivių srautą|daily in summer (June to August), later depending on demand
+1984|*61|vasarą (birželį–rugpjūtį), iš Rygos nelyginėmis dienomis|in summer (June to August), from Riga on odd dates
+1984|*62 555 556|vasarą (birželį–rugpjūtį), vėliau pagal keleivių srautą|in summer (June to August), later depending on demand
+1984|*343|liepą ir rugpjūtį, iš Gomelio nelyginėmis dienomis|in July and August, from Gomel on odd dates
+1984|*345|liepą ir rugpjūtį, iš Gomelio lyginėmis dienomis|in July and August, from Gomel on even dates
+1984|*346|liepą ir rugpjūtį, iš Rygos nelyginėmis dienomis|in July and August, from Riga on odd dates
+1984|*352|liepą ir rugpjūtį, iš Rygos lyginėmis dienomis|in July and August, from Riga on even dates
+1984|*344 351 525 526|liepą ir rugpjūtį|in July and August
+1984|*58|iš Rygos: į Sočį nelyginėmis dienomis (birželį–rugpjūtį), į Charkivą lyginėmis (liepą ir rugpjūtį)|from Riga: to Sochi on odd dates (June to August), to Kharkiv on even dates (July and August)
+1984|*57|Vilnių pravažiuoja: iš Sočio nelyginėmis dienomis (birželį–rugpjūtį), iš Charkivo lyginėmis (liepą ir rugpjūtį)|passes Vilnius: from Sochi on odd dates (June to August), from Kharkiv on even dates (July and August)
+1984|*673|iš Rygos nelyginėmis dienomis|from Riga on odd dates
+1984|*674|iš Kaliningrado lyginėmis dienomis|from Kaliningrad on even dates
+1984|*683|iš Rygos lyginėmis dienomis|from Riga on even dates
+1984|*684|iš Kaliningrado nelyginėmis dienomis|from Kaliningrad on odd dates
+# 1988: USSR passenger timetable 1988-89. Its footnotes: 1) June to August, 2) July and August
+1988|*101 102 113 114 191 192|vasarą (birželį–rugpjūtį) kasdien, vėliau pagal keleivių srautą|daily in summer (June to August), later depending on demand
+1988|*121 260|vasarą (birželį–rugpjūtį), vėliau pagal keleivių srautą|in summer (June to August), later depending on demand
+1988|*122|vasarą (birželį–rugpjūtį), iš Rygos nelyginėmis dienomis|in summer (June to August), from Riga on odd dates
+1988|*259|vasarą (birželį–rugpjūtį) kasdien, vėliau pagal keleivių srautą|daily in summer (June to August), later depending on demand
+1988|*343|liepą ir rugpjūtį, iš Gomelio nelyginėmis dienomis|in July and August, from Gomel on odd dates
+1988|*345|liepą ir rugpjūtį, iš Gomelio lyginėmis dienomis|in July and August, from Gomel on even dates
+1988|*346|liepą ir rugpjūtį, iš Rygos nelyginėmis dienomis|in July and August, from Riga on odd dates
+1988|*352|liepą ir rugpjūtį, iš Rygos lyginėmis dienomis|in July and August, from Riga on even dates
+1988|*344 351 525 526|liepą ir rugpjūtį|in July and August
+# 1988: Vilnius division book from 29 May 1988, dates at Vilnius
+1988|*350|per Vilnių kasdien gegužės 20 d. – rugsėjo 5 d., spalio 21 d. – lapkričio 9 d., gruodžio 16 d. – sausio 11 d., kovo 17 d. – balandžio 3 d. ir balandžio 21 d. – gegužės 10 d.|through Vilnius daily 20 May to 5 September, 21 October to 9 November, 16 December to 11 January, 17 March to 3 April and 21 April to 10 May
+1988|*349|per Vilnių kasdien gegužės 21 d. – rugsėjo 6 d., spalio 22 d. – lapkričio 10 d., gruodžio 17 d. – sausio 12 d., kovo 18 d. – balandžio 4 d. ir balandžio 22 d. – gegužės 11 d.|through Vilnius daily 21 May to 6 September, 22 October to 10 November, 17 December to 12 January, 18 March to 4 April and 22 April to 11 May
+1988|*35|per Vilnių kasdien nuo gegužės 30 d. iki rugsėjo 24 d.|through Vilnius daily 30 May to 24 September
+1988|*36|per Vilnių kasdien nuo gegužės 31 d. iki rugsėjo 25 d.|through Vilnius daily 31 May to 25 September
+1988|*109|per Vilnių kasdien nuo gegužės 28 d. iki rugsėjo 24 d.|through Vilnius daily 28 May to 24 September
+1988|*110|per Vilnių kasdien nuo gegužės 29 d. iki rugsėjo 24 d.|through Vilnius daily 29 May to 24 September
+1988|*113|per Vilnių kasdien nuo birželio 9 d. iki rugsėjo 1 d.|through Vilnius daily 9 June to 1 September
+1988|*114|per Vilnių kasdien nuo birželio 10 d. iki rugsėjo 2 d.|through Vilnius daily 10 June to 2 September
+1988|*192|iš Vilniaus lyginėmis dienomis, kasdien liepos 8 d. – rugpjūčio 31 d., spalio 30 d. – lapkričio 8 d., gruodžio 22 d. – sausio 10 d. ir kovo 20 d. – balandžio 2 d.|from Vilnius on even dates, daily 8 July to 31 August, 30 October to 8 November, 22 December to 10 January and 20 March to 2 April
+1988|*191|kas antrą dieną, vasarą (liepą–rugpjūtį) ir per šventes kasdien|every other day, daily in July and August and around holidays
+1988|*343|per Vilnių nuo birželio 6 d. iki rugpjūčio 30 d. lyginėmis dienomis, nuo rugsėjo 3 d. pirmadieniais, ketvirtadieniais ir šeštadieniais|through Vilnius 6 June to 30 August on even dates, from 3 September on Mondays, Thursdays and Saturdays
+1988|*344|per Vilnių nuo birželio 7 d. iki rugpjūčio 31 d. nelyginėmis dienomis, nuo rugsėjo 4 d. antradieniais, penktadieniais ir sekmadieniais|through Vilnius 7 June to 31 August on odd dates, from 4 September on Tuesdays, Fridays and Sundays
+1988|*345|per Vilnių nuo birželio 29 d. iki rugpjūčio 31 d. nelyginėmis dienomis ir kelis kartus per šventes|through Vilnius 29 June to 31 August on odd dates, and a few times around holidays
+1988|*346|per Vilnių nuo birželio 30 d. iki rugpjūčio 30 d. lyginėmis dienomis ir kelis kartus per šventes|through Vilnius 30 June to 30 August on even dates, and a few times around holidays
+1988|*121|per Vilnių nuo birželio 7 d. iki rugpjūčio 31 d. nelyginėmis dienomis|through Vilnius 7 June to 31 August on odd dates
+1988|*122|vasarą (birželį–rugpjūtį) kas antrą dieną|in summer (June to August), every other day
+1988|*259|per Vilnių nuo birželio 12 d. lyginėmis dienomis, liepos 12 d. – rugpjūčio 31 d. kasdien|through Vilnius on even dates from 12 June, daily 12 July to 31 August
+1988|*260|per Vilnių kasdien nuo liepos 15 d. iki rugsėjo 3 d., nuo rugsėjo 5 d. nelyginėmis dienomis|through Vilnius daily 15 July to 3 September, on odd dates from 5 September
+1988|*352|per Vilnių nuo birželio 27 d. iki rugsėjo 27 d. nelyginėmis dienomis|through Vilnius 27 June to 27 September on odd dates
+1988|*351|vasarą (birželio pabaiga – rugsėjis) kas antrą dieną|in summer (late June to September), every other day
+1988|*525|per Vilnių nuo birželio 25 d. iki rugpjūčio 31 d. nelyginėmis dienomis, dar rugsėjo 2 ir 5 d.|through Vilnius 25 June to 31 August on odd dates, also 2 and 5 September
+1988|*526|per Vilnių nuo birželio 19 d. iki rugpjūčio 29 d. nelyginėmis dienomis|through Vilnius 19 June to 29 August on odd dates
+1988|*559 560|nuo liepos 11 d. iki rugsėjo 3 d. nelyginėmis dienomis|11 July to 3 September, on odd dates
+1988|*138|per Vilnių: į Adlerį nuo gegužės 29 d. iki spalio 29 d. nelyginėmis dienomis, į Charkivą nuo birželio 28 d. iki rugpjūčio 30 d. lyginėmis|through Vilnius: to Adler 29 May to 29 October on odd dates, to Kharkiv 28 June to 30 August on even dates
+1988|*137|iš Adlerio birželį–spalį, iš Charkivo nuo birželio pabaigos iki rugpjūčio, kiekvienas kas antrą dieną|from Adler June to October, from Kharkiv late June to August, each every other day
+1988|*609 612|kasdien gegužės 25 d. – spalio 2 d., spalio 28 d. – lapkričio 7 d., gruodžio 16–24 ir 27–31 d., sausio 2–8 d., kovo 23–25 ir 27–29 d.|daily 25 May to 2 October, 28 October to 7 November, 16–24 and 27–31 December, 2–8 January, 23–25 and 27–29 March
+1988|*445 446 6607 6608 6611 6612|tik atskiru nurodymu|by special order only
+1988|*674|iš Kaliningrado lyginėmis dienomis|from Kaliningrad on even dates
+1988|*673|iš Rygos nelyginėmis dienomis|from Riga on odd dates
