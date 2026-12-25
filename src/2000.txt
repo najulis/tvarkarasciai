@@ -1,0 +1,124 @@
+Y 2000
+S <a href="https://parovoz.com/spravka/kaunas.html">Kauno stoties tvarkaraštis nuo 2000-05-28 (parovoz.com)</a>
+T Vilnius – Klaipėda|
+@ Vilnius;Lentvaris;Kaišiadorys;Kaunas;Jonava;Radviliškis;Šiauliai;Klaipėda
+481: 22:30 23:00 23:45 00:30/00:50 01:43 03:09 03:48 06:54
+T Klaipėda – Vilnius|
+@ Klaipėda;Šiauliai;Radviliškis;Jonava;Kaunas;Kaišiadorys;Lentvaris;Vilnius
+482: 22:25 01:44 02:13 03:46 04:37/04:57 05:43 06:30 06:49
+T Vilnius – Šeštokai|
+@ Vilnius;Lentvaris;Kaišiadorys;Kaunas;Jūrė;Kazlų Rūda;Marijampolė;Šeštokai
+093: 09:15 09:42 10:22 10:55/11:00 11:28 11:39 12:08 12:48
+T Šeštokai – Vilnius|
+@ Šeštokai;Marijampolė;Kazlų Rūda;Jūrė;Kaunas;Kaišiadorys;Lentvaris;Vilnius
+094: 14:15 14:57 15:30 15:40 16:11/16:16 16:52 17:32 17:50
+T Vilnius – Ryga|
+@ Vilnius;Lentvaris;Kaišiadorys;Kaunas;Jonava;Radviliškis;Šiauliai;Ryga
+221/222: 21:50 22:17 23:02 23:38/23:58 00:48 02:08 02:36 05:15
+T Ryga – Vilnius|
+@ Ryga;Šiauliai;Radviliškis;Jonava;Kaunas;Kaišiadorys;Lentvaris;Vilnius
+222/221: 22:16 00:53 01:17 02:42 03:28/03:48 04:25 05:09 05:29
+T Naujoji Vilnia – Kaunas|
+@ Naujoji Vilnia;Vilnius;Lentvaris;Kaišiadorys;Karčiupis;Palemonas;Amaliai;Kaunas
+E441 12345: 04:24 04:40 05:04 05:42 06:05 06:11 06:17 06:25
+E443: 05:13 05:38 06:02 06:42 07:05 07:11 07:17 07:25
+E445 12345: 05:39 06:14 - 07:09 - - - 07:39
+E447: 07:13 07:31 07:56 08:47 - 09:11 - 09:22
+E449: 09:25 09:43 10:04 10:40 - - - 11:13
+E451: 11:05 11:36 12:01 12:55 13:19 13:26 13:32 13:40
+E453: 14:12 14:41 15:06 15:57 16:20 16:26 16:32 16:40
+E455: 16:08 16:27 - 17:24 - 17:46 - 17:58
+E457: 16:15 16:33 16:58 17:49 18:12 18:18 18:24 18:32
+T Kaunas – Vilnius|
+@ Kaunas;Amaliai;Palemonas;Karčiupis;Kaišiadorys;Lentvaris;Vilnius
+D442 12345: 04:12 - 04:27 - 04:56 06:03 06:29
+E448: 07:12 - 07:24 - 07:47 - 08:36
+E452: 10:57 11:05 11:11 11:18 11:43 12:38 12:58
+E454: 14:40 14:48 14:54 15:00 15:26 16:20 16:41
+E456 12345: 16:29 16:37 16:43 16:49 17:15 18:09 18:30
+T Kaunas – Naujoji Vilnia|
+@ Kaunas;Amaliai;Palemonas;Karčiupis;Kaišiadorys;Lentvaris;Vilnius;Naujoji Vilnia
+E444 12345: 05:51 - - - 06:27 07:04 07:19 07:42
+E446: 06:04 06:12 06:18 06:24 06:50 07:44 08:04 08:27
+E450: 07:55 08:03 08:09 08:16 08:41 09:20 09:39 10:02
+E458: 17:28 - - - 18:04 - 18:53 19:16
+E460: 17:42 17:49 17:57 18:03 18:29 19:10 19:28 19:59
+E462: 19:30 19:38 19:44 19:50 20:16 21:09 21:30 22:01
+E464: 21:21 - - - 21:57 22:33 22:49 23:08
+T Vilnius – Kaunas|
+@ Vilnius;Lentvaris;Kaišiadorys;Karčiupis;Palemonas;Amaliai;Kaunas
+E459: 17:40 18:01 18:37 - - - 19:08
+D461 12345: 18:32 19:00 20:01 - 20:30 - 20:44
+E463: 20:06 20:31 21:21 21:44 21:50 21:56 22:04
+T Kaunas – Kaišiadorys|
+@ Kaunas;Amaliai;Palemonas;Karčiupis;Kaišiadorys
+M432 12345: 12:45 12:54 13:01 13:08 13:35
+T Kaišiadorys – Kaunas|
+@ Kaišiadorys;Karčiupis;Palemonas;Amaliai;Kaunas
+M433 12345: 13:56 14:26 14:35 14:42 14:50
+T Kaunas – Klaipėda|
+@ Kaunas;Palemonas;Jonava;Radviliškis;Šiauliai;Klaipėda
+D690/691: 06:12 06:27 07:07 09:00 09:29 12:20
+T Klaipėda – Kaunas|
+@ Klaipėda;Šiauliai;Radviliškis;Jonava;Palemonas;Kaunas
+692/693: 14:45 17:40 18:37 20:27 21:07 21:20
+T Kaunas – Jonava|
+@ Kaunas;Amaliai;Palemonas;Neveronys;Jonava
+M550/551: 04:20 - 04:36 - 05:20
+M554/555: 08:50 08:59 09:06 09:12 09:52
+M558/559: 17:07 17:16 17:23 17:29 18:08
+T Jonava – Kaunas|
+@ Jonava;Neveronys;Palemonas;Amaliai;Kaunas
+552/553: 05:34 06:12 06:19 06:26 06:34
+556/557: 10:30 11:08 11:15 11:22 11:30
+560/561: 18:48 19:26 19:33 19:40 19:48
+T Kaunas – Šiauliai|
+@ Kaunas;Amaliai;Palemonas;Neveronys;Jonava;Radviliškis;Šiauliai
+D606/607: 17:48 17:57 18:04 18:10 18:48 20:27 21:02
+T Šiauliai – Kaunas|
+@ Šiauliai;Radviliškis;Jonava;Neveronys;Palemonas;Kaunas
+604/605: 07:12 07:50 09:32 10:09 10:17 10:30
+T Kaunas – Kybartai|
+@ Kaunas;Garliava;Jūrė;Kazlų Rūda;Vilkaviškis;Kybartai
+D503 123456: 05:10 05:22 05:46 05:54 06:28 06:50
+D505: 07:35 07:50 08:14 08:22 08:56 09:18
+D507: 13:10 - 13:40 13:48 14:22 14:45
+D509: 17:15 17:30 17:54 18:02 18:36 18:58
+D511: 19:55 20:10 20:34 20:42 21:16 21:38
+T Kybartai – Kaunas|
+@ Kybartai;Vilkaviškis;Kazlų Rūda;Jūrė;Garliava;Kaunas
+D502: 04:35 05:01 05:35 05:43 06:09 06:23
+D504 123456: 07:32 07:58 08:32 08:41 09:07 09:21
+D506: 11:35 12:01 12:35 12:43 13:09 13:20
+D508: 15:15 15:41 16:15 16:23 16:49 17:00
+D510: 19:36 20:02 20:36 20:44 21:10 21:22
+T Kaunas – Marijampolė|
+@ Kaunas;Garliava;Jūrė;Kazlų Rūda;Marijampolė
+D521 12345: 04:20 - 04:48 04:56 05:24
+D523 123457: 15:40 15:52 16:18 16:30 17:03
+T Marijampolė – Kaunas|
+@ Marijampolė;Kazlų Rūda;Jūrė;Garliava;Kaunas
+D522 12345: 05:38 06:13 06:23 06:49 07:03
+D524 123457: 18:20 18:56 19:06 19:33 19:47
+T Kaunas – Šeštokai|
+@ Kaunas;Garliava;Jūrė;Kazlų Rūda;Marijampolė;Šeštokai
+D531: 08:25 08:37 09:02 09:11 09:45 10:35
+D533: 12:45 12:57 13:21 13:31 14:07 15:02
+T Šeštokai – Kaunas|
+@ Šeštokai;Marijampolė;Kazlų Rūda;Jūrė;Garliava;Kaunas
+D532: 13:15 14:09 14:46 14:56 15:24 15:35
+D534: 16:50 17:39 18:15 18:25 18:51 19:05
+T Kaunas – Alytus|
+@ Kaunas;Garliava;Jūrė;Kazlų Rūda;Marijampolė;Šeštokai;Alytus
+D543: 06:12 06:27 06:51 07:01 07:40 08:39 09:44
+D545: 18:35 18:50 19:14 19:24 19:58 20:57 22:01
+T Alytus – Kaunas|
+@ Alytus;Šeštokai;Marijampolė;Kazlų Rūda;Jūrė;Kaunas
+D542: 05:32 06:48 07:38 08:14 08:24 09:00
+D544: 15:15 16:30 17:06 17:38 17:48 18:23
+T Kaunas – Kazlų Rūda|
+@ Kaunas;Garliava;Jūrė;Kazlų Rūda
+D513 67: 09:15 09:27 09:51 10:00
+T Kazlų Rūda – Kaunas|
+@ Kazlų Rūda;Jūrė;Garliava;Kaunas
+D514 67: 10:20 10:30 10:56 11:08
