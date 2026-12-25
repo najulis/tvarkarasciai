@@ -1,12 +1,12 @@
 Y 1906
-S <a href="https://periodika.lv/viewerOpener?id=68273368&isArticle=true">Laikraštis „Libausche Zeitung“ (Liepoja), 1906 m. vasario 2 d.; žiemos tvarkaraštis nuo 1905 m. spalio 15 d.; tik Liepojos linija; Sankt Peterburgo laikas; didžiosios stotys, tarpinių laikų laikraštyje nėra|Libausche Zeitung newspaper (Libau), 2 February 1906 (O.S.), winter timetable from 15 October 1905; Libau line only; St Petersburg time; main stations only, no intermediate times printed</a>
-T Liepoja – Mažeikiai|p. 5
+S <a href="https://periodika.lv/viewerOpener?id=71206791&isArticle=true">Laikraštis „Libausche Zeitung“ (Liepoja), 1906 m. gegužės 20 d.; vasaros tvarkaraštis nuo balandžio 18 d.; tik Liepojos linija; Sankt Peterburgo laikas; didžiosios stotys, tarpinių laikų laikraštyje nėra|Libausche Zeitung newspaper (Libau), 20 May 1906 (O.S.); summer timetable from 18 April; Libau line only; St Petersburg time; main stations only, no intermediate times printed</a>
+T Liepoja – Mažeikiai|p. 6
 @ Liepoja;Mažeikiai
-–: 23:30 4:15
-–: 16:40 21:30
-–: 10:30 14:15
-T Mažeikiai – Liepoja|p. 5
+–: 10:20 13:40
+–: 16:35 19:45
+–: 23:25 2:50
+T Mažeikiai – Liepoja|p. 6
 @ Mažeikiai;Liepoja
-–: 14:02 17:36
-–: 20:05 0:33
-–: 3:30 7:30
+–: 14:40 17:42
+–: 21:45 0:38
+–: 4:37 7:35

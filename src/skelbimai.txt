@@ -30,6 +30,30 @@ S https://periodika.lv/viewerOpener?id=85583255&isArticle=true|„Baltische Post
 6: Liepoja -/-; Mažeikiai -/-; Ryga 18:24/-
 Y 1920
 S https://www.epaveldas.lt/preview?id=C1B0004637807-1920-42|„Głos Litwy“, 1920 m. Nr. 42|Głos Litwy, 1920 No. 42|n1920
+Y 1942
+S https://www.epaveldas.lt/preview?id=C1B0004731370-1942-Nr415|„Goniec Codzienny“, 1942 m. lapkričio 20 d.; tik išvykimo iš Vilniaus laikai|Goniec Codzienny, 20 November 1942|n1942v
+–: Vilnius -/5:30; Naujoji Vilnia -/-
+–: Vilnius -/18:00; Naujoji Vilnia -/-
+–: Vilnius -/19:35; Švenčionėliai -/-; Daugpilis -/-
+–: Vilnius -/9:25; Kaunas -/-
+–: Vilnius -/17:39; Lentvaris -/-
+–: Vilnius -/4:37; Lentvaris -/-; Trakai -/-
+–: Vilnius -/9:55; Lentvaris -/-; Varėna -/-
+–: Vilnius -/20:52; Lentvaris -/-; Varėna -/-
+–: Vilnius -/6:38; Jašiūnai -/-; Stasylos -/-
+–: Vilnius -/19:50; Maladečina -/-; Minskas -/-
+–: Vilnius -/4:30; Naujoji Vilnia -/-; Kena -/-
+–*: Vilnius -/19:33; Kaunas -/-
+Y 1943
+S https://www.epaveldas.lt/preview?id=C1B0004064571-1943-138|„Naujoji Lietuva“, 1943 m. Nr. 138: Vilniaus–Trakų traukiniai nuo gegužės 23 d.|Naujoji Lietuva, 1943 No. 138, from 23 May|n1943t
+516: Vilnius -/4:30; Lentvaris -/-; Trakai -/-
+546S: Vilnius -/8:00; Lentvaris -/-; Trakai 8:55/-
+547S: Trakai -/9:10; Lentvaris -/-; Vilnius 10:10/-
+519: Trakai -/18:47; Lentvaris -/-; Vilnius 20:55/-
+519S: Trakai -/19:57; Lentvaris -/-; Vilnius 20:55/-
+S https://www.epaveldas.lt/preview?id=C1B0004111267-1943-169|„Ateitis“, 1943 m. Nr. 169: Vilniaus–Turmanto traukiniai nuo liepos 19 d.|Ateitis, 1943 No. 169, from 19 July|n1943u
+521: Vilnius -/6:10; Naujoji Vilnia -/-; Švenčionėliai -/-; Ignalina -/-; Dūkštas -/-; Turmantas 10:48/-
+522: Turmantas -/16:00; Dūkštas -/-; Ignalina -/-; Švenčionėliai -/-; Naujoji Vilnia -/-; Vilnius 20:08/-
 Y 1948
 S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1948-Nr63|„Lietuvos geležinkelietis“, 1948 m. Nr. 63, vasara nuo gegužės 21 d.|Lietuvos geležinkelietis, 1948 No. 63, summer from 21 May|n1948
 –: Maskva -/-; Vilnius 5:00/5:35; Kaunas -/-; Karaliaučius -/-

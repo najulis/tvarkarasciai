@@ -1,0 +1,101 @@
+Y 1916
+S <a href="https://kpbc.umk.pl/Content/261551/">„Wilnaer Zeitung“ Nr. 100, 1916-04-30: vokiečių karinių geležinkelių tvarkaraštis nuo 1916-05-01|Wilnaer Zeitung No. 100, 30 April 1916: German military railways, from 1 May 1916</a>
+T Černiachovskas – Eitkūnai – Kaunas – Vilnius|p. 7
+@ Černiachovskas;Eitkūnai;Virbalis;Vilkaviškis;Pilviškiai;Kazlų Rūda;Mauručiai;Kaunas;Pravieniškės;Kaišiadorys;Žasliai;Vievis;Lentvaris;Vilnius
+1005: 23:18 0:30/0:35 0:39/1:25 - - - - 3:29/3:39 - 4:33/4:35 - - - 6:10
+335: 22:48 0:15/1:30 1:35/3:45 4:19 4:49 5:21 5:51 6:25/6:40 7:15 7:41/7:51 8:08 8:36 9:17/9:19 9:50
+1009: 6:48 7:50/7:55 7:59/8:35 - - - - 10:39/10:49 - 11:43/11:45 - - - 13:20
+301: 6:05 7:26/8:35 8:40/9:20 9:54 10:24 10:56 11:26 12:00/12:15 12:50 13:16/13:26 13:43 14:11 14:52/14:54 15:25
+D51: 10:59 12:02/12:07 12:11/13:00 - - - - 14:53/15:03 - 15:53/15:55 - - - 17:27
+543: 15:27 16:59/17:04 17:09/18:10 18:44 19:14 19:46 20:16 20:50/21:05 21:40 22:06/22:16 22:33 23:01 23:42/23:44 0:15
+T Černiachovskas – Kaunas – Radviliškis – Šiauliai|p. 7
+@ Černiachovskas;Eitkūnai;Virbalis;Kaunas;Kaišiadorys;Radviliškis;Šiauliai
+57: 11:23 12:26/12:31 12:35/13:21 15:14/15:24 16:14/16:40 20:45/21:00 21:35
+T Černiachovskas – Kaunas – Radviliškis – Obeliai|p. 7
+@ Černiachovskas;Eitkūnai;Virbalis;Kaunas;Kaišiadorys;Radviliškis;Obeliai
+1029: 12:38 13:41/13:46 13:50/14:40 16:44/16:54 17:48/18:11 22:26/23:09 4:49
+T Kaišiadorys – Radviliškis|p. 7
+@ Kaišiadorys;Radviliškis
+–: 12:14 19:52
+–: 0:14 7:52
+T Radviliškis – Šiauliai|p. 7
+@ Radviliškis;Šiauliai
+–: 20:17 21:13
+–: 8:57 9:53
+T Vilnius – Kaunas – Eitkūnai – Černiachovskas|p. 7
+@ Vilnius;Lentvaris;Vievis;Žasliai;Kaišiadorys;Pravieniškės;Kaunas;Mauručiai;Kazlų Rūda;Pilviškiai;Vilkaviškis;Virbalis;Eitkūnai;Černiachovskas
+320: 8:27 8:58/9:00 9:40 10:09 10:25/10:50 11:18 11:51/12:06 12:45 13:15 13:56 14:17 14:51/15:31 15:36/15:57 17:27
+1052: 9:08 - - - 10:38/10:40 - 11:27/11:37 - - - - 13:42/14:32 14:36/15:12 16:14
+D52: 10:46 - - - 12:10/12:12 - 12:57/13:07 - - - - 15:06/15:46 15:50/16:36 17:38
+302: 13:46 14:17/14:19 14:59 15:28 15:44/15:59 16:27 17:00/17:15 17:54 18:24 19:05 19:26 20:00/21:08 21:13/21:29 23:16
+1024: 19:46 - - - 21:16/21:18 - 22:05/22:15 - - - - 0:20/1:00 1:04/1:49 2:51
+304: 22:01 22:32/22:34 23:14 23:43 23:59/0:09 0:37 1:10/1:25 2:04 2:34 3:15 3:36 4:10/5:10 5:15/5:39 7:02
+T Šiauliai – Radviliškis – Kaunas – Černiachovskas|p. 7
+@ Šiauliai;Radviliškis;Kaišiadorys;Kaunas;Virbalis;Eitkūnai;Černiachovskas
+58: 8:04 8:38/8:53 12:46/13:06 13:51/14:01 16:00/16:40 16:44/17:28 18:30
+T Obeliai – Radviliškis – Kaunas – Černiachovskas|p. 7
+@ Obeliai;Radviliškis;Kaišiadorys;Kaunas;Virbalis;Eitkūnai;Černiachovskas
+1008: 18:38 0:21/0:43 4:45/5:18 6:05/6:15 8:20/9:00 9:04/9:55 11:02
+T Radviliškis – Kaišiadorys|p. 7
+@ Radviliškis;Kaišiadorys
+–: 7:57 15:32
+–: 15:17 22:52
+T Šiauliai – Radviliškis|p. 7
+@ Šiauliai;Radviliškis
+–: 5:55 6:52
+–: 13:55 14:52
+–: 19:55 20:52
+–: 21:55 22:52
+T Berlynas – Karaliaučius – Černiachovskas|p. 7
+@ Berlynas;Karaliaučius;Černiachovskas
+–: 23:03 8:37/8:47 10:15
+T Berlynas – Poznanė – Černiachovskas|p. 7
+@ Berlynas;Poznanė;Černiachovskas
+–: 22:25 2:59 10:49
+–: 22:35 3:15 11:17
+T Černiachovskas – Poznanė – Berlynas|p. 7
+@ Černiachovskas;Poznanė;Berlynas
+–: 17:48 1:36 6:07
+–: 18:50 2:33 7:07
+T Černiachovskas – Karaliaučius – Berlynas|p. 7
+@ Černiachovskas;Karaliaučius;Berlynas
+–: 7:30 8:57/9:06 19:03
+–: 11:37 13:04/13:15 23:58
+–: 18:38 20:06/20:17 5:45
+S <a href="https://kpbc.umk.pl/Content/261550/">„Wilnaer Zeitung“ Nr. 99, 1916-04-29: vokiečių karinių geležinkelių tvarkaraštis nuo 1916-05-01|Wilnaer Zeitung No. 99, 29 April 1916: German military railways, from 1 May 1916</a>
+T Vilnius – Gardinas – Varšuva|p. 4
+@ Vilnius;Lentvaris;Rūdiškės;Valkininkai;Varėna;Marcinkonys;Porečjė;Gardinas;Balstogė;Varšuva
+319: 5:07 5:38/5:39 6:23 7:03 7:38/7:48 8:31 9:29 10:23/10:33 13:40/13:55 19:53
+177: 10:58 11:23/11:24 - - 12:45/12:51 - - 14:50/15:00 16:54/17:04 21:30
+317: 15:00 15:31/15:32 16:08 16:44 17:19/17:29 18:08 19:01 19:55 - -
+T Varšuva – Gardinas – Vilnius|p. 4
+@ Varšuva;Balstogė;Gardinas;Porečjė;Marcinkonys;Varėna;Valkininkai;Rūdiškės;Lentvaris;Vilnius
+318: - - 6:00 7:05 7:57 8:36/8:46 9:25 10:03 10:38/10:40 11:11
+176: 7:50 12:22/12:37 14:40/14:50 - - 16:46/16:52 - - 18:15/18:16 18:41
+316: 8:49 14:51/15:06 18:14/18:24 19:29 20:21 21:00/21:10 21:51 22:32 23:07/23:08 23:39
+S <a href="https://kpbc.umk.pl/Content/261563/">„Wilnaer Zeitung“ Nr. 102, 1916-05-02: vokiečių karinių geležinkelių tvarkaraštis nuo 1916-05-01|Wilnaer Zeitung No. 102, 2 May 1916: German military railways, from 1 May 1916</a>
+T Suvalkai – Alytus – Varėna|p. 6
+@ Suvalkai;Trakiškė;Mockava;Šeštokai;Krosna;Simnas;Pošnia;Likiškiai;Alytus;Pataronys;Pavartonys;Daugai;Artilerija;Varėna
+532: 10:30 12:00 12:47 13:23 13:46 14:44 15:15 15:46 16:06/16:37 17:08 17:48 18:13 19:07 19:31
+534: 19:30 21:00 21:47 22:23 22:46 23:44 0:15 0:46 1:06/1:37 2:08 2:48 3:13 4:07 4:31
+T Varėna – Alytus – Suvalkai|p. 6
+@ Varėna;Artilerija;Daugai;Pavartonys;Pataronys;Alytus;Likiškiai;Pošnia;Simnas;Krosna;Šeštokai;Mockava;Trakiškė;Suvalkai
+531: 8:40 9:14 10:09 10:39 11:07 11:36/12:08 12:49 13:18 14:14 14:47 15:20 15:53 17:01 18:18
+533: 17:40 18:07 18:52 19:23 19:48 20:17/20:37 21:09 21:36 22:14 22:47 23:20 23:53 1:01 2:18
+T Vilnius – Lyda|p. 6
+@ Vilnius;Kirtimai;Valčiūnai;Jašiūnai;Stasylos;Benekainys;Voranavas;Bastūnai;Gudai;Lyda
+441: 6:25 6:56 7:16 8:11 9:09 10:02 10:33 11:15 11:43 12:01
+55: 19:00 - - 19:43 20:13 20:46 21:02 - - 21:59
+T Lyda – Vilnius|p. 6
+@ Lyda;Gudai;Bastūnai;Voranavas;Benekainys;Stasylos;Jašiūnai;Valčiūnai;Kirtimai;Vilnius
+56: 7:21 - - 8:21 8:36 9:04 9:38 - - 10:25
+442: 14:08 14:36 15:24 16:07 16:47 17:39 18:41 19:22 20:01 20:12
+S <a href="https://kpbc.umk.pl/Content/261564/">„Wilnaer Zeitung“ Nr. 103, 1916-05-03: vokiečių karinių geležinkelių tvarkaraštis nuo 1916-05-01|Wilnaer Zeitung No. 103, 3 May 1916: German military railways, from 1 May 1916</a>
+T Suvalkai – Augustavas – Gardinas|p. 6
+@ Suvalkai;Augustavas;Gardinas
+522: 10:22 11:25 14:23
+524: 17:48 18:57 22:17
+T Gardinas – Augustavas – Suvalkai|p. 6
+@ Gardinas;Augustavas;Suvalkai
+521: 23:05 1:19/1:32 2:22
+523: 15:13 18:25 19:25

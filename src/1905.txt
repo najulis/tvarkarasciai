@@ -30,3 +30,14 @@ T Sankt Peterburgas – Kaunas – Virbalis – Berlynas|p. 125
 T Virbalis – Kaunas – Sankt Peterburgas|p. 125
 @ Virbalis;Kaunas;Kaišiadorys;Vilnius;Naujoji Vilnia;Švenčionėliai;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
 –: 14:30 16:00/16:08 16:50/16:56 18:08/18:26 18:36/18:43 19:53/20:01 21:40/21:58 23:32/23:40 2:52/3:02 8:25
+S <a href="https://periodika.lv/viewerOpener?id=54449982&isArticle=true">Laikraštis „Libausche Zeitung“ (Liepoja), 1905 m. spalio 24 d.; žiemos tvarkaraštis nuo spalio 15 d.; tik Liepojos linija; Sankt Peterburgo laikas; didžiosios stotys, tarpinių laikų laikraštyje nėra|Libausche Zeitung newspaper (Libau), 24 October 1905 (O.S.); winter timetable from 15 October; Libau line only; St Petersburg time; main stations only, no intermediate times printed</a>
+T Liepoja – Mažeikiai|p. 6
+@ Liepoja;Mažeikiai
+–: 23:30 4:15
+–: 16:40 21:30
+–: 10:30 14:15
+T Mažeikiai – Liepoja|p. 6
+@ Mažeikiai;Liepoja
+–: 14:02 17:36
+–: 20:05 0:33
+–: 3:30 7:30
