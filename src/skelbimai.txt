@@ -22,6 +22,12 @@ S https://www.epaveldas.lt/preview?id=C1B0004120390-1951-Nr117|„Tiesa“, 1951
 –: Vilnius -/17:30; Kaunas -/-
 –: Vilnius -/6:50; Ryga -/-
 –: Vilnius -/10:00; Druskininkai -/-
+Y 1952
+S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1952-Nr14|„Lietuvos geležinkelietis“, 1952 m. Nr. 14, sausis|Lietuvos geležinkelietis, 1952 No. 14, January|n1952a
+–: Panevėžys -/-; Švenčionėliai 22:33/-
+–: Švenčionėliai -/5:24; Vilnius -/-
+S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1952-Nr86|„Lietuvos geležinkelietis“, 1952 m. Nr. 86, liepa|Lietuvos geležinkelietis, 1952 No. 86, July|n1952b
+–: Vilnius -/19:30; Varėna -/-
 Y 1958
 S https://www.epaveldas.lt/preview?id=C150000461461-1958-Nr.60|„Komunistinis rytojus“ (Mažeikiai), 1958 m. Nr. 60, vasara nuo gegužės 21 d.|Komunistinis rytojus (Mažeikiai), 1958 No. 60, summer from 21 May|n1958
 –*: Ryga -/-; Mažeikiai 3:24/3:40; Liepoja -/-

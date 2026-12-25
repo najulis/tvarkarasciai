@@ -89,6 +89,27 @@ for n in ren: os.remove(OUT+n+'.jpg');del sz[n]
 for ts in D['Y'].values():
     for t in ts:
         for o in t['og']: o[0]=ren.get(o[0],o[0])
+# pages of the books after 1990 and single timetables, matched by lnk/*.json (made from the scans of the linked books)
+import html
+_L=json.load(open('lnk/lnk.json'));_A=open('app.js').read();_P=re.search(r"P26=\{(.*?)\}",_A)[1];_P=dict(re.findall(r"'([a-z\-]+)':'([^']+)'",_P));_B=re.search(r"B26='([^']+)'",_A)[1]
+_T=[]
+for f in sorted(glob.glob('lnk/*.json')):
+    if f!='lnk/lnk.json':_T.append(json.load(open(f)))
+_X='https://rail-club.ru/forum/viewtopic.php?f=7&t=16269'
+for y in D['Y']:
+    for t in D['Y'][y]:
+        if t['og'] or t.get('cy') or not t['tr']: continue
+        us=[html.unescape(u) for u in re.findall(r'href="([^"]+)"',t['s'])]
+        for u in us:
+            for n,w,h in _L.get(u,[]): sz[n]=[w,h,0,h];t['og'].append([n,'',u])
+        if not t['og'] and y=='2027' and t['p'] in _P:
+            for n,w,h in _L.get('P26:'+t['p'],[]): sz[n]=[w,h,0,h];t['og'].append([n,'',_B+_P[t['p']]+'.pdf'])
+        if not t['og']:
+            k=f"{y}|{t['t']}|{t['p']}|{t['tr'][0][0]}|{t['tr'][0][2][0]}"
+            for J in _T:
+                if k in J['T']:
+                    for n,l in J['T'][k]: sz[n]=J['Z'][n];t['og'].append([n,l,us[0] if us else _X])
+                    break
 # timetables carried over into the next year: the same book pages as in the year they come from
 _K=lambda t:(t['s'],t['p'],t['t']);_G={}
 for y in D['Y']:
