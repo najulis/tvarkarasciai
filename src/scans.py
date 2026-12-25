@@ -1,6 +1,6 @@
 import json,re,os,glob,shutil
 from PIL import Image,ImageChops
-OUT='../docs/'
+OUT='../img/'
 for f in glob.glob(OUT+'p*.jpg')+glob.glob(OUT+'o*.jpg'): os.remove(f)
 W='https://commons.wikimedia.org/w/index.php?title=File:LT_train_timetables_%s.pdf&page=%d'
 # (year, first page, last page) -> shot, pdf page

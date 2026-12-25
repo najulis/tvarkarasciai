@@ -20,4 +20,4 @@ _L=sorted({t['s'] for y in D['Y'].values() for t in y if t['s']});_I={x:i for i,
 for y in D['Y'].values():
     for t in y: t['s']=_I[t['s']] if t['s'] else ''
 data=json.dumps(D,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
-open('../docs/index.html','w').write(page.replace('{{DATA}}',data).replace('{{APP}}',app))
+open('../index.html','w').write(page.replace('{{DATA}}',data).replace('{{APP}}',app))

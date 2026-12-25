@@ -1,5 +1,5 @@
 #!/bin/sh
-# Surenka docs/index.html ir nuotraukas iš src/ duomenų
+# Surenka index.html ir img/ nuotraukas iš src/ duomenų
 set -e
 cd "$(dirname "$0")"
 python3 build.py
