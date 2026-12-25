@@ -69,7 +69,7 @@
 2003|*257/258 258/257|kas ketvirtą dieną: iš Rygos 4, 8, 12, 16, 20, 24 ir 28, iš Lvivo 5, 9, 13, 17, 21, 25 ir 29 mėnesio dienomis|every fourth day: from Riga on the 4th, 8th, 12th, 16th, 20th, 24th and 28th, from Lviv on the 5th, 9th, 13th, 17th, 21st, 25th and 29th
 2003|*359/360 360/359|vasarą kas antrą dieną, lyginėmis dienomis: iš Rygos nuo birželio 8 d. iki rugsėjo 8 d., iš Simferopolio nuo birželio 10 d. iki rugsėjo 10 d.|every other day in summer, on even dates: from Riga 8 June to 8 September, from Simferopol 10 June to 10 September
 2003|*191 192|kas antrą dieną: iš Vilniaus lyginėmis, iš Sankt Peterburgo nelyginėmis dienomis|every other day: from Vilnius on even dates, from St Petersburg on odd dates
-2003|*221 222|kasdien nuo birželio 15 d. iki rugsėjo 1 d., kitu metu kas antrą dieną: iš Vilniaus nelyginėmis, iš Rygos lyginėmis dienomis|daily 15 June to 1 September, otherwise every other day: from Vilnius on odd dates, from Riga on even dates
+2003|*222/221 221/222|kasdien nuo birželio 15 d. iki rugsėjo 1 d., kitu metu kas antrą dieną: iš Vilniaus nelyginėmis, iš Rygos lyginėmis dienomis|daily 15 June to 1 September, otherwise every other day: from Vilnius on odd dates, from Riga on even dates
 2004|*357/358 358/357|tik atskiru nurodymu|by special order only
 2004|*459/460 460/459|vasarą kas antrą dieną, lyginėmis dienomis: iš Rygos nuo birželio 16 d. iki rugsėjo 8 d., iš Simferopolio nuo birželio 18 d. iki rugsėjo 10 d.|every other day in summer, on even dates: from Riga 16 June to 8 September, from Simferopol 18 June to 10 September
 2004|*391 392|kas antrą dieną: iš Vilniaus lyginėmis, iš Sankt Peterburgo nelyginėmis dienomis|every other day: from Vilnius on even dates, from St Petersburg on odd dates
@@ -96,10 +96,41 @@
 2002|*359 360|vasarą kas antrą dieną: iš Rygos lyginėmis (nuo birželio 4 d. iki rugsėjo 12 d.), iš Simferopolio nelyginėmis dienomis (nuo birželio 5 d.)|every other day in summer: from Riga on even dates (4 June to 12 September), from Simferopol on odd dates (from 5 June)
 2002|*525 526|vasarą tam tikromis dienomis: iš Kaliningrado 06-06, 06-15, 06-25, 07-04, 07-13, 07-23, 08-01, 08-10, 08-20, 08-29, iš Čeliabinsko trimis dienomis vėliau|in summer on set dates: from Kaliningrad 6, 15, 25 June, 4, 13, 23 July, 1, 10, 20, 29 August; from Chelyabinsk three days later
 2002|*349 350 419 420|tik atskiru nurodymu|by special order only
-2001|*79 079 80|kasdien nuo birželio 11 d. iki rugsėjo 4 d., vėliau kas antrą dieną: iš Kaliningrado nelyginėmis, iš Sankt Peterburgo lyginėmis dienomis|daily 11 June to 4 September, then every other day: from Kaliningrad on odd dates, from St Petersburg on even dates
+2001|*79 80|kasdien nuo birželio 11 d. iki rugsėjo 4 d., vėliau kas antrą dieną: iš Kaliningrado nelyginėmis, iš Sankt Peterburgo lyginėmis dienomis|daily 11 June to 4 September, then every other day: from Kaliningrad on odd dates, from St Petersburg on even dates
 2001|*149 150|kasdien nuo birželio 10 d. iki rugsėjo 5 d., vėliau kas antrą dieną: iš Kaliningrado lyginėmis, iš Maskvos nelyginėmis dienomis|daily 10 June to 5 September, then every other day: from Kaliningrad on even dates, from Moscow on odd dates
 2001|*285 286|kas antrą dieną: iš Gomelio lyginėmis, iš Kaliningrado nelyginėmis dienomis|every other day: from Gomel on even dates, from Kaliningrad on odd dates
 2001|*259 260|vasarą kas antrą dieną, lyginėmis dienomis: iš Rygos nuo birželio 10 d. iki rugsėjo 30 d., iš Simferopolio nuo birželio 12 d. iki spalio 2 d.|every other day in summer, on even dates: from Riga 10 June to 30 September, from Simferopol 12 June to 2 October
 2001|*525 526|tik vasarą, tam tikromis dienomis|in summer only, on set dates
 2001|*211 212|kas antrą dieną, lyginėmis dienomis ir iš Charkivo, ir iš Kaliningrado|every other day, on even dates from both Kharkiv and Kaliningrad
 2001|*257 258|kas ketvirtą dieną: iš Rygos 2, 6, 10, 14, 18, 22, 26 ir 30, iš Lvivo 3, 7, 11, 15, 19, 23, 27 ir 31 mėnesio dienomis|every fourth day: from Riga on the 2nd, 6th, 10th, 14th, 18th, 22nd, 26th and 30th, from Lviv on the 3rd, 7th, 11th, 15th, 19th, 23rd, 27th and 31st
+1996|*87 88|vasarą, iki rugsėjo 30 d., kas antrą dieną: iš Vilniaus nelyginėmis, iš Maskvos lyginėmis dienomis|every other day in summer, until 30 September: from Vilnius on odd dates, from Moscow on even dates
+1996|*211 212|kas antrą dieną, lyginėmis dienomis ir iš Charkivo, ir iš Kaliningrado|every other day, on even dates from both Kharkiv and Kaliningrad
+1996|*259 260|vasarą kas antrą dieną, lyginėmis dienomis: iš Rygos nuo birželio 2 d. iki rugpjūčio 30 d., iš Simferopolio nuo birželio 4 d.|every other day in summer, on even dates: from Riga 2 June to 30 August, from Simferopol from 4 June
+1996|*285 286|kas antrą dieną: iš Gomelio lyginėmis, iš Kaliningrado nelyginėmis dienomis|every other day: from Gomel on even dates, from Kaliningrad on odd dates
+1996|*393 394|vasarą, tik atskiru nurodymu|in summer, by special order only
+1996|*525 526|vasarą kartą per savaitę, atskiru nurodymu|once a week in summer, by special order
+1994|*75 76|traukinys „Slavutyč“, kas antrą dieną: iš Kyjivo nelyginėmis, iš Rygos lyginėmis dienomis|the “Slavutych” train, every other day: from Kyiv on odd dates, from Riga on even dates
+1994|*121 122|traukinys „Rižanin“, vasarą kas antrą dieną: iš Rygos nelyginėmis (nuo birželio 7 d. iki rugsėjo 7 d.), iš Odesos lyginėmis dienomis (nuo birželio 8 d. iki rugsėjo 8 d.)|the “Rizhanin” train, every other day in summer: from Riga on odd dates (7 June to 7 September), from Odesa on even dates (8 June to 8 September)
+1994|*137 138|traukinys „Pribaltika“, vasarą kas antrą dieną, nelyginėmis dienomis: iš Rygos nuo gegužės 29 d. iki rugsėjo 27 d., iš Adlerio nuo gegužės 31 d. iki rugsėjo 29 d.|the “Pribaltika” train, every other day in summer, on odd dates: from Riga 29 May to 27 September, from Adler 31 May to 29 September
+1994|*181 182|kas antrą dieną: iš Simferopolio lyginėmis (nuo gegužės 30 d.), iš Minsko nelyginėmis dienomis (nuo birželio 1 d.)|every other day: from Simferopol on even dates (from 30 May), from Minsk on odd dates (from 1 June)
+1994|*259 260|vasarą kasdien: iš Rygos nuo gegužės 30 d. iki rugsėjo 30 d., iš Simferopolio nuo birželio 1 d. iki spalio 2 d. Kitu metu kas antrą dieną, lyginėmis dienomis|daily in summer: from Riga 30 May to 30 September, from Simferopol 1 June to 2 October. Otherwise every other day, on even dates
+1994|*351 352 305 306|tik atskiru nurodymu|by special order only
+1994|*525 526|vasarą kas antrą dieną: iš Kaliningrado nelyginėmis (nuo birželio 19 d. iki rugpjūčio 29 d.), iš Čeliabinsko lyginėmis dienomis (nuo birželio 22 d. iki rugpjūčio 30 d.)|every other day in summer: from Kaliningrad on odd dates (19 June to 29 August), from Chelyabinsk on even dates (22 June to 30 August)
+1994|*286/259 260/149|tiesioginis vagonas, tik atskiru nurodymu|through carriage, by special order only
+1994|*285 286|kas antrą dieną: iš Gomelio nelyginėmis, iš Kaliningrado lyginėmis dienomis|every other day: from Gomel on odd dates, from Kaliningrad on even dates
+1994|189/15|tiesioginis vagonas iš Sankt Peterburgo kasdien, iš Vilniaus trečiadieniais, penktadieniais ir sekmadieniais|through carriage from St Petersburg daily, from Vilnius on Wednesdays, Fridays and Sundays
+1994|16/190|tiesioginis vagonas į Sankt Peterburgą kasdien, į Vilnių iš Budapešto pirmadieniais, ketvirtadieniais ir šeštadieniais|through carriage to St Petersburg daily, to Vilnius from Budapest on Mondays, Thursdays and Saturdays
+1995|*85|tiesioginiai vagonai: iš Sankt Peterburgo kasdien, iš Vilniaus trečiadieniais, penktadieniais ir sekmadieniais|through carriages: from St Petersburg daily, from Vilnius on Wednesdays, Fridays and Sundays
+1995|*86|tiesioginiai vagonai: į Sankt Peterburgą kasdien, į Vilnių iš Sofijos penktadieniais, sekmadieniais ir antradieniais|through carriages: to St Petersburg daily, to Vilnius from Sofia on Fridays, Sundays and Tuesdays
+1995|*121 122|vasarą kas antrą dieną: iš Rygos nelyginėmis (nuo birželio 7 d.), iš Odesos lyginėmis dienomis (nuo birželio 8 d. iki rugsėjo 8 d.)|every other day in summer: from Riga on odd dates (from 7 June), from Odesa on even dates (8 June to 8 September)
+1995|*137 138|vasarą kas antrą dieną, nelyginėmis dienomis: iš Rygos nuo gegužės 29 d. iki rugsėjo 27 d., iš Adlerio nuo gegužės 31 d. iki rugsėjo 29 d.|every other day in summer, on odd dates: from Riga 29 May to 27 September, from Adler 31 May to 29 September
+1995|*191 192|kas antrą dieną: iš Vilniaus lyginėmis, iš Sankt Peterburgo nelyginėmis dienomis|every other day: from Vilnius on even dates, from St Petersburg on odd dates
+1995|*259 260|vasarą kas antrą dieną, lyginėmis dienomis: iš Rygos nuo birželio 2 d. iki rugpjūčio 30 d., iš Simferopolio nuo birželio 4 d.|every other day in summer, on even dates: from Riga 2 June to 30 August, from Simferopol from 4 June
+1995|*79 80|vasarą kasdien, žiemą kas antrą dieną: iš Kaliningrado nelyginėmis, iš Sankt Peterburgo lyginėmis dienomis|daily in summer, every other day in winter: from Kaliningrad on odd dates, from St Petersburg on even dates
+1995|*273 274|kas antrą dieną: iš Kaliningrado lyginėmis, iš Rygos nelyginėmis dienomis|every other day: from Kaliningrad on even dates, from Riga on odd dates
+1995|*257|antradieniais ir penktadieniais, vasarą dar trečiadieniais ir šeštadieniais|on Tuesdays and Fridays, in summer also on Wednesdays and Saturdays
+1995|*258|iš Lvivo trečiadieniais ir šeštadieniais, vasarą dar ketvirtadieniais ir sekmadieniais|from Lviv on Wednesdays and Saturdays, in summer also on Thursdays and Sundays
+1996|*191 192|kas antrą dieną: iš Vilniaus lyginėmis, iš Sankt Peterburgo nelyginėmis dienomis|every other day: from Vilnius on even dates, from St Petersburg on odd dates
+1997|*79 80|kas antrą dieną: iš Kaliningrado nelyginėmis, iš Sankt Peterburgo lyginėmis dienomis|every other day: from Kaliningrad on odd dates, from St Petersburg on even dates
+1997|*183 184|kas antrą dieną: iš Sankt Peterburgo nelyginėmis, iš Truskaveco lyginėmis dienomis|every other day: from St Petersburg on odd dates, from Truskavets on even dates
+1997|*191 192|kas antrą dieną: iš Vilniaus lyginėmis, iš Sankt Peterburgo nelyginėmis dienomis|every other day: from Vilnius on even dates, from St Petersburg on odd dates
