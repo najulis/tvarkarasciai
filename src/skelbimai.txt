@@ -28,6 +28,25 @@ S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1952-Nr14|„Lietuvos ge
 –: Švenčionėliai -/5:24; Vilnius -/-
 S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1952-Nr86|„Lietuvos geležinkelietis“, 1952 m. Nr. 86, liepa|Lietuvos geležinkelietis, 1952 No. 86, July|n1952b
 –: Vilnius -/19:30; Varėna -/-
+Y 1954
+S https://periodika.lv/viewerOpener?id=69133744&isArticle=true|„Zemgales Komunists“ (Jelgava), 1954 m. gruodžio 16 d., žiemos tvarkaraštis; tik Jelgavos laikai|„Zemgales Komunists“ (Jelgava), 1954 m. gruodžio 16 d., žiemos tvarkaraštis; tik Jelgavos laikai|n1954
+–: Ryga -/-; Jelgava -/1:55; Joniškis -/-
+–: Joniškis -/-; Jelgava 7:28/7:32; Ryga -/-
+S https://periodika.lv/viewerOpener?id=35321102&isArticle=true|„Komunists“ (Liepoja), 1954 m. gruodžio 15 d., žiemos tvarkaraštis; tik Liepojos laikai|„Komunists“ (Liepoja), 1954 m. gruodžio 15 d., žiemos tvarkaraštis; tik Liepojos laikai|n1954b
+–: Liepoja -/19:50; Karaliaučius -/-
+–: Karaliaučius -/-; Liepoja 11:47/-
+Y 1955
+S https://periodika.lv/viewerOpener?id=69476849&isArticle=true|„Zemgales Komunists“ (Jelgava), 1955 m. gegužės 29 d., vasaros tvarkaraštis; tik Jelgavos laikai|„Zemgales Komunists“ (Jelgava), 1955 m. gegužės 29 d., vasaros tvarkaraštis; tik Jelgavos laikai|n1955
+–: Joniškis -/-; Jelgava 7:02/7:07; Ryga -/-
+Y 1956
+S https://periodika.lv/viewerOpener?id=69852724&isArticle=true|„Zemgales Komunists“ (Jelgava), 1956 m. gegužės 15 d., vasaros tvarkaraštis; tik Jelgavos laikai|„Zemgales Komunists“ (Jelgava), 1956 m. gegužės 15 d., vasaros tvarkaraštis; tik Jelgavos laikai|n1956
+–: Ryga -/-; Jelgava -/23:11; Šiauliai -/-; Kaunas -/-
+–: Kaunas -/-; Šiauliai -/-; Jelgava 6:06/-; Ryga -/-
+Y 1957
+S https://periodika.lv/viewerOpener?id=70249121&isArticle=true|„Zemgales Komunists“ (Jelgava), 1957 m. gegužės 18 d., vasaros tvarkaraštis; tik Jelgavos laikai|„Zemgales Komunists“ (Jelgava), 1957 m. gegužės 18 d., vasaros tvarkaraštis; tik Jelgavos laikai|n1957
+–*: Ryga -/-; Jelgava -/0:39; Mažeikiai -/-; Liepoja -/-
+–: Ryga -/-; Jelgava -/22:25; Šiauliai -/-; Vilnius -/-; Baranovičiai -/-
+–: Baranovičiai -/-; Vilnius -/-; Šiauliai -/-; Jelgava 5:20/-; Ryga -/-
 Y 1958
 S https://www.epaveldas.lt/preview?id=C150000461461-1958-Nr.60|„Komunistinis rytojus“ (Mažeikiai), 1958 m. Nr. 60, vasara nuo gegužės 21 d.|Komunistinis rytojus (Mažeikiai), 1958 No. 60, summer from 21 May|n1958
 –*: Ryga -/-; Mažeikiai 3:24/3:40; Liepoja -/-
@@ -36,12 +55,31 @@ S https://www.epaveldas.lt/preview?id=C150000461461-1958-Nr.60|„Komunistinis r
 –: Karaliaučius -/-; Mažeikiai 3:32/3:47; Ryga -/-
 –: Kaunas -/-; Mažeikiai 23:52/-
 –: Mažeikiai -/4:30; Kaunas -/-
+S https://periodika.lv/viewerOpener?id=74683153&isArticle=true|„Padomju Daugava“ (Daugpilis), 1958 m. gegužės 21 d., vasaros tvarkaraštis; tik Daugpilio ir galinių stočių laikai|„Padomju Daugava“ (Daugpilis), 1958 m. gegužės 21 d., vasaros tvarkaraštis; tik Daugpilio ir galinių stočių laikai|n1958b
+55*: Maskva -/11:25; Daugpilis 8:18/8:42; Šiauliai -/-; Karaliaučius -/-
+56*: Karaliaučius -/9:00; Šiauliai -/-; Daugpilis 0:23/0:48; Maskva 23:00/-
+53: Sankt Peterburgas -/20:41; Daugpilis 10:06/10:26; Vilnius -/-; Lvivas -/-
+54: Lvivas -/-; Vilnius -/-; Daugpilis 19:57/20:16; Sankt Peterburgas 9:35/-
+57: Sankt Peterburgas -/0:50; Daugpilis 15:34/16:04; Karaliaučius -/-
+58: Karaliaučius -/-; Daugpilis 2:54/3:19; Sankt Peterburgas 16:44/-
+77: Daugpilis -/18:13; Šiauliai -/-
+78: Šiauliai -/-; Daugpilis 12:45/-
 Y 1959
 S https://www.epaveldas.lt/preview?id=C150000432418-1959-Nr.48|„Raudonoji žvaigždė“ (Radviliškis), 1959 m. Nr. 48|Raudonoji žvaigždė (Radviliškis), 1959 No. 48|n1959
 205S: Radviliškis -/9:05; Pavenčiai -/-
 –S: Pavenčiai -/-; Radviliškis 12:30/-
 –S: Radviliškis -/16:59; Pavenčiai -/-
 –S: Pavenčiai -/-; Radviliškis 19:56/-
+Y 1960
+S https://periodika.lv/viewerOpener?id=72081798&isArticle=true|„Zemgales Komunists“ (Jelgava), 1960 m. gruodžio 21 d., žiemos tvarkaraštis; tik Jelgavos laikai|„Zemgales Komunists“ (Jelgava), 1960 m. gruodžio 21 d., žiemos tvarkaraštis; tik Jelgavos laikai|n1960
+–: Ryga -/-; Jelgava -/21:32; Mažeikiai -/-
+–: Mažeikiai -/-; Jelgava 7:25/7:30; Ryga -/-
+Y 1970
+S https://periodika.lv/viewerOpener?id=32364996&isArticle=true|„Darba Uzvara“ (Jelgava), 1970 m. gegužės 30 d., vasaros tvarkaraštis: du nauji papildomi traukiniai; tik Jelgavos laikai|„Darba Uzvara“ (Jelgava), 1970 m. gegužės 30 d., vasaros tvarkaraštis: du nauji papildomi traukiniai; tik Jelgavos laikai|n1970
+–: Ryga -/-; Jelgava -/8:29; Šiauliai -/-
+–: Šiauliai -/-; Jelgava 21:07/-; Ryga -/-
+–: Ryga -/-; Jelgava -/18:39; Mažeikiai -/-; Klaipėda -/-
+–: Klaipėda -/-; Mažeikiai -/-; Jelgava 10:53/-; Ryga -/-
 Y 1971
 S https://www.epaveldas.lt/preview?id=C150000481257-1971-Nr.65|„Komunizmo švyturys“ (Telšiai), 1971 m. Nr. 65, vasara nuo gegužės 30 d.|Komunizmo švyturys (Telšiai), 1971 No. 65, summer from 30 May|n1971
 267: Radviliškis -/-; Telšiai 19:10/19:16; Klaipėda -/-
@@ -49,6 +87,12 @@ S https://www.epaveldas.lt/preview?id=C150000481257-1971-Nr.65|„Komunizmo švy
 102: Karaliaučius -/-; Telšiai -/21:06; Maskva -/-
 144*: Karaliaučius -/-; Telšiai 13:11/13:24; Maskva -/-
 143*: Maskva -/-; Telšiai 22:07/22:21; Karaliaučius -/-
+Y 1972
+S https://periodika.lv/viewerOpener?id=65801832&isArticle=true|„Znamja Truda“ (Rėzeknė), 1972 m. gegužės 27 d., vasaros tvarkaraštis; tik Rėzeknės ir galinių stočių laikai|„Znamja Truda“ (Rėzeknė), 1972 m. gegužės 27 d., vasaros tvarkaraštis; tik Rėzeknės ir galinių stočių laikai|n1972
+79*: Sankt Peterburgas -/13:10; Rėzeknė 22:12/22:30; Vilnius -/-; Kaunas -/-; Karaliaučius 10:23/-
+80*: Karaliaučius -/15:35; Kaunas -/-; Vilnius -/-; Rėzeknė 4:07/4:21; Sankt Peterburgas 13:32/-
+91*: Sankt Peterburgas -/20:40; Rėzeknė 5:25/5:44; Vilnius 11:33/-
+92*: Vilnius -/19:25; Rėzeknė 1:05/1:15; Sankt Peterburgas 10:25/-
 Y 1992
 S https://rail-club.ru/forum/viewtopic.php?f=7&t=16269|Latvijos traukinių tvarkaraštis nuo 1992 m. gegužės 31 d., p. 3. Knygoje nurodyti tik laikai Rygoje ir galinėje stotyje|Latvian train timetable from 31 May 1992, p. 3|n1992
 75: Ryga -/15:05; Šiauliai -/-; Vilnius -/-; Kyjivas 12:41/-
