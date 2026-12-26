@@ -31,3 +31,14 @@ T Liepoja – Skuodas|p. 2
 T Skuodas – Liepoja|p. 2
 @ Skuodas;Priekulė (Latvija);Liepoja
 –: 14:29 ? 17:57
+S <a href="https://www.epaveldas.lt/preview?id=C1B0004637807-1919-62">„Głos Litwy“, 1919 m. Nr. 62: Lietuvos geležinkelių tvarkaraštis nuo liepos 14 d. (Jūrės stotis dar vadinta Papilviu)|Głos Litwy, 1919 No. 62: Lithuanian Railways from 14 July</a>
+T Kaunas – Vilkaviškis|p. 4
+@ Kaunas;Mauručiai;Jūrė;Kazlų Rūda;Pilviškiai;Vilkaviškis
+3: 9:31 10:11/10:13 10:37/10:38 10:50/10:52 11:32/11:40 12:06
+101 *: 13:14 14:05/14:20 14:47/15:00 15:15/15:45 16:28/16:40 17:10
+11: 22:31 23:11/23:13 23:37/23:38 23:50/23:52 0:32/0:42 1:10
+T Vilkaviškis – Kaunas|p. 4
+@ Vilkaviškis;Pilviškiai;Kazlų Rūda;Jūrė;Mauručiai;Kaunas
+4: 4:05 4:31/4:41 5:21/5:23 5:36/5:37 6:00/6:02 6:42
+102 *: 7:23 7:51/8:06 8:49/9:19 9:34/9:54 10:24/10:34 11:16
+12: 15:05 15:31/15:41 16:21/16:23 16:36/16:37 17:00/17:02 17:42

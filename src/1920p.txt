@@ -18,3 +18,17 @@ T Vilnius – Maladečina|p. 4
 T Maladečina – Vilnius|p. 4
 @ Maladečina;Smurgainys;Solai;Gudagojis;Kena;Naujoji Vilnia;Vilnius
 454 136: 9:13/11:10 13:04/13:09 14:02/15:00 15:36/15:46 16:24/16:34 17:20/17:25 17:50
+S <a href="https://www.epaveldas.lt/preview?id=C1B0004636275-1920-Nr55">„Nasz Kraj“, 1920 m. Nr. 55: keleiviniai prekiniai traukiniai nuo kovo 1 d.|Nasz Kraj, 1920 No. 55: mixed trains from 1 March</a>
+T Vilnius – Varšuva|p. 4
+@ Vilnius;Gardinas;Balstogė;Varšuva
+109: 0:00 8:11/9:01 14:00/15:45 20:35
+T Varšuva – Vilnius|p. 4
+@ Varšuva;Balstogė;Gardinas;Vilnius
+110: 10:15 17:00 21:51/22:46 7:00
+S <a href="https://www.epaveldas.lt/preview?id=C1B0004636275-1920-Nr79">„Nasz Kraj“, 1920 m. Nr. 79: greitasis traukinys nuo gegužės 12 d.|Nasz Kraj, 1920 No. 79: fast train from 12 May</a>
+T Vilnius – Varšuva|p. 4
+@ Vilnius;Gardinas;Balstogė;Varšuva
+–: 20:30 ? ? 10:10
+T Varšuva – Vilnius|p. 4
+@ Varšuva;Balstogė;Gardinas;Vilnius
+–: 21:05 ? ? 10:30

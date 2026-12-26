@@ -368,3 +368,35 @@ S https://periodika.lv/viewerOpener?id=58328380&isArticle=true|„Rigasche Runds
 –: Ryga -/10:40; Jelgava 11:57/12:17; Mažeikiai -/-
 –: Mažeikiai -/-; Jelgava -/5:15; Ryga 6:20/-
 –: Mažeikiai -/-; Jelgava -/16:55; Ryga 18:10/-
+Y 1919
+S https://www.epaveldas.lt/preview?id=C1B0004637807-1919-46|„Głos Litwy“, 1919 m. liepos 10 d. (Nr. 46): Vilniaus stoties traukiniai; Lentvaris vadinamas „Waka“|Głos Litwy, 10 July 1919|n1919w
+601: Vilnius -/7:00; Lentvaris -/-
+605: Vilnius -/14:00; Lentvaris -/-
+607: Vilnius -/19:30; Lentvaris -/-
+604: Lentvaris -/-; Vilnius 11:00/-
+606: Lentvaris -/-; Vilnius 15:10/-
+658: Lentvaris -/-; Vilnius 20:40/-
+507: Vilnius -/6:00; Lyda -/-
+521: Vilnius -/16:00; Lyda -/-
+522: Lyda -/-; Vilnius 10:50/-
+508: Lyda -/-; Vilnius 16:00/-
+453: Vilnius -/14:50; Smurgainys -/-
+754: Smurgainys -/-; Vilnius 0:08/-
+951: Vilnius -/2:00; Maladečina -/-
+952: Maladečina -/-; Vilnius 18:00/-
+S https://www.epaveldas.lt/preview?id=C1B0004637807-1919-126|„Głos Litwy“, 1919 m. Nr. 126 (spalis): Minsko stoties laikai|Głos Litwy, 1919 No. 126|n1919m
+–: Minskas -/18:30; Vilnius -/-
+–: Vilnius -/-; Minskas 11:00/-
+Y 1920
+S https://www.epaveldas.lt/preview?id=C1B0004636275-1920-Nr50|„Nasz Kraj“, 1920 m. Nr. 50: Vilniaus stoties traukiniai nuo vasario 10 d.|Nasz Kraj, 1920 No. 50|n1920w
+–: Vilnius -/19:00; Gardinas -/-; Balstogė -/-; Varšuva -/-
+–: Vilnius -/21:00; Maladečina -/-; Minskas -/-
+–: Vilnius -/23:00; Kalkūnai -/-
+–: Vilnius -/15:35; Lyda -/-; Baranovičiai -/-
+–: Varšuva -/-; Balstogė -/-; Gardinas -/-; Vilnius 12:00/-
+–: Minskas -/-; Maladečina -/-; Vilnius 5:00/-
+–: Kalkūnai -/-; Vilnius 18:40/-
+–: Baranovičiai -/-; Lyda -/-; Vilnius 11:40/-
+S https://www.epaveldas.lt/preview?id=C1B0004637807-1920-17|„Głos Litwy“, 1920 m. Nr. 17 (lapkritis): per Lydą ir Volkoviską, du kartus per savaitę, atvyksta kitą dieną|Głos Litwy, 1920 No. 17|n1920x
+–*: Varšuva -/18:05; Lyda -/-; Vilnius 19:20/-
+–*: Vilnius -/10:00; Lyda -/-; Varšuva 12:05/-
