@@ -164,6 +164,16 @@ S https://periodika.lv/viewerOpener?id=71654861&isArticle=true|„Zemgales Komun
 S https://periodika.lv/viewerOpener?id=72081798&isArticle=true|„Zemgales Komunists“ (Jelgava), 1960 m. gruodžio 21 d., žiemos tvarkaraštis; tik Jelgavos laikai|„Zemgales Komunists“ (Jelgava), 1960 m. gruodžio 21 d., žiemos tvarkaraštis; tik Jelgavos laikai|n1960
 –: Ryga -/-; Jelgava -/21:32; Mažeikiai -/-
 –: Mažeikiai -/-; Jelgava 7:25/7:30; Ryga -/-
+Y 1962
+S http://rr.aroundspb.ru/1962_1967_Mezhdunarodnoe_raspisanie_SSSR.pdf|SSRS tarptautinių traukinių tvarkaraštis nuo 1962-09-30 iki 1963-05-25, p. 23; laikai Maskvos, Kuźnicoje Lenkijos|USSR international timetable, 30 September 1962 to 25 May 1963, p. 23; Moscow time, Polish time at Kuźnica|n1962z
+79: Sankt Peterburgas -/11:52; Pskovas 16:53/17:03; Rėzeknė 20:28/20:40; Daugpilis 22:39/22:50; Vilnius 2:14/-
+109: Vilnius -/9:24; Gardinas 12:06/14:16; Kuźnica 15:10/-
+110: Kuźnica -/16:45; Gardinas 17:39/18:43; Vilnius 21:21/-
+80: Vilnius -/22:30; Daugpilis 2:00/2:10; Rėzeknė 4:11/4:30; Pskovas 8:28/8:40; Sankt Peterburgas 13:50/-
+Y 1966
+S http://rr.aroundspb.ru/1962_1967_Mezhdunarodnoe_raspisanie_SSSR.pdf|SSRS tarptautinių traukinių tvarkaraštis nuo 1966-05-22 iki 1966-09-25, p. 34; laikai Maskvos, Lenkijoje ir Vokietijoje Vidurio Europos; Kuźnicoje persėdama į Berlyno traukinį|USSR international timetable, 22 May to 25 September 1966, p. 34; Moscow time, Central European time in Poland and Germany; change at Kuźnica for Berlin|n1966m
+25: Sankt Peterburgas -/0:32; Pskovas 4:39/4:54; Rėzeknė 7:34/7:40; Daugpilis 9:18/9:30; Vilnius 12:37/12:47; Gardinas 15:40/16:45; Kuźnica 15:38/-
+26: Kuźnica -/11:30; Gardinas 14:22/15:22; Vilnius 18:06/18:21; Daugpilis 21:27/21:37; Rėzeknė 22:58/23:07; Pskovas 1:46/1:56; Sankt Peterburgas 6:55/-
 Y 1970
 S https://periodika.lv/viewerOpener?id=32364996&isArticle=true|„Darba Uzvara“ (Jelgava), 1970 m. gegužės 30 d., vasaros tvarkaraštis: du nauji papildomi traukiniai; tik Jelgavos laikai|„Darba Uzvara“ (Jelgava), 1970 m. gegužės 30 d., vasaros tvarkaraštis: du nauji papildomi traukiniai; tik Jelgavos laikai|n1970
 –: Ryga -/-; Jelgava -/8:29; Šiauliai -/-
