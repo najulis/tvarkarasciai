@@ -23,3 +23,10 @@ S <a href="https://periodika.lv/viewerOpener?id=52661204&isArticle=true">„Riga
 T Sankt Peterburgas – Vilnius – Virbalis|p. 3
 @ Sankt Peterburgas;Vilnius;Kaunas;Virbalis
 –: 11:30 – – 5:39
+S <a href="https://periodika.lv/viewerOpener?id=61720947&isArticle=true">„Rigasche Zeitung“, 1910 m. rugsėjo 17 d.: žiemos traukiniai; Sankt Peterburgo laikas, Berlyne Vidurio Europos; didžiosios stotys, tarpinių laikų laikraštyje nėra|Rigasche Zeitung, 17 September 1910; St Petersburg time, Berlin in Central European Time; main stations only, no intermediate times printed</a>
+T Sankt Peterburgas – Vilnius – Berlynas|p. 3
+@ Sankt Peterburgas;Vilnius;Kaunas;Eitkūnai;Berlynas
+–: 22:15 – – – +5:59
+T Berlynas – Vilnius – Sankt Peterburgas|p. 3
+@ Berlynas;Eitkūnai;Kaunas;Vilnius;Sankt Peterburgas
+–: 23:26 – – – +8:45
