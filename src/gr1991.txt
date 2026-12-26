@@ -1,0 +1,18 @@
+Y 1991
+S <a href="https://forum.railwayz.info/viewtopic.php?t=271&start=25">Gardino stoties tvarkaraštis nuo 1991-06-02 (forumo „Railwayz“ įrašas); tarpinių stočių laikai nenurodyti|Grodno station timetable from 2 June 1991 (Railwayz forum post); no times for intermediate stations</a>
+T Vilnius – Gardinas – Sokulka|
+O Gardinas=0;Sokulka=60
+@ Vilnius;Gardinas;Sokulka
+609: 9:36 12:50/13:30 14:20
+T Sokulka – Gardinas – Vilnius|
+O Gardinas=0;Sokulka=60
+@ Sokulka;Gardinas;Vilnius
+612: 14:50 17:47/18:27 21:54
+T Vilnius – Gardinas|
+O Gardinas=0
+@ Vilnius;Gardinas
+611: 18:26 22:08
+T Gardinas – Vilnius|
+O Gardinas=0
+@ Gardinas;Vilnius
+610: 3:48 7:24
