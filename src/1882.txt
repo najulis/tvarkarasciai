@@ -78,3 +78,17 @@ T Varšuva – Vilnius|p. 181
 T Varšuva – Vilnius|p. 181
 @ Varšuva;Balstogė;Gardinas;Porečjė;Marcinkonys;Varėna;Valkininkai;Rūdiškės;Lentvaris;Vilnius
 8в: 19:20 0:43/1:13 3:54/4:04 4:55/5:10 5:50/5:52 6:26/6:34 7:08/7:10 7:43/7:45 8:21/8:27 8:54
+T Ryga – Jelgava|p. 109
+@ Ryga;Olaine;Jelgava
+O Ryga=25;Olaine=25;Jelgava=25
+–: 10:10 10:51 11:20
+T Jelgava – Ryga|p. 108
+@ Jelgava;Olaine;Ryga
+O Ryga=25;Olaine=25;Jelgava=25
+–: 16:20 16:52 17:31
+T Bachmačas – Romnai|p. 94, 100
+@ Bachmačas;Romnai
+–: 7:00 10:00
+T Romnai – Bachmačas|p. 96, 101
+@ Romnai;Bachmačas
+–: 7:45 11:00

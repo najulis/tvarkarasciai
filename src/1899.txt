@@ -39,6 +39,9 @@ T Kremenčukas – Romnai – Liepoja|p. 3
 @ Kremenčukas;Romnai;Minskas;Vilnius;Kaišiadorys;Radviliškis;Mažeikiai;Liepoja
 –: 9:30 19:10/21:00 ? ? +23:07 ? 5:27 8:00
 –: 20:15 2:35/3:25 ? ? +12:30 ? 20:20 23:15
+T Sankt Peterburgas – Ryga|p. 3
+@ Sankt Peterburgas;Ryga
+–: 20:00 18:30
 S <a href="https://periodika.lv/viewerOpener?id=62298074&isArticle=true">„Düna Zeitung“ (Ryga), 1899 m. lapkričio 25 d., žiemos tvarkaraštis: be persėdimo važiuojantys vagonai; Sankt Peterburgo laikas; tarpinių laikų laikraštyje nėra|Düna Zeitung (Riga), 25 November 1899, winter timetable: through carriages; St Petersburg time; no other intermediate times</a>
 T Ryga – Mažeikiai – Kaišiadorys – Kybartai|p. 1
 @ Ryga;Jelgava;Mažeikiai;Kaišiadorys;Kybartai

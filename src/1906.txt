@@ -33,3 +33,9 @@ T Kalkūnai – Panevėžys – Radviliškis|p. 4
 @ Kalkūnai;Panevėžys;Radviliškis
 31: 10:38 15:54/16:09 18:00
 7: 17:05 21:11/21:26 22:55
+T Bachmačas – Romnai|p. 4
+@ Bachmačas;Romnai
+–: 6:25 9:30
+T Romnai – Bachmačas|p. 4
+@ Romnai;Bachmačas
+–: 20:20 23:15

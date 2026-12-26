@@ -74,13 +74,30 @@ SPL={'1929':{'23':K_,'24':K_},'1930':{'23':K_,'24':E_},'1931':{'3':D_,'4':D_,'23
 '1936':{'11':R_,'12':R_,'21':R_,'223':K_,'224':E_,'32':E_,'191':T_,'192':T_,'258':T_,'95':C_},'1937':{'11':R_,'21':R_,'32':E_,'91':T_,'92':T_,'93':T_,'94':T_,'258':T_,'95':C_},
 '1938':{'11':R_,'12':R_,'18':R_,'32':E_,'91':T_,'92':T_,'93':C_,'94':C_},'1940':{'9':'Gudagojis','10':'Gudagojis'},'1941':{'17':'Tauragė','18':'Tauragė','45':'Gudagojis','46':'Gudagojis'}}
 DONE=set();LTS={'Kaunas','Šiauliai','Klaipėda','Radviliškis','Pagėgiai','Vilnius','Šilutė'}
-def split(y,st,r):
+def later(st,r,k,off):
+    """the running days of the part from station k on: moved by the midnights the first part passes"""
+    if not re.fullmatch('[1-7]{1,6}',r[1] or ''): return r[1]
+    p=f=None
+    for i,x in enumerate(r[2][:k+1]):
+        for q in x.split('/') if x else []:
+            if q=='?': continue
+            a=int(q[:-3])*60+int(q[-2:])+off.get(st[i],0)
+            if p is not None:
+                while a<p-0.5: a+=1440
+                if i in r[3] and q==x.split('/')[0]: a+=1440
+            else: f=int(q[:-3])*60+int(q[-2:])+off.get(st[i],0)
+            p=a
+    if p is None: return r[1]
+    # days are those of the local clock at both ends
+    d=int((p-off.get(st[k],0))//1440)-int((f-off.get(next(st[i] for i,x in enumerate(r[2]) if x and x!='?'),0))//1440)
+    return ''.join(sorted(str((int(c)-1+d)%7+1) for c in r[1]))
+def split(y,st,r,off={}):
     s=SPL.get(y,{}).get(r[0])
     if not s or s not in st: return [r]
     k=st.index(s);w=r[2]
     if k>=len(w) or not w[k] or not any(w[:k]) or not any(w[k+1:]): return [r]
     DONE.add((y,r[0]));A=w[k].split('/')
-    a=[r[0],r[1],w[:k]+[A[0]],[i for i in r[3] if i<=k]];b=[r[0],r[1],['']*k+[A[-1]]+w[k+1:],[i for i in r[3] if i>k]]
+    a=[r[0],r[1],w[:k]+[A[0]],[i for i in r[3] if i<=k]];b=[r[0],later(st,r,k,off),['']*k+[A[-1]]+w[k+1:],[i for i in r[3] if i>k]]
     lt=lambda v:any(x and n in LTS for n,x in zip(st,v))
     if lt(a[2])==lt(b[2]): print('SPLIT?',y,r[0],s)
     (b if lt(a[2]) else a)[0]='–'
@@ -115,12 +132,12 @@ def cuts(y,st,r):
         if r[0] in('093','094','91001/194','193/91002'): o.append('Šeštokai')
         if r[0]=='140/32': o.append('Mockava')
     return [s for s in U if s in o]
-def split2(y,st,r):
+def split2(y,st,r,off={}):
     if r[0]=='–!': r[0]='–';return [r]  # the source says the carriages ran through
     out=[];CUT_=cuts(y,st,r)
     for s in CUT_:
         k=st.index(s);w=r[2];A=w[k].split('/')
-        a=[r[0],r[1],w[:k]+[A[0]],[i for i in r[3] if i<=k]];r=[r[0],r[1],['']*k+[A[-1]]+w[k+1:],[i for i in r[3] if i>k]]
+        a=[r[0],r[1],w[:k]+[A[0]],[i for i in r[3] if i<=k]];r=[r[0],later(st,r,k,off),['']*k+[A[-1]]+w[k+1:],[i for i in r[3] if i>k]]
         out.append(a);NS.append((y,r[0],s))
     out.append(r)
     if CUT_:
@@ -157,8 +174,8 @@ def add(y,t,src,p,st,tr,of=None,dp=None):
                 if a-prev>330 and not plus: print('GAP',y,t,no,s,x,a-prev)
                 prev=a
     # drop stations no train of the table uses
-    out=[q for r in out for q in split(y,[st[i] for i in keep],r)]
-    out=[q for r in out for q in split2(y,[st[i] for i in keep],r)]
+    out=[q for r in out for q in split(y,[st[i] for i in keep],r,{**OFF.get(y,{}),**(of or {})})]
+    out=[q for r in out for q in split2(y,[st[i] for i in keep],r,{**OFF.get(y,{}),**(of or {})})]
     names=[st[i] for i in keep];old=[raw[i] if raw[i]!=st[i] and raw[i] in('Dabikinė','Virbalis') else '' for i in keep]
     u=[k for k in range(len(names)) if any(len(o[2])>k and o[2][k] for o in out)]
     tr=[[a,b,[c[k] if k<len(c) else '' for k in u]] for a,b,c,_ in out]

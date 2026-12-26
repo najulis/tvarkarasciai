@@ -13,6 +13,13 @@ T Ryga – Daugpilis – Virbalis|p. 3
 T Virbalis – Daugpilis – Ryga|p. 3
 @ Virbalis;Kaunas;Vilnius;Daugpilis;Ryga
 5: 15:15 ? 20:50/23:10 ? 11:00
+T Ryga – Maskva|p. 3
+@ Ryga;Maskva
+–: 9:20 +15:10
+–: 22:45 +8:30
+T Maskva – Ryga|p. 3
+@ Maskva;Ryga
+–: 22:00 +8:00
 S <a href="https://periodika.lv/viewerOpener?id=66732622&isArticle=true">Laikraštis „Düna Zeitung“ (Ryga), 1904 m. balandžio 13 d.; vasaros tvarkaraštis nuo balandžio 18 d.; Sankt Peterburgo laikas; didžiosios stotys, tarpinių laikų laikraštyje nėra|Düna Zeitung newspaper (Riga), 13 April 1904 (O.S.); summer timetable from 18 April; St Petersburg time; main stations only, no intermediate times printed</a>
 T Ryga – Mažeikiai – Liepoja|p. 5
 @ Ryga;Jelgava;Mažeikiai;Liepoja
@@ -22,6 +29,15 @@ T Liepoja – Mažeikiai – Ryga|p. 5
 @ Liepoja;Mažeikiai;Jelgava;Ryga
 6: 9:40 ? 16:13 17:25
 4: 23:55 ? 7:38 8:45
+T Ryga – Jelgava|p. 5
+@ Ryga;Jelgava
+–: 9:05 10:15
+–*: 20:50 22:00
+T Jelgava – Ryga|p. 5
+@ Jelgava;Ryga
+–*: 9:15 10:25
+–: 14:10 15:20
+–: 23:20 0:30
 S <a href="https://www.epaveldas.lt/preview?id=C1B0004114124-1905-Saus.5">„Vilniaus žinios“, 1905 m. sausio 5 d.: „Vilniaus traukinių surašas“, 1904–1905 m. žiemos tvarkaraštis; laikraštyje Vilniaus laikas, čia perskaičiuotas į Sankt Peterburgo (+20 min.); 13 ir 41 traukinių išvykimo rytas ir vakaras laikraštyje sukeisti, pataisyta pagal kelionės trukmę|Vilniaus žinios, 5 January 1905 (O.S.): winter timetable 1904/05; printed in Vilnius time, converted here to St Petersburg time</a>
 T Sankt Peterburgas – Vilnius – Virbalis|p. 4
 @ Sankt Peterburgas;Daugpilis;Vilnius;Kaunas;Virbalis

@@ -31,17 +31,17 @@ T Virbalis – Kaunas – Vilnius|p. 100, 101
 @ Virbalis;Vilkaviškis;Kazlų Rūda;Mauručiai;Kaunas;Kaišiadorys;Žasliai;Lentvaris;Vilnius
 –: 6:36 7:01 7:50 8:16 8:42/8:52 9:57 10:16 11:24 11:55
 T Virbalis – Kaunas – Vilnius|p. 100, 101
-@ Virbalis;Vilkaviškis;Pilviškiai;Kazlų Rūda;Mauručiai;Kaunas;Pravieniškės;Kaišiadorys;Žasliai;Vievis;Lentvaris;Vilnius
-–: 8:45 9:14 9:38 10:01 10:33 11:20 11:59 12:18 12:47 13:31 14:04 14:34
+@ Eitkūnai;Virbalis;Vilkaviškis;Pilviškiai;Kazlų Rūda;Mauručiai;Kaunas;Pravieniškės;Kaišiadorys;Žasliai;Vievis;Lentvaris;Vilnius
+–: 5:48 5:53/8:45 9:14 9:38 10:01 10:33 11:20 11:59 12:18 12:47 13:31 14:04 14:34
 T Virbalis – Kaunas – Vilnius|p. 100, 101
-@ Virbalis;Vilkaviškis;Kazlų Rūda;Kaunas;Kaišiadorys;Žasliai;Lentvaris;Vilnius
-–: 17:40 18:07 19:01 19:55/20:02 21:05 21:23 22:27 22:55
+@ Eitkūnai;Virbalis;Vilkaviškis;Kazlų Rūda;Kaunas;Kaišiadorys;Žasliai;Lentvaris;Vilnius
+–: 15:54 15:59/17:40 18:07 19:01 19:55/20:02 21:05 21:23 22:27 22:55
 T Liepoja – Šiauliai – Kaišiadorys|p. 112
 @ Liepoja;Gavieze;Priekulė (Latvija);Lūšė;Mažeikiai;Viekšniai;Dabikinė;Papilė;Kuršėnai;Šiauliai;Radviliškis;Baisogala;Dotnuva;Kėdainiai;Žeimiai;Jonava;Kaišiadorys
 –: 19:10 19:48 20:40 21:45 22:20/22:35 23:04 23:40 0:07 1:05 2:10/2:30 3:18 4:16 5:13 5:52 6:39 7:07 8:15
 T Kaišiadorys – Šiauliai – Liepoja|p. 113
-@ Kaišiadorys;Jonava;Žeimiai;Kėdainiai;Dotnuva;Baisogala;Šiauliai;Kuršėnai;Papilė;Dabikinė;Mažeikiai;Lūšė;Priekulė (Latvija);Gavieze;Liepoja
-–: 17:50 19:08 19:31 20:28 20:57 21:59 23:40/0:00 1:10 2:03 2:30 3:30/3:45 4:30 5:40 6:26 7:00
+@ Kaišiadorys;Jonava;Žeimiai;Kėdainiai;Dotnuva;Baisogala;Radviliškis;Šiauliai;Kuršėnai;Papilė;Dabikinė;Mažeikiai;Lūšė;Priekulė (Latvija);Gavieze;Liepoja
+–: 17:50 19:08 19:31 20:28 20:57 21:59 ? 23:40/0:00 1:10 2:03 2:30 3:30/3:45 4:30 5:40 6:26 7:00
 T Kaišiadorys – Žasliai|p. 112
 @ Kaišiadorys;Žasliai
 –: 7:07 7:22
@@ -54,6 +54,13 @@ T Žasliai – Kaišiadorys|p. 113
 T Berlynas – Eitkūnai|p. 100, 101
 @ Berlynas;Eitkūnai
 –: 9:00 5:33
+T Eitkūnai – Berlynas|p. 98, 99
+@ Eitkūnai;Karaliaučius;Berlynas
+O Eitkūnai=31;Karaliaučius=39;Berlynas=68
+–: 14:00 16:54 5:15
+–: 22:15 1:55 17:45
 T Berlynas – Eitkūnai|p. 100, 101
-@ Berlynas;Eitkūnai
-–: 23:05 15:29
+@ Berlynas;Karaliaučius;Eitkūnai
+O Eitkūnai=31;Karaliaučius=39;Berlynas=68
+–: 9:00 1:25 5:33
+–: 23:05 12:17 15:29

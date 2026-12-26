@@ -31,14 +31,14 @@ T Virbalis – Kaunas – Vilnius|p. 72
 @ Virbalis;Vilkaviškis;Kazlų Rūda;Mauručiai;Kaunas;Pravieniškės;Kaišiadorys;Žasliai;Lentvaris;Vilnius
 –: 7:10 7:35 8:21 8:48 9:22 9:55 10:29 10:43 11:39 12:24
 T Virbalis – Kaunas – Vilnius|p. 72
-@ Virbalis;Vilkaviškis;Pilviškiai;Kazlų Rūda;Mauručiai;Kaunas;Pravieniškės;Kaišiadorys;Žasliai;Vievis;Lentvaris;Vilnius
-–: 8:40 9:10 9:34 10:15 10:50 11:33 12:10 12:49 13:08 13:37 14:21 14:54
+@ Eitkūnai;Virbalis;Vilkaviškis;Pilviškiai;Kazlų Rūda;Mauručiai;Kaunas;Pravieniškės;Kaišiadorys;Žasliai;Vievis;Lentvaris;Vilnius
+–: 5:48 8:40 9:10 9:34 10:15 10:50 11:33 12:10 12:49 13:08 13:37 14:21 14:54
 T Virbalis – Kaunas – Vilnius|p. 72
-@ Virbalis;Vilkaviškis;Kazlų Rūda;Kaunas;Kaišiadorys;Žasliai;Lentvaris;Vilnius
-–: 17:35 18:01 18:51 19:47 20:43 20:57 21:54 22:19
+@ Eitkūnai;Virbalis;Vilkaviškis;Kazlų Rūda;Kaunas;Kaišiadorys;Žasliai;Lentvaris;Vilnius
+–: 15:54 17:35 18:01 18:51 19:47 20:43 20:57 21:54 22:19
 T Liepoja – Šiauliai – Kaišiadorys|p. 72, 73
 @ Liepoja;Gavieze;Priekulė (Latvija);Lūšė;Mažeikiai;Viekšniai;Dabikinė;Papilė;Kuršėnai;Šiauliai;Radviliškis;Baisogala;Dotnuva;Kėdainiai;Žeimiai;Jonava;Kaišiadorys
 –: 19:30 20:15 21:15 22:35 23:15/23:30 0:08 0:40 1:01 1:46 2:39/2:59 3:52 4:50 5:47 6:26 7:15 8:16 9:00
 T Kaišiadorys – Šiauliai – Liepoja|p. 73
-@ Kaišiadorys;Jonava;Žeimiai;Kėdainiai;Dotnuva;Baisogala;Radviliškis;Šiauliai;Kuršėnai;Papilė;Dabikinė;Viekšniai;Mažeikiai;Lūšė;Gavieze;Liepoja
-–: 18:00 18:54 19:54 20:56 21:30 22:32 23:35 0:23/0:43 1:41 2:20 2:46 3:18 3:46/4:01 4:46 6:56 7:30
+@ Kaišiadorys;Jonava;Žeimiai;Kėdainiai;Dotnuva;Baisogala;Radviliškis;Šiauliai;Kuršėnai;Papilė;Dabikinė;Viekšniai;Mažeikiai;Lūšė;Priekulė (Latvija);Gavieze;Liepoja
+–: 18:00 18:54 19:54 20:56 21:30 22:32 23:35 0:23/0:43 1:41 2:20 2:46 3:18 3:46/4:01 4:46 ? 6:56 7:30

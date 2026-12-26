@@ -138,3 +138,74 @@ T Postavai – Švenčionėliai|p. 20
 T Postavai – Švenčionėliai|p. 20
 @ Postavai;Adutiškis;Lentupis;Švenčionys;Švenčionėliai
 6б: 20:10 21:15 22:35 23:15 23:50
+T Sankt Peterburgas – Daugpilis – Vilnius|p. 16, 17, 18
+@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Kalkūnai;Turmantas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Bezdonys;Naujoji Vilnia;Vilnius
+101: 9:25 1:36/4:25 11:39/11:43 19:30/19:32 19:47/19:55 20:48 21:55 22:52 23:38/0:42 1:38 2:38 3:18/3:56 4:19
+T Vilnius – Kaunas – Virbalis|p. 16, 17, 18
+@ Vilnius;Lentvaris;Vievis;Žasliai;Kaišiadorys;Pravieniškės;Kaunas;Mauručiai;Kazlų Rūda;Pilviškiai;Vilkaviškis;Virbalis
+101: 6:10 7:52 8:38 9:14/9:25 9:45/10:05 10:43 11:23/11:48 12:50 13:30 14:16 14:51 15:31
+T Virbalis – Kaunas – Vilnius|p. 16, 17, 18
+@ Virbalis;Vilkaviškis;Pilviškiai;Kazlų Rūda;Mauručiai;Kaunas;Pravieniškės;Kaišiadorys;Žasliai;Vievis;Lentvaris;Vilnius
+102: 10:55 12:00 12:45 13:43 14:47 15:23/15:53 16:49 17:29/18:23 18:53/19:05 20:52 22:05 22:40
+T Vilnius – Daugpilis – Sankt Peterburgas|p. 16, 17, 18
+@ Vilnius;Naujoji Vilnia;Bezdonys;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Turmantas;Kalkūnai;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+102: 1:00 1:24/2:21 3:04 3:58 5:00/5:12 6:07 7:08 7:58 8:33/9:14 9:31/9:33 15:31/15:39 22:02/0:28 16:58
+T Eitkūnai – Berlynas|p. 16, 17, 18
+@ Eitkūnai;Karaliaučius;Berlynas
+O Eitkūnai=61;Karaliaučius=61;Berlynas=61
+–: 6:22 9:04 19:32
+–: 17:31 20:11 5:54
+–*: 10:58 13:23 22:55
+T Berlynas – Eitkūnai|p. 16, 17, 18
+@ Berlynas;Karaliaučius;Eitkūnai
+O Eitkūnai=61;Karaliaučius=61;Berlynas=61
+–: 21:02 7:36 10:12
+–: 11:35 2:55 6:13
+–: 23:03 8:34 11:07
+–*: 8:05 17:39 19:58
+T Rivnė – Kyjivas|p. 31
+@ Rivnė;Kyjivas
+1п: 0:20 9:37
+–: 15:45 7:00
+–: 7:21 20:49
+T Rivnė – Odesa|p. 31
+@ Rivnė;Odesa
+1п: 0:20 20:00
+T Kyjivas – Rivnė|p. 31
+@ Kyjivas;Rivnė
+2п: 21:15 6:49
+–: 1:05 14:31
+–: 9:00 23:45
+T Odesa – Rivnė|p. 31
+@ Odesa;Rivnė
+2п: 9:55 6:49
+T Baranovičiai – Maskva|p. 31
+@ Baranovičiai;Maskva
+–: 19:00 14:45
+–: 4:48 +10:00
+T Maskva – Baranovičiai|p. 31
+@ Maskva;Baranovičiai
+–: 17:15 12:35
+–: 21:30 +2:18
+T Minskas – Maskva|p. 38, 39
+@ Minskas;Maskva
+–: 9:03 +10:00
+–: 22:24 14:45
+T Maskva – Minskas|p. 38, 39
+@ Maskva;Minskas
+–: 17:15 9:28
+–: 21:30 +21:46
+T Postavai – Berezvečius|p. 20
+@ Postavai;Varapajeva;Novodruckas;Berezvečius
+3б: 12:05 13:30 14:15 15:10
+5б: 22:20 23:40 0:25 1:20
+T Berezvečius – Postavai|p. 20
+@ Berezvečius;Novodruckas;Varapajeva;Postavai
+4б: 9:00 10:05 10:50 12:00
+6б: 17:00 18:05 18:50 20:00
+T Ryga – Auce|p. 13
+@ Ryga;Olaine;Jelgava;Glūda;Apgulde;Bēne;Auce
+5м: 10:18 11:00 11:29/11:44 12:26 12:49 13:22 13:43
+T Auce – Ryga|p. 13
+@ Auce;Bēne;Apgulde;Glūda;Jelgava;Olaine;Ryga
+6м: 14:28 14:50 15:09 15:28 16:05/16:37 17:09 17:50

@@ -2,15 +2,15 @@ Y 1901
 S <a href="https://periodika.lv/viewerOpener?id=71389704&isArticle=true">Laikraštis „Libausche Zeitung“ (Liepoja), 1901 m. liepos 14 d.; vasaros tvarkaraštis nuo gegužės 6 d.; Eitkūnuose ir Berlyne Vidurio Europos laikas, kitur Sankt Peterburgo; didžiosios stotys, tarpinių laikų laikraštyje nėra|Libausche Zeitung newspaper (Libau), 14 July 1901 (O.S.); summer timetable from 6 May; Central European time in Eydtkuhnen and Berlin, St Petersburg time elsewhere; main stations only, no intermediate times printed</a>
 T Liepoja – Mažeikiai – Ryga|p. 5
 @ Liepoja;Mažeikiai;Ryga
-–: 9:25 12:05/12:38 17:20
-–: 23:20 2:50/4:55 9:04
+–!: 9:25 12:05/12:38 17:20
+–!: 23:20 2:50/4:55 9:04
 T Mažeikiai – Ryga|p. 5
 @ Mažeikiai;Ryga
 –: 20:45 1:27
 T Ryga – Mažeikiai – Liepoja|p. 5
 @ Ryga;Mažeikiai;Liepoja
-–: 11:17 15:50/16:10 19:32
-–: 22:42 2:55/4:50 7:40
+–!: 11:17 15:50/16:10 19:32
+–!: 22:42 2:55/4:50 7:40
 T Ryga – Mažeikiai|p. 5
 @ Ryga;Mažeikiai
 –: 14:30 18:55
@@ -38,3 +38,47 @@ T Kremenčukas – Romnai – Liepoja|p. 5
 @ Kremenčukas;Romnai;Minskas;Vilnius;Kaišiadorys;Radviliškis;Mažeikiai;Liepoja
 –: 11:30 20:16/21:10 ? ? +21:30 ? ? 7:40
 –: 20:00 2:50/3:10 ? ? +12:30 ? ? 23:15
+T Eitkūnai – Berlynas|p. 5
+@ Eitkūnai;Karaliaučius;Berlynas
+O Eitkūnai=61;Karaliaučius=61;Berlynas=61
+–: 6:20 9:08 19:33
+–: 17:31 20:11 5:54
+T Berlynas – Eitkūnai|p. 5
+@ Berlynas;Karaliaučius;Eitkūnai
+O Eitkūnai=61;Karaliaučius=61;Berlynas=61
+–: 23:03 8:34 11:03
+–: 11:50 3:00 6:14
+T Berlynas – Eitkūnai|p. 5
+@ Berlynas;Eitkūnai
+O Eitkūnai=61;Berlynas=61
+–: 9:18 22:11
+T Sankt Peterburgas – Ryga|p. 5
+@ Sankt Peterburgas;Ryga
+–: 20:00 18:00
+T Daugpilis – Ryga|p. 5
+@ Daugpilis;Ryga
+–: 1:55 8:10
+–: 5:10 11:25
+–: 9:40 15:15
+–: 16:00 20:54
+T Ryga – Daugpilis|p. 5
+@ Ryga;Daugpilis
+–: 11:30 16:25
+–: 15:40 21:20
+–: 19:40 2:00
+T Ryga – Jelgava|p. 5
+@ Ryga;Olaine;Jelgava
+7: 8:35 9:19 9:48
+9*: 19:50 20:29 20:58
+T Jelgava – Ryga|p. 5
+@ Jelgava;Olaine;Ryga
+10*: 8:51 9:20 9:55
+8: 12:50 13:22 14:00
+T Ryga – Mažeikiai – Virbalis|p. 5
+@ Ryga;Jelgava;Mažeikiai;Kaišiadorys;Virbalis
+D Ryga;Mažeikiai|Kaišiadorys;Virbalis
+–!: 22:42 23:46/0:00 2:51/3:20 11:20/12:17 15:30
+T Virbalis – Mažeikiai – Ryga|p. 5
+@ Virbalis;Kaišiadorys;Mažeikiai;Jelgava;Ryga
+D Mažeikiai;Ryga|Virbalis;Kaišiadorys
+–!: 15:15 18:35/21:30 4:10/4:35 7:26/7:41 8:48

@@ -39,3 +39,6 @@ T Kremenčukas – Romnai – Liepoja|p. 5
 @ Kremenčukas;Romnai;Minskas;Vilnius;Kaišiadorys;Radviliškis;Mažeikiai;Liepoja
 –: 11:30 20:15/21:10 ? ? +21:30 ? 4:50 7:40
 –: 20:00 2:20/2:50 ? ? +12:30 ? 20:20 23:15
+T Sankt Peterburgas – Ryga|p. 5
+@ Sankt Peterburgas;Ryga
+–: 20:45 18:25

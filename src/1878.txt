@@ -32,3 +32,11 @@ T Ryga – Mažeikiai – Kaišiadorys – Virbalis – Berlynas|p. 4
 T Virbalis – Kaišiadorys – Mažeikiai – Ryga|p. 4
 @ Virbalis;Kaišiadorys;Mažeikiai;Jelgava;Ryga
 –: 7:45 11:18/11:47 18:46/19:28 22:24/22:42 23:56
+T Ryga – Jelgava|p. 4
+@ Ryga;Jelgava
+O Ryga=25;Jelgava=25
+–: 9:50 11:01
+T Jelgava – Ryga|p. 4
+@ Jelgava;Ryga
+O Ryga=25;Jelgava=25
+–: 15:43 16:58

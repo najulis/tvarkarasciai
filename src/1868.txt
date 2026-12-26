@@ -34,5 +34,7 @@ T Berlynas – Eitkūnai|p. 18
 @ Berlynas;Eitkūnai
 –: 9:10 6:32
 T Berlynas – Eitkūnai|p. 18
-@ Berlynas;Eitkūnai
-–: 23:15 16:10
+@ Berlynas;Karaliaučius;Eitkūnai
+O Eitkūnai=31;Karaliaučius=39;Berlynas=68
+–: 9:10 2:24 6:32
+–: 23:15 12:55 16:10

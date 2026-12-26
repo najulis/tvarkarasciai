@@ -33,12 +33,16 @@ T Eitkūnai – Kaunas – Vilnius|p. 20
 T Eitkūnai – Berlynas|p. 18
 @ Eitkūnai;Berlynas
 –: 13:26 5:00
-T Eitkūnai – Berlynas|p. 18
-@ Eitkūnai;Berlynas
-–: 21:07 18:00
 T Berlynas – Eitkūnai|p. 20
 @ Berlynas;Eitkūnai
 –: 9:10 6:32
+T Eitkūnai – Berlynas|p. 18
+@ Eitkūnai;Karaliaučius;Berlynas
+O Eitkūnai=31;Karaliaučius=39;Berlynas=68
+–: 13:26 16:18 5:00
+–: 21:07 0:50 18:00
 T Berlynas – Eitkūnai|p. 20
-@ Berlynas;Eitkūnai
-–: 23:15 16:10
+@ Berlynas;Karaliaučius;Eitkūnai
+O Eitkūnai=31;Karaliaučius=39;Berlynas=68
+–: 9:10 2:24 6:32
+–: 23:15 12:55 16:10

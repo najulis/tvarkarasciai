@@ -2,7 +2,7 @@
 # S nuoroda|LT|EN|nuotrauka;  numeris[*]: stotis atvykimas/išvykimas; ...  (* – ne kasdien, S – sekmadieniais)
 Y 1860
 S https://periodika.lv/viewerOpener?id=61458660&isArticle=true|„Libausche Zeitung“, 1860 m. spalio 13 d.: pirmasis žinomas traukinys į Vilnių, vienkartinis caro traukinys 1860 m. spalio 1 d. (iš Carskoje Selo išvyko rugsėjo 30 d. 18:30)|Libausche Zeitung, 13 October 1860|n1860
-–*: Daugpilis -/10:40; Vilnius 16:00/-
+–*: Daugpilis 8:10/10:40; Vilnius 16:00/-
 Y 1867
 S https://periodika.lv/viewerOpener?id=54691719&isArticle=true|„Rigasche Zeitung“, 1867 m. sausio 16 d.: nuo 1866 m. lapkričio pakeistas tvarkaraštis; nurodyti tik Sankt Peterburgo laikai|Rigasche Zeitung, 16 January 1867|n1867
 –: Sankt Peterburgas -/13:00; Daugpilis -/-; Vilnius -/-; Kaunas -/-; Eitkūnai -/-
@@ -15,6 +15,12 @@ S https://periodika.lv/viewerOpener?id=57503282&isArticle=true|„Düna Zeitung�
 –: Ryga -/23:05; Jelgava -/-; Mažeikiai -/-
 –: Mažeikiai -/-; Jelgava -/-; Ryga 9:20/-
 –: Mažeikiai -/-; Jelgava -/-; Ryga 1:26/-
+–: Ryga -/9:24; Jelgava -/-
+–: Jelgava -/-; Ryga 17:40/-
+–: Ryga -/10:45; Daugpilis -/-
+–: Ryga -/19:20; Daugpilis -/-
+–: Daugpilis -/-; Ryga 19:02/-
+–: Daugpilis -/-; Ryga 11:23/-
 Y 1902
 S https://periodika.lv/viewerOpener?id=55079292&isArticle=true|„Düna Zeitung“ (Ryga), 1902 m. kovo 26 d., vasaros tvarkaraštis nuo balandžio 18 d.; Sankt Peterburgo laikas; tik Rygos laikai|Düna Zeitung (Riga), 26 March 1902, summer timetable from 18 April; St Petersburg time; Riga times only|n1902v
 5: Ryga -/11:07; Jelgava -/-; Mažeikiai -/-
@@ -22,6 +28,11 @@ S https://periodika.lv/viewerOpener?id=55079292&isArticle=true|„Düna Zeitung�
 2: Liepoja -/-; Mažeikiai -/-; Jelgava -/-; Ryga 0:43/-
 4: Liepoja -/-; Mažeikiai -/-; Jelgava -/-; Ryga 8:48/-
 6: Liepoja -/-; Mažeikiai -/-; Jelgava -/-; Ryga 17:50/-
+7: Ryga -/8:49; Jelgava -/-
+9*: Ryga -/20:44; Jelgava -/-
+1: Ryga -/23:30; Jelgava -/-; Mažeikiai -/-; Liepoja -/-
+8: Jelgava -/-; Ryga 14:48/-
+10*: Jelgava -/-; Ryga 9:58/-
 Y 1903
 S https://periodika.lv/viewerOpener?id=53529980&isArticle=true|„Düna Zeitung“ (Ryga), 1903 m. balandžio 8 d., vasaros tvarkaraštis; Sankt Peterburgo laikas; tik Rygos laikai, datos senuoju stiliumi|Düna Zeitung (Riga), 8 April 1903, summer timetable; St Petersburg time; Riga times only, old-style dates|n1903v
 5: Ryga -/9:00; Jelgava -/-; Mažeikiai -/-; Liepoja -/-
@@ -31,6 +42,11 @@ S https://periodika.lv/viewerOpener?id=53529980&isArticle=true|„Düna Zeitung�
 4: Liepoja -/-; Mažeikiai -/-; Jelgava -/-; Ryga 8:48/-
 4: Kybartai -/-; Kaunas -/-; Radviliškis -/-; Šiauliai -/-; Mažeikiai -/-; Jelgava -/-; Ryga 8:48/-
 6: Liepoja -/-; Mažeikiai -/-; Jelgava -/-; Ryga 17:12/-
+7: Ryga -/11:30; Jelgava -/-
+9*: Ryga -/20:23; Jelgava -/-
+8: Jelgava -/-; Ryga 15:03/-
+10*: Jelgava -/-; Ryga 10:15/-
+2: Mažeikiai -/-; Jelgava -/-; Ryga 0:30/-
 6*: Ryga -/19:30; Daugpilis -/-; Vilnius -/-; Varšuva -/-
 5: Varšuva -/-; Vilnius -/-; Daugpilis -/-; Ryga 10:45/-
 Y 1905
@@ -38,6 +54,8 @@ S https://periodika.lv/viewerOpener?id=86851584&isArticle=true|„Düna Zeitung�
 –: Ryga -/22:25; Mažeikiai -/2:40; Kaišiadorys -/-; Kaunas -/-; Eitkūnai -/-
 –: Ryga -/16:48; Mažeikiai 21:25/-
 –: Ryga -/19:30; Daugpilis -/-; Vilnius -/-; Kaunas -/-; Eitkūnai -/-
+–: Ryga -/16:00; Daugpilis -/-
+–: Ryga -/10:05; Mažeikiai -/-
 S https://www.epaveldas.lt/preview?id=C1B0004623536-1905-73|„Kuryer Litewski“ (Vilnius), 1905 m. Nr. 73: Vilniaus stoties traukiniai nuo spalio 15 d.; laikraštyje vietinis laikas, čia perskaičiuotas į Sankt Peterburgo (+20 min.)|Kuryer Litewski (Vilnius), 1905, no. 73|n1905v
 43: Ryga -/-; Daugpilis -/-; Vilnius 8:22/9:45; Kaišiadorys -/-; Kaunas -/-; Kybartai -/-
 41: Daugpilis -/-; Vilnius 14:26/14:48; Kaišiadorys -/-; Kaunas -/-; Kybartai -/-
@@ -74,6 +92,7 @@ S https://periodika.lv/viewerOpener?id=81548102&isArticle=true|„Baltische Post
 –: Ryga -/19:30; Daugpilis -/-; Vilnius -/-; Kaunas -/-; Eitkūnai -/-
 –: Ryga -/23:05; Mažeikiai -/-; Kaišiadorys -/-; Kaunas -/-; Eitkūnai -/-
 –: Ryga -/15:19; Mažeikiai -/-
+–: Ryga -/16:00; Daugpilis 22:05/-
 –: Daugpilis -/22:23; Vilnius -/-; Kaunas -/-; Eitkūnai -/-
 S https://www.epaveldas.lt/preview?id=C1B0004271858-1906-Spal.5|„Виленский вестник“ (Vilnius), 1906 m. spalio 5 d.: Vilniaus stoties traukiniai; laikraštyje vietinis laikas, čia perskaičiuotas į Sankt Peterburgo (+20 min.)|Vilensky Vestnik (Vilnius), 5 October 1906|n1906v
 5*: Sankt Peterburgas -/-; Pskovas -/-; Daugpilis -/-; Vilnius 7:01/7:11; Kaunas -/-; Kybartai -/-
@@ -136,12 +155,28 @@ S https://periodika.lv/viewerOpener?id=53780007&isArticle=true|„Rigasche Zeitu
 –: Ryga -/20:20; Jelgava -/-; Mažeikiai -/-
 –: Mažeikiai -/-; Jelgava -/-; Ryga 9:55/-
 –: Mažeikiai -/-; Jelgava -/-; Ryga 0:25/-
+–: Ryga -/10:35; Jelgava -/-
+–: Jelgava -/-; Ryga 17:31/-
+–: Ryga -/7:10; Daugpilis -/-
+–: Ryga -/11:40; Daugpilis -/-
+–: Ryga -/19:25; Daugpilis -/-
+–: Daugpilis -/-; Ryga 12:00/-
+–: Daugpilis -/-; Ryga 23:20/-
+–: Daugpilis -/-; Ryga 2:55/-
 Y 1886
 S https://periodika.lv/viewerOpener?id=22861443&isArticle=true|„Rigasche Zeitung“, 1886 m. rugpjūčio 4 d.: tvarkaraštis nuo gegužės 1 d.; laikraštyje „Jelgavos traukiniai“ tik su Rygos laikais, į Mažeikius ėjo tie, kurių laikai sutampa su 1883–1884 m.; Rygos laikas perskaičiuotas į Sankt Peterburgo (+25 min.)|Rigasche Zeitung, 1886|n1886r
 –: Ryga -/14:05; Jelgava -/-; Mažeikiai -/-
 –: Ryga -/20:20; Jelgava -/-; Mažeikiai -/-
 –: Mažeikiai -/-; Jelgava -/-; Ryga 9:55/-
 –: Mažeikiai -/-; Jelgava -/-; Ryga 0:25/-
+–: Ryga -/10:35; Jelgava -/-
+–: Jelgava -/-; Ryga 17:31/-
+–: Ryga -/7:10; Daugpilis -/-
+–: Ryga -/11:40; Daugpilis -/-
+–: Ryga -/19:25; Daugpilis -/-
+–: Daugpilis -/-; Ryga 12:00/-
+–: Daugpilis -/-; Ryga 17:15/-
+–: Daugpilis -/-; Ryga 23:20/-
 Y 1910
 S https://periodika.lv/viewerOpener?id=32776936&isArticle=true|„Rigasche Rundschau“, 1911 m. vasario 19 d.: tuo metu galiojęs 1910–1911 m. žiemos tvarkaraštis; Sankt Peterburgo laikas|Rigasche Rundschau, 19 February 1911|n1910w
 –: Ryga -/19:30; Daugpilis -/-; Vilnius -/-; Kaunas -/-; Eitkūnai -/-; Berlynas -/-
@@ -151,7 +186,7 @@ S https://periodika.lv/viewerOpener?id=32761055&isArticle=true|„Rigasche Runds
 –: Ryga -/19:30; Daugpilis -/-; Vilnius -/-; Varšuva -/-
 Y 1911
 S https://periodika.lv/viewerOpener?id=85583255&isArticle=true|„Baltische Post“, 1911 m. vasario 23 d.: vasaros tvarkaraštis nuo balandžio 18 d.; Sankt Peterburgo laikas|Baltische Post, 23 February 1911|n1911
-–: Ryga -/20:00; Daugpilis -/-; Vilnius -/-; Kaunas -/-; Kybartai -/-
+–: Ryga -/20:00; Daugpilis -/-; Vilnius -/-; Kaunas -/-; Kybartai -/-; Berlynas 6:00/-
 –: Kybartai -/-; Kaunas -/-; Vilnius -/-; Daugpilis -/-; Ryga 11:05/-
 –: Ryga -/20:00; Daugpilis -/-; Vilnius -/-; Varšuva -/-
 –: Varšuva -/-; Vilnius -/-; Daugpilis -/-; Ryga 11:05/-

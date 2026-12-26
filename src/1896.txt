@@ -47,13 +47,13 @@ T Virbalis – Berlynas|p. 61
 –: 20:22 19:26/20:19 0:19 17:41
 –: 17:31 16:35/17:35 20:03 6:00
 T Kaišiadorys – Vilnius – Minskas|p. 62
-@ Kaišiadorys;Lentvaris;Vilnius;Naujoji Vilnia;Minskas;Gomelis
-–: 6:11 7:40 8:07/8:47 – 16:00/16:25 23:57
-–: 11:56 13:20 13:44/14:12 – 20:46/0:05 12:45
+@ Kaišiadorys;Lentvaris;Vilnius;Naujoji Vilnia;Minskas;Gomelis;Bachmačas;Romnai;Kremenčukas
+–: 6:11 7:40 8:07/8:47 – 16:00/16:25 23:57 4:57/7:15 9:20/10:00 18:00
+–: 11:56 13:20 13:44/14:12 – 20:46/0:05 12:45 18:30/20:00 22:12/22:40 5:50
 T Minskas – Vilnius – Kaišiadorys|p. 62
-@ Gomelis;Minskas;Naujoji Vilnia;Vilnius;Lentvaris;Kaišiadorys
-–: 12:50 21:12/23:35 8:00 8:17/10:10 10:43 11:54
-–: 6:23 13:52/14:17 – 19:55/20:45 – 22:37
+@ Kremenčukas;Romnai;Bachmačas;Gomelis;Minskas;Naujoji Vilnia;Vilnius;Lentvaris;Kaišiadorys
+–: 19:55 2:10/2:35 4:53/6:45 12:50 21:12/23:35 8:00 8:17/10:10 10:43 11:54
+–: 9:30 19:10/19:50 21:50/0:50 6:23 13:52/14:17 – 19:55/20:45 – 22:37
 T Kaišiadorys – Šiauliai – Liepoja|p. 63
 @ Kaišiadorys;Kėdainiai;Radviliškis;Šiauliai;Mažeikiai;Liepoja
 –: 12:48 14:53 17:00 17:48 19:57/20:21 23:10
@@ -94,6 +94,36 @@ T Rivnė – Vilnius|p. 66
 @ Rivnė;Luninecas;Baranovičiai;Vilnius
 –: 7:00 12:08 14:45/15:07 20:00
 –: 3:45 9:50 13:20/14:25 21:00
+T Minskas – Maskva|p. 62
+@ Minskas;Smolenskas;Maskva
+–: 22:00 4:57/5:03 14:15
+–: 9:05 18:15/19:05 8:30
+–: 0:41 13:13/13:53 7:40
+T Maskva – Minskas|p. 62
+@ Maskva;Smolenskas;Minskas
+–: 17:45 2:48/2:56 9:52
+–: 21:30 10:45/12:10 21:20
+–: 23:00 17:44/18:31 7:25
+T Ryga – Jelgava|p. 63
+@ Ryga;Jelgava
+–: 10:40 11:51
+T Jelgava – Ryga|p. 63
+@ Jelgava;Ryga
+–: 16:53 18:05
+T Balstogė – Baranovičiai|p. 66
+@ Balstogė;Baranovičiai
+–: 16:50 0:50
+T Baranovičiai – Balstogė|p. 66
+@ Baranovičiai;Balstogė
+–: 5:30 13:20
+T Daugpilis – Vitebskas|p. 66
+@ Daugpilis;Vitebskas
+–: 5:37 13:38
+–: 21:35 4:41
+T Vitebskas – Daugpilis|p. 66
+@ Vitebskas;Daugpilis
+–: 16:53 1:01
+–: 2:40 9:51
 S <a href="https://periodika.lv/viewerOpener?id=52956773&isArticle=true">„Düna Zeitung“ (Ryga), 1896 m. spalio 12 d., žiemos tvarkaraštis: be persėdimo važiuojantys vagonai; Sankt Peterburgo laikas; kitų tarpinių laikų laikraštyje nėra|Düna Zeitung (Riga), 12 October 1896, winter timetable: through carriages; St Petersburg time; no other intermediate times</a>
 T Ryga – Mažeikiai – Kaišiadorys – Kybartai|p. 1
 @ Ryga;Jelgava;Mažeikiai;Kaišiadorys;Kybartai

@@ -33,3 +33,7 @@ T Varšuva – Vilnius – Sankt Peterburgas|p. 319
 T Varšuva – Vilnius – Sankt Peterburgas|p. 319
 @ Varšuva;Vilnius;Daugpilis;Pskovas;Sankt Peterburgas
 –: 11:00 22:10/23:14 4:01 11:12 19:00
+T Eitkūnai – Berlynas|p. 318
+@ Eitkūnai;Berlynas
+O Eitkūnai=31;Berlynas=68
+–: 21:29 18:35

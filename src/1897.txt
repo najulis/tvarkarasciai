@@ -91,11 +91,58 @@ T Varėna – Pataronys|p. 18
 T Pataronys – Varėna|p. 18
 @ Pataronys;Daugai;Artilerija;Varėna
 4а: 15:55 16:53 17:44 18:10
-T Švenčionėliai – Postavai – Varapajeva|p. 18
-@ Švenčionėliai;Švenčionys;Lentupis;Adutiškis;Postavai;Varapajeva
-3б: 8:00 8:55 9:45 11:20 12:20/12:45 14:05
+T Švenčionėliai – Berezvečius|p. 18
+@ Švenčionėliai;Švenčionys;Lentupis;Adutiškis;Postavai;Varapajeva;Novodruckas;Berezvečius
+3б: 8:00 8:55 9:45 11:20 12:20/12:45 14:05 14:52 15:52
 5б: 17:45 18:45 19:40 21:10 22:10 –
-T Varapajeva – Postavai – Švenčionėliai|p. 18
-@ Varapajeva;Postavai;Adutiškis;Lentupis;Švenčionys;Švenčionėliai
-4б: 10:50 12:00/12:25 13:40 15:10 16:00 16:40
-6б: – 2:15 3:30 5:00 5:50 6:30
+T Berezvečius – Švenčionėliai|p. 18
+@ Berezvečius;Novodruckas;Varapajeva;Postavai;Adutiškis;Lentupis;Švenčionys;Švenčionėliai
+4б: 8:52 10:03 10:50 12:00/12:25 13:40 15:10 16:00 16:40
+6б: - - – 2:15 3:30 5:00 5:50 6:30
+T Ryga – Jelgava|p. 12
+@ Ryga;Olaine;Jelgava
+5м: 10:15 10:57 11:26
+T Jelgava – Ryga|p. 12
+@ Jelgava;Olaine;Ryga
+6м: 16:49 17:21 18:02
+T Rivnė – Kyjivas|p. 29
+@ Rivnė;Kyjivas
+1п: 0:20 9:23
+–: 16:01 7:00
+–: 7:21 20:49
+T Rivnė – Odesa|p. 29
+@ Rivnė;Odesa
+1п: 0:20 20:00
+T Kyjivas – Rivnė|p. 29
+@ Kyjivas;Rivnė
+2п: 21:25 6:35
+–: 9:20 23:43
+T Odesa – Rivnė|p. 29
+@ Odesa;Rivnė
+2п: 10:08 6:35
+T Baranovičiai – Maskva|p. 29
+@ Baranovičiai;Maskva
+–: 18:38 14:15
+–: 4:50 +8:30
+T Maskva – Baranovičiai|p. 29
+@ Maskva;Baranovičiai
+–: 17:45 13:10
+–: 21:30 +1:52
+T Minskas – Maskva|p. 36, 37
+@ Minskas;Maskva
+–: 22:00 14:15
+–: 23:00 +7:00
+T Maskva – Minskas|p. 36, 37
+@ Maskva;Minskas
+–: 17:45 10:04
+–: 21:30 21:20
+T Vilnius – Daugpilis|p. 14, 15, 16
+@ Vilnius;Naujoji Vilnia;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Turmantas;Kalkūnai;Daugpilis
+22в: 0:55 ? ? 5:37 6:31 7:31 9:00 9:35/9:50 10:07
+T Eitkūnai – Karaliaučius|p. 14, 15, 16
+@ Eitkūnai;Karaliaučius
+O Eitkūnai=61;Karaliaučius=61
+–*: 11:00 13:25
+–: 17:31 20:11
+–: 21:11 1:33
+–: 6:22 9:04

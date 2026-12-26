@@ -4,6 +4,19 @@ T Mažeikiai – Jelgava – Ryga|p. 6
 @ Mažeikiai;Jelgava;Ryga
 –: 5:08 8:13 9:20
 –: 20:28 0:11 1:23
+T Ryga – Mažeikiai|p. 6
+@ Ryga;Jelgava;Mažeikiai
+O Ryga=25;Jelgava=25
+–: 14:40 ? ?
+–: 23:05 ? ?
+T Ryga – Jelgava|p. 6
+@ Ryga;Jelgava
+O Ryga=25;Jelgava=25
+–: 9:24 ?
+T Jelgava – Ryga|p. 6
+@ Jelgava;Ryga
+O Ryga=25;Jelgava=25
+–: 16:18 17:30
 S <a href="https://periodika.lv/viewerOpener?id=57022681&isArticle=true">Laikraštis „Düna Zeitung“ (Ryga), 1895 m. gegužės 18 d.; vasaros tvarkaraštis nuo gegužės 6 d.; Sankt Peterburgo laikas, Eitkūnuose Vidurio Europos; didžiosios stotys, tarpinių laikų laikraštyje nėra|Düna Zeitung newspaper (Riga), 18 May 1895 (O.S.); summer timetable from 6 May; St Petersburg time, Eydtkuhnen in Central European time; main stations only, no intermediate times printed</a>
 T Daugpilis – Vilnius – Eitkūnai|p. 1
 @ Daugpilis;Vilnius;Kaunas;Eitkūnai
@@ -22,3 +35,34 @@ T Daugpilis – Vilnius – Varšuva|p. 1
 T Varšuva – Vilnius – Daugpilis|p. 1
 @ Varšuva;Vilnius;Daugpilis
 4: 9:35 ? 2:30
+T Eitkūnai – Berlynas|p. 1
+@ Eitkūnai;Berlynas
+O Eitkūnai=61;Berlynas=61
+–: 7:18 20:33
+–: 13:27 10:17
+–: 18:40 7:16
+T Berlynas – Eitkūnai|p. 1
+@ Berlynas;Eitkūnai
+O Eitkūnai=61;Berlynas=61
+–: 0:09 12:55
+–: 12:05 7:14
+–: 10:03 ?
+T Ryga – Daugpilis|p. 1
+@ Ryga;Daugpilis
+O Ryga=25;Daugpilis=0
+–: 10:35 18:25
+–: 17:45 0:20
+T Daugpilis – Ryga|p. 1
+@ Daugpilis;Ryga
+O Ryga=25;Daugpilis=0
+–: 6:20 11:35
+–: 1:30 7:05
+–: 16:35 23:35
+T Ryga – Maskva|p. 1
+@ Ryga;Maskva
+O Ryga=25;Maskva=0
+–: 22:40 +8:00
+T Maskva – Ryga|p. 1
+@ Maskva;Ryga
+O Ryga=25;Maskva=0
+–: 22:00 +7:05

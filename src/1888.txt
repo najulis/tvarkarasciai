@@ -56,3 +56,29 @@ T Mažeikiai – Ryga|p. 287
 @ Mažeikiai;Auce;Jelgava;Ryga
 –: 5:12 6:14 8:15 9:30
 –: 21:31 22:20 0:08 1:20
+T Eitkūnai – Berlynas|p. 287
+@ Eitkūnai;Karaliaučius;Berlynas
+O Eitkūnai=31;Karaliaučius=39;Berlynas=68
+–: 7:02 9:25 20:12
+–: 14:22 17:14 6:11
+–: 20:59 0:51 17:28
+T Berlynas – Eitkūnai|p. 287
+@ Berlynas;Karaliaučius;Eitkūnai
+O Eitkūnai=31;Karaliaučius=39;Berlynas=68
+–: 7:05 2:04 6:09
+–: 23:25 12:36 15:52
+–: 9:00 20:32 23:15
+T Ryga – Jelgava|p. 287
+@ Ryga;Jelgava
+O Ryga=25;Jelgava=25
+–: 10:10 11:20
+T Jelgava – Ryga|p. 287
+@ Jelgava;Ryga
+O Ryga=25;Jelgava=25
+–: 15:53 17:06
+T Romnai – Bachmačas|p. 287
+@ Romnai;Bachmačas
+–: 7:25 10:55
+T Bachmačas – Romnai|p. 287
+@ Bachmačas;Romnai
+–: 6:25 9:35

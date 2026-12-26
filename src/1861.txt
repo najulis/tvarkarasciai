@@ -8,3 +8,13 @@ T Kaunas – Eitkūnai|p. 119
 @ Kaunas;Mauručiai;Kazlų Rūda;Pilviškiai;Vilkaviškis;Eitkūnai
 –: 5:40 6:16 6:54 7:33 7:57 10:22
 –: 15:00 15:35 16:12 16:50 17:12 19:39
+T Karaliaučius – Eitkūnai|p. 119
+@ Karaliaučius;Eitkūnai
+O Eitkūnai=31;Karaliaučius=39
+–: 4:22 9:32
+–: 14:56 19:15
+T Eitkūnai – Karaliaučius|p. 119
+@ Eitkūnai;Karaliaučius
+O Eitkūnai=31;Karaliaučius=39
+–: 10:22 13:59
+–: 19:39 0:27

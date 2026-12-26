@@ -12,3 +12,12 @@ T Virbalis – Kaunas – Vilnius|p. 288
 T Virbalis – Kaunas – Sankt Peterburgas|p. 288
 @ Virbalis;Kaunas;Vilnius;Daugpilis;Pskovas;Sankt Peterburgas
 –: 22:40 2:03 5:51/6:25 14:00 22:12 7:00
+T Eitkūnai – Berlynas|p. 288
+@ Eitkūnai;Berlynas
+O Eitkūnai=31;Berlynas=68
+–: 19:39 +21:20
+T Berlynas – Eitkūnai|p. 287
+@ Berlynas;Eitkūnai
+O Eitkūnai=31;Berlynas=68
+–: 8:45 ?
+–: 22:45 ?

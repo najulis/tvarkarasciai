@@ -46,8 +46,8 @@ T Liepoja – Šiauliai – Kaišiadorys|p. 106
 @ Liepoja;Gavieze;Priekulė (Latvija);Vaiņode;Lūšė;Mažeikiai;Viekšniai;Dabikinė;Papilė;Kuršėnai;Šiauliai;Radviliškis;Baisogala;Dotnuva;Kėdainiai;Žeimiai;Jonava;Gaižiūnai;Kaišiadorys
 1л: 6:21 6:58 7:53 8:31 9:01 9:42/10:12 10:49 11:17 11:41 12:26 13:17/13:42 14:25/14:55 15:50 16:48 17:15/17:25 18:16 18:42 19:01 19:47
 T Liepoja – Šiauliai – Kaišiadorys|p. 106
-@ Liepoja;Gavieze;Priekulė (Latvija);Vaiņode;Lūšė;Mažeikiai;Viekšniai;Dabikinė;Papilė;Kuršėnai;Šiauliai;Radviliškis;Baisogala;Dotnuva;Kėdainiai;Žeimiai;Gaižiūnai;Kaišiadorys
-3л: 23:06 23:36 0:18 0:50 1:14 1:47/2:12 2:36 3:00 3:20 3:52 4:32/4:44 5:16/5:36 6:21 7:07 7:27/7:33 8:09 8:44 9:18
+@ Liepoja;Gavieze;Priekulė (Latvija);Vaiņode;Lūšė;Mažeikiai;Viekšniai;Dabikinė;Papilė;Kuršėnai;Šiauliai;Radviliškis;Baisogala;Dotnuva;Kėdainiai;Žeimiai;Jonava;Gaižiūnai;Kaišiadorys
+3л: 23:06 23:36 0:18 0:50 1:14 1:47/2:12 2:36 3:00 3:20 3:52 4:32/4:44 5:16/5:36 6:21 7:07 7:27/7:33 8:09 ? 8:44 9:18
 T Kaišiadorys – Šiauliai – Liepoja|p. 106
 @ Kaišiadorys;Gaižiūnai;Jonava;Žeimiai;Kėdainiai;Dotnuva;Baisogala;Radviliškis;Šiauliai;Kuršėnai;Papilė;Dabikinė;Viekšniai;Mažeikiai;Lūšė;Vaiņode;Priekulė (Latvija);Gavieze;Liepoja
 2л: 11:24 12:00 12:18 12:33 13:07/13:12 13:33 14:17 14:53/15:13 15:44/15:58 16:41 17:11 17:29 17:55 18:13/18:38 19:12 19:35 20:08 20:43 21:09
@@ -78,3 +78,21 @@ T Mažeikiai – Ryga|p. 101
 T Mažeikiai – Ryga|p. 101
 @ Mažeikiai;Reņģe;Auce;Bēne;Glūda;Jelgava;Olaine;Ryga
 6м: 19:01 19:38 20:05/20:09 20:27 21:01 21:35/21:50 22:18 22:54
+T Eitkūnai – Berlynas|p. 118, 119, 122
+@ Eitkūnai;Berlynas
+O Eitkūnai=31;Berlynas=68
+–: 14:22 6:10
+–: 21:18 18:00
+T Berlynas – Eitkūnai|p. 120, 121, 123
+@ Berlynas;Eitkūnai
+O Eitkūnai=31;Berlynas=68
+–: 22:45 15:47
+–: 8:50 6:09
+T Ryga – Jelgava|p. 101
+@ Ryga;Jelgava
+O Ryga=25;Jelgava=25
+–: 9:50 10:58
+T Jelgava – Ryga|p. 101
+@ Jelgava;Ryga
+O Ryga=25;Jelgava=25
+–: 15:48 17:00

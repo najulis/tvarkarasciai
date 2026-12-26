@@ -264,3 +264,20 @@ T Solai – Vilnius|p. 93
 T Solai – Vilnius|p. 93
 @ Solai;Gudagojis;Kena;Kyviškės;Naujoji Vilnia;Vilnius
 452: 20:17 20:45 21:21 21:40 21:53/21:54 22:10
+T Kaunas – Kaišiadorys|p. 74
+@ Kaunas;Pravieniškės;Kaišiadorys
+301: 11:11 11:43 12:08
+T Suvalkai – Augustavas – Gardinas|p. 73
+@ Suvalkai;Augustavas;Gardinas
+521: 10:49 11:49 14:20
+525: 17:15 19:17 0:18
+T Gardinas – Augustavas – Suvalkai|p. 73
+@ Gardinas;Augustavas;Suvalkai
+522: 10:51 13:39 14:34
+526: 17:51 22:52 0:24
+T Černiachovskas – Klaipėda|p. 78
+@ Černiachovskas;Sovietskas;Pagėgiai;Klaipėda
+–: 22:28 0:17 0:33/0:34 2:58
+T Klaipėda – Černiachovskas|p. 78
+@ Klaipėda;Pagėgiai;Sovietskas;Černiachovskas
+–: 1:50 4:22/4:24 4:50 6:31

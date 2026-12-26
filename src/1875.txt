@@ -84,3 +84,30 @@ T Mažeikiai – Ryga|p. 68
 T Mažeikiai – Ryga|p. 68
 @ Mažeikiai;Reņģe;Auce;Bēne;Glūda;Jelgava;Olaine;Ryga
 –: 21:37 21:51 22:22/22:25 22:50 23:32 0:11/0:28 0:56 1:37
+T Ryga – Daugpilis|p. 67
+@ Ryga;Daugpilis
+O Ryga=25;Daugpilis=15
+–: 8:30 16:45
+–: 15:00 21:14
+–: 19:30 1:44
+T Ryga – Jelgava|p. 67
+@ Ryga;Jelgava
+O Ryga=25;Jelgava=25
+–: 22:30 23:41
+T Daugpilis – Ryga|p. 68
+@ Daugpilis;Ryga
+O Ryga=25;Daugpilis=15
+–: 5:30 11:23
+–: 16:10 22:03
+–: 20:20 2:13
+T Jelgava – Ryga|p. 68
+@ Jelgava;Ryga
+O Ryga=25;Jelgava=25
+–: 7:50 9:05
+–: 16:03 17:18
+T Minskas – Maskva|p. 73
+@ Minskas;Maskva
+–: 12:54 12:50
+T Maskva – Minskas|p. 74
+@ Maskva;Minskas
+–: 17:35 +17:40

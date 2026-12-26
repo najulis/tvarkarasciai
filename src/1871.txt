@@ -39,6 +39,13 @@ T Virbalis – Kaunas – Vilnius|p. 17, 19
 T Berlynas – Virbalis|p. 19
 @ Berlynas;Virbalis
 –: 9:00 5:53
+T Eitkūnai – Berlynas|p. 18
+@ Eitkūnai;Karaliaučius;Berlynas
+O Eitkūnai=31;Karaliaučius=39;Berlynas=68
+–: 14:00 16:54 5:15
+–: 22:15 1:58 17:45
 T Berlynas – Virbalis|p. 19
-@ Berlynas;Virbalis
-–: 23:00 15:59
+@ Berlynas;Karaliaučius;Virbalis
+O Karaliaučius=39;Berlynas=68
+–: 9:00 1:25 5:53
+–: 23:00 12:14 15:59

@@ -44,3 +44,25 @@ T Ryga – Mažeikiai – Kaišiadorys – Virbalis – Berlynas|p. 6
 T Virbalis – Kaišiadorys – Mažeikiai – Ryga|p. 6
 @ Virbalis;Kaišiadorys;Mažeikiai;Jelgava;Ryga
 –: 8:10 11:46/12:42 19:59/21:03 0:04/0:20 1:30
+T Daugpilis – Sankt Peterburgas|p. 6
+@ Daugpilis;Sankt Peterburgas
+O Daugpilis=15
+–: 4:23 19:15
+–: 19:36 11:35
+T Daugpilis – Vitebskas|p. 6
+@ Daugpilis;Vitebskas
+O Daugpilis=15
+–: 18:35 1:50
+–: 6:45 14:15
+T Varšuva – Viena|p. 6
+@ Varšuva;Viena
+O Viena=56
+–: 22:00 17:01
+T Ryga – Jelgava|p. 6
+@ Ryga;Jelgava
+O Ryga=25;Jelgava=25
+–: 10:00 11:11
+T Jelgava – Ryga|p. 6
+@ Jelgava;Ryga
+O Ryga=25;Jelgava=25
+–: 14:23 15:37

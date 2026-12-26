@@ -1,16 +1,16 @@
 Y 1916
 S <a href="https://kpbc.umk.pl/Content/261551/">„Wilnaer Zeitung“ Nr. 100, 1916-04-30: vokiečių karinių geležinkelių tvarkaraštis nuo 1916-05-01|Wilnaer Zeitung No. 100, 30 April 1916: German military railways, from 1 May 1916</a>
-T Černiachovskas – Eitkūnai – Kaunas – Vilnius|p. 7
-@ Černiachovskas;Eitkūnai;Virbalis;Vilkaviškis;Pilviškiai;Kazlų Rūda;Mauručiai;Kaunas;Pravieniškės;Kaišiadorys;Žasliai;Vievis;Lentvaris;Vilnius
-1005: 23:18 0:30/0:35 0:39/1:25 - - - - 3:29/3:39 - 4:33/4:35 - - - 6:10
-335: 22:48 0:15/1:30 1:35/3:45 4:19 4:49 5:21 5:51 6:25/6:40 7:15 7:41/7:51 8:08 8:36 9:17/9:19 9:50
-1009: 6:48 7:50/7:55 7:59/8:35 - - - - 10:39/10:49 - 11:43/11:45 - - - 13:20
-301: 6:05 7:26/8:35 8:40/9:20 9:54 10:24 10:56 11:26 12:00/12:15 12:50 13:16/13:26 13:43 14:11 14:52/14:54 15:25
-D51: 10:59 12:02/12:07 12:11/13:00 - - - - 14:53/15:03 - 15:53/15:55 - - - 17:27
-543: 15:27 16:59/17:04 17:09/18:10 18:44 19:14 19:46 20:16 20:50/21:05 21:40 22:06/22:16 22:33 23:01 23:42/23:44 0:15
-T Černiachovskas – Kaunas – Radviliškis – Šiauliai|p. 7
-@ Černiachovskas;Eitkūnai;Virbalis;Kaunas;Kaišiadorys;Radviliškis;Šiauliai
-57: 11:23 12:26/12:31 12:35/13:21 15:14/15:24 16:14/16:40 20:45/21:00 21:35
+T Berlynas – Vilnius|p. 7
+@ Berlynas;Poznanė;Černiachovskas;Eitkūnai;Virbalis;Vilkaviškis;Pilviškiai;Kazlų Rūda;Mauručiai;Kaunas;Pravieniškės;Kaišiadorys;Žasliai;Vievis;Lentvaris;Vilnius
+1005: - - 23:18 0:30/0:35 0:39/1:25 - - - - 3:29/3:39 - 4:33/4:35 - - - 6:10
+335: - - 22:48 0:15/1:30 1:35/3:45 4:19 4:49 5:21 5:51 6:25/6:40 7:15 7:41/7:51 8:08 8:36 9:17/9:19 9:50
+1009: - - 6:48 7:50/7:55 7:59/8:35 - - - - 10:39/10:49 - 11:43/11:45 - - - 13:20
+301: - - 6:05 7:26/8:35 8:40/9:20 9:54 10:24 10:56 11:26 12:00/12:15 12:50 13:16/13:26 13:43 14:11 14:52/14:54 15:25
+D51: 22:25 2:59 10:49/10:59 12:02/12:07 12:11/13:00 - - - - 14:53/15:03 - 15:53/15:55 - - - 17:27
+543: - - 15:27 16:59/17:04 17:09/18:10 18:44 19:14 19:46 20:16 20:50/21:05 21:40 22:06/22:16 22:33 23:01 23:42/23:44 0:15
+T Berlynas – Šiauliai|p. 7
+@ Berlynas;Poznanė;Černiachovskas;Eitkūnai;Virbalis;Kaunas;Kaišiadorys;Radviliškis;Šiauliai
+57: 22:35 3:15 11:17/11:23 12:26/12:31 12:35/13:21 15:14/15:24 16:14/16:40 20:45/21:00 21:35
 T Černiachovskas – Kaunas – Radviliškis – Obeliai|p. 7
 @ Černiachovskas;Eitkūnai;Virbalis;Kaunas;Kaišiadorys;Radviliškis;Obeliai
 1029: 12:38 13:41/13:46 13:50/14:40 16:44/16:54 17:48/18:11 22:26/23:09 4:49
@@ -22,17 +22,17 @@ T Radviliškis – Šiauliai|p. 7
 @ Radviliškis;Šiauliai
 –: 20:17 21:13
 –: 8:57 9:53
-T Vilnius – Kaunas – Eitkūnai – Černiachovskas|p. 7
-@ Vilnius;Lentvaris;Vievis;Žasliai;Kaišiadorys;Pravieniškės;Kaunas;Mauručiai;Kazlų Rūda;Pilviškiai;Vilkaviškis;Virbalis;Eitkūnai;Černiachovskas
+T Vilnius – Berlynas|p. 7
+@ Vilnius;Lentvaris;Vievis;Žasliai;Kaišiadorys;Pravieniškės;Kaunas;Mauručiai;Kazlų Rūda;Pilviškiai;Vilkaviškis;Virbalis;Eitkūnai;Černiachovskas;Poznanė;Berlynas
 320: 8:27 8:58/9:00 9:40 10:09 10:25/10:50 11:18 11:51/12:06 12:45 13:15 13:56 14:17 14:51/15:31 15:36/15:57 17:27
 1052: 9:08 - - - 10:38/10:40 - 11:27/11:37 - - - - 13:42/14:32 14:36/15:12 16:14
-D52: 10:46 - - - 12:10/12:12 - 12:57/13:07 - - - - 15:06/15:46 15:50/16:36 17:38
+D52: 10:46 - - - 12:10/12:12 - 12:57/13:07 - - - - 15:06/15:46 15:50/16:36 17:38/17:48 1:36 6:07
 302: 13:46 14:17/14:19 14:59 15:28 15:44/15:59 16:27 17:00/17:15 17:54 18:24 19:05 19:26 20:00/21:08 21:13/21:29 23:16
 1024: 19:46 - - - 21:16/21:18 - 22:05/22:15 - - - - 0:20/1:00 1:04/1:49 2:51
 304: 22:01 22:32/22:34 23:14 23:43 23:59/0:09 0:37 1:10/1:25 2:04 2:34 3:15 3:36 4:10/5:10 5:15/5:39 7:02
-T Šiauliai – Radviliškis – Kaunas – Černiachovskas|p. 7
-@ Šiauliai;Radviliškis;Kaišiadorys;Kaunas;Virbalis;Eitkūnai;Černiachovskas
-58: 8:04 8:38/8:53 12:46/13:06 13:51/14:01 16:00/16:40 16:44/17:28 18:30
+T Šiauliai – Berlynas|p. 7
+@ Šiauliai;Radviliškis;Kaišiadorys;Kaunas;Virbalis;Eitkūnai;Černiachovskas;Poznanė;Berlynas
+58: 8:04 8:38/8:53 12:46/13:06 13:51/14:01 16:00/16:40 16:44/17:28 18:30/18:50 2:33 7:07
 T Obeliai – Radviliškis – Kaunas – Černiachovskas|p. 7
 @ Obeliai;Radviliškis;Kaišiadorys;Kaunas;Virbalis;Eitkūnai;Černiachovskas
 1008: 18:38 0:21/0:43 4:45/5:18 6:05/6:15 8:20/9:00 9:04/9:55 11:02
@@ -49,19 +49,43 @@ T Šiauliai – Radviliškis|p. 7
 T Berlynas – Karaliaučius – Černiachovskas|p. 7
 @ Berlynas;Karaliaučius;Černiachovskas
 –: 23:03 8:37/8:47 10:15
-T Berlynas – Poznanė – Černiachovskas|p. 7
-@ Berlynas;Poznanė;Černiachovskas
-–: 22:25 2:59 10:49
-–: 22:35 3:15 11:17
-T Černiachovskas – Poznanė – Berlynas|p. 7
-@ Černiachovskas;Poznanė;Berlynas
-–: 17:48 1:36 6:07
-–: 18:50 2:33 7:07
 T Černiachovskas – Karaliaučius – Berlynas|p. 7
 @ Černiachovskas;Karaliaučius;Berlynas
 –: 7:30 8:57/9:06 19:03
 –: 11:37 13:04/13:15 23:58
 –: 18:38 20:06/20:17 5:45
+T Berlynas – Černiachovskas|p. 7
+@ Berlynas;Poznanė;Černiachovskas
+–: 9:08 14:05 21:25
+–: 0:26 4:55 12:28
+T Berlynas – Černiachovskas|p. 7
+@ Berlynas;Černiachovskas
+–: 23:24 13:49
+T Berlynas – Černiachovskas|p. 7
+@ Berlynas;Karaliaučius;Černiachovskas
+–: 9:56 21:41/21:49 23:16
+–: 9:29 19:42/19:53 21:20
+–: 18:31 4:31/4:41 6:09
+–: 19:17 12:49/13:09 15:09
+–: 12:22 3:40/4:00 5:55
+T Karaliaučius – Černiachovskas|p. 7
+@ Karaliaučius;Černiachovskas
+–: 20:30 22:38
+T Černiachovskas – Berlynas|p. 7
+@ Černiachovskas;Poznanė;Berlynas
+–: 2:59 10:19 14:59
+–: 16:24 0:29 4:55
+T Černiachovskas – Berlynas|p. 7
+@ Černiachovskas;Berlynas
+–: 4:14 19:03
+–: 7:34 19:38
+T Černiachovskas – Karaliaučius|p. 7
+@ Černiachovskas;Karaliaučius
+–: 19:13 21:13
+T Černiachovskas – Berlynas|p. 7
+@ Černiachovskas;Karaliaučius;Berlynas
+–: 23:33 1:29/1:51 17:59
+–: 8:33 10:34/11:48 5:08
 S <a href="https://kpbc.umk.pl/Content/261550/">„Wilnaer Zeitung“ Nr. 99, 1916-04-29: vokiečių karinių geležinkelių tvarkaraštis nuo 1916-05-01|Wilnaer Zeitung No. 99, 29 April 1916: German military railways, from 1 May 1916</a>
 T Vilnius – Gardinas – Varšuva|p. 4
 @ Vilnius;Lentvaris;Rūdiškės;Valkininkai;Varėna;Marcinkonys;Porečjė;Gardinas;Balstogė;Varšuva
@@ -99,3 +123,47 @@ T Gardinas – Augustavas – Suvalkai|p. 6
 @ Gardinas;Augustavas;Suvalkai
 521: 23:05 1:19/1:32 2:22
 523: 15:13 18:25 19:25
+S <a href="https://commons.wikimedia.org/wiki/File:Schaulen_Fahrplan_1916.jpg">Plakatas „Fahrplan vom 10. Juli 1916“, 8-oji karinių geležinkelių direkcija (Šiauliai), spausdino J. Reylaender &amp; Sohn, Tilžė|Poster “Fahrplan vom 10. Juli 1916”, Military Railway Directorate 8, Schaulen, printed by J. Reylaender &amp; Sohn, Tilsit</a>
+T Berlynas – Klaipėda – Priekulė (Latvija)|
+@ Berlynas;Poznanė;Černiachovskas;Sovietskas;Klaipėda;Priekulė (Latvija)
+3003: 0:26 4:55 12:28/12:41 13:47 15:37/16:40 20:51
+T Priekulė (Latvija) – Klaipėda – Berlynas|
+@ Priekulė (Latvija);Klaipėda;Sovietskas;Černiachovskas;Karaliaučius;Berlynas
+3004: 4:55 9:55/10:53 13:14 14:24/15:37 17:03 4:26
+T Klaipėda – Priekulė (Latvija)|
+@ Klaipėda;Priekulė (Latvija)
+–: 20:40 2:11
+–: 3:20 8:51
+T Priekulė (Latvija) – Klaipėda|
+@ Priekulė (Latvija);Klaipėda
+–: 8:53 14:38
+–: 12:53 18:38
+–: 20:13 1:58
+T Černiachovskas – Klaipėda|
+@ Černiachovskas;Sovietskas;Klaipėda
+–: 15:24 16:58 19:30
+–: 22:01 23:39 2:07
+T Klaipėda – Černiachovskas|
+@ Klaipėda;Sovietskas;Černiachovskas
+–: 3:08 5:37 7:13
+–: 14:55 16:36 17:38
+–: 19:07 21:32 23:03
+T Liepoja – Priekulė (Latvija)|
+@ Liepoja;Grobiņa;Gavieze;Priekulė (Latvija)
+110: 10:14 10:33 ? 12:21
+T Priekulė (Latvija) – Liepoja|
+@ Priekulė (Latvija);Gavieze;Grobiņa;Liepoja
+382: 4:23 5:18 5:53 6:11
+T Radviliškis – Šiauliai|
+@ Radviliškis;Šiauliai
+392: 7:00 7:32
+T Mažeikiai – Radviliškis|
+@ Mažeikiai;Šiauliai;Radviliškis
+D Mažeikiai;Šiauliai|Šiauliai;Radviliškis
+387: 0:18 5:28/5:36 6:21
+389: 12:18 17:28/17:36 18:21
+T Radviliškis – Mažeikiai|
+@ Radviliškis;Šiauliai;Mažeikiai
+D Mažeikiai;Šiauliai|Šiauliai;Radviliškis
+388: 8:17 9:13/9:33 14:15
+390: 20:57 21:53/22:13 2:55

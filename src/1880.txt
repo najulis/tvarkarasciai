@@ -36,7 +36,7 @@ T Liepoja – Mažeikiai|p. 287
 –: 14:13 18:58
 T Romnai – Šiauliai – Liepoja|p. 287
 @ Romnai;Bachmačas;Snovskas;Gomelis;Minskas;Naujoji Vilnia;Vilnius;Kaišiadorys;Radviliškis;Mažeikiai;Liepoja
-–: 1:38 4:10/6:55 – 13:33 23:32/0:29 7:57 8:12/9:10 11:06/11:56 16:23 19:29/19:54 22:48
+–: 1:38 4:10/6:55 – 13:33 23:32/0:29 7:57 8:12/9:30 11:06/11:56 16:23 19:29/19:54 22:48
 T Mažeikiai – Liepoja|p. 287
 @ Mažeikiai;Liepoja
 –: 1:43 6:23
@@ -54,3 +54,24 @@ T Mažeikiai – Ryga|p. 287
 @ Mažeikiai;Ryga
 –: 4:40 9:30
 –: 20:21 0:43
+T Eitkūnai – Berlynas|p. 287
+@ Eitkūnai;Karaliaučius;Berlynas
+O Eitkūnai=31;Karaliaučius=39;Berlynas=68
+–: 21:00 0:43 18:00
+–: 14:22 17:20 6:10
+T Berlynas – Eitkūnai|p. 287
+@ Berlynas;Karaliaučius;Eitkūnai
+O Eitkūnai=31;Karaliaučius=39;Berlynas=68
+–: 23:15 12:35 15:58
+–: 6:40 1:56 6:09
+T Ryga – Daugpilis|p. 287
+@ Ryga;Daugpilis
+O Ryga=25;Daugpilis=15
+–: 7:35 14:05
+–: 11:15 17:45
+–: 19:25 1:25
+T Daugpilis – Ryga|p. 287
+@ Daugpilis;Ryga
+O Ryga=25;Daugpilis=15
+–: 5:55 11:55
+–: 16:35 22:55

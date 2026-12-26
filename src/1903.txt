@@ -18,3 +18,7 @@ T Daugpilis – Ryga|p. 4
 –: 5:00 11:00
 –: 8:55 14:00
 –: 15:45 21:20
+T Ryga – Jelgava|p. 4
+@ Ryga;Jelgava
+–: 11:45 ?
+–*: 20:50 ?

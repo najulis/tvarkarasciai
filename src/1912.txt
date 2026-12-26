@@ -129,6 +129,38 @@ T Liepoja – Šiauliai – Romnai|p. 88, 89, 90
 T Liepoja – Šiauliai – Lentvaris|p. 88
 @ Liepoja;Gavieze;Priekulė (Latvija);Vaiņode;Lūšė;Mažeikiai;Viekšniai;Dabikinė;Papilė;Kuršėnai;Amaliai (Šiauliai);Šiauliai;Šilėnai;Radviliškis;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Žeimiai;Jonava;Gaižiūnai;Kaišiadorys;Žasliai;Vievis;Lentvaris
 8: 17:05 17:33 18:15 18:48 19:07 20:13 20:32 20:53 21:10 21:39 21:54 22:22 22:36 23:02 23:38 23:59 0:17 0:39 1:10 1:28 1:42 3:37 3:54 4:19 4:51
+T Eitkūnai – Berlynas|p. 72, 73, 76
+@ Eitkūnai;Berlynas
+O Eitkūnai=0;Berlynas=61
+–: 21:35 5:59
+–: 17:30 6:06
+–: 16:20 6:06
+–*: 11:25 22:53
+–: 10:40 19:27
+T Berlynas – Eitkūnai|p. 72, 73, 76
+@ Berlynas;Eitkūnai
+O Eitkūnai=0;Berlynas=61
+–: 8:17 19:38
+–: 20:08 13:08
+–*: 7:32 19:01
+–: 23:41 13:08
+–: 12:24 7:52
+T Gardinas – Augustavas – Suvalkai|p. 75
+@ Gardinas;Augustavas;Suvalkai
+43: 8:35 11:34/11:39 12:44
+47 15: 18:45 22:08/22:18 23:25
+T Suvalkai – Augustavas – Gardinas|p. 75
+@ Suvalkai;Augustavas;Gardinas
+44: 19:00 20:02/20:07 23:20
+48 15: 8:10 9:12/9:26 12:55
+T Baranovičiai – Balstogė|p. 72, 73, 92
+@ Baranovičiai;Balstogė
+–: 5:16 12:29
+–: 17:44 1:44
+T Balstogė – Baranovičiai|p. 72, 73, 92
+@ Balstogė;Baranovičiai
+–: 5:50 14:22
+–: 18:26 1:54
 S <a href="https://periodika.lv/viewerOpener?id=32818577&isArticle=true">„Rigasche Rundschau“, 1912 m. vasario 22 ir 23 d.: vasaros traukiniai ir tiesioginiai vagonai nuo balandžio 18 d.; Sankt Peterburgo laikas, Berlyne Vidurio Europos; prie Jelgavos nurodytas išvykimas; kitų tarpinių laikų laikraštyje nėra|Rigasche Rundschau, 22–23 February 1912: summer trains from 18 April; St Petersburg time, Berlin in Central European Time; Jelgava shows departure only</a>
 T Ryga – Daugpilis – Berlynas|p. 6
 @ Ryga;Daugpilis;Vilnius;Kaunas;Virbalis;Berlynas
@@ -160,3 +192,11 @@ T Liepoja – Mažeikiai – Ryga|p. 6
 @ Liepoja;Mažeikiai;Jelgava;Ryga
 6: 11:20 – 17:19 18:23
 4: 23:50 – 7:19 8:24
+T Ryga – Maskva|p. 6
+@ Ryga;Maskva
+–: 19:10 18:10
+–: 23:15 +9:00
+T Maskva – Ryga|p. 6
+@ Maskva;Ryga
+–: 9:30 8:40
+–: 22:10 +7:00

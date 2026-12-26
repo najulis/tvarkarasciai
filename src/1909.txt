@@ -150,6 +150,30 @@ T Vilnius – Romnai|p. 85, 86
 T Liepoja – Šiauliai – Lentvaris|p. 84
 @ Liepoja;Gavieze;Priekulė (Latvija);Vaiņode;Lūšė;Mažeikiai;Viekšniai;Dabikinė;Papilė;Kuršėnai;Amaliai (Šiauliai);Šiauliai;Šilėnai;Radviliškis;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Žeimiai;Jonava;Gaižiūnai;Kaišiadorys;Žasliai;Vievis;Lentvaris
 8л: 16:40 17:19 18:10 18:54 19:17 20:14 20:34 20:56 21:13 21:45 22:02 22:31 22:46 23:13 23:51 0:12 0:31 0:58 1:33 1:54 2:13 3:55 4:29 5:10 6:11
+T Eitkūnai – Berlynas|p. 68, 69, 72
+@ Eitkūnai;Berlynas
+O Eitkūnai=61;Berlynas=61
+–: 19:24 5:58
+T Berlynas – Eitkūnai|p. 68, 69, 72
+@ Berlynas;Eitkūnai
+O Eitkūnai=61;Berlynas=61
+–: 12:29 6:51
+T Gardinas – Augustavas – Suvalkai|p. 71
+@ Gardinas;Augustavas;Suvalkai
+43: 6:00 9:10/9:15 10:22
+47 15: 18:45 22:00/22:08 23:15
+T Suvalkai – Augustavas – Gardinas|p. 71
+@ Suvalkai;Augustavas;Gardinas
+44: 19:05 20:07/20:13 23:30
+48 15: 8:10 9:12/9:26 12:45
+T Balstogė – Baranovičiai|p. 88
+@ Balstogė;Baranovičiai
+–: 6:04 14:52
+–: 19:20 2:42
+T Baranovičiai – Balstogė|p. 88
+@ Baranovičiai;Balstogė
+–: 4:53 12:17
+–: 17:34 2:16
 S <a href="https://periodika.lv/viewerOpener?id=32707517&isArticle=true">„Rigasche Rundschau“, 1909 m. balandžio 18 d.: tiesioginis miegamasis vagonas Ryga–Virbalis nuo gegužės 1 d.; tarpiniai laikai iš tų pačių traukinių 5 ir 6 1909 m. vasaros knygelėje; Sankt Peterburgo laikas, Eitkūnuose ir Berlyne Vidurio Europos|Rigasche Rundschau, 18 April 1909: through sleeping car Riga–Virbalis from 1 May; intermediate times from the same trains 5 and 6 in the 1909 summer book; St Petersburg time, Eydtkuhnen and Berlin in Central European Time</a>
 T Ryga – Daugpilis – Kaunas – Berlynas|p. 9
 @ Ryga;Daugpilis;Švenčionėliai;Naujoji Vilnia;Vilnius;Kaišiadorys;Kaunas;Virbalis;Eitkūnai;Berlynas

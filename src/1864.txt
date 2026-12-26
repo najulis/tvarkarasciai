@@ -7,8 +7,8 @@ T Sankt Peterburgas – Vilnius – Varšuva|p. 6, 8
 @ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Kalkūnai;Turmantas;Dūkštas;Ignalina;Švenčionėliai;Pabradė;Vilnius;Lentvaris;Rūdiškės;Valkininkai;Varėna;Marcinkonys;Porečjė;Gardinas;Balstogė;Varšuva
 3: 11:00 17:55/18:25 22:40/22:43 0:47/1:12 1:30/1:32 1:58/2:00 2:30/2:35 3:07/3:09 3:42/3:47 4:22/4:23 5:33/6:20 6:48/6:51 7:22/7:24 7:54/7:56 8:27/8:32 9:05/9:07 9:48/10:08 10:58/11:08 13:29/13:34 18:47
 T Virbalis – Kaunas – Sankt Peterburgas|p. 7
-@ Virbalis;Vilkaviškis;Kazlų Rūda;Mauručiai;Kaunas;Pravieniškės;Žasliai;Vievis;Lentvaris;Vilnius;Bezdonys;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Turmantas;Kalkūnai;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
-4: 19:30 19:53/19:55 20:40/20:42 21:07/21:09 21:35/21:45 22:12/22:14 22:49/22:55 23:17/23:19 23:51/23:54 0:20/0:40 1:15/1:17 1:52/1:54 2:29/2:35 3:08/3:10 3:42/3:47 4:18/4:20 4:46/4:48 5:05/5:25 7:34/7:37 12:00/12:25 19:40
+@ Virbalis;Vilkaviškis;Pilviškiai;Kazlų Rūda;Mauručiai;Kaunas;Pravieniškės;Žasliai;Vievis;Lentvaris;Vilnius;Bezdonys;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Turmantas;Kalkūnai;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+4: 19:30 19:53/19:55 20:13/20:14 20:40/20:42 21:07/21:09 21:35/21:45 22:12/22:14 22:49/22:55 23:17/23:19 23:51/23:54 0:20/0:40 1:15/1:17 1:52/1:54 2:29/2:35 3:08/3:10 3:42/3:47 4:18/4:20 4:46/4:48 5:05/5:25 7:34/7:37 12:00/12:25 19:40
 T Varšuva – Vilnius – Sankt Peterburgas|p. 9, 7
 @ Varšuva;Balstogė;Gardinas;Porečjė;Marcinkonys;Varėna;Valkininkai;Rūdiškės;Lentvaris;Vilnius;Bezdonys;Pabradė;Švenčionėliai;Ignalina;Dūkštas;Turmantas;Kalkūnai;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
 4: 9:07 14:52/15:02 17:30/17:40 18:30/19:00 19:43/19:46 20:22/20:30 21:05/21:08 21:40/21:43 22:16/22:20 22:50/0:40 1:15/1:17 1:52/1:54 2:29/2:35 3:08/3:10 3:42/3:47 4:18/4:20 4:46/4:48 5:05/5:25 7:34/7:37 12:00/12:25 19:40
