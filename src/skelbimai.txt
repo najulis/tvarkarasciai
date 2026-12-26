@@ -287,6 +287,12 @@ S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1951-Nr100|„Lietuvos g
 S https://www.epaveldas.lt/preview?id=C1B0004120390-1951-Nr106|„Tiesa“, 1951 m. Nr. 106, vasaros tvarkaraščio naujienos; laikai nenurodyti|Tiesa, 1951 No. 106|n1951j
 –: Vilnius -/-; Varėna -/-
 –: Varėna -/-; Vilnius -/-
+S https://www.epaveldas.lt/preview?id=C1B0004120390-1951-Nr34|„Tiesa“, 1951 m. Nr. 34, vasaris: atnaujinti dizeliniai traukiniai, po du kasdien į abi puses; atvykimas į Kauną pagal nurodytą 1 val. 41 min. trukmę|Tiesa, 1951 No. 34|n1951k
+–: Vilnius -/8:00; Kaunas 9:41/-
+–: Vilnius -/18:10; Kaunas 19:51/-
+–: Kaunas -/-; Vilnius -/-
+–: Kaunas -/-; Vilnius -/-
+–: Ryga -/-; Vilnius -/-
 Y 1952
 S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1952-Nr14|„Lietuvos geležinkelietis“, 1952 m. Nr. 14, sausis|Lietuvos geležinkelietis, 1952 No. 14, January|n1952a
 –: Panevėžys -/-; Švenčionėliai 22:33/-
@@ -354,6 +360,11 @@ S https://periodika.lv/viewerOpener?id=69133744&isArticle=true|„Zemgales Komun
 S https://periodika.lv/viewerOpener?id=35321102&isArticle=true|„Komunists“ (Liepoja), 1954 m. gruodžio 15 d., žiemos tvarkaraštis; tik Liepojos laikai|„Komunists“ (Liepoja), 1954 m. gruodžio 15 d., žiemos tvarkaraštis; tik Liepojos laikai|n1954b
 –: Liepoja -/19:50; Karaliaučius -/-
 –: Karaliaučius -/-; Liepoja 11:47/-
+S https://periodika.lv/viewerOpener?id=69113356&isArticle=true|„Zemgales Komunists“ (Jelgava), 1954 m. birželio 18 d., vasaros tvarkaraštis: naujas traukinys, iš Rygos nelyginėmis, į Rygą lyginėmis dienomis; tik Jelgavos laikai, stotys Lietuvoje neišvardytos|Zemgales Komunists (Jelgava), 18 June 1954|n1954c
+–*: Ryga -/-; Jelgava -/12:28; Šiauliai -/-; Vilnius -/-; Gomelis -/-
+–*: Gomelis -/-; Vilnius -/-; Šiauliai -/-; Jelgava 19:44/19:49; Ryga -/-
+S https://www.epaveldas.lt/preview?id=C1B0004120390-1954-Nr240|„Tiesa“, 1954 m. Nr. 240, spalis, skaitytojo laiškas apie naktinį traukinį|Tiesa, 1954 No. 240|n1954d
+–: Vilnius -/2:30; Paneriai -/-
 Y 1955
 S https://periodika.lv/viewerOpener?id=69476849&isArticle=true|„Zemgales Komunists“ (Jelgava), 1955 m. gegužės 29 d., vasaros tvarkaraštis; tik Jelgavos laikai|„Zemgales Komunists“ (Jelgava), 1955 m. gegužės 29 d., vasaros tvarkaraštis; tik Jelgavos laikai|n1955
 –: Joniškis -/-; Jelgava 7:02/7:07; Ryga -/-
@@ -377,6 +388,10 @@ S https://www.epaveldas.lt/preview?id=C1B0004270340-1956-Nr180|„Laikas“ (Bue
 –: Mažeikiai -/-; Kaunas -/-
 –: Vilnius -/-; Kaunas -/-; Ryga -/-
 –: Ryga -/-; Kaunas -/-; Vilnius -/-
+S https://periodika.lv/viewerOpener?id=62259439&isArticle=true|„Padomju Jaunatne“ (Ryga), 1956 m. gegužės 10 d., vasara nuo gegužės 16 d.: į Karaliaučių kasdien, į Gomelį ir Lvivą kas antrą dieną; laikai nenurodyti|Padomju Jaunatne, 10 May 1956|n1956f
+–: Ryga -/-; Karaliaučius -/-
+–*: Ryga -/-; Gomelis -/-
+–*: Ryga -/-; Lvivas -/-
 Y 1957
 S https://periodika.lv/viewerOpener?id=70249121&isArticle=true|„Zemgales Komunists“ (Jelgava), 1957 m. gegužės 18 d., vasaros tvarkaraštis; tik Jelgavos laikai|„Zemgales Komunists“ (Jelgava), 1957 m. gegužės 18 d., vasaros tvarkaraštis; tik Jelgavos laikai|n1957
 –*: Ryga -/-; Jelgava -/0:39; Mažeikiai -/-; Liepoja -/-
@@ -411,6 +426,13 @@ S https://periodika.lv/viewerOpener?id=71654861&isArticle=true|„Zemgales Komun
 S https://periodika.lv/viewerOpener?id=72081798&isArticle=true|„Zemgales Komunists“ (Jelgava), 1960 m. gruodžio 21 d., žiemos tvarkaraštis; tik Jelgavos laikai|„Zemgales Komunists“ (Jelgava), 1960 m. gruodžio 21 d., žiemos tvarkaraštis; tik Jelgavos laikai|n1960
 –: Ryga -/-; Jelgava -/21:32; Mažeikiai -/-
 –: Mažeikiai -/-; Jelgava 7:25/7:30; Ryga -/-
+S https://periodika.lv/viewerOpener?id=76077788&isArticle=true|„Sociālistiskais Ceļš“ (Krāslava), 1960 m. birželio 7 d., vasara nuo gegužės 29 d.: lyginėmis dienomis; laikai nenurodyti|Sociālistiskais Ceļš (Krāslava), 7 June 1960|n1960b
+–*: Maskva -/-; Daugpilis -/-; Karaliaučius -/-
+–*: Karaliaučius -/-; Daugpilis -/-; Maskva -/-
+Y 1961
+S https://www.epaveldas.lt/preview?id=LIBIS000000638840-1961-64|Skuodo rajono laikraštis, 1961 m. Nr. 64: naujas dieninis traukinys, išskyrus sekmadienius|Skuodas newspaper, 1961 No. 64|n1961s
+–*: Klaipėda -/10:12; Skuodas -/-
+–*: Skuodas -/11:58; Klaipėda -/-
 Y 1962
 S http://rr.aroundspb.ru/1962_1967_Mezhdunarodnoe_raspisanie_SSSR.pdf|SSRS tarptautinių traukinių tvarkaraštis nuo 1962-09-30 iki 1963-05-25, p. 23; laikai Maskvos, Kuźnicoje Lenkijos|USSR international timetable, 30 September 1962 to 25 May 1963, p. 23; Moscow time, Polish time at Kuźnica|n1962z
 79: Sankt Peterburgas -/11:52; Pskovas 16:53/17:03; Rėzeknė 20:28/20:40; Daugpilis 22:39/22:50; Vilnius 2:14/-
@@ -434,6 +456,16 @@ S https://www.epaveldas.lt/preview?id=LIBIS000000676568-1968-Nr60|„Vienybė“
 –: Vilnius -/17:22; Mažeikiai -/-
 –: Mažeikiai -/-; Kaunas 11:09/-
 –: Kaunas -/18:25; Papilė 23:37/-; Akmenė 23:48/-; Viekšniai 0:04/-; Mažeikiai -/-
+Y 1969
+S https://www.epaveldas.lt/preview?id=C1870000129400-1969-Nr61|Skuodo rajono laikraštis, 1969 m. Nr. 61: naujas dizelinis traukinys, kasdien; nurodyti tik Skuodo laikai|Skuodas newspaper, 1969 No. 61|n1969s
+–: Klaipėda -/-; Skuodas 9:48/-
+–: Skuodas -/13:26; Klaipėda -/-
+–: Klaipėda -/-; Skuodas 21:49/-
+–: Skuodas -/21:55; Klaipėda -/-
+S https://www.epaveldas.lt/preview?id=LIBIS000000676568-1969-Nr121|Akmenės rajono laikraštis, 1969 m. Nr. 121: nuo spalio 6 d. traukinys Kaunas–Mažeikiai nebekursuoja, vietoj jo persėdama Šiauliuose ir Jonavoje|Akmenė newspaper, 1969 No. 121|n1969t
+–: Šiauliai -/7:16; Kaunas 10:59/-
+–: Kaunas -/17:55; Jonava -/-
+–: Vilnius -/-; Jonava -/19:13; Mažeikiai -/-
 Y 1970
 S https://periodika.lv/viewerOpener?id=32364996&isArticle=true|„Darba Uzvara“ (Jelgava), 1970 m. gegužės 30 d., vasaros tvarkaraštis: du nauji papildomi traukiniai; tik Jelgavos laikai|„Darba Uzvara“ (Jelgava), 1970 m. gegužės 30 d., vasaros tvarkaraštis: du nauji papildomi traukiniai; tik Jelgavos laikai|n1970
 –: Ryga -/-; Jelgava -/8:29; Šiauliai -/-
@@ -442,14 +474,18 @@ S https://periodika.lv/viewerOpener?id=32364996&isArticle=true|„Darba Uzvara�
 –: Klaipėda -/-; Mažeikiai -/-; Jelgava 10:53/-; Ryga -/-
 Y 1971
 S https://www.epaveldas.lt/preview?id=C150000481257-1971-Nr.65|„Komunizmo švyturys“ (Telšiai), 1971 m. Nr. 65, vasara nuo gegužės 30 d.|Komunizmo švyturys (Telšiai), 1971 No. 65, summer from 30 May|n1971
-267: Radviliškis -/-; Telšiai 19:10/19:16; Klaipėda -/-
 268: Klaipėda -/-; Telšiai 8:53/8:58; Radviliškis -/-
 102: Karaliaučius -/-; Telšiai -/21:06; Maskva -/-
 144*: Karaliaučius -/-; Telšiai 13:11/13:24; Maskva -/-
 143*: Maskva -/-; Telšiai 22:07/22:21; Karaliaučius -/-
 –: Radviliškis -/-; Mažeikiai -/-
-–: Klaipėda -/-; Skuodas -/-
 –: Klaipėda -/-; Šilutė -/-
+S https://www.epaveldas.lt/preview?id=C1870000129400-1971-Nr63|Skuodo rajono laikraštis, 1971 m. Nr. 63, vasara nuo gegužės 30 d.; Telšių laikai iš „Komunizmo švyturio“ Nr. 65|Skuodas newspaper, 1971 No. 63, summer from 30 May|n1971s
+267: Radviliškis -/17:27; Telšiai 19:10/19:16; Kretinga 20:33/-; Klaipėda -/-
+–: Klaipėda -/-; Kretinga -/-; Skuodas 9:51/-
+–: Skuodas -/13:20; Kretinga -/-; Klaipėda -/-
+–: Klaipėda -/-; Kretinga -/-; Skuodas 22:06/-
+–: Skuodas -/22:10; Kretinga -/-; Klaipėda -/-
 Y 1972
 S https://periodika.lv/viewerOpener?id=65801832&isArticle=true|„Znamja Truda“ (Rėzeknė), 1972 m. gegužės 27 d., vasaros tvarkaraštis; tik Rėzeknės ir galinių stočių laikai|„Znamja Truda“ (Rėzeknė), 1972 m. gegužės 27 d., vasaros tvarkaraštis; tik Rėzeknės ir galinių stočių laikai|n1972
 79*: Sankt Peterburgas -/13:10; Rėzeknė 22:12/22:30; Vilnius -/-; Kaunas -/-; Karaliaučius 10:23/-

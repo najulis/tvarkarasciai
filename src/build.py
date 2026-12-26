@@ -32,7 +32,7 @@ OFF['1920']={'Eitkūnai':60}
 OFF['1905']={k:61 for k in ('Eitkūnai','Berlynas','Viena')}
 for _y in ('1912','1913'): OFF[_y]={**OFF.get(_y,{}),'Berlynas':61}
 OFF['1914']={'Eitkūnai':0,'Berlynas':61}
-OFF['1957']=OFF['1958']=OFF['1960']={'Varšuva':60,'Balstogė':60,'Kuźnica':60,'Poznanė':60,'Berlynas':120}
+OFF['1957']=OFF['1958']=OFF['1959']=OFF['1960']={'Varšuva':60,'Balstogė':60,'Kuźnica':60,'Poznanė':60,'Berlynas':120}
 OFF['1987']=OFF['1988']=OFF['1986']={**OFF['1985'],'Sokulka':120,**{s:120 for s in('Budapeštas','Debrecenas','Praha','Olomoucas','Košicė')},'Bukareštas':60,'Sofija':60}
 OFF['1984']=OFF['1983']=OFF['1986']
 OFF['1990']={**{s:-60 for s in 'Maskva,Smolenskas,Minskas,Maladečina,Gudagojis,Sankt Peterburgas,Pskovas,Gardinas,Baranovičiai,Luninecas,Sarny,Lvivas,Černivcai,Kyjivas,Lyda,Vitebskas,Polockas,Truskavecas,Benekainys,Bastūnai,Gūdai,Odesa,Chersonas,Gomelis,Charkivas,Krasnodaras,Sočis,Adleris,Simferopolis,Zaporižia,Novorosijskas,Tula,Penza,Samara,Ufa,Čeliabinskas,Saratovas,Suchiničiai,Tambovas,Postavai'.split(',')},**{s:60 for s in 'Varšuva,Balstogė,Poznanė,Berlynas'.split(',')}}
