@@ -150,3 +150,10 @@ T Vilnius – Romnai|p. 85, 86
 T Liepoja – Šiauliai – Lentvaris|p. 84
 @ Liepoja;Gavieze;Priekulė (Latvija);Vaiņode;Lūšė;Mažeikiai;Viekšniai;Dabikinė;Papilė;Kuršėnai;Amaliai (Šiauliai);Šiauliai;Šilėnai;Radviliškis;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Žeimiai;Jonava;Gaižiūnai;Kaišiadorys;Žasliai;Vievis;Lentvaris
 8л: 16:40 17:19 18:10 18:54 19:17 20:14 20:34 20:56 21:13 21:45 22:02 22:31 22:46 23:13 23:51 0:12 0:31 0:58 1:33 1:54 2:13 3:55 4:29 5:10 6:11
+S <a href="https://periodika.lv/viewerOpener?id=32707517&isArticle=true">„Rigasche Rundschau“, 1909 m. balandžio 18 d.: tiesioginis miegamasis vagonas Ryga–Virbalis nuo gegužės 1 d.; tarpiniai laikai iš tų pačių traukinių 5 ir 6 1909 m. vasaros knygelėje; Sankt Peterburgo laikas, Eitkūnuose ir Berlyne Vidurio Europos|Rigasche Rundschau, 18 April 1909: through sleeping car Riga–Virbalis from 1 May; intermediate times from the same trains 5 and 6 in the 1909 summer book; St Petersburg time, Eydtkuhnen and Berlin in Central European Time</a>
+T Ryga – Daugpilis – Kaunas – Berlynas|p. 9
+@ Ryga;Daugpilis;Švenčionėliai;Naujoji Vilnia;Vilnius;Kaišiadorys;Kaunas;Virbalis;Eitkūnai;Berlynas
+2/5: 16:00 21:50/22:24 0:17 1:35 1:48/2:06 3:22 4:07 5:39/6:24 5:28 19:15
+T Berlynas – Kaunas – Daugpilis – Ryga|p. 9
+@ Berlynas;Eitkūnai;Virbalis;Kaunas;Kaišiadorys;Vilnius;Naujoji Vilnia;Švenčionėliai;Kalkūnai;Daugpilis;Ryga
+6/1: 9:15 22:24 23:30/1:00 2:38 3:26 4:38/4:56 5:13 6:33 8:05 8:14/8:30 14:25

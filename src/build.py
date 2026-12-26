@@ -30,6 +30,8 @@ OFF['1985']=OFF['1982']=OFF['1980']=OFF['1981']=OFF['1979']=OFF['1978']=OFF['197
 OFF['1963']=OFF['1962']=OFF['1964']={'Varšuva':60,'Balstogė':60,'Kuźnica':60,'Poznanė':60,'Berlynas':120}
 OFF['1920']={'Eitkūnai':60}
 OFF['1905']={k:61 for k in ('Eitkūnai','Berlynas','Viena')}
+for _y in ('1912','1913'): OFF[_y]={**OFF.get(_y,{}),'Berlynas':61}
+OFF['1914']={'Eitkūnai':0,'Berlynas':61}
 OFF['1957']=OFF['1958']=OFF['1960']={'Varšuva':60,'Balstogė':60,'Kuźnica':60,'Poznanė':60,'Berlynas':120}
 OFF['1987']=OFF['1988']=OFF['1986']={**OFF['1985'],'Sokulka':120,**{s:120 for s in('Budapeštas','Debrecenas','Praha','Olomoucas','Košicė')},'Bukareštas':60,'Sofija':60}
 OFF['1984']=OFF['1983']=OFF['1986']

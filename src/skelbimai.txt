@@ -147,6 +147,8 @@ S https://periodika.lv/viewerOpener?id=32776936&isArticle=true|„Rigasche Runds
 –: Ryga -/19:30; Daugpilis -/-; Vilnius -/-; Kaunas -/-; Eitkūnai -/-; Berlynas -/-
 5: Ryga -/21:55; Mažeikiai -/-; Liepoja -/-
 2: Mažeikiai -/-; Ryga 0:38/-
+S https://periodika.lv/viewerOpener?id=32761055&isArticle=true|„Rigasche Rundschau“, 1910 m. rugsėjo 29 d.: tiesioginis vagonas Ryga–Varšuva iki spalio 14 d., paskui miegamasis vagonas; Sankt Peterburgo laikas|Rigasche Rundschau, 29 September 1910|n1910v
+–: Ryga -/19:30; Daugpilis -/-; Vilnius -/-; Varšuva -/-
 Y 1911
 S https://periodika.lv/viewerOpener?id=85583255&isArticle=true|„Baltische Post“, 1911 m. vasario 23 d.: vasaros tvarkaraštis nuo balandžio 18 d.; Sankt Peterburgo laikas|Baltische Post, 23 February 1911|n1911
 –: Ryga -/20:00; Daugpilis -/-; Vilnius -/-; Kaunas -/-; Kybartai -/-
@@ -158,6 +160,14 @@ S https://periodika.lv/viewerOpener?id=85583255&isArticle=true|„Baltische Post
 5: Ryga -/21:35; Mažeikiai -/-; Liepoja -/-
 4: Liepoja -/-; Mažeikiai -/-; Ryga 8:35/-
 6: Liepoja -/-; Mažeikiai -/-; Ryga 18:24/-
+Y 1912
+S https://periodika.lv/viewerOpener?id=32818655&isArticle=true|„Rigasche Rundschau“, 1912 m. vasario 22 d.: vasaros tvarkaraštis nuo balandžio 18 d.; Sankt Peterburgo laikas|Rigasche Rundschau, 22 February 1912|n1912s
+6: Ryga -/20:05; Daugpilis -/-; Vilnius -/-; Kaunas -/-; Virbalis -/-
+2: Mažeikiai -/-; Jelgava -/22:34; Ryga 23:35/-
+Y 1913
+S https://periodika.lv/viewerOpener?id=52163898&isArticle=true|„Rigasche Zeitung“, 1913 m. balandžio 10 d.|Rigasche Zeitung, 10 April 1913|n1913r
+Y 1914
+S https://periodika.lv/viewerOpener?id=78994926&isArticle=true|„Baltische Post“, 1914 m. balandžio 12 d.|Baltische Post, 12 April 1914|n1914b
 Y 1919
 S https://www.epaveldas.lt/preview?id=C1B0004636275-1919-Nr51|„Nasz Kraj“ (Vilnius), 1919 m. birželio 24 d.: traukinys nuo birželio 18 d.; dėl suardyto tilto į Vilnių reikėjo persėsti Lentvaryje|Nasz Kraj, 24 June 1919|n1919v
 –: Varšuva -/15:55; Balstogė 22:15/-; Gardinas -/-; Lentvaris 7:45/-
