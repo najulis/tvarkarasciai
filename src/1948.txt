@@ -31,3 +31,10 @@ T Ryga – Vilnius|p. 4
 T Vilnius – Maskva|p. 4
 @ Vilnius;Maskva
 – *: 1:10 +9:00
+S <a href="https://www.epaveldas.lt/preview?id=LIBIS000000939667-1948-Nr68">„Lietuvos geležinkelietis“, 1948 m. Nr. 68: naujas traukinys per Porečję|Lietuvos geležinkelietis, 1948 No. 68</a>
+T Vilnius – Druskininkai|p. 3
+@ Vilnius;Porečjė;Druskininkai
+–: 22:30 ? 3:23
+T Druskininkai – Vilnius|p. 3
+@ Druskininkai;Porečjė;Vilnius
+–: 3:53 ? 8:44

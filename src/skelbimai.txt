@@ -206,6 +206,15 @@ S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1948-Nr63|„Lietuvos ge
 –: Vilnius -/10:50; Lvivas -/-
 –: Lvivas -/-; Vilnius 4:10/-
 –*: Vilnius -/23:50; Ryga -/-
+S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1948-Nr133|„Lietuvos geležinkelietis“, 1948 m. Nr. 133, ruduo: laikai nenurodyti|Lietuvos geležinkelietis, 1948 No. 133|n1948b
+–: Kaunas -/-; Mažeikiai -/-
+–: Kaunas -/-; Šeštokai -/-
+–: Kaunas -/-; Kybartai -/-
+–: Kaunas -/-; Gaižiūnai -/-
+S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1948-Nr107|„Lietuvos geležinkelietis“, 1948 m. Nr. 107, ruduo: laikai nenurodyti|Lietuvos geležinkelietis, 1948 No. 107|n1948c
+–: Vilnius -/-; Jonava -/-; Klaipėda -/-
+–: Vilnius -/-; Jonava -/-; Ryga -/-
+–: Jonava -/-; Ukmergė -/-
 Y 1950
 S https://www.epaveldas.lt/preview?id=C1B0004120390-1950-Nr284|„Tiesa“, 1950 m. Nr. 284, žiemos tvarkaraštis|Tiesa, 1950 No. 284, winter timetable|n1950
 –: Vilnius -/12:45; Kaišiadorys -/-; Kaunas -/-; Kybartai -/-; Černiachovskas -/-; Karaliaučius -/-; Sovietskas -/-; Šilutė -/-; Klaipėda -/-; Šiauliai -/-
@@ -218,15 +227,91 @@ S https://www.epaveldas.lt/preview?id=C1B0004120390-1951-Nr117|„Tiesa“, 1951
 –: Vilnius -/17:30; Kaunas -/-
 –: Vilnius -/6:50; Ryga -/-
 –: Vilnius -/10:00; Druskininkai -/-
+S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1951-Nr13|„Lietuvos geležinkelietis“, 1951 m. Nr. 13, žiemos tvarkaraštis: vietinis traukinys Kaišiadoryse stovi 9 min.|Lietuvos geležinkelietis, 1951 No. 13|n1951b
+205: Vilnius -/-; Žasliai -/20:37; Kaišiadorys -/-; Kaunas -/-
+44/45: Ryga -/-; Kaišiadorys -/20:33; Žasliai -/-; Vilnius -/-
+S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1951-Nr42|„Lietuvos geležinkelietis“, 1951 m. Nr. 42, balandis|Lietuvos geležinkelietis, 1951 No. 42|n1951c
+53/54: Vilnius -/21:30; Ryga -/-
+S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1951-Nr58|„Lietuvos geležinkelietis“, 1951 m. Nr. 58, vasaros tvarkaraščio naujienos; laikai nenurodyti|Lietuvos geležinkelietis, 1951 No. 58|n1951d
+–: Sankt Peterburgas -/-; Vilnius -/-; Karaliaučius -/-
+–: Karaliaučius -/-; Vilnius -/-; Sankt Peterburgas -/-
+–: Sankt Peterburgas -/-; Vilnius -/-; Lvivas -/-
+–: Lvivas -/-; Vilnius -/-; Sankt Peterburgas -/-
+22: Vilnius -/-; Ryga -/-; Talinas -/-
+S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1951-Nr80|„Lietuvos geležinkelietis“, 1951 m. Nr. 80, birželis|Lietuvos geležinkelietis, 1951 No. 80|n1951e
+–: Daugpilis -/-; Panevėžys 2:33/-; Klaipėda -/-
+S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1951-Nr91|„Lietuvos geležinkelietis“, 1951 m. Nr. 91, liepa: atvyko 5:52, vėluodamas 10 min., stovi 2 min.|Lietuvos geležinkelietis, 1951 No. 91|n1951f
+63: Vilnius -/-; Šateikiai 5:42/5:44; Klaipėda -/-; Karaliaučius -/-
+S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1951-Nr96|„Lietuvos geležinkelietis“, 1951 m. Nr. 96, rugpjūtis|Lietuvos geležinkelietis, 1951 No. 96|n1951g
+59/60: Radviliškis -/7:50; Černiachovskas -/-
+S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1951-Nr100|„Lietuvos geležinkelietis“, 1951 m. Nr. 100, rugpjūtis: 64 traukinio laikas nuo vasaros tvarkaraščio pradžios, vėliau pakeistas|Lietuvos geležinkelietis, 1951 No. 100|n1951h
+64: Klaipėda -/-; Kaišiadorys 9:52/-; Vilnius -/-
+–: Vilnius -/-; Kaišiadorys -/20:20; Kaunas -/-
+S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1951-Nr100|„Lietuvos geležinkelietis“, 1951 m. Nr. 100, rugpjūtis, laiškas apie bagažą|Lietuvos geležinkelietis, 1951 No. 100|n1951i
+46: Karaliaučius -/-; Klaipėda -/-; Kretinga 2:45/-; Vilnius -/-
+S https://www.epaveldas.lt/preview?id=C1B0004120390-1951-Nr106|„Tiesa“, 1951 m. Nr. 106, vasaros tvarkaraščio naujienos; laikai nenurodyti|Tiesa, 1951 No. 106|n1951j
+–: Vilnius -/-; Varėna -/-
+–: Varėna -/-; Vilnius -/-
 Y 1952
 S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1952-Nr14|„Lietuvos geležinkelietis“, 1952 m. Nr. 14, sausis|Lietuvos geležinkelietis, 1952 No. 14, January|n1952a
 –: Panevėžys -/-; Švenčionėliai 22:33/-
 –: Švenčionėliai -/5:24; Vilnius -/-
 S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1952-Nr86|„Lietuvos geležinkelietis“, 1952 m. Nr. 86, liepa|Lietuvos geležinkelietis, 1952 No. 86, July|n1952b
 –: Vilnius -/19:30; Varėna -/-
+S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1952-Nr72|„Lietuvos geležinkelietis“, 1952 m. Nr. 72, birželis|Lietuvos geležinkelietis, 1952 No. 72|n1952c
+–: Švenčionėliai -/4:53; Panevėžys -/-
+–: Turmantas -/-; Švenčionėliai 5:12/-; Vilnius -/-
+S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1952-Nr76|„Lietuvos geležinkelietis“, 1952 m. Nr. 76, birželis: į Panevėžį atvyksta vakare|Lietuvos geležinkelietis, 1952 No. 76|n1952d
+77: Daugpilis -/-; Panevėžys -/-; Šiauliai -/-
+S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1952-Nr105|„Lietuvos geležinkelietis“, 1952 m. Nr. 105, rugpjūtis|Lietuvos geležinkelietis, 1952 No. 105|n1952e
+–: Kaunas -/4:12; Jonava 6:00/-
+–: Jonava -/6:30; Ukmergė -/-
+S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1952-Nr142|„Lietuvos geležinkelietis“, 1952 m. Nr. 142, lapkritis|Lietuvos geležinkelietis, 1952 No. 142|n1952f
+63: Vilnius -/19:50; Kaišiadorys -/-; Klaipėda -/-
+S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1952-Nr143|„Lietuvos geležinkelietis“, 1952 m. Nr. 143, lapkritis; laikai nenurodyti|Lietuvos geležinkelietis, 1952 No. 143|n1952g
+–: Ryga -/-; Kėdainiai -/-; Lvivas -/-
+S https://www.epaveldas.lt/preview?id=C1B0004120390-1952-Nr123|„Tiesa“, 1952 m. Nr. 123, vasara nuo gegužės 25 d.: į Maskvą išvyksta rytą, atvyksta apie 10 val.; kiti laikai nenurodyti|Tiesa, 1952 No. 123|n1952i
+–: Vilnius -/-; Maskva -/-
+–: Vilnius -/-; Kaunas -/-; Klaipėda -/-
+–: Klaipėda -/-; Kaunas -/-; Vilnius -/-
+–: Sankt Peterburgas -/-; Vilnius -/-; Lvivas -/-
+–: Lvivas -/-; Vilnius -/-; Sankt Peterburgas -/-
+–: Karaliaučius -/-; Liepoja -/-
+–: Liepoja -/-; Karaliaučius -/-
+–: Maskva -/-; Karaliaučius -/-
+–: Karaliaučius -/-; Maskva -/-
+–: Radviliškis -/-; Šiauliai -/-
+–: Šiauliai -/-; Radviliškis -/-
+–: Klaipėda -/-; Kretinga -/-
+–: Kretinga -/-; Klaipėda -/-
+S https://www.epaveldas.lt/preview?id=C1B0004120390-1952-Nr283|„Tiesa“, 1952 m. Nr. 283, žiema: trys traukinių poros per dieną tarp Kauno ir Jonavos; laikai nenurodyti|Tiesa, 1952 No. 283|n1952j
+–: Kaunas -/-; Jonava -/-
+–: Jonava -/-; Kaunas -/-
+S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1952-Nr151|„Lietuvos geležinkelietis“, 1952 m. Nr. 151, gruodis|Lietuvos geležinkelietis, 1952 No. 151|n1952h
+–: Jonava -/21:10; Kaunas -/-
 Y 1953
 S https://periodika.lv/viewerOpener?id=55347053&isArticle=true|„Padomju Jaunatne“ (Ryga), 1953 m. birželio 9 d.: vagonai Ryga–Sočis keturis kartus per savaitę per Vilnių ir Minską; laikai nenurodyti|Padomju Jaunatne, 9 June 1953|n1953
 –*: Ryga -/-; Vilnius -/-; Minskas -/-; Sočis -/-
+S https://www.epaveldas.lt/preview?id=C1B0004120390-1953-Nr119|„Tiesa“, 1953 m. Nr. 119, vasara nuo gegužės 21 d.: nauji ir papildomi traukiniai, tarp Šiaulių ir Radviliškio aštuonios poros per dieną; laikai nenurodyti|Tiesa, 1953 No. 119|n1953b
+–: Vilnius -/-; Gudagojis -/-
+–: Gudagojis -/-; Vilnius -/-
+–: Vilnius -/-; Vievis -/-
+–: Vievis -/-; Vilnius -/-
+–: Kaunas -/-; Kazlų Rūda -/-
+–: Kazlų Rūda -/-; Kaunas -/-
+–: Šiauliai -/-; Panevėžys -/-
+–: Panevėžys -/-; Šiauliai -/-
+–: Šiauliai -/-; Radviliškis -/-
+–: Radviliškis -/-; Šiauliai -/-
+–: Vilnius -/-; Lentvaris -/-
+–: Lentvaris -/-; Vilnius -/-
+–: Kybartai -/-; Černiachovskas -/-
+–: Černiachovskas -/-; Kybartai -/-
+–: Karaliaučius -/-; Maskva -/-
+–: Maskva -/-; Karaliaučius -/-
+–: Lvivas -/-; Ryga -/-
+–: Ryga -/-; Lvivas -/-
+–: Vilnius -/-; Maskva -/-
 Y 1954
 S https://periodika.lv/viewerOpener?id=69133744&isArticle=true|„Zemgales Komunists“ (Jelgava), 1954 m. gruodžio 16 d., žiemos tvarkaraštis; tik Jelgavos laikai|„Zemgales Komunists“ (Jelgava), 1954 m. gruodžio 16 d., žiemos tvarkaraštis; tik Jelgavos laikai|n1954
 –: Ryga -/-; Jelgava -/1:55; Joniškis -/-
@@ -244,6 +329,19 @@ S https://periodika.lv/viewerOpener?id=69852724&isArticle=true|„Zemgales Komun
 –: Kaunas -/-; Šiauliai -/-; Jelgava 6:06/-; Ryga -/-
 S https://periodika.lv/viewerOpener?id=55842849&isArticle=true|„Cīņa“ (Ryga), 1956 m. gegužės 10 d.: vasaros tvarkaraštis nuo gegužės 16 d.; laikai nenurodyti|Cīņa, 10 May 1956|n1956c
 –: Ryga -/-; Vilnius -/-
+S https://www.epaveldas.lt/preview?id=LIBIS000000550090-1956-Nr.40|„Komunizmo keliu“ (Kuršėnai), 1956 m. Nr. 40, vasara nuo gegužės 16 d.: Kaunas–Ryga kas antrą dieną; laikai nenurodyti|Komunizmo keliu, 1956 No. 40|n1956d
+–*: Kaunas -/-; Ryga -/-
+–: Vilnius -/-; Turmantas -/-; Daugpilis -/-
+–: Vilnius -/-; Klaipėda -/-
+–: Klaipėda -/-; Vilnius -/-
+–: Vilnius -/-; Maskva -/-
+S https://www.epaveldas.lt/preview?id=C1B0004270340-1956-Nr180|„Laikas“ (Buenos Airės), 1956 m. Nr. 180: Kaunas–Kaišiadorys nuo lapkričio 15 d.; laikai nenurodyti|Laikas (Buenos Aires), 1956 No. 180|n1956e
+–: Kaunas -/-; Kaišiadorys -/-
+–: Kaišiadorys -/-; Kaunas -/-
+–: Kaunas -/-; Mažeikiai -/-
+–: Mažeikiai -/-; Kaunas -/-
+–: Vilnius -/-; Kaunas -/-; Ryga -/-
+–: Ryga -/-; Kaunas -/-; Vilnius -/-
 Y 1957
 S https://periodika.lv/viewerOpener?id=70249121&isArticle=true|„Zemgales Komunists“ (Jelgava), 1957 m. gegužės 18 d., vasaros tvarkaraštis; tik Jelgavos laikai|„Zemgales Komunists“ (Jelgava), 1957 m. gegužės 18 d., vasaros tvarkaraštis; tik Jelgavos laikai|n1957
 –*: Ryga -/-; Jelgava -/0:39; Mažeikiai -/-; Liepoja -/-
@@ -288,6 +386,9 @@ Y 1966
 S http://rr.aroundspb.ru/1962_1967_Mezhdunarodnoe_raspisanie_SSSR.pdf|SSRS tarptautinių traukinių tvarkaraštis nuo 1966-05-22 iki 1966-09-25, p. 34; laikai Maskvos, Lenkijoje ir Vokietijoje Vidurio Europos; Kuźnicoje persėdama į Berlyno traukinį|USSR international timetable, 22 May to 25 September 1966, p. 34; Moscow time, Central European time in Poland and Germany; change at Kuźnica for Berlin|n1966m
 25: Sankt Peterburgas -/0:32; Pskovas 4:39/4:54; Rėzeknė 7:34/7:40; Daugpilis 9:18/9:30; Vilnius 12:37/12:47; Gardinas 15:40/16:45; Kuźnica 15:38/-
 26: Kuźnica -/11:30; Gardinas 14:22/15:22; Vilnius 18:06/18:21; Daugpilis 21:27/21:37; Rėzeknė 22:58/23:07; Pskovas 1:46/1:56; Sankt Peterburgas 6:55/-
+Y 1968
+S https://www.epaveldas.lt/preview?id=LIBIS000000676568-1968-Nr1|„Vienybė“ (Akmenės rajonas), 1968 m. Nr. 1: tiesioginis dyzelinis traukinys, atvykimo į Mažeikius laikas nenurodytas, Viekšniuose jis 20:55|Vienybė, 1968 No. 1|n1968
+–: Vilnius -/16:15; Mažeikiai -/-
 Y 1970
 S https://periodika.lv/viewerOpener?id=32364996&isArticle=true|„Darba Uzvara“ (Jelgava), 1970 m. gegužės 30 d., vasaros tvarkaraštis: du nauji papildomi traukiniai; tik Jelgavos laikai|„Darba Uzvara“ (Jelgava), 1970 m. gegužės 30 d., vasaros tvarkaraštis: du nauji papildomi traukiniai; tik Jelgavos laikai|n1970
 –: Ryga -/-; Jelgava -/8:29; Šiauliai -/-

@@ -1,0 +1,8 @@
+Y 1968
+S <a href="https://www.epaveldas.lt/preview?id=LIBIS000000676568-1968-Nr1">„Vienybė“ (Akmenės rajonas), 1968 m. Nr. 1: naujas dyzelinis traukinys nuo 1967 m. gruodžio 25 d.|Vienybė, 1968 No. 1</a>
+T Mažeikiai – Vilnius|p. 1
+@ Mažeikiai;Viekšniai;Akmenė;Papilė;Vilnius
+–: 4:48 5:03 5:18 5:30 10:00
+T Vilnius – Mažeikiai|p. 1
+@ Vilnius;Papilė;Akmenė;Viekšniai;Mažeikiai
+–: 16:15 20:29 20:39 20:55 ?

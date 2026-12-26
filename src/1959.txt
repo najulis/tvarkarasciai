@@ -272,3 +272,10 @@ T Radviliškis – Šiauliai (vietiniai)|p. 38
 T Šiauliai – Radviliškis (vietiniai)|p. 38
 @ Šiauliai;Radviliškis
 216: 20:39 21:15
+S <a href="https://www.epaveldas.lt/preview?id=C150000461461-1959-Nr.48">„Komunistinis rytojus“ (Mažeikiai), 1959 m. Nr. 48: naujas traukinys nuo balandžio 13 d.|Komunistinis rytojus, 1959 No. 48</a>
+T Šiauliai – Mažeikiai|p. 1
+@ Šiauliai;Mažeikiai
+–: 9:44 11:45
+T Mažeikiai – Šiauliai|p. 1
+@ Mažeikiai;Šiauliai
+–: 12:30 14:25
