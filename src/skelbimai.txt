@@ -555,3 +555,61 @@ S https://wiki.genealogy.net/images/7/7d/Kleinbahn_Fahrpl_1918.jpg|„Memeler Kl
 –: Pėžaičiai -/-; Laugaliai -/-; Klaipėda -/-
 –: Klaipėda -/-; Plikiai -/-
 –: Plikiai -/-; Klaipėda -/-
+Y 1951
+S https://www.etera.ee/api/oai2/download/180454.pdf#page=4|„Železnodorožnik Estonii“, 1951-08-22, p. 4: dyzelinis traukinys Talinas–Ryga–Vilnius, maršrutas patvirtintas nuotrauka ir pranešimu; laikai nenurodyti|Estonian Railway Worker, 22 August 1951, p. 4, Tallinn–Riga–Vilnius diesel train, route only|n1951es
+–: Talinas -/-; Ryga -/-; Vilnius -/-
+Y 1995
+S https://pbc.uw.edu.pl/15282/1/Kurier%20Wilenski%20124%20%2812780%29%20%C5%9Broda%2027%20grudnia%201995.pdf#page=2|„Kurier Wileński“, 1995-12-27, p. 2 (LG / ELTA): įprasti išvykimo laikai, reisai atšaukti gruodžio 28 d. dėl Kauno–Jiesios remonto; kur numerių susieti negalima, jie nenurodyti|Kurier Wileński, 27 December 1995, p. 2, normal trains cancelled on 28 December for engineering works|n1995a
+–: Kaunas -/6:20; Kybartai -/-
+–: Kaunas -/14:36; Kybartai -/-
+–: Kybartai -/8:25; Kaunas -/-
+–: Kybartai -/11:50; Kaunas -/-
+090: Šeštokai -/8:15; Kaunas -/-
+091: Kaunas -/19:22; Šeštokai -/-
+–: Kaunas -/4:08; Alytus -/-
+–: Kaunas -/14:14; Alytus -/-
+–: Alytus -/7:52; Kaunas -/-
+–: Alytus -/12:25; Kaunas -/-
+537: Kaunas -/16:55; Marijampolė -/-
+538: Marijampolė -/18:38; Kaunas -/-
+S https://pbc.uw.edu.pl/15280/1/Kurier%20Wilenski%20121%20%2812777%29%20czwartek%2021%20grudnia%201995.pdf#page=3|„Kurier Wileński“, 1995-12-21, p. 3 (LG / ELTA): papildomi reisai gruodžio 26 d. ir 1996 m. sausio 1 d.|Kurier Wileński, 21 December 1995, p. 3, additional trains on 26 December and 1 January|n1995b
+264*: Vilnius -/9:19; Didžiasalis -/-
+265*: Didžiasalis -/14:53; Vilnius -/-
+S https://pbc.uw.edu.pl/15280/1/Kurier%20Wilenski%20121%20%2812777%29%20czwartek%2021%20grudnia%201995.pdf#page=3|„Kurier Wileński“, 1995-12-21, p. 3 (LG / ELTA): įprastų reisų laikai; dalis reisų atšaukta gruodžio 23–26, 30–31 d. ir sausio 1 d., tikslios išimtys skene|Kurier Wileński, 21 December 1995, p. 3, trains cancelled on certain holidays, normal departure times|n1995b
+361: Vilnius -/6:37; Valčiūnai -/-
+362: Valčiūnai -/7:07; Vilnius -/-
+365: Vilnius -/16:34; Valčiūnai -/-
+366: Valčiūnai -/17:19; Vilnius -/-
+369: Vilnius -/22:40; Valčiūnai -/-
+370: Valčiūnai -/23:18; Vilnius -/-
+423: Vilnius -/3:56; Marcinkonys -/-
+424: Marcinkonys -/6:23; Vilnius -/-
+332: Vilnius -/6:32; Kena -/-
+333: Kena -/7:28; Vilnius -/-
+403: Naujoji Vilnia -/6:05; Trakai -/-
+404: Trakai -/7:21; Naujoji Vilnia -/-
+443: Naujoji Vilnia -/4:41; Kaunas -/-
+448: Kaunas -/7:33; Naujoji Vilnia -/-
+444: Kaunas -/4:52; Vilnius -/-
+457: Vilnius -/18:42; Kaunas -/-
+312: Vilnius -/16:16; Švenčionėliai -/-
+311: Švenčionėliai -/18:10; Vilnius -/-
+302: Vilnius -/15:20; Turmantas -/-
+303: Turmantas -/8:27; Vilnius -/-
+Y 1998
+S https://pbc.uw.edu.pl/14177/1/65_%2813358%29_Kurier_Wile%C5%84ski_%C5%9Broda_8_kwietnia_1998.pdf#page=10|„Kurier Wileński“, 1998-04-08, p. 10 (LG / ELTA): įprastų reisų laikai; pranešama apie atšaukimus per Velykas balandžio 12–13 d.|Kurier Wileński, 8 April 1998, p. 10, normal departures of trains cancelled on Easter holidays|n1998a
+264: Vilnius -/9:14; Didžiasalis -/-
+265: Didžiasalis -/14:57; Vilnius -/-
+320: Vilnius -/6:31; Utena -/-
+321: Utena -/9:15; Vilnius -/-
+701: Skuodas -/6:07; Klaipėda -/-
+732: Šilutė -/4:50; Klaipėda -/-
+S https://pbc.uw.edu.pl/14177/1/65_%2813358%29_Kurier_Wile%C5%84ski_%C5%9Broda_8_kwietnia_1998.pdf#page=10|„Kurier Wileński“, 1998-04-08, p. 10 (LG / ELTA): papildoma traukinių pora 1998-04-13, antrąją Velykų dieną|Kurier Wileński, 8 April 1998, p. 10, additional trains on Easter Monday only|n1998a
+680/1*: Šiauliai -/5:45; Pagėgiai -/-
+682/3*: Pagėgiai -/10:36; Šiauliai -/-
+Y 2015
+S https://www.15min.lt/gyvenimas/naujiena/keliones/is-gelezinkelio-stoties-tiesiai-i-traku-pili-1630-513643|„15min“, 2015-07-03 (LG pranešimas): keturi išvykimo laikai nuo liepos 4 d., suderinti su laivelių į Trakų pilį grafiku|15min, 3 July 2015, four departures from 4 July|-
+–: Vilnius -/9:45; Trakai -/-
+–: Vilnius -/13:30; Trakai -/-
+–: Trakai -/14:29; Vilnius -/-
+–: Trakai -/20:05; Vilnius -/-

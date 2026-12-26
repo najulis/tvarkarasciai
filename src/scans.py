@@ -125,14 +125,17 @@ for l in open('skelbimai.txt'):
     if not l or l[0]=='#': continue
     if l[:2]=='Y ': y=l[2:];continue
     if l[:2]=='S ':
-        u,lt,en,im=l[2:].split('|');z=Image.open(f'skelb/{im}.webp').size;sz[im]=[z[0],z[1],0,z[0]];shutil.copy(f'skelb/{im}.webp',OUT);g={'u':u,'s':[lt,en],'i':im,'r':[]};N.setdefault(y,[]).append(g);continue
+        u,lt,en,im=l[2:].split('|');im='' if im=='-' else im
+        if im:
+            z=Image.open(f'skelb/{im}.webp').size;sz[im]=[z[0],z[1],0,z[0]];shutil.copy(f'skelb/{im}.webp',OUT)
+        g={'u':u,'s':[lt,en],'i':im,'r':[]};N.setdefault(y,[]).append(g);continue
     h,v=l.split(': ',1);m=re.match(r'(.*?)([*S]?)$',h)
     g['r'].append([m[1],m[2],[[p.rsplit(' ',1)[0]]+[q if q!='-' else '' for q in p.rsplit(' ',1)[1].split('/')] for p in v.split('; ')]])
 for y,G in N.items():
     D['Y'].setdefault(y,[])
     for t in D['Y'][y]:
         for g in G:
-            if g['u'] in t['s']: t['og'].append([g['i'],t['p'],g['u']])
+            if g['i'] and g['u'] in t['s']: t['og'].append([g['i'],t['p'],g['u']])
 D['N']=N;D['Y']=dict(sorted(D['Y'].items(),key=lambda k:k[0]))
 D['Z']=sz
 json.dump(D,open('data2.json','w'),ensure_ascii=False,separators=(',',':'))
