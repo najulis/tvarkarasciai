@@ -446,7 +446,7 @@ T Dūkštas – Druja|p. 310
 3451: 17:10 17:34 19:20 20:35 21:20 22:17
 T Druja – Braslavas|p. 310
 @ Druja;Slabodka;Braslavas
-3422: 6:30 6:53 7:09
+3422: 6:30 7:09 7:31
 T Druja – Dūkštas|p. 310
 @ Druja;Slabodka;Braslavas;Opsa;Rimšė;Dūkštas
 3426: 15:50 16:23 17:26 18:18 19:35 19:54
@@ -546,6 +546,20 @@ T Valčiūnai – Vilnius|p. 307
 T Jašiūnai – Vilnius|p. 307
 @ Jašiūnai;Valčiūnai;Kirtimai;Vilnius
 350 *: 1:00 1:25 1:35 1:43
+T Varapajeva – Druja|p. 309
+@ Varapajeva;Šarkovščina;Druja
+1551: 7:13 8:55 11:02
+1521: 20:30 21:30 22:48
+T Druja – Varapajeva|p. 309
+@ Druja;Šarkovščina;Varapajeva
+1522: 7:32 9:06 9:57
+1552: 19:06 21:42 23:13
+T Braslavas – Dūkštas|p. 310
+@ Braslavas;Opsa;Rimšė;Dūkštas
+3424: 11:23 12:10 13:03 13:20
+T Druja – Dūkštas|p. 310
+@ Druja;Slabodka;Braslavas;Opsa;Rimšė;Dūkštas
+3452: 0:30 1:34 2:24 3:34 4:57 5:20
 S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&tab=[['16658', 'Warszawa – Kutno – Poznań – Zbąszyń']]">Lenkijos geležinkelių tvarkaraštis: Varšuva – Berlynas, 1939 m. vasara|Polish State Railways timetable: Warsaw – Berlin, summer 1939</a>
 T Varšuva – Berlynas|p. 62, 63, 64, 65
 @ Varšuva;Poznanė;Berlynas

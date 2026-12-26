@@ -357,3 +357,21 @@ T Smalininkai – Pagėgiai|p. 117
 T Smalininkai – Pagėgiai|p. 117
 @ Smalininkai;Viešvilė;Mociškiai;Vilkyškiai;Mikytai;Pagėgiai
 5: 14:40 15:19/15:21 16:16/16:20 16:31/16:33 17:18/17:28 17:40
+T Ryga – Maskva|p. 13
+@ Ryga;Maskva
+–: 11:00 +14:00
+T Ryga – Maskva|p. 18
+@ Ryga;Maskva
+–: 8:50 +9:30
+T Maskva – Ryga|p. 14
+@ Maskva;Ryga
+–: 18:00 +21:00
+T Maskva – Ryga|p. 19
+@ Maskva;Ryga
+–: 23:10 +23:35
+T Gdanskas – Karaliaučius|p. 23
+@ Gdanskas;Karaliaučius
+–: 3:15 10:00
+T Karaliaučius – Gdanskas|p. 30
+@ Karaliaučius;Gdanskas
+–: 18:32 1:19

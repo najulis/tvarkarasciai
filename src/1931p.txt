@@ -126,18 +126,18 @@ T Zaviasai – Lentvaris|p. 269
 T Zaviasai – Lentvaris|p. 269
 @ Zaviasai;Rykantai;Kariotiškės;Lentvaris
 1418 7: 20:25 20:33 20:41 20:48
-T Vilnius – Maladečina|p. 269, 274
-@ Vilnius;Pavilnys;Naujoji Vilnia;Kena;Šumskas;Gudagojis;Solai;Smurgainys;Maladečina
-411: 9:25 9:34 9:40/9:42 10:04 10:13 10:27 11:03 11:18 12:00
+T Vilnius – Olechnovičiai|p. 269, 274
+@ Vilnius;Pavilnys;Naujoji Vilnia;Kena;Šumskas;Gudagojis;Solai;Smurgainys;Maladečina;Olechnovičiai
+411: 9:25 9:34 9:40/9:42 10:04 10:13 10:27 11:03 11:18 12:00/13:10 14:20
 T Vilnius – Maladečina|p. 269, 274
 @ Vilnius;Pavilnys;Naujoji Vilnia;Kena;Šumskas;Gudagojis;Solai;Smurgainys;Maladečina
 431: 16:00 16:09 16:15/16:17 16:41 16:50 17:04 17:38 17:53 18:35
-T Vilnius – Maladečina|p. 269, 274
-@ Vilnius;Pavilnys;Naujoji Vilnia;Kena;Šumskas;Gudagojis;Solai;Smurgainys;Maladečina
-451: 23:20 23:30 23:37/23:38 0:06 0:16 0:31 1:18 1:40 2:30
-T Maladečina – Vilnius|p. 269, 274
-@ Maladečina;Smurgainys;Solai;Gudagojis;Šumskas;Kena;Naujoji Vilnia;Pavilnys;Vilnius
-452: 3:35 4:32 4:51 5:39 5:55 6:06 6:30/6:32 6:42 6:50
+T Vilnius – Olechnovičiai|p. 269, 274
+@ Vilnius;Pavilnys;Naujoji Vilnia;Kena;Šumskas;Gudagojis;Solai;Smurgainys;Maladečina;Olechnovičiai
+451: 23:20 23:30 23:37/23:38 0:06 0:16 0:31 1:18 1:40 2:30/3:20 4:50
+T Olechnovičiai – Vilnius|p. 269, 274
+@ Olechnovičiai;Maladečina;Smurgainys;Solai;Gudagojis;Šumskas;Kena;Naujoji Vilnia;Pavilnys;Vilnius
+452: 1:05 2:25/3:35 4:32 4:51 5:39 5:55 6:06 6:30/6:32 6:42 6:50
 T Maladečina – Vilnius|p. 269, 274
 @ Maladečina;Smurgainys;Solai;Gudagojis;Šumskas;Kena;Naujoji Vilnia;Pavilnys;Vilnius
 412: 13:40 14:26 14:40 15:19 15:33 15:42 16:04/16:05 16:13 16:20
@@ -282,6 +282,12 @@ T Naujoji Vilnia – Vilnius|p. 269
 T Naujoji Vilnia – Vilnius|p. 269
 @ Naujoji Vilnia;Pavilnys;Vilnius
 1760: 23:20 23:33 23:45
+T Olechnovičiai – Radoškovičiai|p. 274
+@ Olechnovičiai;Radoškovičiai
+– 3: 16:00 18:35
+T Radoškovičiai – Maskva|p. 274
+@ Radoškovičiai;Minskas;Maskva
+–: 20:00 21:45 13:40
 S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&tab=[['14044', 'Warszawa – Kutno – Konin – Września – Poznań – Zbąszyń']]">Lenkijos geležinkelių tvarkaraštis: Varšuva – Berlynas, 1931 m. vasara|Polish State Railways timetable: Warsaw – Berlin, summer 1931</a>
 T Varšuva – Berlynas|p. 60, 61, 62, 63, 64, 65
 @ Varšuva;Poznanė;Berlynas

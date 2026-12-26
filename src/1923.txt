@@ -176,34 +176,34 @@ T Žeimelis – Joniškis|p. 58
 78 14: 6:30 7:08/7:10 7:25/7:33 7:53/7:55 9:05
 T Eitkūnai – Virbalis|p. 36
 @ Eitkūnai;Virbalis
-–: 0:30 0:35
+2201: 0:30 0:35
 T Eitkūnai – Virbalis|p. 36
 @ Eitkūnai;Virbalis
-–: 9:30 9:35
+2203: 9:30 9:35
 T Eitkūnai – Virbalis|p. 36
 @ Eitkūnai;Virbalis
-–: 14:00 14:05
+2205: 14:00 14:05
 T Virbalis – Eitkūnai|p. 36
 @ Virbalis;Eitkūnai
-–: 0:55 1:00
+2202: 0:55 1:00
 T Virbalis – Eitkūnai|p. 36
 @ Virbalis;Eitkūnai
-–: 9:55 10:00
+2204: 9:55 10:00
 T Virbalis – Eitkūnai|p. 36
 @ Virbalis;Eitkūnai
-–: 14:25 14:30
+2206: 14:25 14:30
 T Tilžė – Pagėgiai|p. 37
 @ Tilžė;Pagėgiai
-–: 6:19 6:35
+62: 6:19 6:35
 T Tilžė – Pagėgiai|p. 37
 @ Tilžė;Pagėgiai
-–: 21:24 21:40
+64: 21:24 21:40
 T Pagėgiai – Tilžė|p. 37
 @ Pagėgiai;Tilžė
-–: 7:29 7:45
+61: 7:29 7:45
 T Pagėgiai – Tilžė|p. 37
 @ Pagėgiai;Tilžė
-–: 22:35 22:51
+63: 22:35 22:51
 T Radviliškis – Šiauliai|p. 30
 @ Radviliškis;Šilėnai;Šiauliai
 36: 6:00 6:20/6:21 6:40
@@ -222,6 +222,15 @@ T Radviliškis – Šiauliai|p. 32
 T Šiauliai – Radviliškis|p. 32
 @ Šiauliai;Šilėnai;Radviliškis
 39 6: 14:20 14:39/14:40 15:00
+T Eitkūnai – Virbalis|p. 36
+@ Eitkūnai;Virbalis
+2211: 14:55 15:00
+T Eitkūnai – Virbalis|p. 36
+@ Eitkūnai;Virbalis
+2213: 20:00 20:05
+T Eitkūnai – Virbalis|p. 36
+@ Eitkūnai;Virbalis
+2215: 22:55 23:00
 S <a href="https://commons.wikimedia.org/wiki/File:LT_train_timetables_1923-06-01.pdf">Lietuvos geležinkelių tarnybinis tvarkaraštis nuo 1923-06-01|Lithuanian Railways staff timetable from 1 June 1923</a>; Rygos, Jelgavos ir Berlyno laikai: <a href="https://periodika.lv/viewerOpener?id=50989752&isArticle=true">„Valdības Vēstnesis“, 1923 m. birželio 13 d.|Valdības Vēstnesis, 13 June 1923</a>
 T Ryga – Šiauliai – Kaunas – Berlynas|p. 2
 @ Ryga;Jelgava;Meitenė;Joniškis;Šiauliai;Radviliškis;Kėdainiai;Kaunas;Virbalis;Eitkūnai;Berlynas

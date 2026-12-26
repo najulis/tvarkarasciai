@@ -579,3 +579,15 @@ T Laukgaliai – Dovilai|p. 134
 T Laukgaliai – Dovilai|p. 134
 @ Laukgaliai;Dovilai
 57: 16:55 17:07
+T Indra – Maskva|p. 18, 19
+@ Indra;Maskva
+–: 21:35 14:30
+T Maskva – Indra|p. 20, 21
+@ Maskva;Indra
+–: 20:40 11:20
+T Daugpilis – Indra|p. 18, 19
+@ Daugpilis;Indra
+–: 19:45 21:13
+T Indra – Daugpilis|p. 20, 21
+@ Indra;Daugpilis
+–: 11:42 13:05

@@ -75,9 +75,9 @@ T Krulevščizna – Vilnius|p. 221, 227
 T Krulevščizna – Vilnius|p. 221, 227
 @ Krulevščizna;Varapajeva;Postavai;Adutiškis;Lentupis;Pabradė;Santaka;Bezdonys;Naujoji Vilnia;Pavilnys;Vilnius
 552: 9:55 12:05 13:02 13:53 14:55/15:10 16:39/16:47 17:11 17:30 17:52/17:55 18:05 18:15
-T Vilnius – Maladečina|p. 221, 227
-@ Vilnius;Pavilnys;Naujoji Vilnia;Kena;Šumskas;Gudagojis;Solai;Smurgainys;Maladečina
-451: 9:00 9:13 9:24/9:29 10:05 10:19 10:42 11:44 12:09 13:20
+T Vilnius – Olechnovičiai|p. 221, 227
+@ Vilnius;Pavilnys;Naujoji Vilnia;Kena;Šumskas;Gudagojis;Solai;Smurgainys;Maladečina;Olechnovičiai
+451: 9:00 9:13 9:24/9:29 10:05 10:19 10:42 11:44 12:09 13:20/14:20 15:50
 T Vilnius – Gudagojis|p. 227
 @ Vilnius;Pavilnys;Naujoji Vilnia;Kena;Šumskas;Gudagojis
 431: 16:35 16:46 16:55/17:00 17:46 17:56 18:16
@@ -87,9 +87,9 @@ T Vilnius – Maladečina|p. 221, 227
 T Maladečina – Vilnius|p. 221, 227
 @ Maladečina;Smurgainys;Solai;Gudagojis;Šumskas;Kena;Naujoji Vilnia;Pavilnys;Vilnius
 412: 3:20 4:19 4:38 5:28 5:47 5:58 6:28/6:30 6:40 6:50
-T Maladečina – Vilnius|p. 221, 227
-@ Maladečina;Smurgainys;Solai;Gudagojis;Šumskas;Kena;Naujoji Vilnia;Pavilnys;Vilnius
-452: 14:25 15:41 16:04 17:08 17:29 17:45 18:17/18:23 18:34 18:45
+T Olechnovičiai – Vilnius|p. 221, 227
+@ Olechnovičiai;Maladečina;Smurgainys;Solai;Gudagojis;Šumskas;Kena;Naujoji Vilnia;Pavilnys;Vilnius
+452: 12:00 13:30/14:25 15:41 16:04 17:08 17:29 17:45 18:17/18:23 18:34 18:45
 T Gudagojis – Vilnius|p. 227
 @ Gudagojis;Šumskas;Kena;Naujoji Vilnia;Pavilnys;Vilnius
 432: 20:20 20:39 20:58 21:26/21:27 21:36 21:45
@@ -279,6 +279,27 @@ T Varšuva – Lyda|p. 215, 216
 T Lyda – Varšuva|p. 215, 216
 @ Lyda;Varšuva
 812: 9:45 19:35
+T Ryga – Talinas|p. 222
+@ Ryga;Talinas
+–: 19:05 8:35
+T Maladečina – Olechnovičiai|p. 227
+@ Maladečina;Olechnovičiai
+453: 2:15 4:00
+T Olechnovičiai – Maladečina|p. 227
+@ Olechnovičiai;Maladečina
+454: 0:40 2:10
+T Olechnovičiai – Radoškovičiai|p. 227
+@ Olechnovičiai;Radoškovičiai
+– 3: 16:35 18:20
+T Radoškovičiai – Maskva|p. 227
+@ Radoškovičiai;Minskas;Maskva
+–: 19:58 21:36 13:10
+T Maskva – Radoškovičiai|p. 227
+@ Maskva;Minskas;Radoškovičiai
+–: 17:05 7:30 9:01
+T Radoškovičiai – Olechnovičiai|p. 227
+@ Radoškovičiai;Olechnovičiai
+– 3: 10:50 10:30
 S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&tab=[['8944', 'Warszawa – Kalisz – Poznań – Zbąszyń']]">Lenkijos geležinkelių tvarkaraštis: Varšuva – Berlynas, 1928 m. vasara|Polish State Railways timetable: Warsaw – Berlin, summer 1928</a>
 T Varšuva – Berlynas|p. 72, 73, 74
 @ Varšuva;Poznanė;Berlynas

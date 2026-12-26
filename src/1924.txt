@@ -453,3 +453,13 @@ T Aukštoji Panemunė – Kauno senamiestis|p. 42
 T Kauno senamiestis – Aukštoji Panemunė|p. 42
 @ Kauno senamiestis;Kanto gatvė;Daukanto gatvė;Karmelitai;Čiurlionio gatvė;Geležinkelių dirbtuvės;Šmito dirbtuvės;Šančių kareivinės;Technikos mokykla;Aukštoji Panemunė
 68 7: 23:39 23:43 23:47 23:51 23:54 23:58 0:02 0:05 0:09 0:14
+T Jonava – Jonavos miestas|p. 39
+@ Jonava;Jonavos miestas
+87b: 7:40 7:52
+89b: 13:40 13:52
+91b: 19:50 20:02
+T Jonavos miestas – Jonava|p. 39
+@ Jonavos miestas;Jonava
+92b: 8:00 8:15
+90b: 14:30 14:45
+88b: 20:10 20:25

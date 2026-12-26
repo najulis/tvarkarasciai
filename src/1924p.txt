@@ -114,3 +114,15 @@ T Dūkštas – Druja|p. 253
 T Druja – Dūkštas|p. 253
 @ Druja;Slabodka;Braslavas;Opsa;Rimšė;Dūkštas
 3452: 18:20 19:58 21:02 22:45 2:13 3:25
+T Zemgalė – Ryga|p. 240
+@ Zemgalė;Ryga
+–: 13:15 21:05
+T Ryga – Talinas|p. 240
+@ Ryga;Talinas
+–: 21:05 10:40
+T Talinas – Ryga|p. 240
+@ Talinas;Ryga
+–: 18:00 11:10
+T Ryga – Zemgalė|p. 240
+@ Ryga;Zemgalė
+–: 11:10 18:53

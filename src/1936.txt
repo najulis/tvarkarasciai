@@ -390,24 +390,24 @@ T Plikiai – Klaipėda|p. 37
 T Plikiai – Klaipėda|p. 37
 @ Plikiai;Karališkiai;Klemiškė;Klaipėda
 11: 17:25 17:37 18:00 18:20
-T Klaipėda – Aglonėnai|p. 37
-@ Klaipėda;Klemiškė;Jakai;Dovilai;Stučiai;Aglonėnai
-2: 8:00 8:19 8:27 8:55/8:58 9:09 9:25
-T Klaipėda – Aglonėnai|p. 37
-@ Klaipėda;Klemiškė;Jakai;Dovilai;Stučiai;Aglonėnai
-4: 14:00 14:21 14:30 14:59/15:02 15:14 15:31
-T Klaipėda – Aglonėnai|p. 37
-@ Klaipėda;Klemiškė;Jakai;Dovilai;Stučiai;Aglonėnai
-6: 19:00 19:23 19:32 20:01/20:04 20:16 20:33
-T Aglonėnai – Klaipėda|p. 37
-@ Aglonėnai;Stučiai;Dovilai;Jakai;Klemiškė;Klaipėda
-1: 5:56 6:12 6:23/6:26 6:55 7:10 7:30
-T Aglonėnai – Klaipėda|p. 37
-@ Aglonėnai;Stučiai;Dovilai;Jakai;Klemiškė;Klaipėda
-3: 11:12 11:27 11:37/11:40 12:08 12:18 12:36
-T Aglonėnai – Klaipėda|p. 37
-@ Aglonėnai;Stučiai;Dovilai;Jakai;Klemiškė;Klaipėda
-5: 16:46 17:02 17:13/17:16 17:45 18:00 18:20
+T Klaipėda – Pėžaičiai|p. 37
+@ Klaipėda;Klemiškė;Jakai;Dovilai;Stučiai;Aglonėnai;Pėžaičiai
+2: 8:00 8:19 8:27 8:55/8:58 9:09 9:25 9:40
+T Klaipėda – Pėžaičiai|p. 37
+@ Klaipėda;Klemiškė;Jakai;Dovilai;Stučiai;Aglonėnai;Pėžaičiai
+4: 14:00 14:21 14:30 14:59/15:02 15:14 15:31 15:46
+T Klaipėda – Pėžaičiai|p. 37
+@ Klaipėda;Klemiškė;Jakai;Dovilai;Stučiai;Aglonėnai;Pėžaičiai
+6: 19:00 19:23 19:32 20:01/20:04 20:16 20:33 20:48
+T Pėžaičiai – Klaipėda|p. 37
+@ Pėžaičiai;Aglonėnai;Stučiai;Dovilai;Jakai;Klemiškė;Klaipėda
+1: 5:40 5:56 6:12 6:23/6:26 6:55 7:10 7:30
+T Pėžaičiai – Klaipėda|p. 37
+@ Pėžaičiai;Aglonėnai;Stučiai;Dovilai;Jakai;Klemiškė;Klaipėda
+3: 10:56 11:12 11:27 11:37/11:40 12:08 12:18 12:36
+T Pėžaičiai – Klaipėda|p. 37
+@ Pėžaičiai;Aglonėnai;Stučiai;Dovilai;Jakai;Klemiškė;Klaipėda
+5: 16:30 16:46 17:02 17:13/17:16 17:45 18:00 18:20
 T Šilutė – Kulėšiai|p. 38
 @ Šilutė;Verdainė;Macikai;Kulėšiai
 2a *: 7:41 7:43 7:46 8:10
@@ -510,3 +510,9 @@ T Mikytai – Tilžė|p. 40
 T Mikytai – Tilžė|p. 40
 @ Mikytai;Tilžė
 62: 17:45 18:16
+T Daugpilis – Maskva|p. 22, 23
+@ Daugpilis;Maskva
+–: 19:30 15:55
+T Maskva – Daugpilis|p. 22, 23
+@ Maskva;Daugpilis
+–: 19:05 13:18

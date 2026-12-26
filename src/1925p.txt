@@ -153,6 +153,18 @@ T Dūkštas – Druja|p. 274
 T Druja – Dūkštas|p. 274
 @ Druja;Slabodka;Braslavas;Opsa;Rimšė;Dūkštas
 3452: 16:45 18:23 19:30 21:09 0:45 1:57
+T Zemgalė – Ryga|p. 260
+@ Zemgalė;Ryga
+–: 13:15 20:45
+T Ryga – Talinas|p. 260
+@ Ryga;Talinas
+–: 20:45 10:10
+T Talinas – Ryga|p. 260
+@ Talinas;Ryga
+–: 18:00 11:00
+T Ryga – Zemgalė|p. 260
+@ Ryga;Zemgalė
+–: 11:00 18:53
 S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&tab=[['25615', 'Warszawa – Kalisz – Poznań – Zbąszyń']]">Lenkijos geležinkelių tvarkaraštis: Varšuva – Berlynas, 1925 m. vasara|Polish State Railways timetable: Warsaw – Berlin, summer 1925</a>
 T Varšuva – Berlynas|p. 121, 122, 123
 @ Varšuva;Poznanė;Berlynas

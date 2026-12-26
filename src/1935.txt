@@ -343,17 +343,17 @@ T Ukmergė – Jonava|p. 23
 @ Ukmergė;Laibiškiai;Bernotiškis;Pageležiai;Ilgabradai;Jadvygava;Jonava
 44: 19:15 19:44 20:08 20:32 21:05 21:29 21:54
 T Skapiškis – Suvainiškis|p. 23
-@ Skapiškis;Pandėlys;Panemunis;Suvainiškis
-33: 3:50 5:18/5:38 6:16 7:06
+@ Skapiškis;Skapiškis II;Sirbiškiai;Pandėlys;Panemunis;Suvainiškis
+33: 3:50 4:11 4:54 5:18/5:38 6:16 7:06
 T Suvainiškis – Skapiškis|p. 23
-@ Suvainiškis;Panemunis;Pandėlys;Skapiškis
-34: 11:14 12:06 12:42/13:02 14:30
+@ Suvainiškis;Panemunis;Pandėlys;Sirbiškiai;Skapiškis II;Skapiškis
+34: 11:14 12:06 12:42/13:02 13:27 14:10 14:30
 T Joniškis – Žeimelis|p. 24
-@ Joniškis;Kriukai;Žeimelis
-47: 16:00 17:17 18:01
+@ Joniškis;Joniškis (plentas);Pavirčiuvis;Skakai;Kriukai;Lieporai;Veikšiai;Žeimelis
+47: 16:00 16:06 16:44 16:58 17:17 17:33 17:39 18:01
 T Žeimelis – Joniškis|p. 24
-@ Žeimelis;Kriukai;Joniškis
-48: 5:30 6:19 7:31
+@ Žeimelis;Veikšiai;Lieporai;Kriukai;Skakai;Pavirčiuvis;Joniškis (plentas);Joniškis
+48: 5:30 5:53 5:59 6:19 6:34 6:48 7:26 7:31
 T Klaipėda – Plikiai|p. 25
 @ Klaipėda;Klemiškė;Karališkiai;Plikiai
 10a *: 9:00 9:21 9:38 9:50
@@ -468,3 +468,12 @@ T Mikytai – Tilžė|p. 27
 T Mikytai – Tilžė|p. 27
 @ Mikytai;Tilžė
 62: 20:45 21:16
+T Daugpilis – Maskva|p. 14, 15
+@ Daugpilis;Maskva
+–: 19:45 15:50
+T Maskva – Daugpilis|p. 14, 15
+@ Maskva;Daugpilis
+–: 19:05 13:18
+T Ryga – Talinas|p. 4, 5, 6, 7
+@ Ryga;Talinas
+–: 6:40 18:56

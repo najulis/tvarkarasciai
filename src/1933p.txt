@@ -273,6 +273,12 @@ T Naujoji Vilnia – Vilnius|p. 335
 T Naujoji Vilnia – Vilnius|p. 335
 @ Naujoji Vilnia;Pavilnys;Vilnius
 1760 123456: 23:20 23:33 23:45
+T Varapajeva – Druja|p. 336
+@ Varapajeva;Šarkovščina;Druja
+1551: 5:20 7:08 10:00
+T Druja – Varapajeva|p. 336
+@ Druja;Šarkovščina;Varapajeva
+1552: 19:15 ? 23:44
 S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&tab=[['6562', 'Warszawa – Kutno – Konin – Poznań – Zbąszyń']]">Lenkijos geležinkelių tvarkaraštis: Varšuva – Berlynas, 1933 m. vasara|Polish State Railways timetable: Warsaw – Berlin, summer 1933</a>
 T Varšuva – Berlynas|p. 82, 83, 84, 85, 86, 87
 @ Varšuva;Poznanė;Berlynas

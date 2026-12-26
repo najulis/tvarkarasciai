@@ -3,7 +3,7 @@ OFF={'1862':{'Pskovas': 8, 'Liepoja': 37, 'Gavieze': 36, 'Priekulė (Latvija)': 
 OFF['1861']=OFF['1862'];OFF['1880']=OFF['1879'];OFF['1887']=OFF['1888']={**{k:25 for k in ('Ryga','Jelgava','Auce')},'Eitkūnai':31};OFF['1911']={'Eitkūnai':61,'Berlynas':61};OFF['1874']=OFF['1876']={**OFF['1862']};OFF['1883']={k:25 for k in ('Ryga','Jelgava','Mažeikiai')};OFF['1878']={**OFF['1862']};OFF['1890']={'Berlynas':68,'Karaliaučius':39,'Eitkūnai':30};OFF['1895']={'Ryga':25,'Jelgava':25,'Mažeikiai':32};OFF['1896']={'Berlynas':61,'Karaliaučius':61,'Eitkūnai':61};OFF['1889']={'Berlynas':68};OFF['1899']=OFF['1900']=OFF['1902']={'Eitkūnai':61,'Berlynas':61};OFF['1870']={**OFF['1862']};OFF['1881']={**OFF['1862']};OFF['1909']=OFF['1910']={'Eitkūnai':61,'Berlynas':61}
 for _o in OFF.values():
     if _o.get('Gomelis')==-3: _o.update({'Snovskas':-7,'Bachmačas':-10,'Romnai':-13})
-AL={'Ruveliai':'Rūveliai','Ruweli':'Rūveliai','Nausėda':'Nausėdai','Ditava':'Dituva','Smurgi':'Smurgiai','Nowy Dwor':'Naujadvaris','Luksze':'Toliočiai','Toločiai':'Toliočiai','Grobin':'Grobiņa','Abgulden':'Apgulde','Tilžė':'Sovietskas','Litiškis':'Likiškiai','Pailgė':'Pailgis','Kertupis':'Karčiupis','Voronovas':'Varanavas','Pariečė':'Porečjė','Duseikiai':'Dūseikiai','Amaliai|1901':'Amaliai (Šiauliai)','Amaliai|1916':'Amaliai (Šiauliai)','Amaliai|1922':'Amaliai (Šiauliai)','Leningradas':'Sankt Peterburgas','Šilutė ':'Šilutė','Riga':'Ryga','Liepāja':'Liepoja','Priekule':'Priekulė (Latvija)','Priekulė|1922':'Priekulė (Latvija)','Dabikinė':'Akmenė','Kretinga I':'Kretinga','Virbalis':'Kybartai','Kaliningradas':'Karaliaučius','Oro uostas':'Vilniaus oro uostas','Daugavpils':'Daugpilis','Torņakalns':'Torņakalns'}
+AL={'Slikiai':'Lukšiai','Ruveliai':'Rūveliai','Ruweli':'Rūveliai','Nausėda':'Nausėdai','Ditava':'Dituva','Smurgi':'Smurgiai','Nowy Dwor':'Naujadvaris','Luksze':'Toliočiai','Toločiai':'Toliočiai','Grobin':'Grobiņa','Abgulden':'Apgulde','Tilžė':'Sovietskas','Litiškis':'Likiškiai','Pailgė':'Pailgis','Kertupis':'Karčiupis','Voronovas':'Varanavas','Pariečė':'Porečjė','Duseikiai':'Dūseikiai','Amaliai|1901':'Amaliai (Šiauliai)','Amaliai|1916':'Amaliai (Šiauliai)','Amaliai|1922':'Amaliai (Šiauliai)','Leningradas':'Sankt Peterburgas','Šilutė ':'Šilutė','Riga':'Ryga','Liepāja':'Liepoja','Priekule':'Priekulė (Latvija)','Priekulė|1922':'Priekulė (Latvija)','Dabikinė':'Akmenė','Kretinga I':'Kretinga','Virbalis':'Kybartai','Kaliningradas':'Karaliaučius','Oro uostas':'Vilniaus oro uostas','Daugavpils':'Daugpilis','Torņakalns':'Torņakalns'}
 OFF['1938']={**OFF.get('1938',{}),**{s:-60 for s in ('Zemgalė','Daugpilis','Ryga','Talinas')}} #OFFP 1938
 OFF['1937']={**OFF.get('1937',{}),**{s:-60 for s in ('Zemgalė','Daugpilis','Ryga','Talinas')}} #OFFP 1937
 OFF['1936']={**OFF.get('1936',{}),**{s:-60 for s in ('Zemgalė','Daugpilis','Ryga','Talinas')}} #OFFP 1936
@@ -60,6 +60,11 @@ _by=dict.fromkeys('Minskas,Maladečina,Gudagojis,Gomelis,Benekainys,Lyda,Baranov
 for _y in('1998','1999','2000'): OFF[_y]={**OFF[_y],**_ru,**_kl,**_by,**({} if _y=='2000' else {'Rėzeknė':-60,'Daugpilis':-60})}
 
 OFF['1998']={**{q:-60 for q,c in _cc.items() if c in('Baltarusija','Ukraina','Latvija')},**dict.fromkeys(['Jelgava','Smurgainys','Znamenskas','Gvardeiskas'],-60),'Luga':-120,'Ostrovas':-120,**OFF['1998']}
+OFF['1929']={**OFF['1928'],**OFF['1929']}
+# Soviet clocks: two hours ahead of Greenwich until June 1930, then three; Lithuania and Poland kept Central European time
+for _y in range(1924,1940):
+    _q=str(_y);OFF[_q]={**dict.fromkeys(['Maskva','Sankt Peterburgas','Minskas','Radoškovičiai'],-60 if _y<=1930 else -120),**OFF.get(_q,{})}
+OFF['1940']={'Maskva':-120,**OFF.get('1940',{})}
 Y={}
 def pad(x): 
     x=x.strip()
@@ -176,7 +181,7 @@ def add(y,t,src,p,st,tr,of=None,dp=None):
     # drop stations no train of the table uses
     out=[q for r in out for q in split(y,[st[i] for i in keep],r,{**OFF.get(y,{}),**(of or {})})]
     out=[q for r in out for q in split2(y,[st[i] for i in keep],r,{**OFF.get(y,{}),**(of or {})})]
-    names=[st[i] for i in keep];old=[raw[i] if raw[i]!=st[i] and raw[i] in('Dabikinė','Virbalis') else '' for i in keep]
+    names=[st[i] for i in keep];old=[raw[i] if raw[i]!=st[i] and raw[i] in('Dabikinė','Virbalis','Slikiai') else '' for i in keep]
     u=[k for k in range(len(names)) if any(len(o[2])>k and o[2][k] for o in out)]
     tr=[[a,b,[c[k] if k<len(c) else '' for k in u]] for a,b,c,_ in out]
     for r,o in zip(tr,out):
@@ -219,7 +224,7 @@ for k,t in T.items():
             y,n=lab(tr[0]);y=y or t['y'][:4]
             if (k=='riga-1992' and y=='1996'): continue
             if y=='2026': y='2027'
-            if y in('1989','1987','1922','1923','1939','1947','1980','1982'): continue
+            if y in('1989','1987','1922','1923','1929','1939','1947','1980','1982'): continue
             by.setdefault(y,[]).append((n,'',tr[1]))
         for y,trs in by.items():
             used=[s for i,s in enumerate(st) if any(i<len(v) and v[i] for _,_,v in trs)]

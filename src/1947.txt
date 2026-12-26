@@ -297,3 +297,6 @@ T Skapiškis – Suvainiškis|p. 32
 T Suvainiškis – Skapiškis|p. 32
 @ Suvainiškis;Panemunis;Pandėlys;Skapiškis
 582: 12:00 13:05/13:07 13:37/13:52 15:55
+T Žeimelis – Joniškėlis|p. 32
+@ Žeimelis;Lauksodis;Butniūnai;Vaškai;Gružiai;Švobiškis;Joniškėlis
+541: ? ? ? ? 18:27/18:28 18:47/18:48 19:20

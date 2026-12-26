@@ -295,17 +295,17 @@ T Joniškėlis – Panevėžys|p. 157
 @ Joniškėlis;Pušalotas;Medikoniai;Skaistgiriai;Panevėžys
 411: 8:59 9:23/9:25 9:40/9:41 9:54/9:56 10:25
 T Skapiškis – Suvainiškis|p. 160
-@ Skapiškis;Pandėlys;Panemunis;Suvainiškis
-521: 13:30 15:24/15:39 16:09/16:11 17:12
+@ Skapiškis;Skapiškis II;Užubaliai;Pandėlys;Panemunis;Suvainiškis
+521: 13:30 13:50/13:51 14:30/14:31 15:24/15:39 16:09/16:11 17:12
 T Suvainiškis – Skapiškis|p. 160
-@ Suvainiškis;Panemunis;Pandėlys;Skapiškis
-522: 18:28 19:33/19:35 20:05/20:20 22:20
+@ Suvainiškis;Panemunis;Pandėlys;Užubaliai;Skapiškis II;Skapiškis
+522: 18:28 19:33/19:35 20:05/20:20 21:13/21:14 21:54/21:55 22:20
 T Joniškis – Žeimelis|p. 161
-@ Joniškis;Kriukai;Žeimelis
-523: 18:25 19:39/19:40 20:30
+@ Joniškis;Pavirčiuvis;Kriukai;Veikšiai;Žeimelis
+523: 18:25 19:09/19:10 19:39/19:40 20:04/20:05 20:30
 T Žeimelis – Joniškis|p. 161
-@ Žeimelis;Kriukai;Joniškis
-524: 21:30 22:20/22:21 23:35
+@ Žeimelis;Veikšiai;Kriukai;Pavirčiuvis;Joniškis
+524: 21:30 21:55/21:56 22:20/22:21 22:50/22:51 23:35
 T Linkuva – Petrašiūnai|p. 162
 @ Linkuva;Petrašiūnai
 526: 6:00 6:35

@@ -273,3 +273,11 @@ T Kulėšiai – Šilutė|p. 101
 T Kulėšiai – Šilutė|p. 101
 @ Kulėšiai;Macikai;Verdainė;Šilutė
 11 7: 18:05 18:27 18:30 18:32
+T Berlynas – Liepoja|p. 100
+@ Berlynas;Klaipėda;Liepoja
+D Berlynas;Klaipėda
+–!: 23:42 11:48/12:05 18:18
+T Liepoja – Berlynas|p. 100
+@ Liepoja;Klaipėda;Berlynas
+D Klaipėda;Berlynas
+–!: 13:30 18:12/18:37 7:10
