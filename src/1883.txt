@@ -28,3 +28,22 @@ O Mažeikiai=0
 T Radviliškis – Kalkūnai|p. 3
 @ Radviliškis;Kalkūnai
 –: 7:00 13:50
+S <a href="https://periodika.lv/viewerOpener?id=44535394&isArticle=true">„Rigasche Börsen- und Handels-Zeitung“ (Ryga), 1883 m. birželio 29 d.; vietos laikas; didžiosios stotys, tarpinių laikų laikraštyje nėra|Rigasche Börsen- und Handels-Zeitung (Riga), 29 June 1883 (O.S.); local time; main stations only, no intermediate times printed</a>
+T Ryga – Jelgava|p. 4
+@ Ryga;Jelgava
+–: 10:10 11:20
+T Jelgava – Ryga|p. 4
+@ Jelgava;Ryga
+–: 15:53 17:06
+T Ryga – Daugpilis|p. 4
+@ Ryga;Daugpilis
+O Daugpilis=15
+–: 7:00 13:40
+–: 11:15 17:25
+–: 19:00 1:10
+T Daugpilis – Ryga|p. 4
+@ Daugpilis;Ryga
+O Daugpilis=15
+–: 5:45 11:35
+–: 17:00 22:55
+–: 20:40 2:30

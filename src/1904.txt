@@ -9,10 +9,10 @@ T Virbalis – Kaišiadorys – Ryga|p. 3
 S <a href="https://periodika.lv/viewerOpener?id=59689759&isArticle=true">Laikraštis „Düna Zeitung“ (Ryga), 1904 m. spalio 12 d.; žiemos tvarkaraštis nuo spalio 15 d.; Sankt Peterburgo laikas; didžiosios stotys, tarpinių laikų laikraštyje nėra|Düna Zeitung newspaper (Riga), 12 October 1904 (O.S.); winter timetable from 15 October; St Petersburg time; main stations only, no intermediate times printed</a>
 T Ryga – Daugpilis – Virbalis|p. 3
 @ Ryga;Daugpilis;Vilnius;Kaunas;Virbalis
-6: 19:30 ? ? ? 15:30
+6: 19:30 ? 8:20/9:55 ? 15:30
 T Virbalis – Daugpilis – Ryga|p. 3
 @ Virbalis;Kaunas;Vilnius;Daugpilis;Ryga
-5: 15:15 ? ? ? 11:00
+5: 15:15 ? 20:50/23:10 ? 11:00
 S <a href="https://periodika.lv/viewerOpener?id=66732622&isArticle=true">Laikraštis „Düna Zeitung“ (Ryga), 1904 m. balandžio 13 d.; vasaros tvarkaraštis nuo balandžio 18 d.; Sankt Peterburgo laikas; didžiosios stotys, tarpinių laikų laikraštyje nėra|Düna Zeitung newspaper (Riga), 13 April 1904 (O.S.); summer timetable from 18 April; St Petersburg time; main stations only, no intermediate times printed</a>
 T Ryga – Mažeikiai – Liepoja|p. 5
 @ Ryga;Jelgava;Mažeikiai;Liepoja
@@ -22,3 +22,76 @@ T Liepoja – Mažeikiai – Ryga|p. 5
 @ Liepoja;Mažeikiai;Jelgava;Ryga
 6: 9:40 ? 16:13 17:25
 4: 23:55 ? 7:38 8:45
+S <a href="https://www.epaveldas.lt/preview?id=C1B0004114124-1905-Saus.5">„Vilniaus žinios“, 1905 m. sausio 5 d.: „Vilniaus traukinių surašas“, 1904–1905 m. žiemos tvarkaraštis; laikraštyje Vilniaus laikas, čia perskaičiuotas į Sankt Peterburgo (+20 min.); 13 ir 41 traukinių išvykimo rytas ir vakaras laikraštyje sukeisti, pataisyta pagal kelionės trukmę|Vilniaus žinios, 5 January 1905 (O.S.): winter timetable 1904/05; printed in Vilnius time, converted here to St Petersburg time</a>
+T Sankt Peterburgas – Vilnius – Virbalis|p. 4
+@ Sankt Peterburgas;Daugpilis;Vilnius;Kaunas;Virbalis
+5*: 18:00 ? 6:59/7:09 ? 10:30
+11: 22:15 ? 12:27/12:47 ? 16:30
+1: 11:45 ? 1:39/1:49 ? 5:32
+T Sankt Peterburgas – Vilnius – Varšuva|p. 4
+@ Sankt Peterburgas;Daugpilis;Vilnius;Gardinas;Balstogė;Varšuva
+3: 13:00 ? 8:52/9:27 ? ? 20:37
+9: 21:30 ? 11:44/11:58 ? ? 21:32
+13: 23:45 ? 19:56/20:38 ? ? 8:45
+T Sankt Peterburgas – Vilnius|p. 4
+@ Sankt Peterburgas;Daugpilis;Vilnius
+7: 19:00 ? 9:35
+T Rėzeknė – Vilnius – Virbalis|p. 4
+@ Rėzeknė;Daugpilis;Vilnius;Kaunas;Virbalis
+41: 6:40 ? 14:06/14:26 ? 19:50
+T Daugpilis – Vilnius – Kaunas|p. 4
+@ Daugpilis;Vilnius;Kaunas
+45: 17:50 22:20/22:40 1:20
+T Vilnius – Varšuva|p. 4
+@ Vilnius;Gardinas;Balstogė;Varšuva
+47: 17:30 ? ? 7:00
+T Virbalis – Vilnius – Sankt Peterburgas|p. 4
+@ Virbalis;Kaunas;Vilnius;Daugpilis;Sankt Peterburgas
+12: 14:30 ? 18:22/18:40 ? 8:45
+6*: 21:35 ? 1:01/1:11 ? 14:25
+2: 1:00 ? 4:38/4:48 ? 19:00
+T Virbalis – Vilnius – Rėzeknė|p. 4
+@ Virbalis;Kaunas;Vilnius;Daugpilis;Rėzeknė
+42: 8:45 ? 14:11/14:55 ? 22:10
+T Kaunas – Vilnius – Daugpilis|p. 4
+@ Kaunas;Vilnius;Daugpilis
+46: 6:50 9:50/10:25 15:00
+T Varšuva – Vilnius – Sankt Peterburgas|p. 4
+@ Varšuva;Balstogė;Gardinas;Vilnius;Daugpilis;Sankt Peterburgas
+14: 0:20 ? ? 11:46/12:08 ? 7:45
+10: 9:50 ? ? 18:07/18:19 ? 8:25
+4: 10:40 ? ? 21:38/22:16 ? 18:00
+T Varšuva – Vilnius|p. 4
+@ Varšuva;Balstogė;Gardinas;Vilnius
+48: 22:17 ? ? 10:14
+T Vilnius – Sankt Peterburgas|p. 4
+@ Vilnius;Daugpilis;Sankt Peterburgas
+8: 19:25 ? 9:55
+T Vilnius – Minskas|p. 4
+@ Vilnius;Minskas
+2: 10:05 15:22
+4: 14:33 20:10
+6: 1:38 7:25
+T Minskas – Vilnius|p. 4
+@ Minskas;Vilnius
+3: 7:38 12:50
+1: 14:17 18:54
+5: 23:15 5:40
+T Liepoja – Vilnius|p. 4
+@ Liepoja;Mažeikiai;Šiauliai;Radviliškis;Kaišiadorys;Vilnius
+2: 16:44 ? ? ? ? 7:00
+4: 23:55 ? ? ? ? 12:55
+T Vilnius – Liepoja|p. 4
+@ Vilnius;Kaišiadorys;Radviliškis;Šiauliai;Mažeikiai;Liepoja
+3: 13:02 ? ? ? ? 0:50
+1: 19:20 ? ? ? ? 7:30
+T Vilnius – Rivnė|p. 4
+@ Vilnius;Lyda;Sarny;Rivnė
+1: 10:15 ? ? 22:45
+3: 14:30 ? ? 6:10
+7: 20:30 ? ? 15:13
+T Rivnė – Vilnius|p. 4
+@ Rivnė;Sarny;Lyda;Vilnius
+8: 15:45 ? ? 10:10
+4: 0:38 ? ? 16:10
+2: 6:25 ? ? 18:40
