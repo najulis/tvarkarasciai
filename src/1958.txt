@@ -18,3 +18,15 @@ T Berlynas – Varšuva|p. 69
 T Varšuva – Berlynas|p. 69
 @ Varšuva;Poznanė;Berlynas
 1701: 20:47 1:54/2:14 6:49
+S <a href="https://timetableworld.com/international/">„Cook's Continental Timetable“, 1958 m. gruodis (žiema)|Cook's Continental Timetable, December 1958 (winter)</a>
+T Sankt Peterburgas – Vilnius|857
+@ Sankt Peterburgas;Pskovas;Vilnius
+25: 0:50 8:04/8:17 20:00
+T Vilnius – Kuźnica|857
+@ Vilnius;Gardinas;Kuźnica
+O Kuźnica=0
+–: 10:08 13:30/14:30 15:10
+T Kuźnica – Vilnius – Sankt Peterburgas|857
+@ Kuźnica;Gardinas;Vilnius;Pskovas;Sankt Peterburgas
+O Kuźnica=0
+26: 16:45 17:40/18:40 21:40/23:06 10:38/10:52 16:44

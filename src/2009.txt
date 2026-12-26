@@ -22,3 +22,33 @@ T Daugpilis – Ryga|1
 @ Daugpilis;Ryga
 –: 6:12 9:00
 –: 7:18 10:58
+S <a href="https://timetableworld.com/international/">„Thomas Cook European Rail Timetable“, 2009 m. vasaris, 1811 lentelė (papildomi laikai; Kaunas I – laikinoji stotelė Petrašiūnuose, svetainėje žymima Kaunas)|Thomas Cook European Rail Timetable, February 2009, table 1811 (additional times; Kaunas I was the temporary station)</a>
+T Vilnius – Kaunas|1811
+@ Vilnius;Kaunas
+– 12345: 5:20 6:18
+–: 6:55 7:53
+–: 8:20 9:19
+–: 9:54 11:11
+–: 11:00 12:18
+–: 15:30 16:28
+–: 16:30 17:28
+–: 17:25 18:30
+–: 18:50 19:49
+T Kaunas – Vilnius|1811
+@ Kaunas;Vilnius
+– 12345: 7:00 7:59
+–: 8:30 9:29
+–: 9:55 10:54
+–: 12:16 13:57
+–: 15:05 16:29
+–: 16:10 17:40
+–: 17:10 18:09
+–: 17:56 18:55
+–: 20:50 21:49
+S <a href="https://timetableworld.com/international/">„Thomas Cook European Rail Timetable“, 2009 m. vasaris, 1820 lentelė|Thomas Cook European Rail Timetable, February 2009, table 1820</a>
+T Vilnius – Sankt Peterburgas|1820
+@ Vilnius;Turmantas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+392: 18:12 20:04 20:27/20:47 22:03 3:30 8:20
+T Sankt Peterburgas – Vilnius|1820
+@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Turmantas;Vilnius
+391: 20:03 1:02 4:38 5:47/6:07 6:32 8:29

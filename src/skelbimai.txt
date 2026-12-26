@@ -549,3 +549,9 @@ S https://www.epaveldas.lt/preview?id=C1B0004636275-1920-Nr50|„Nasz Kraj“, 1
 S https://www.epaveldas.lt/preview?id=C1B0004637807-1920-17|„Głos Litwy“, 1920 m. Nr. 17 (lapkritis): per Lydą ir Volkoviską, du kartus per savaitę, atvyksta kitą dieną|Głos Litwy, 1920 No. 17|n1920x
 –*: Varšuva -/18:05; Lyda -/-; Vilnius 19:20/-
 –*: Vilnius -/10:00; Lyda -/-; Varšuva 12:05/-
+Y 1918
+S https://wiki.genealogy.net/images/7/7d/Kleinbahn_Fahrpl_1918.jpg|„Memeler Kleinbahnen“, nuo 1918-10-01; maršrutai patvirtinti, skeno laikai per smulkūs patikimai perrašyti|Memel narrow-gauge railways, valid from 1 October 1918; routes confirmed, times not transcribed due to legibility|n1918memel
+–: Klaipėda -/-; Laugaliai -/-; Pėžaičiai -/-
+–: Pėžaičiai -/-; Laugaliai -/-; Klaipėda -/-
+–: Klaipėda -/-; Plikiai -/-
+–: Plikiai -/-; Klaipėda -/-
