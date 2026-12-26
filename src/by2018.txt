@@ -16,3 +16,13 @@ T Čeliabinskas – Karaliaučius|
 @ Čeliabinskas;Ufa;Samara;Penza;Tula;Suchiničiai;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
 O Čeliabinskas=-60;Ufa=-60;Samara=-60;Penza=-60;Tula=-60;Suchiničiai=-60;Smolenskas=-60;Minskas=-60;Maladečina=-60;Gudagojis=-60;Gusevas=-60;Černiachovskas=-60;Karaliaučius=-60
 425 *: 21:15 06:07/06:43 15:21/16:05 22:57/23:55 13:13/13:42 18:08/18:38 23:10/23:45 03:49/04:16 05:31/05:35 06:38/07:18 06:37/07:17 07:50/08:07 10:23/11:03 13:33/13:35 13:54/13:57 15:14
+S <a href="https://railwayz.info/filez/tt/pass/by2017.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Vilnius – Minskas – Gomelis|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Asipovičiai;Babruiskas;Žlobinas;Gomelis
+O Karaliaučius=-60;Černiachovskas=-60;Gusevas=-60;Gudagojis=-60;Maladečina=-60;Minskas=-60;Asipovičiai=-60;Babruiskas=-60;Žlobinas=-60;Gomelis=-60
+360/100 *: 19:30 20:42/20:46 21:07/21:09 21:30/22:15 00:34/00:51 01:23/02:03 03:22/04:02 05:02/05:04 06:11/07:44 09:11/09:14 09:48/09:51 10:44/11:06 12:22
+S <a href="https://railwayz.info/filez/tt/pass/by2017.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Gomelis – Minskas – Vilnius – Karaliaučius|
+@ Gomelis;Žlobinas;Babruiskas;Asipovičiai;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+O Gomelis=-60;Žlobinas=-60;Babruiskas=-60;Asipovičiai=-60;Minskas=-60;Maladečina=-60;Gudagojis=-60;Gusevas=-60;Černiachovskas=-60;Karaliaučius=-60
+301/359 *: 12:55 14:07/14:10 15:15/15:19 15:54/16:00 17:40/21:47 22:53/22:55 00:02/00:42 00:01/00:41 01:14/01:31 03:46/04:26 06:55/06:57 07:17/07:21 08:39

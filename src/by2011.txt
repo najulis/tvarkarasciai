@@ -71,3 +71,11 @@ S <a href="https://railwayz.info/filez/by2011.pdf">Baltarusijos geležinkelis (r
 T Čeliabinskas – Karaliaučius|
 @ Čeliabinskas;Ufa;Samara;Penza;Tula;Suchiničiai;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
 425 *: 20:05 05:04/05:40 14:58/15:37 22:55/23:41 13:05/13:30 18:10/18:38 23:52/00:35 04:01/04:29 05:43/05:45 06:45/07:25 07:44/08:24 08:55/09:12 11:35/12:15 14:36/14:38 15:01/15:06 16:29
+S <a href="https://railwayz.info/filez/by2011.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Vilnius – Minskas – Orša – Murmanskas|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Orša;Vitebskas;Dno;Novgorodas;Petrozavodskas;Murmanskas
+148/66 *: 16:37 18:01/18:06 18:31/18:33 19:08/19:53 22:20/22:37 23:09/23:44 00:04/00:44 01:45/01:47 02:58/03:23 06:05/11:44 13:04/13:14 20:41/21:06 00:22/02:03 10:10/10:30 06:25
+S <a href="https://railwayz.info/filez/by2011.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Murmanskas – Orša – Minskas – Vilnius – Karaliaučius|
+@ Murmanskas;Petrozavodskas;Novgorodas;Dno;Vitebskas;Orša;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Černiachovskas;Karaliaučius
+65/29 *: 19:55 15:10/15:35 00:34/01:21 04:30/04:55 10:05/10:30 11:57/20:44 23:27/23:49 00:58/01:01 02:09/02:49 03:08/03:48 04:19/04:36 07:01/07:41 10:29/10:39 11:59

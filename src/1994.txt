@@ -95,7 +95,6 @@ T Gudagojis – Kena – Vilnius|38, 39, 40
 T Vilnius – Švenčionėliai – Ignalina|41
 @ Vilnius;Pavilnys;Naujoji Vilnia;Elektrodepas;Mickūnai;Bezdonys;Skersabaliai;Pabradė;Švenčionėliai;Ignalina
 6450 12345: 0:39 0:47/0:48 0:53/0:54 0:57/0:58 1:03/1:04 1:12/1:13 1:19/1:20 1:39/1:40 2:02
-5402: 3:20 - - - - - - - - 4:51
 T Ignalina – Švenčionėliai – Vilnius|41, 42
 @ Ignalina;Pakretuonė;Švenčionėliai;Žeimena;Pažeimenė;Pabradė;Pailgis;Santaka;Skersabaliai;Bezdonys;Mickūnai;Elektrodepas;Naujoji Vilnia;Pavilnys;Vilnius
 6451 12345: - - 4:08 4:19/4:20 4:32/4:33 4:47/4:59 5:07/5:08 5:13/5:14 5:20/5:21 5:28/5:29 5:37/5:38 5:43/5:44 5:47/5:48 5:53/5:54 6:01
@@ -288,7 +287,6 @@ T Šiauliai – Radviliškis|106, 107
 @ Šiauliai;Zokniai;Sodai;Šilėnai;Mankiškiai;Jonaitiškiai;Kutiškiai;Durpynas;Radviliškis
 4302: 2:15 - - - - - - - 2:40
 6552: 8:45 8:50/8:51 8:56/8:57 9:00/9:01 9:04/9:05 - 9:09/9:10 9:14/9:15 9:23
-5402: 9:30 - - - - - - - 9:54
 6554: 11:45 11:50/11:51 11:56/11:57 12:00/12:01 12:04/12:05 - 12:09/12:10 12:14/12:15 12:23
 6556: 14:10 14:15/14:16 14:21/14:22 14:25/14:26 14:29/14:30 - 14:34/14:35 14:39/14:40 14:48
 6558: 15:08 15:13/15:14 15:19/15:20 15:23/15:24 15:27/15:28 - 15:32/15:33 15:37/15:38 15:46
@@ -327,7 +325,6 @@ T Mažeikiai – Radviliškis|115
 6704: 19:45 19:57/19:58 20:08/20:09 20:17/20:18 20:26/20:27 20:35/20:36 20:46/20:47 20:54/20:55 20:59/21:00 21:10/21:15 21:20/21:21 21:26/21:27 21:30/21:31 21:34/21:35 21:39/21:40 21:44/21:45 21:53
 T Klaipėda – Kretinga|116
 @ Klaipėda;Giruliai;Kalotė;Kretingalė;Bajorai;Kretinga
-5402: 6:07 - - - - 6:33
 6574: 17:20 17:29/17:30 17:35/17:36 17:42/17:43 17:50/17:51 17:55
 T Kretinga – Klaipėda|116
 @ Kretinga;Bajorai;Kretingalė;Kalotė;Giruliai;Pauostis;Klaipėda
@@ -361,14 +358,6 @@ T Klaipėda – Vilkyčiai|122
 T Vilkyčiai – Klaipėda|122
 @ Vilkyčiai;Priekulė;Dituva;Gružeikiai;Stotelė 141 km;Rimkai;Klaipėda
 6598: 10:00 10:13/10:14 10:20/10:21 10:31/10:32 10:38/10:39 10:42/10:43 10:58
-T Mažeikiai – Bugeniai|123
-@ Mažeikiai;Venta;Bugeniai
-5401: 21:25 21:38/21:39 21:50
-5403: 23:12 - 23:34
-T Bugeniai – Mažeikiai|123
-@ Bugeniai;Mažeikiai
-5402: 4:27 4:49
-5404: 5:05 5:25
 T Panevėžys – Anykščiai|124
 @ Panevėžys;Karšenauka;Taruškos;Stotelė 20 km;Raguvėlė;Surdegis;Vašuokėnai;Troškūnai;Smėlynė;Pagojis;Anykščiai
 965: 6:30 6:48/6:49 7:00/7:01 7:17/7:18 7:28/7:29 7:43/7:44 7:57/7:58 8:10/8:11 8:17/8:18 8:30/8:31 8:41

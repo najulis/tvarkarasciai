@@ -313,11 +313,11 @@ T Vilnius – Kaunas – Mockava|pdf
 @ Vilnius;Kaunas;Kazlų Rūda;Marijampolė;Mockava
 23: 12:35 13:38/13:39 14:02/14:03 14:21/14:22 14:52
 T Mockava – Varšuva – Krokuva|pdf
-@ Mockava;Suvalkai;Augustavas;Balstogė;Varšuva;Radomas;Kelcai;Krokuva
-143: 15:25 15:13/15:47 16:09/16:11 17:27/18:14 20:05/20:10 21:10/21:11 22:13/22:15 23:52
+@ Mockava;Trakiškė;Suvalkai;Augustavas;Dambrava;Sokulka;Balstogė;Lapos;Šepetovas;Čyževas;Malkinia;Lochuvas;Tluščius;Volominas;Varšuva;Piasečnas;Varka;Radomas;Skaržyskas-Kamena;Suchedniovas;Kelcai;Jendžejuvas;Sendzišovas;Mechuvas;Krokuva
+143: 15:25 14:45 15:13/15:47 16:09/16:11 16:35 17:00 17:27/18:14 18:30 18:44 18:53 19:05 19:20 19:30 19:39 20:05/20:10 20:33 20:49 21:10/21:11 21:40 21:48 22:13/22:15 22:45 23:01 23:24 23:52
 T Krokuva – Varšuva – Mockava|pdf
-@ Krokuva;Kelcai;Radomas;Varšuva;Balstogė;Augustavas;Suvalkai;Mockava
-144: 3:48 5:38/5:40 6:46/6:48 7:50/7:55 9:48/10:30 11:47/11:49 12:10/12:45 14:35
+@ Krokuva;Mechuvas;Sendzišovas;Jendžejuvas;Kelcai;Suchedniovas;Skaržyskas-Kamena;Radomas;Varka;Piasečnas;Varšuva;Volominas;Tluščius;Lochuvas;Malkinia;Čyževas;Šepetovas;Lapos;Balstogė;Sokulka;Dambrava;Augustavas;Suvalkai;Trakiškė;Mockava
+144: 3:48 4:19 4:51 5:05 5:38/5:40 6:06 6:15 6:46/6:48 7:10 7:26 7:50/7:55 8:23 8:32 8:43 8:58 9:11 9:20 9:33 9:48/10:30 10:59 11:24 11:47/11:49 12:10/12:45 13:18 14:35
 T Mockava – Kaunas – Vilnius|pdf
 @ Mockava;Marijampolė;Kazlų Rūda;Kaunas;Vilnius
 24: 15:11 15:41/15:42 15:59/16:00 16:24/16:27 17:29

@@ -63,3 +63,35 @@ S <a href="https://railwayz.info/filez/by2009.zip">Baltarusijos geležinkelis (r
 T Čeliabinskas – Karaliaučius|
 @ Čeliabinskas;Ufa;Samara;Tula;Suchiničiai;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
 425 *: 20:00 05:09/05:39 14:38/15:17 13:05/13:30 18:10/18:38 00:24/00:47 04:02/04:28 05:41/05:44 06:53/07:33 07:53/08:33 09:03/09:18 11:38/12:18 14:40/14:42 15:07/15:12 16:36
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Kaliningrado geležinkelio tarnybinis tvarkaraštis, 2009 m. vasara|Kaliningrad Railway staff timetable, summer 2009</a>
+T Karaliaučius – Vilnius – Minskas – Gomelis – Charkivas – Simferopolis|
+@ Karaliaučius;Černiachovskas;Gusevas;Nesterovas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Gomelis;Bachmačas;Konotopas;Sumai;Charkivas;Zaporižia;Melitopolis;Džankojus;Simferopolis
+134/100 *: 20:11 21:37/21:42 22:06/22:08 22:34/23:24 22:40/23:20 1:44/2:04 2:33/3:08 3:25/4:05 5:11/5:15 6:29/6:48 11:49/14:04 19:04/19:06 19:29/19:32 22:01/22:06 01:21/01:39 06:00/06:05 07:33/07:35 09:19/09:23 10:35
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Kaliningrado geležinkelio tarnybinis tvarkaraštis, 2009 m. vasara|Kaliningrad Railway staff timetable, summer 2009</a>
+T Simferopolis – Charkivas – Gomelis – Minskas – Vilnius – Karaliaučius|
+@ Simferopolis;Džankojus;Melitopolis;Zaporižia;Charkivas;Sumai;Konotopas;Bachmačas;Gomelis;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Nesterovas;Gusevas;Černiachovskas;Karaliaučius
+99/133 *: 13:35 14:45/14:50 16:49/16:52 18:29/18:36 22:54/23:14 02:33/02:38 05:08/05:10 05:32/05:34 10:38/17:05 22:06/22:26 23:42/23:45 0:50/1:25 1:45/2:25 2:55/3:15 5:36/6:11 7:27/8:13 8:38/8:40 9:03/9:08 10:32
+S <a href="https://railwayz.info/filez/by2009.zip">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Vilnius – Minskas – Gomelis – Kyjivas|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Gomelis;Černihivas;Nižynas;Kyjivas
+312/53 *: 14:03 15:27/15:32 15:56/15:58 16:35/17:15 19:42/20:00 20:29/21:04 21:21/22:01 23:09/23:13 00:30/00:57 06:00/08:03 11:21/11:41 13:03/13:05 14:40
+S <a href="https://railwayz.info/filez/by2009.zip">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Vilnius – Minskas – Brestas|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Baranovičiai;Brestas
+312/27 *: 14:03 15:27/15:32 15:56/15:58 16:35/17:15 19:42/20:00 20:29/21:04 21:21/22:01 23:09/23:13 00:30/01:10 02:55/03:00 05:35
+S <a href="https://railwayz.info/filez/by2009.zip">Baltarusijos geležinkelis (railwayz.info)</a>
+T Brestas – Minskas – Vilnius – Karaliaučius|
+@ Brestas;Baranovičiai;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+50/311 *: 14:05 16:40/16:46 18:28/19:45 21:12/21:19 22:40/23:25 23:45/00:25 00:45/01:12 03:37/04:12 07:02/07:04 07:27/07:32 08:56
+S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Baltarusijos geležinkelių tarnybinis tvarkaraštis, 2009 m. vasara|Belarusian Railways staff timetable, summer 2009</a>
+T Kyjivas – Gomelis – Minskas – Vilnius – Karaliaučius|
+@ Kyjivas;Nižynas;Černihivas;Gomelis;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Černiachovskas;Karaliaučius
+54/137/29 *: 10:30 12:01/12:03 13:04/13:24 16:25/17:05 22:06/22:26 23:42/23:45 0:50/1:25 1:45/2:25 2:55/04:41 07:05/07:45 10:32/10:40 11:57
+S <a href="https://railwayz.info/filez/by2009.zip">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Vilnius – Minskas – Orša – Murmanskas|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Orša;Vitebskas;Dno;Novgorodas;Petrozavodskas;Murmanskas
+148/326 *: 16:41 18:06/18:11 18:37/18:39 19:11/19:56 22:22/22:39 23:09/23:44 00:01/00:41 01:44/01:46 02:58/07:54 11:01/11:27 12:52/13:14 20:41/21:06 00:16/01:55 10:17/10:34 06:11
+S <a href="https://railwayz.info/filez/by2009.zip">Baltarusijos geležinkelis (railwayz.info)</a>
+T Murmanskas – Orša – Minskas – Vilnius – Karaliaučius|
+@ Murmanskas;Petrozavodskas;Novgorodas;Dno;Vitebskas;Orša;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Černiachovskas;Karaliaučius
+325/645/29 *: 20:05 15:10/15:40 00:29/01:35 04:30/04:57 10:06/16:00 17:35/20:44 23:21/23:46 01:00/01:03 02:09/02:49 03:10/03:50 04:21/04:41 07:05/07:45 10:32/10:40 11:57

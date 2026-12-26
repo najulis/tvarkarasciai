@@ -174,9 +174,6 @@ T Vilnius – Kaunas – Šiauliai – Ryga|p. 222
 T Ryga – Šiauliai – Kaunas – Vilnius|p. 222
 @ Ryga;Olaine;Jelgava;Joniškis;Šiauliai;Radviliškis;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Jonava;Palemonas;Kaunas;Kaišiadorys;Vievis;Lentvaris;Vilnius
 622: 23:58 0:20/0:22 0:42/0:46 1:29/1:31 2:10/2:20 2:39/2:47 3:10/3:11 3:23/3:24 3:37/3:38 3:50/3:52 4:19/4:21 5:00/5:01 5:15/5:50 6:30/6:36 6:59/7:02 7:24/7:33 7:55
-T Vilnius – Šiauliai|p. 225
-@ Vilnius;Radviliškis;Šiauliai
-5401 *: 11:32 14:36/14:46 15:05
 T Šiauliai – Vilnius|p. 225
 @ Šiauliai;Šilėnai;Radviliškis;Baisogala;Dotnuva;Kėdainiai;Jonava;Livintai;Kaišiadorys;Vilnius
 624 *: 15:24 15:33/15:34 15:45/15:48 16:10/16:11 16:31/16:32 16:42/16:44 17:09/17:11 17:28/17:44 17:56/17:58 18:57
@@ -265,9 +262,6 @@ T Vilnius – Vitebskas|p. 285
 @ Vilnius;Naujoji Vilnia;Mickūnai;Bezdonys;Skersabaliai;Santaka;Geledinė;Rudnia;Peskariškės;Lentupis;Razlogai;Kamaika;Adutiškis;Postavai;Polockas;Vitebskas
 689: 18:27 18:39/18:41 18:49/18:51 18:59/19:01 19:09/19:11 19:18/19:20 20:07/20:09 20:18/20:20 20:29/20:31 20:46/20:56 21:08/21:10 21:21/21:23 21:31/21:38 22:13/22:25 4:33/4:59 7:27
 T Radviliškis – Šiauliai|p. 324
-@ Radviliškis;Šilėnai;Šiauliai
-5403: 5:39 5:50/5:52 6:03
-T Radviliškis – Šiauliai|p. 324
 @ Radviliškis;Durpynas;Kutiškiai;Mankiškiai;Šilėnai;Zokniai;Šiauliai
 6551: 5:46 5:50/5:51 5:55/5:56 5:59/6:00 6:03/6:04 6:09/6:10 6:16
 T Radviliškis – Šiauliai|p. 324
@@ -301,9 +295,6 @@ T Šiauliai – Radviliškis|p. 325
 @ Šiauliai;Zokniai;Sodai;Šilėnai;Mankiškiai;Kutiškiai;Durpynas;Radviliškis
 6554: 8:45 8:50/8:51 8:54/8:55 8:58/8:59 9:02/9:03 9:07/9:08 9:11/9:12 9:16
 T Šiauliai – Radviliškis|p. 326
-@ Šiauliai;Radviliškis
-5402: 9:10 9:30
-T Šiauliai – Radviliškis|p. 326
 @ Šiauliai;Zokniai;Sodai;Šilėnai;Mankiškiai;Kutiškiai;Durpynas;Radviliškis
 6556: 12:18 12:23/12:24 12:27/12:28 12:31/12:32 12:35/12:36 12:40/12:41 12:44/12:45 12:49
 T Šiauliai – Radviliškis|p. 326
@@ -321,9 +312,6 @@ T Šiauliai – Radviliškis|p. 326
 T Šiauliai – Radviliškis|p. 327
 @ Šiauliai;Zokniai;Sodai;Šilėnai;Mankiškiai;Kutiškiai;Durpynas;Radviliškis
 6566: 19:33 19:38/19:39 19:42/19:43 19:46/19:47 19:50/19:51 19:55/19:56 19:59/20:00 20:04
-T Šiauliai – Radviliškis|p. 327
-@ Šiauliai;Radviliškis
-5404: 21:40 21:57
 T Šiauliai – Radviliškis|p. 327
 @ Šiauliai;Zokniai;Šilėnai;Mankiškiai;Kutiškiai;Durpynas;Radviliškis
 6568: 22:25 22:30/22:31 22:36/22:37 22:40/22:41 22:45/22:46 22:49/22:50 22:54
@@ -349,9 +337,6 @@ T Klaipėda – Kretinga|p. 328
 @ Klaipėda;Pauostis;Giruliai;Kalotė;Kretingalė;Bajorai;Kretinga
 6572: 0:30 0:35/0:36 0:40/0:41 0:45/0:46 0:52/0:53 0:59/1:00 1:03
 T Klaipėda – Kretinga|p. 328
-@ Klaipėda;Kretinga
-5402: 5:57 6:20
-T Klaipėda – Kretinga|p. 328
 @ Klaipėda;Giruliai;Kalotė;Kretingalė;Bajorai;Kretinga
 6574: 6:46 6:54/6:56 6:59/7:00 7:05/7:07 7:12/7:13 7:16
 T Klaipėda – Kretinga|p. 328
@@ -375,9 +360,6 @@ T Skuodas – Klaipėda|p. 329
 T Skuodas – Klaipėda|p. 329
 @ Skuodas;Paluknė;Medininkai;Nausėdai;Darbėnai;Tūbausiai;Kretinga;Bajorai;Kretingalė;Kalotė;Giruliai;Klaipėda
 6585: 21:50 21:56/21:58 22:06/22:07 22:13/22:14 22:26/22:27 22:33/22:34 22:42/22:45 22:48/22:50 22:55/22:56 23:02/23:03 23:06/23:08 23:14
-T Klaipėda – Šilutė|p. 330
-@ Klaipėda;Šilutė
-5401: 5:32 6:15
 T Šilutė – Klaipėda|p. 330
 @ Šilutė;Kukorai;Plikuriai;Vilkyčiai;Priekulė;Rimkai;Klaipėda
 6590: 6:25 6:38/6:39 6:44/6:45 6:48/6:49 6:57/6:58 7:10/7:11 7:21

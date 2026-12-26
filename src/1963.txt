@@ -392,6 +392,14 @@ T Mažeikiai – Šiauliai|p. 423
 T Šiauliai – Mažeikiai|p. 423
 @ Šiauliai;Toliočiai;Kužiai;Kuršėnai;Papilė;Akmenė;Viekšniai;Mažeikiai
 951: 5:12 5:26/5:35 - 6:02/6:22 6:42/6:44 6:55/7:25 7:46/7:47 8:07
+T Kybartai – Černiachovskas|p. 459
+@ Kybartai;Nesterovas;Gusevas;Černiachovskas
+367: 5:56 6:08/6:09 6:38/6:40 7:15
+365: 17:50 18:02/18:03 18:32/18:47 19:22
+T Černiachovskas – Kybartai|p. 459
+@ Černiachovskas;Gusevas;Nesterovas;Kybartai
+364: 15:46 16:22/16:24 16:52/16:53 17:05
+366: 20:35 21:11/21:13 21:41/21:42 21:54
 S <a href="https://www.bazakolejowa.pl/index.php?dzial=rjp&id=32">Lenkijos geležinkelių tvarkaraštis, 1963 m. vasara, 530 lentelė (Varšuva–Berlynas pagal SSRS knygą)|Polish State Railways timetable, summer 1963, table 530 (Warsaw–Berlin from the Soviet book)</a>
 T Kuźnica – Varšuva – Berlynas|p. 738–741
 @ Kuźnica;Balstogė;Varšuva;Poznanė;Berlynas

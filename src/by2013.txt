@@ -79,3 +79,19 @@ S <a href="https://railwayz.info/filez/by2013.pdf">Baltarusijos geležinkelis (r
 T Čeliabinskas – Karaliaučius|
 @ Čeliabinskas;Ufa;Samara;Tula;Suchiničiai;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
 425 *: 20:20 06:07/06:48 15:32/16:13 13:17/13:44 18:10/18:38 23:52/00:35 04:01/04:29 05:36/05:38 06:38/07:18 07:37/08:17 08:51/09:08 11:30/12:10 14:40/14:42 15:05/15:09 16:31
+S <a href="https://railwayz.info/filez/by2013.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Vilnius – Minskas – Gomelis|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Asipovičiai;Babruiskas;Žlobinas;Gomelis
+148/100 *: 16:56 18:19/18:23 18:48/18:50 19:13/19:58 22:28/22:45 23:19/23:59 00:19/00:59 01:59/02:02 03:07/09:00 10:41/10:44 11:20/11:24 12:18/12:21 13:40
+S <a href="https://railwayz.info/filez/by2013.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Gomelis – Minskas – Vilnius – Karaliaučius|
+@ Gomelis;Žlobinas;Babruiskas;Asipovičiai;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+99/359 *: 11:13 12:37/12:41 13:39/13:43 14:19/14:22 16:08/18:57 20:13/20:15 21:27/22:07 22:26/23:06 23:39/23:56 02:20/03:00 05:30/05:32 05:56/06:00 07:24
+S <a href="https://railwayz.info/filez/by2013.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Vilnius – Minskas – Orša – Murmanskas|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Orša;Vitebskas;Dno;Novgorodas;Petrozavodskas;Murmanskas
+148/66 *: 16:56 18:19/18:23 18:48/18:50 19:13/19:58 22:28/22:45 23:19/23:59 00:19/00:59 01:59/02:02 03:07/03:31 05:59/11:52 13:06/13:24 19:50/20:40 00:19/02:05 10:23/10:43 06:17
+S <a href="https://railwayz.info/filez/by2013.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Murmanskas – Orša – Minskas – Vilnius – Karaliaučius|
+@ Murmanskas;Petrozavodskas;Novgorodas;Dno;Vitebskas;Orša;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Černiachovskas;Karaliaučius
+65/29 *: 19:50 15:08/15:38 00:34/01:24 04:16/04:50 09:40/10:15 11:35/20:29 22:57/23:20 00:29/00:32 01:37/02:17 02:36/03:16 03:49/04:06 06:32/07:12 10:03/10:07 11:27

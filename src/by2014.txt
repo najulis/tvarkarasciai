@@ -79,3 +79,11 @@ S <a href="https://railwayz.info/filez/tt/pass/by2014.djvu">Baltarusijos geleži
 T Minskas – Vilnius|
 @ Minskas;Maladečina;Gudagojis;Vilnius
 807: 18:50 19:50/19:52 20:39/20:41 21:20
+S <a href="https://railwayz.info/filez/tt/pass/by2014.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Vilnius – Minskas – Orša – Murmanskas|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Orša;Vitebskas;Dno;Novgorodas;Petrozavodskas;Murmanskas
+148/66 *: 16:56 18:19/18:23 18:49/18:51 19:13/19:58 22:28/22:45 23:19/23:59 00:19/00:59 01:57/02:00 03:05/03:31 05:59/11:57 13:08/13:24 19:50/21:04 00:31/02:50 10:32/10:52 06:12
+S <a href="https://railwayz.info/filez/tt/pass/by2014.djvu">Baltarusijos geležinkelis (railwayz.info)</a>
+T Murmanskas – Orša – Minskas – Vilnius – Karaliaučius|
+@ Murmanskas;Petrozavodskas;Novgorodas;Dno;Vitebskas;Orša;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Černiachovskas;Karaliaučius
+65/29 *: 19:56 15:38/15:58 00:41/01:30 04:16/04:40 09:38/10:15 11:35/20:30 23:00/23:23 00:30/00:33 01:37/02:17 02:36/03:16 03:49/04:06 06:33/07:13 10:05/10:09 11:29

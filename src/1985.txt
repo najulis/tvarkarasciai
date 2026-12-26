@@ -297,9 +297,6 @@ T Klaipėda – Skuodas|p. 389
 T Skuodas – Klaipėda|p. 389
 @ Skuodas;Paluknė;Medininkai;Nausėdai;Darbėnai;Tūbausiai;Kretinga;Bajorai;Kretingalė;Kalotė;Giruliai;Klaipėda
 6585: 21:50 21:56/21:57 22:06/22:07 22:13/22:14 22:24/22:25 22:31/22:32 22:42/22:43 22:46/22:47 22:53/22:54 23:00/23:01 23:05/23:06 23:18
-T Klaipėda – Šilutė|p. 390
-@ Klaipėda;Šilutė
-5403: 5:07 5:50
 T Šilutė – Klaipėda|p. 390
 @ Šilutė;Kukorai;Plikuriai;Vilkyčiai;Priekulė;Rimkai;Klaipėda
 6590: 6:00 6:12/6:13 6:18/6:19 6:22/6:23 6:31/6:32 6:44/6:45 6:55
@@ -352,9 +349,6 @@ T Anykščiai – Panevėžys|p. 401
 @ Anykščiai;Pagojis;Troškūnai;Vašuokėnai;Surdegis;Raguvėlė;Taruškos;Panevėžys
 968 67: 17:15 17:25/17:26 17:44/17:45 17:56/17:57 18:06/18:07 18:18/18:19 18:38/18:39 19:00
 T Radviliškis – Šiauliai|p. 382-385
-@ Radviliškis;Šiauliai
-5401: 5:35 5:53
-T Radviliškis – Šiauliai|p. 382-385
 @ Radviliškis;Durpynas;Kutiškiai;Mankiškiai;Šilėnai;Sodai;Zokniai;Šiauliai
 6551: 5:54 5:58/5:59 6:02/6:03 6:07/6:08 6:11/6:12 6:15/6:16 6:19/6:20 6:25
 T Radviliškis – Šiauliai|p. 382-385
@@ -397,9 +391,6 @@ T Šiauliai – Radviliškis|p. 382-385
 @ Šiauliai;Zokniai;Šilėnai;Radviliškis
 6560: 16:15 16:20/16:21 16:26/16:27 16:40
 T Šiauliai – Radviliškis|p. 382-385
-@ Šiauliai;Radviliškis
-5402: 14:30 14:50
-T Šiauliai – Radviliškis|p. 382-385
 @ Šiauliai;Zokniai;Sodai;Šilėnai;Mankiškiai;Kutiškiai;Durpynas;Radviliškis
 6562: 17:35 17:40/17:41 17:45/17:46 17:49/17:50 17:54/17:55 17:59/18:00 18:04/18:05 18:11
 T Šiauliai – Radviliškis|p. 382-385
@@ -409,17 +400,11 @@ T Šiauliai – Radviliškis|p. 382-385
 @ Šiauliai;Zokniai;Sodai;Šilėnai;Mankiškiai;Kutiškiai;Durpynas;Radviliškis
 6566: 19:32 19:37/19:38 19:42/19:43 19:45/19:47 19:50/19:51 19:54/19:55 19:59/20:00 20:06
 T Šiauliai – Radviliškis|p. 382-385
-@ Šiauliai;Radviliškis
-5404: 21:38 21:58
-T Šiauliai – Radviliškis|p. 382-385
 @ Šiauliai;Zokniai;Šilėnai;Mankiškiai;Kutiškiai;Durpynas;Radviliškis
 6568: 22:25 22:30/22:31 22:36/22:37 22:41/22:42 22:45/22:46 22:50/22:51 22:57
 T Klaipėda – Kretinga|p. 386-388
 @ Klaipėda;Pauostis;Giruliai;Kalotė;Kretingalė;Bajorai;Kretinga
 6572: 0:25 0:31/0:32 0:37/0:38 0:42/0:43 0:50/0:51 0:57/0:58 1:02
-T Klaipėda – Kretinga|p. 386-388
-@ Klaipėda;Kretinga
-5402: 6:11 6:34
 T Klaipėda – Kretinga|p. 386-388
 @ Klaipėda;Giruliai;Kalotė;Kretingalė;Bajorai;Kretinga
 6574: 6:38 6:47/6:48 6:53/6:54 7:00/7:01 7:07/7:08 7:12

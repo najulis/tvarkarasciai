@@ -54,6 +54,29 @@ S Baltic Railway staff timetable from 27 May 1990
 T Maskva – Vilnius – Varšuva|p. 104
 @ Maskva;Smolenskas;Minskas;Maladečina;Vilnius;Gardinas;Balstogė;Varšuva
 35: 12:32 18:12/18:20 22:10/22:30 23:27/23:30 0:29/0:46 4:29/5:09 7:57/8:00 10:42
+T Karaliaučius – Kaunas – Vilnius – Nižnij Novgorodas|p. 212–213
+@ Karaliaučius;Gvardeiskas;Znamenskas;Černiachovskas;Gusevas;Nesterovas;Kybartai;Kazlų Rūda;Kaunas;Vilnius;Smurgainys;Maladečina;Minskas;Barysavas;Orša;Smolenskas;Viazma;Vladimiras;Nižnij Novgorodas
+262 *: 12:30 13:06/13:08 13:21/13:23 13:58/13:59 14:30/14:31 14:51/14:53 15:08/15:10 15:50/15:52 16:25/16:30 18:18/18:38 21:01/21:03 21:37/21:40 23:01/23:15 0:26/0:29 2:01/2:11 3:31/3:37 5:41/5:56 17:52/18:07 22:35
+T Nižnij Novgorodas – Vilnius – Kaunas – Karaliaučius|p. 212–213
+@ Nižnij Novgorodas;Vladimiras;Viazma;Smolenskas;Orša;Barysavas;Minskas;Maladečina;Smurgainys;Vilnius;Kaunas;Kazlų Rūda;Kybartai;Nesterovas;Gusevas;Černiachovskas;Znamenskas;Gvardeiskas;Karaliaučius
+261 *: 19:20 23:55/0:10 11:00/11:15 14:11/14:26 16:25/16:35 18:11/18:15 19:43/20:05 21:14/21:17 21:50/21:55 22:32/22:47 0:26/0:40 1:20/1:22 2:08/2:11 2:25/2:27 2:47/2:49 3:16/3:18 3:53/3:55 4:05/4:07 4:46
+T Maskva – Vilnius|p. 235
+@ Maskva;Viazma;Smolenskas;Orša;Barysavas;Minskas;Maladečina;Vilnius
+417 *: 2:26 5:39/5:54 8:11/8:18 9:59/10:15 12:10/12:13 13:36/13:54 15:15/15:20 16:08
+T Ryga – Šiauliai – Vilnius – Poltava – Simferopolis|p. 237–239
+@ Ryga;Jelgava;Joniškis;Meškuičiai;Gubernija;Šiauliai;Radviliškis;Vilnius;Maladečina;Minskas;Asipovičiai;Žlobinas;Gomelis;Bachmačas;Romnai;Poltava;Zaporižia;Melitopolis;Džankojus;Simferopolis
+445/446 *: 1:40 2:26/2:29 3:34/3:47 4:08/4:14 4:30/4:42 4:54/4:57 5:21/5:23 9:51/10:07 13:04/13:08 14:46/15:05 16:36/16:39 18:33/18:37 20:20/20:37 0:53/1:05 2:38/2:53 10:58/11:44 19:39/19:48 21:29/21:42 0:02/0:07 1:40
+T Simferopolis – Poltava – Vilnius – Šiauliai – Ryga|p. 237–239
+@ Simferopolis;Džankojus;Melitopolis;Zaporižia;Poltava;Romnai;Bachmačas;Gomelis;Žlobinas;Asipovičiai;Minskas;Maladečina;Smurgainys;Vilnius;Radviliškis;Šiauliai;Gubernija;Meškuičiai;Joniškis;Jelgava;Ryga
+446/445 *: 5:48 7:29/7:40 10:11/10:21 12:00/12:08 20:10/20:30 3:52/4:05 5:40/5:50 9:58/10:15 11:53/12:13 14:24/14:27 16:04/16:24 17:50/17:59 18:39/18:40 19:13/19:28 23:30/23:31 23:53/23:55 0:05/0:17 0:37/0:47 1:22/1:35 2:18/2:29 3:12
+T Vilnius – Gardinas – Varšuva – Berlynas|p. 94–95
+@ Vilnius;Matuizos;Varėna;Porečjė;Gardinas;Kuźnica;Balstogė;Varšuva;Poznanė;Berlynas
+O Porečjė=0
+27/298: 17:50 19:02/19:13 19:27/19:28 20:17/20:19 21:56/22:36 21:30/0:08 1:09/1:40 4:38/5:16 9:20/9:40 15:15
+T Berlynas – Varšuva – Gardinas – Vilnius|p. 94–95
+@ Berlynas;Poznanė;Varšuva;Balstogė;Kuźnica;Gardinas;Porečjė;Varėna;Matuizos;Lentvaris;Vilnius
+O Porečjė=0
+299/28: 10:51 15:45/16:05 21:04/21:30 23:50/23:55 0:52/3:30 6:21/7:01 6:40/6:42 7:33/7:35 7:50/8:02 8:52/9:02 9:26
 S Baltic Railway staff timetable from 27 May 1990
 T Varšuva – Vilnius – Maskva|p. 104
 @ Varšuva;Balstogė;Gardinas;Vilnius;Maladečina;Minskas;Smolenskas;Maskva
@@ -442,13 +465,10 @@ O Porečjė=0;Peskariškės=0;Maslenikai=0;Lentupis=0;Razlogai=0;Kamaika=0
 S Baltic Railway staff timetable from 27 May 1990
 T Radviliškis – Šiauliai|p. 392–394
 @ Radviliškis;Durpynas;Kutiškiai;Mankiškiai;Šilėnai;Sodai;Zokniai;Šiauliai
-5401: 6:05 - - - - - - 6:25
-5403: 6:42 - - - - - - 7:06
 6551: 7:12 7:16/7:17 7:20/7:21 7:25/7:26 7:29/7:31 - 7:37/7:38 7:45
 6553: 13:15 13:19/13:20 13:23/13:24 13:28/13:29 13:32/13:34 13:37/13:38 13:42/13:43 13:50
 6555: 14:20 14:24/14:25 14:28/14:29 14:33/14:34 14:37/14:39 - 14:45/14:46 14:53
 6557: 15:25 15:29/15:30 15:33/15:34 15:38/15:39 15:42/15:44 15:47/15:48 15:52/15:53 16:00
-5405: 16:42 - - - - - - 17:02
 6559: 17:15 17:19/17:20 17:23/17:24 17:28/17:29 17:32/17:34 17:37/17:38 17:42/17:43 17:50
 6561: 18:46 - 18:52/18:53 18:56/18:57 19:00/19:01 - 19:06/19:07 19:14
 6563: 22:46 22:50/22:51 22:54/22:55 22:59/23:00 23:03/23:05 23:08/23:09 23:13/23:14 23:21
@@ -460,18 +480,11 @@ T Šiauliai – Radviliškis|p. 392–394
 6556: 14:25 14:30/14:31 14:34/14:35 14:41/14:43 14:46/14:47 14:51/14:52 14:55/14:56 15:01
 6558: 15:25 15:30/15:31 15:34/15:35 15:41/15:43 15:46/15:47 15:51/15:52 15:55/15:56 16:01
 6560: 18:50 18:55/18:56 18:59/19:00 19:06/19:08 19:11/19:12 19:15/19:16 19:19/19:20 19:26
-5406: 21:26 - - - - - - 21:49
 6550: 22:00 - - - - - - 22:24
-5408: 23:35 23:40/23:41 - 23:49/23:51 23:54/23:55 23:59/0:00 0:03/0:04 0:09
 S Baltic Railway staff timetable from 27 May 1990
-T Šiauliai – Jonaitiškiai – Radviliškis|p. 395
-@ Šiauliai;Jonaitiškiai;Radviliškis
-5402: 8:57 9:15/9:25 9:37
-5404: 19:26 19:48/19:56 20:08
 S Baltic Railway staff timetable from 27 May 1990
 T Klaipėda – Kretinga|p. 396
 @ Klaipėda;Pauostis;Giruliai;Kalotė;Kretingalė;Bajorai;Kretinga
-5402: 5:06 - - - 5:24/5:30 - 5:38
 6574: 16:28 - 16:36/16:37 16:41 16:48/16:49 16:55 16:59
 6578: 20:20 20:26 20:31/20:32 20:37 20:44/20:45 20:51 20:55
 S Baltic Railway staff timetable from 27 May 1990
@@ -479,7 +492,6 @@ T Kretinga – Klaipėda|p. 396
 @ Kretinga;Bajorai;Kretingalė;Kalotė;Giruliai;Klaipėda
 6571: 6:00 6:03/6:04 6:12/6:13 6:19/6:20 6:24/6:25 6:35
 6575: 17:10 17:13/17:14 17:21/17:22 17:28/17:29 17:33/17:34 17:44
-5401: 21:05 - 21:13/21:14 - - 21:31
 S Baltic Railway staff timetable from 27 May 1990
 T Klaipėda – Kretinga – Skuodas|p. 397
 @ Klaipėda;Pauostis;Giruliai;Kalotė;Kretingalė;Bajorai;Kretinga;Tūbausiai;Darbėnai;Nausėdai;Medininkai;Paluknė;Skuodas
@@ -493,7 +505,6 @@ T Skuodas – Kretinga – Klaipėda|p. 397
 S Baltic Railway staff timetable from 27 May 1990
 T Klaipėda – Šilutė|p. 398
 @ Klaipėda;Rimkai;Stotelė 141 km;Gružeikiai;Dituva;Priekulė;Vilkyčiai;Plikuriai;Kukorai;Šilutė
-5401: 5:08 - - - - - - - - 6:03
 6593: 14:30 14:40/14:46 14:48 14:53/14:54 15:00/15:01 15:06 15:16/15:17 15:21 15:26/15:27 15:43
 S Baltic Railway staff timetable from 27 May 1990
 T Šilutė – Klaipėda|p. 398
@@ -537,23 +548,9 @@ T Mažeikiai – Jelgava – Ryga|p. 402
 @ Mažeikiai;Laižuva;Reņģe;Vadakste;Auce;Bēne;Penkule;Apgulde;Auri;Krimūnas;Glūda;Dorupe;Viesturi;Jelgava;Cena;Olaine;Baloži;Torņakalns;Ryga
 6882: 4:35 4:49/4:50 4:56/4:57 5:03/5:04 5:15/5:16 5:26/5:27 5:36/5:37 5:43/5:44 5:49/5:50 5:55/5:56 6:03/6:04 6:08/6:09 6:13/6:14 6:27/6:30 6:45/6:46 6:57/6:59 7:09 7:27/7:28 7:33
 S Baltic Railway staff timetable from 27 May 1990
-T Radviliškis – Panevėžys|p. 403
-@ Radviliškis;Dapšioniai;Panevėžys
-5410: 3:40 4:12/4:29 4:44
 S Baltic Railway staff timetable from 27 May 1990
-T Panevėžys – Radviliškis|p. 403
-@ Panevėžys;Laba;Radviliškis
-5407: 23:05 23:25/23:31 23:57
 S Baltic Railway staff timetable from 27 May 1990
-T Bugeniai – Mažeikiai|p. 403
-@ Bugeniai;Venta;Mažeikiai
-5402: 4:02 4:12/4:17 4:27
-5404: 5:00 - 5:18
 S Baltic Railway staff timetable from 27 May 1990
-T Mažeikiai – Bugeniai|p. 403
-@ Mažeikiai;Venta;Bugeniai
-5401: 20:12 - 20:36
-5403: 22:07 22:19/22:24 22:33
 S Baltic Railway staff timetable from 27 May 1990
 T Panevėžys – Anykščiai|p. 410
 @ Panevėžys;Taruškos;Stotelė 20 km;Raguvėlė;Surdegis;Vašuokėnai;Troškūnai;Pagojis;Anykščiai

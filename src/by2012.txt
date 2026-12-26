@@ -63,3 +63,19 @@ S <a href="https://railwayz.info/filez/by2012/p1.doc">Baltarusijos geležinkelis
 T Čeliabinskas – Karaliaučius|
 @ Čeliabinskas;Ufa;Samara;Tula;Suchiničiai;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Gusevas;Černiachovskas;Karaliaučius
 425 *: 20:05 05:15/05:51 15:13/15:52 13:05/13:30 18:10/18:38 23:52/00:35 04:01/04:29 05:44/05:47 06:43/07:23 07:42/08:22 08:56/09:13 14:37/14:39 15:12/15:17 16:32
+S <a href="https://railwayz.info/filez/by2012/p1.doc">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Vilnius – Minskas – Gomelis|
+@ Karaliaučius;Černiachovskas;Gusevas;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Asipovičiai;Babruiskas;Žlobinas;Gomelis
+148/100 *: 16:37 18:00/18:05 18:30/18:32 22:19/22:36 23:08/23:43 00:04/00:44 01:44/01:47 02:56/09:00 10:32/10:35 11:11/11:16 12:12/12:16 13:40
+S <a href="https://railwayz.info/filez/by2012/p1.doc">Baltarusijos geležinkelis (railwayz.info)</a>
+T Gomelis – Minskas – Vilnius – Karaliaučius|
+@ Gomelis;Žlobinas;Babruiskas;Asipovičiai;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Gusevas;Černiachovskas;Karaliaučius
+99/359 *: 11:11 12:34/12:38 13:39/13:43 14:20/14:23 15:55/19:01 20:21/20:23 21:27/22:07 22:26/23:06 23:39/23:56 05:25/05:27 05:51/05:56 07:12
+S <a href="https://railwayz.info/filez/by2012/p1.doc">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Vilnius – Minskas – Orša – Murmanskas|
+@ Karaliaučius;Černiachovskas;Gusevas;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Orša;Vitebskas;Dno;Novgorodas;Petrozavodskas;Murmanskas
+148/66 *: 16:37 18:00/18:05 18:30/18:32 22:19/22:36 23:08/23:43 00:04/00:44 01:44/01:47 02:56/03:18 05:59/11:52 13:06/13:24 20:38/21:03 00:27/02:05 10:25/10:45 06:17
+S <a href="https://railwayz.info/filez/by2012/p1.doc">Baltarusijos geležinkelis (railwayz.info)</a>
+T Murmanskas – Orša – Minskas – Vilnius – Karaliaučius|
+@ Murmanskas;Petrozavodskas;Novgorodas;Dno;Vitebskas;Orša;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Černiachovskas;Karaliaučius
+65/29 *: 19:50 15:08/15:38 00:34/01:27 04:30/04:55 09:40/10:15 11:35/20:41 23:29/23:52 01:00/01:02 02:09/02:49 03:08/03:48 04:21/04:38 07:03/07:43 10:41/10:46 12:01

@@ -42,6 +42,7 @@ for m in re.finditer(r"\['([^']+)','[^']+','([^']+)'\]",re.search(r'const CC=.*'
 OFF['1990']={'Smurgainys':-60,**{q:-60 for q,c in _cc.items() if c in('Baltarusija','Rusija','Ukraina')},**OFF['1990'],**{s:60 for s in('Budapeštas','Debrecenas','Praha','Olomoucas','Košicė','Hanoveris')}}
 OFF['1989']={**{q:-60 for q,c in _cc.items() if c in('Baltarusija','Rusija','Ukraina')},**OFF['1990']}
 RU=dict.fromkeys(['Karaliaučius','Baltijskas','Železnodorožnas','Černiachovskas','Gusevas','Maskva','Smolenskas','Pskovas','Sankt Peterburgas','Brianskas','Kurskas','Voronežas','Krasnodaras','Sočis','Adleris','Tula','Penza','Samara','Ufa','Čeliabinskas','Suchiničiai','Nesterovas'],-60)
+for _y in('2024','2025','2026','2027'): OFF[_y]={**OFF[_y],**dict.fromkeys('Trakiškė,Sokulka,Dambrava,Lapos,Šepetovas,Čyževas,Malkinia,Lochuvas,Tluščius,Volominas,Opočnas,Vloščova,Mechuvas,Piasečnas,Varka,Skaržyskas-Kamena,Suchedniovas,Jendžejuvas,Sendzišovas,Sochačevas,Lovičius,Kutnas,Kolas,Koninas,Slupca,Vžesnia,Svažendzas,Šamotulai,Vronkos,Kšyžas,Dobegnevas,Choščnas'.split(','),60)}
 for _y in('2009','2010','2011','2012','2013'): OFF[_y]={**OFF.get(_y,{}),**RU}
 OFF['2015']={**OFF.get('2015',{}),**RU,**dict.fromkeys(['Gudagojis','Maladečina','Minskas','Polockas','Vitebskas'],-60)}
 OFF['2014']={**RU}
@@ -65,6 +66,11 @@ OFF['1929']={**OFF['1928'],**OFF['1929']}
 for _y in range(1924,1940):
     _q=str(_y);OFF[_q]={**dict.fromkeys(['Maskva','Sankt Peterburgas','Minskas','Radoškovičiai'],-60 if _y<=1930 else -120),**OFF.get(_q,{})}
 OFF['1940']={'Maskva':-120,**OFF.get('1940',{})}
+# carriages beyond the main junctions keep the clock of their country
+for _y in range(2002,2021):
+    _o=OFF.get(str(_y),{})
+    for _k,_n in(('Maskva','Rusija'),('Minskas','Baltarusija'),('Balstogė','Lenkija')):
+        if _k in _o: OFF[str(_y)]=_o={**{q:_o[_k] for q,c in _cc.items() if c==_n},**_o}
 Y={}
 def pad(x): 
     x=x.strip()

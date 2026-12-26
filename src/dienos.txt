@@ -304,7 +304,7 @@
 1981|*556|iš Simferopolio nuo birželio 13 d. nelyginėmis dienomis, nuo liepos 13 d. iki rugsėjo 1 d. kasdien|from Simferopol on odd dates from 13 June, daily 13 July to 1 September
 1981|*591|kasdien nuo liepos 11 d. iki rugsėjo 1 d., dar lapkričio 5, 7, 9 d. ir kas antrą dieną gruodžio 27 d. – sausio 11 d.|daily 11 July to 1 September, also 5, 7, 9 November and every other day 27 December to 11 January
 1981|*592|kasdien nuo liepos 10 d. iki rugpjūčio 31 d., dar lapkričio 4, 6, 8 d. ir kas antrą dieną gruodžio 26 d. – sausio 10 d.|daily 10 July to 31 August, also 4, 6, 8 November and every other day 26 December to 10 January
-1981|*624 5401|tik atskiru nurodymu|by special order only
+1981|*624|tik atskiru nurodymu|by special order only
 1981|*673|iš Rygos nelyginėmis dienomis|from Riga on odd dates
 1981|*674|iš Karaliaučiaus lyginėmis dienomis|from Kaliningrad on even dates
 1981|*683|iš Rygos lyginėmis dienomis|from Riga on even dates
@@ -432,3 +432,138 @@
 1998|*259 260|vasarą kas antrą dieną: iš Rygos birželio 2 – rugsėjo 28 d., iš Simferopolio birželio 4 – rugsėjo 30 d. lyginėmis dienomis|every other day in summer
 1998|*183 184|kas antrą dieną: iš Sankt Peterburgo lyginėmis, iš Lvivo nelyginėmis dienomis|every other day
 1998|*211 212|kas antrą dieną|every other day
+1959|*73 74|kas antrą dieną: iš Rygos ir į Rygą lyginėmis dienomis|every other day: from and to Riga on even dates
+1959|*83 84|kas antrą dieną: iš Rygos ir į Rygą nelyginėmis dienomis|every other day: from and to Riga on odd dates
+1959|*49 50|kas antrą dieną: iš Rygos ir į Rygą lyginėmis dienomis|every other day: from and to Riga on even dates
+1959|*43 44 69 70|papildomas, tik atskiru skelbimu|relief train, by special notice only
+1961|*73 74|kas antrą dieną: iš Rygos ir į Rygą lyginėmis dienomis|every other day: from and to Riga on even dates
+1961|*83 84|kas antrą dieną: iš Rygos ir į Rygą nelyginėmis dienomis|every other day: from and to Riga on odd dates
+1961|*49/50 50/49|kas antrą dieną: iš Rygos ir į Rygą lyginėmis dienomis|every other day: from and to Riga on even dates
+1961|*97 98|kas antrą dieną: iš Karaliaučiaus nelyginėmis, per Minską lyginėmis dienomis|every other day: from Kaliningrad on odd dates, through Minsk on even dates
+1961|*69 70 75/76 76/75 99 100|papildomas, tik atskiru skelbimu|relief train, by special notice only
+1962|*97 98|kas antrą dieną: iš Charkovo nelyginėmis, iš Karaliaučiaus lyginėmis dienomis|every other day: from Kharkiv on odd dates, from Kaliningrad on even dates
+1962|*141 142 143 144|papildomas, tik atskiru nurodymu|relief train, by special order only
+1962|*249 250|kas antrą dieną: iš Rygos ir į Rygą lyginėmis dienomis|every other day: from and to Riga on even dates
+1962 1963|*273 274|kas antrą dieną: iš Rygos lyginėmis, iš Karaliaučiaus nelyginėmis dienomis|every other day: from Riga on even dates, from Kaliningrad on odd dates
+1962 1963|*283 284|kas antrą dieną: iš Rygos nelyginėmis, iš Karaliaučiaus lyginėmis dienomis|every other day: from Riga on odd dates, from Kaliningrad on even dates
+1962|*434 575|kasdien, išskyrus sekmadienius|daily except Sundays
+1962|*565|kasdien, išskyrus sekmadienius ir priešventines dienas|daily except Sundays and eves of holidays
+1962|*416 417|tik atskiru nurodymu|by special order only
+1962|*462 463 493 547 548 560 561|kasdien, išskyrus šeštadienius ir priešventines dienas|daily except Saturdays and eves of holidays
+1962|*484-S 491-S 492-S 493-S 547-S 548-S 560-S 561-S|šeštadieniais ir priešventinėmis dienomis|Saturdays and eves of holidays
+1962|*469-V 470-V|sekmadieniais ir švenčių dienomis nuo birželio 1 d. iki rugpjūčio 31 d.|Sundays and holidays, 1 June to 31 August
+1962|*575-V|sekmadieniais vasarą, iki rugpjūčio 31 d.|Sundays in summer, until 31 August
+1963|*57 58|kas antrą dieną|every other day
+1963|*111 112|kas antrą dieną: iš Karaliaučiaus lyginėmis, iš Charkovo nelyginėmis dienomis|every other day: from Kaliningrad on even dates, from Kharkiv on odd dates
+1963|*143 144|papildomas, tik atskiru nurodymu|relief train, by special order only
+1963|*493-Z|kasdien, išskyrus šeštadienius ir priešventines dienas|daily except Saturdays and eves of holidays
+1965|*147/148 148/147|kasdien: vieną dieną Ryga–Odesa, kitą dieną Ryga–Lvivas|daily, to Odesa one day and to Lviv the next
+1965|*57/58 58/57|kas antrą dieną|every other day
+1965|*141 142|kasdien vasarą|daily in summer
+1965|*125/126 126/125 143/144 144/143 155/156 156/155|papildomas, tik atskiru nurodymu|relief train, by special order only
+1965|*149 150|atskiru nurodymu, kas antrą dieną: iš Maskvos nelyginėmis, iš Karaliaučiaus lyginėmis dienomis|by special order, every other day: from Moscow on odd dates, from Kaliningrad on even dates
+1962|*590-V|sekmadieniais nuo liepos 1 d. iki rugpjūčio 31 d.|Sundays, 1 July to 31 August
+1989 1990|*261 262|tik atskiru nurodymu|by special order only
+1989 1990|*417|tik atskiru nurodymu, viena kryptimi|by special order only, one direction
+1990|*445/446|rugpjūčio 19–27 d. nelyginėmis dienomis, tik atskiru nurodymu|19–27 August on odd dates, by special order only
+1990|*446/445|rugpjūčio 15–29 d. kas antrą dieną, tik atskiru nurodymu|15–29 August every other day, by special order only
+1990|27/298 299/28|kasdien visus metus|daily all year
+1983|*61/62|vasarą iš Rygos nuo birželio 3 d. iki rugpjūčio 31 d., nelyginėmis dienomis|in summer from Riga, 3 June to 31 August, on odd dates
+1983|*62/61|vasarą iš Odesos nuo birželio 4 d. iki rugsėjo 1 d., lyginėmis dienomis|in summer from Odesa, 4 June to 1 September, on even dates
+1996|*187/188|tik atskiru Estijos geležinkelių nurodymu|only by special order of the Estonian railway
+1996|*91022 91023|tik atskiru Lenkijos geležinkelių nurodymu|only by special order of the Polish railway
+1996|53/15|iš Sankt Peterburgo pirmadieniais, trečiadieniais, penktadieniais ir šeštadieniais, tiesioginis vagonas|from St Petersburg on Mondays, Wednesdays, Fridays and Saturdays, through carriage
+1996|*16/054|iš Budapešto pirmadieniais, trečiadieniais, penktadieniais ir sekmadieniais, tiesioginis vagonas|from Budapest on Mondays, Wednesdays, Fridays and Sundays, through carriage
+1996|*183/7|iš Sankt Peterburgo antradieniais, ketvirtadieniais, penktadieniais ir sekmadieniais, tiesioginis vagonas|from St Petersburg on Tuesdays, Thursdays, Fridays and Sundays, through carriage
+1996|*8/184|iš Prahos antradieniais, ketvirtadieniais, šeštadieniais ir sekmadieniais, tiesioginis vagonas|from Prague on Tuesdays, Thursdays, Saturdays and Sundays, through carriage
+2004|*22/6 5/21|vasarą kartą per savaitę, tiesioginis vagonas: iš Klaipėdos sekmadieniais, iš Maskvos šeštadieniais|once a week in summer, through carriage: from Klaipėda on Sundays, from Moscow on Saturdays
+2004|*22/392 391/21|tik atskiromis dienomis, tiesioginis vagonas|on separate dates only, through carriage
+2004|*150/326 325/29|vasarą du kartus per savaitę, tiesioginis vagonas: iš Karaliaučiaus sekmadieniais ir trečiadieniais, iš Murmansko trečiadieniais ir šeštadieniais. Žiemą kartą per savaitę|twice a week in summer, through carriage
+2004|*386/100 99/385|vasarą kas antrą dieną, nelyginėmis dienomis, tiesioginis vagonas|every other day in summer, on odd dates, through carriage
+2004|*386/9 10/385|kas antrą dieną, nelyginėmis dienomis, tiesioginis vagonas|every other day, on odd dates, through carriage
+2004|*386/53 54/385|kas antrą dieną, tiesioginis vagonas: iš Kyjivo lyginėmis, iš Karaliaučiaus nelyginėmis dienomis|every other day, through carriage
+2004|*50/385 386/11|kas antrą dieną, tiesioginis vagonas: iš Bresto lyginėmis, iš Karaliaučiaus nelyginėmis dienomis|every other day, through carriage
+2005|*22/6 5/21|kartą per savaitę, tiesioginis vagonas: iš Klaipėdos sekmadieniais, iš Maskvos šeštadieniais|once a week, through carriage
+2005|*22/392 391/21|vasarą kas antrą savaitę, tiesioginis vagonas: iš Klaipėdos 06-26, 07-10, 07-24, 08-14, 08-28, iš Sankt Peterburgo 06-25, 07-09, 07-23, 08-13, 08-27|every other week in summer, through carriage
+2005|*150/326 325/29|du kartus per savaitę, tiesioginis vagonas: iš Karaliaučiaus sekmadieniais ir trečiadieniais, iš Murmansko trečiadieniais ir šeštadieniais|twice a week, through carriage
+2005|*386/100 100/385|vasarą kas antrą dieną, nelyginėmis dienomis, tiesioginis vagonas|every other day in summer, on odd dates, through carriage
+2005|*150/100 100/311|žiemą kas antrą dieną, lyginėmis dienomis, tiesioginis vagonas|every other day in winter, on even dates, through carriage
+2005|*386/9 10/385|kas antrą dieną, nelyginėmis dienomis, tiesioginis vagonas|every other day, on odd dates, through carriage
+2005|*386/53 54/385|kas antrą dieną, tiesioginis vagonas: iš Kyjivo lyginėmis, iš Karaliaučiaus nelyginėmis dienomis|every other day, through carriage
+2005|*312/17 8/311|kas antrą dieną, lyginėmis dienomis, tiesioginis vagonas|every other day, on even dates, through carriage
+2005|*50/385 386/11|kas antrą dieną, tiesioginis vagonas: iš Bresto lyginėmis, iš Karaliaučiaus nelyginėmis dienomis|every other day, through carriage
+2005|*260/45 12/259|tik atskiru nurodymu, vasarą, tiesioginiai vagonai|by special order only, in summer, through carriages
+2008|*27 28|ne kasdien, tikslios dienos knygoje nenurodytos|not daily
+2008|*359 360|vasarą kas antrą dieną: iš Karaliaučiaus lyginėmis (nuo birželio 2 d. iki rugpjūčio 30 d.), iš Adlerio nelyginėmis dienomis (nuo birželio 5 d. iki rugsėjo 2 d.). Vėliau iš Karaliaučiaus 2, 6, 10, 14, 18, 22, 26, iš Adlerio 5, 9, 13, 17, 21, 25, 29 mėnesio dienomis|every other day in summer, every fourth day in winter
+2008|*425 426|vasarą tam tikromis dienomis: iš Karaliaučiaus 06-03, 06-12, 06-22, 07-02, 07-12, 07-22, 07-31, 08-12, 08-21, iš Čeliabinsko 06-06, 06-15, 06-25, 07-05, 07-15, 07-25, 08-03, 08-15, 08-24|in summer on set dates
+2008|*311 312|kas antrą dieną: iš Charkivo nelyginėmis, iš Karaliaučiaus lyginėmis dienomis|every other day
+2008|*133 134|kas antrą dieną: iš Gomelio lyginėmis, iš Karaliaučiaus nelyginėmis dienomis|every other day
+2008|*148/326 325/29|du kartus per savaitę, tiesioginis vagonas: iš Karaliaučiaus sekmadieniais ir trečiadieniais, iš Murmansko trečiadieniais ir šeštadieniais|twice a week, through carriage
+2008|*134/100 99/133|vasarą kas antrą dieną, nelyginėmis dienomis, tiesioginis vagonas: iš Karaliaučiaus nuo birželio 3 d. iki rugsėjo 27 d., iš Simferopolio nuo birželio 5 d. iki rugsėjo 29 d.|every other day in summer, through carriage
+2008|*148/100 99/311|nuo spalio kas ketvirtą dieną, tiesioginis vagonas: iš Karaliaučiaus 2, 6, 10, 14, 18, 22, 26, iš Simferopolio 4, 8, 12, 16, 20, 24, 28 mėnesio dienomis|every fourth day from October, through carriage
+2008|*134/105 106/133|vasarą kas antrą dieną, nelyginėmis dienomis, tiesioginis vagonas: iš Karaliaučiaus nuo gegužės 27 d. iki rugpjūčio 27 d., iš Odesos nuo gegužės 29 d. iki rugpjūčio 29 d.|every other day in summer, through carriage
+2008|*134/9 124/133|rugsėjį nelyginėmis dienomis, nuo spalio kas ketvirtą dieną, tiesioginis vagonas: iš Karaliaučiaus 3, 7, 11, 15, 19, 23, 27, iš Odesos 5, 9, 13, 17, 21, 25, 29 mėnesio dienomis|from September, through carriage
+2008|*53/133 134/54|kas antrą dieną, tiesioginis vagonas: iš Kyjivo lyginėmis, iš Karaliaučiaus nelyginėmis dienomis|every other day, through carriage
+2008|*208/311 68/311 312/17|tik atskiru nurodymu, tiesioginis vagonas|by special order only, through carriage
+2008|*312/27 50/311|kas antrą dieną, tiesioginis vagonas: iš Bresto nelyginėmis, iš Karaliaučiaus lyginėmis dienomis|every other day, through carriage
+2007|*148/326 325/29|vasarą du kartus per savaitę, tiesioginis vagonas: iš Karaliaučiaus sekmadieniais ir trečiadieniais, iš Murmansko trečiadieniais ir šeštadieniais. Žiemą atskiromis dienomis|twice a week in summer, through carriage
+2007|*386/100 99/385|vasarą kas antrą dieną, nelyginėmis dienomis, tiesioginis vagonas: iš Karaliaučiaus nuo birželio 3 d. iki rugsėjo 29 d., iš Simferopolio nuo birželio 5 d. iki spalio 1 d.|every other day in summer, through carriage
+2007|*148/100 99/311|žiemą kas antrą dieną, lyginėmis dienomis, tiesioginis vagonas: iš Karaliaučiaus nuo spalio 2 d., iš Simferopolio nuo spalio 4 d.|every other day in winter, through carriage
+2007|*386/105 106/385|vasarą kas antrą dieną, nelyginėmis dienomis, tiesioginis vagonas: nuo birželio 3 d. iki rugpjūčio 27 d.|every other day in summer, through carriage
+2007|*386/9 124/385|nuo rugsėjo 3 d. kas antrą dieną, nelyginėmis dienomis, tiesioginis vagonas|every other day from 3 September, through carriage
+2007|*54/385 386/53|kas antrą dieną, tiesioginis vagonas: iš Kyjivo lyginėmis, iš Karaliaučiaus nelyginėmis dienomis|every other day, through carriage
+2007|*68/311 312/68|tik atskiru nurodymu, tiesioginis vagonas|by special order only, through carriage
+2007|*312/27 50/311|kas antrą dieną, tiesioginis vagonas: iš Bresto nelyginėmis, iš Karaliaučiaus lyginėmis dienomis|every other day, through carriage
+2012|*148/100 99/359|tiesioginis vagonas ištisus metus 6 kartus per mėnesį: iš Gomelio 7, 11, 15, 19, 23, 27 d., iš Karaliaučiaus kitą dieną|tiesioginis vagonas ištisus metus 6 kartus per mėnesį: iš Gomelio 7, 11, 15, 19, 23, 27 d., iš Karaliaučiaus kitą dieną
+2013|*148/100 99/359|tiesioginis vagonas 6 kartus per mėnesį: iš Gomelio 7, 11, 15, 19, 23, 27 d., iš Karaliaučiaus kitą dieną; nuo spalio pabaigos tik 1–2 kartus per mėnesį|tiesioginis vagonas 6 kartus per mėnesį: iš Gomelio 7, 11, 15, 19, 23, 27 d., iš Karaliaučiaus kitą dieną; nuo spalio pabaigos tik 1–2 kartus per mėnesį
+2012|*148/66|tiesioginis vagonas vasarą kas antrą dieną: iš Karaliaučiaus nelyginėmis dienomis nuo birželio 23 d. iki rugpjūčio 27 d.|tiesioginis vagonas vasarą kas antrą dieną: iš Karaliaučiaus nelyginėmis dienomis nuo birželio 23 d. iki rugpjūčio 27 d.
+2012|*65/29|tiesioginis vagonas vasarą kas antrą dieną: iš Murmansko lyginėmis dienomis nuo birželio 26 d. iki rugpjūčio 30 d.|tiesioginis vagonas vasarą kas antrą dieną: iš Murmansko lyginėmis dienomis nuo birželio 26 d. iki rugpjūčio 30 d.
+2013|*148/66|tiesioginis vagonas vasarą maždaug kas ketvirtą dieną: iš Karaliaučiaus 06-23, 06-25, 06-29, 07-03, 07-07, 07-11, 07-15, 07-19, 07-23, 07-27, 07-29, 08-03, 08-07, 08-11, 08-15, 08-17, 08-21, 08-23, 08-25, 08-27|tiesioginis vagonas vasarą maždaug kas ketvirtą dieną: iš Karaliaučiaus 06-23, 06-25, 06-29, 07-03, 07-07, 07-11, 07-15, 07-19, 07-23, 07-27, 07-29, 08-03, 08-07, 08-11, 08-15, 08-17, 08-21, 08-23, 08-25, 08-27
+2013|*65/29|tiesioginis vagonas vasarą maždaug kas ketvirtą dieną: iš Murmansko 06-26, 06-28, 07-02, 07-06, 07-10, 07-14, 07-18, 07-22, 07-26, 07-30, 08-01, 08-06, 08-10, 08-14, 08-18, 08-20, 08-24, 08-26, 08-28, 08-30|tiesioginis vagonas vasarą maždaug kas ketvirtą dieną: iš Murmansko 06-26, 06-28, 07-02, 07-06, 07-10, 07-14, 07-18, 07-22, 07-26, 07-30, 08-01, 08-06, 08-10, 08-14, 08-18, 08-20, 08-24, 08-26, 08-28, 08-30
+2016|*360/100 301/359|tiesioginis vagonas vasarą kas antrą dieną: iš Gomelio nelyginėmis dienomis nuo birželio 5 d. iki rugsėjo 19 d., iš Karaliaučiaus lyginėmis nuo birželio 6 d. iki rugsėjo 20 d.|tiesioginis vagonas vasarą kas antrą dieną: iš Gomelio nelyginėmis dienomis nuo birželio 5 d. iki rugsėjo 19 d., iš Karaliaučiaus lyginėmis nuo birželio 6 d. iki rugsėjo 20 d.
+2017|*360/100 301/359|tiesioginis vagonas vasarą kas antrą dieną: iš Gomelio nelyginėmis dienomis nuo birželio 5 d. iki rugsėjo 19 d., iš Karaliaučiaus lyginėmis nuo birželio 6 d. iki rugsėjo 20 d.|tiesioginis vagonas vasarą kas antrą dieną: iš Gomelio nelyginėmis dienomis nuo birželio 5 d. iki rugsėjo 19 d., iš Karaliaučiaus lyginėmis nuo birželio 6 d. iki rugsėjo 20 d.
+2018|*360/100 301/359|tiesioginis vagonas vasarą kas antrą dieną: iš Gomelio nelyginėmis dienomis nuo birželio 5 d. iki rugsėjo 19 d., iš Karaliaučiaus lyginėmis nuo birželio 6 d. iki rugsėjo 20 d.|tiesioginis vagonas vasarą kas antrą dieną: iš Gomelio nelyginėmis dienomis nuo birželio 5 d. iki rugsėjo 19 d., iš Karaliaučiaus lyginėmis nuo birželio 6 d. iki rugsėjo 20 d.
+2019|*360/100 301/359|tiesioginis vagonas vasarą kas antrą dieną: iš Gomelio nelyginėmis dienomis nuo birželio 5 d. iki rugsėjo 17 d., iš Karaliaučiaus lyginėmis nuo birželio 6 d. iki rugsėjo 18 d.|tiesioginis vagonas vasarą kas antrą dieną: iš Gomelio nelyginėmis dienomis nuo birželio 5 d. iki rugsėjo 17 d., iš Karaliaučiaus lyginėmis nuo birželio 6 d. iki rugsėjo 18 d.
+2020|*360/100 301/359|tiesioginis vagonas vasarą kas antrą dieną: iš Gomelio nelyginėmis dienomis nuo birželio 5 d. iki rugsėjo 15 d., iš Karaliaučiaus lyginėmis nuo birželio 6 d. iki rugsėjo 16 d.|tiesioginis vagonas vasarą kas antrą dieną: iš Gomelio nelyginėmis dienomis nuo birželio 5 d. iki rugsėjo 15 d., iš Karaliaučiaus lyginėmis nuo birželio 6 d. iki rugsėjo 16 d.
+2009|*134/100 99/133|tiesioginis vagonas kas antrą dieną nelyginėmis dienomis: iš Karaliaučiaus nuo birželio 3 d. iki rugsėjo 27 d., iš Simferopolio nuo birželio 5 d. iki rugsėjo 29 d.|tiesioginis vagonas kas antrą dieną nelyginėmis dienomis: iš Karaliaučiaus nuo birželio 3 d. iki rugsėjo 27 d., iš Simferopolio nuo birželio 5 d. iki rugsėjo 29 d.
+2009|*312/53 54/137/29|tiesioginis vagonas kas antrą dieną: iš Karaliaučiaus lyginėmis, iš Kyjivo nelyginėmis dienomis; kitas vagonas tuo pačiu maršrutu važiavo iki Odesos|tiesioginis vagonas kas antrą dieną: iš Karaliaučiaus lyginėmis, iš Kyjivo nelyginėmis dienomis; kitas vagonas tuo pačiu maršrutu važiavo iki Odesos
+2009|*312/27 50/311|tiesioginis vagonas kas antrą dieną: iš Karaliaučiaus lyginėmis, iš Bresto nelyginėmis dienomis|tiesioginis vagonas kas antrą dieną: iš Karaliaučiaus lyginėmis, iš Bresto nelyginėmis dienomis
+2009|*148/326|tiesioginis vagonas: vasarą iš Karaliaučiaus sekmadieniais ir trečiadieniais, žiemą 2–5 kartus per mėnesį|tiesioginis vagonas: vasarą iš Karaliaučiaus sekmadieniais ir trečiadieniais, žiemą 2–5 kartus per mėnesį
+2009|*325/645/29|tiesioginis vagonas: vasarą iš Murmansko trečiadieniais ir šeštadieniais, žiemą 2–5 kartus per mėnesį|tiesioginis vagonas: vasarą iš Murmansko trečiadieniais ir šeštadieniais, žiemą 2–5 kartus per mėnesį
+1967|*58/919 58/251 86/38 37/93 263/951 952/264 434/86 434/80 85/433 79/433 142/38 142/57 58/141 80/155 156/93 150/157 158/149 102/84 89/101 264/142 93/263 83/361 83/211 83/104 362/84 212/84 25/84 82/252 252/57 252/81 58/252|tiesioginis vagonas|tiesioginis vagonas
+1969|*58/919 58/252 6/38 37/93 83/361 362/84 434/6 434/80 5/433 79/433 112/38 30/57 80/155 156/93 150/157 158/149 102/84 89/101 264/142 93/263 83/211 212/84 82/88 156/251 252/57 252/81 252/155 26/75 76/25|tiesioginis vagonas|tiesioginis vagonas
+1967|*57/58|iš Rygos nelyginėmis dienomis (lyginėmis tik iki Charkivo)|iš Rygos nelyginėmis dienomis (lyginėmis tik iki Charkivo)
+1967|*58/57|iš Adlerio lyginėmis dienomis, iš Charkivo kasdien|iš Adlerio lyginėmis dienomis, iš Charkivo kasdien
+1967|*147/148 148/147|tik vasarą, iš abiejų galų lyginėmis dienomis|tik vasarą, iš abiejų galų lyginėmis dienomis
+1967|*273 284|lyginėmis dienomis iš pradinės stoties|lyginėmis dienomis iš pradinės stoties
+1967|*283 274|nelyginėmis dienomis iš pradinės stoties|nelyginėmis dienomis iš pradinės stoties
+1967|*141 142 149 150 143 144 90/89 89/90 91 92|tik vasarą, kasdien|tik vasarą, kasdien
+1969|*57/58|iš Rygos nelyginėmis dienomis (lyginėmis tik iki Charkivo)|iš Rygos nelyginėmis dienomis (lyginėmis tik iki Charkivo)
+1969|*58/57|tik vasarą, iš Adlerio nelyginėmis dienomis|tik vasarą, iš Adlerio nelyginėmis dienomis
+1969|*147/148|tik vasarą, iš Rygos lyginėmis dienomis|tik vasarą, iš Rygos lyginėmis dienomis
+1969|*148/147|tik vasarą, iš Odesos lyginėmis dienomis|tik vasarą, iš Odesos lyginėmis dienomis
+1969|*283 284|lyginėmis dienomis iš pradinės stoties|lyginėmis dienomis iš pradinės stoties
+1969|*273 274|nelyginėmis dienomis iš pradinės stoties|nelyginėmis dienomis iš pradinės stoties
+1969|*141 142 143 144 149 150 157/158 158/157|tik vasarą|tik vasarą
+1969|25|vasarą kasdien, žiemą iš Sankt Peterburgo pirmadieniais, trečiadieniais ir penktadieniais|vasarą kasdien, žiemą iš Sankt Peterburgo pirmadieniais, trečiadieniais ir penktadieniais
+1969|26|vasarą kasdien, žiemą iš Kuźnicos antradieniais, ketvirtadieniais ir šeštadieniais|vasarą kasdien, žiemą iš Kuźnicos antradieniais, ketvirtadieniais ir šeštadieniais
+1969|113 114|vasarą kasdien|vasarą kasdien
+1964|*142/38 37/141 106/38 37/105 252/57 58/251 252/81 82/251 89/143|tiesioginis vagonas|tiesioginis vagonas
+1964|*57/58|iš Rygos per Vilnių lyginėmis dienomis|iš Rygos per Vilnių lyginėmis dienomis
+1964|*58/57|per Vilnių nelyginėmis dienomis|per Vilnių nelyginėmis dienomis
+1964|*112/111|iš Karaliaučiaus lyginėmis dienomis|iš Karaliaučiaus lyginėmis dienomis
+1964|*111/112|per Minską nelyginėmis dienomis|per Minską nelyginėmis dienomis
+1964|*273|iš Rygos lyginėmis dienomis|iš Rygos lyginėmis dienomis
+1964|*274|iš Karaliaučiaus nelyginėmis dienomis|iš Karaliaučiaus nelyginėmis dienomis
+1980|*37/193 6334/180 6334/24 179/6333 23/6333 196/29 30/13 196/188 187/13 28/184 189/27 75/55 182/188 652/181|tiesioginis vagonas|x
+1980|*112/38 350/157 158/349 180/57 58/111 652/57 58/651|vasarą, tiesioginis vagonas|x
+1974|*79/333 334/80 89/101 102/84 83/261 262/84 112/38 37/111 92/88 87/95 30/57 150/157 158/149 93/263 264/142 252/57 58/251 252/81 82/88|tiesioginis vagonas|x
+1974|*5/333 334/6|tiesioginis vagonas; knygos sąraše nurodytas 73/74 traukinys, kurio lentelėse nėra, todėl laikai pagal 5 ir 6 traukinius|x
+2011|*148/66 65/29|tiesioginis vagonas nuo liepos 2 d. iki rugpjūčio 25 d. kas 2–3 dienas ir gruodžio 24, 29 d.|x
+2014|*148/66|tiesioginis vagonas vasarą: iš Karaliaučiaus birželio 1, 9, 15, 23, liepos 3, 9, 17, 23, rugpjūčio 3, 11, 17, 25 d.|x
+2014|*65/29|tiesioginis vagonas vasarą: iš Murmansko birželio 4, 12, 18, 26, liepos 6, 12, 20, 26, rugpjūčio 6, 14, 20, 28 d.|x
+2027|*754|nuo 2026 m. gruodžio: važiuoja gruodžio 24, 25, 31, sausio 1, 2, 8, 9, 15, 16, 23, 29, 30 d.; nevažiuoja gruodžio 19 ir 26 d.|x
+2027|*756|važiuoja 2026 m. gruodžio 18, 19, 23, 26 ir 2027 m. sausio 7, 14, 22 d.|x
+2027|631 637 640 646 680|nevažiuoja gruodžio 25 ir sausio 1 d.|x
+2027|638 655 989|nevažiuoja gruodžio 24 ir 31 d.|x
+2027|662/884 668/886 883/669 885/915|nuo 2026 m. gruodžio 26 d.|x

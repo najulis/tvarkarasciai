@@ -283,10 +283,8 @@ T Karaliaučius – Vilnius – Maskva|56, 57
 T Karaliaučius – Vilnius – Minskas – Maskva|59, 60
 @ Karaliaučius;Černiachovskas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Smolenskas;Maskva
 420 *: 0:17 1:45/1:50 3:55/4:15 7:11/7:35 8:12/8:17 8:34/9:14 10:18/10:22 11:40/11:58 17:37/17:42 23:18
-350 *: 7:17 8:45/8:50 10:55/11:15 14:10/14:30 15:07/15:12 15:30/16:10 17:13/17:16 18:55
 T Maskva – Minskas – Vilnius – Karaliaučius|59, 60
 @ Maskva;Smolenskas;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Černiachovskas;Karaliaučius
-349 *: - - 9:07 10:56/11:00 12:13/12:53 13:13/13:43 14:20/14:40 17:25/17:35 19:28/19:33 21:04
 419 *: 16:25 22:45/22:50 2:38/2:55 4:11/4:15 5:28/6:08 6:28/6:58 7:33/7:56 10:38/10:48 12:38/12:43 14:14
 T Minskas – Vilnius – Karaliaučius|62, 63
 @ Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Černiachovskas;Karaliaučius
@@ -334,3 +332,9 @@ T Ryga – Šiauliai – Vilnius – Lyda|72
 T Lyda – Vilnius – Šiauliai – Ryga|72
 @ Lyda;Stasylos;Vilnius;Kaišiadorys;Jonava;Kėdainiai;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
 258/257 *: 6:36/6:54 8:23/9:03 9:45/10:05 11:04/11:06 11:37/11:41 12:02/12:04 12:47/12:50 13:10/13:12 13:44/14:04 15:05/15:07 15:47
+T Karaliaučius – Vilnius – Charkivas – Krasnodaras – Anapa|59–61
+@ Karaliaučius;Černiachovskas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Asipovičiai;Žlobinas;Gomelis;Snovskas;Bachmačas;Konotopas;Vorožba;Sumai;Charkivas;Horlivka;Ilovaiskas;Taganrogas;Rostovas;Krasnodaras;Anapa
+350 *: 7:17 8:45/8:50 10:55/11:15 14:10/14:30 15:07/15:12 15:30/16:10 17:13/17:16 18:55/19:19 20:59/21:03 22:53/22:57 0:20/0:38 3:26/3:36 5:42/5:44 6:07/6:12 7:43/8:03 8:58/9:18 12:27/12:50 17:32/17:34 18:32/19:02 22:55/22:57 0:09/0:30 5:26/5:38 11:42
+T Anapa – Krasnodaras – Charkivas – Vilnius – Karaliaučius|59–61
+@ Anapa;Krasnodaras;Rostovas;Taganrogas;Ilovaiskas;Horlivka;Charkivas;Sumai;Vorožba;Konotopas;Bachmačas;Snovskas;Gomelis;Žlobinas;Asipovičiai;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Černiachovskas;Karaliaučius
+349 *: 18:10 23:40/23:50 5:20/5:40 6:53/7:03 8:47/9:17 10:15/10:17 15:01/15:21 18:33/18:58 20:14/20:34 22:15/22:20 22:44/22:46 0:14/0:24 3:25/3:42 5:03/5:08 6:53/6:58 8:52/9:07 10:56/11:00 12:13/12:53 13:13/13:43 14:20/14:40 17:25/17:35 19:28/19:33 21:04

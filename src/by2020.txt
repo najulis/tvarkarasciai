@@ -87,3 +87,11 @@ S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležin
 T Vilnius – Minskas|
 @ Vilnius;Gudagojis;Maladečina;Minskas
 810 *: 11:40 13:12/13:52 14:45/14:47 15:50
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Karaliaučius – Vilnius – Minskas – Gomelis|
+@ Karaliaučius;Černiachovskas;Gusevas;Kybartai;Vilnius;Kena;Gudagojis;Maladečina;Minskas;Asipovičiai;Babruiskas;Žlobinas;Gomelis
+360/100 *: 19:07 20:18/20:22 20:43/20:45 21:07/22:07 00:26/00:31 01:03/02:03 03:19/03:59 04:52/04:54 05:52/07:44 09:10/09:12 09:50/09:53 10:45/11:06 12:22
+S <a href="https://railwayz.info/filez/tt/pass/by2019.pdf">Baltarusijos geležinkelis (railwayz.info)</a>
+T Gomelis – Minskas – Vilnius – Karaliaučius|
+@ Gomelis;Žlobinas;Babruiskas;Asipovičiai;Minskas;Maladečina;Gudagojis;Kena;Vilnius;Kybartai;Gusevas;Černiachovskas;Karaliaučius
+301/359 *: 13:00 14:12/14:16 15:18/15:22 15:57/16:04 17:37/21:50 22:53/22:55 00:02/00:42 00:01/01:01 01:33/01:38 03:55/04:55 07:24/07:26 07:46/07:50 09:08

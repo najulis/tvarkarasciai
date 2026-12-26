@@ -318,6 +318,18 @@ T Panevėžys – Anykščiai|p. 397
 T Anykščiai – Panevėžys|p. 397
 @ Anykščiai;Pagojis;Troškūnai;Vašuokėnai;Surdegis;Raguvėlė;Taruškos;Panevėžys
 968 67: 17:15 17:25/17:26 17:44/17:45 17:56/17:57 18:06/18:07 18:18/18:19 18:38/18:39 19:00
+T Vilnius – Kaunas – Karaliaučius|p. 262
+@ Vilnius;Vievis;Kaišiadorys;Kaunas;Mauručiai;Jūrė;Kazlų Rūda;Bagotoji;Pilviškiai;Alksnėnai;Vilkaviškis;Alvitas;Kybartai;Nesterovas;Gusevas;Černiachovskas;Znamenskas;Gvardeiskas;Karaliaučius
+601: 16:34 17:11/17:12 17:32/17:33 18:04/18:12 18:28/18:29 18:38/18:39 18:49/18:51 19:00/19:01 19:09/19:11 19:16/19:17 19:24/19:26 19:34/19:35 19:45/19:47 19:57/19:58 20:21/20:22 20:49/20:53 21:32/21:33 21:42/21:44 22:25
+T Karaliaučius – Kaunas – Vilnius|p. 262
+@ Karaliaučius;Gvardeiskas;Znamenskas;Černiachovskas;Gusevas;Nesterovas;Kybartai;Vilkaviškis;Alksnėnai;Pilviškiai;Bagotoji;Kazlų Rūda;Jūrė;Mauručiai;Kaunas;Kaišiadorys;Vievis;Vilnius
+602: 6:40 7:20/7:22 7:33/7:34 8:14/8:18 8:53/8:55 9:26/9:27 9:37/9:39 9:55/9:57 10:04/10:05 10:10/10:12 10:20/10:21 10:30/10:32 10:38/10:40 10:53/10:54 11:10/11:16 11:47/11:49 12:08/12:09 12:50
+T Ryga – Šiauliai – Vilnius – Odesa|p. 103–106
+@ Ryga;Olaine;Jelgava;Šarkiai;Šiauliai;Radviliškis;Kėdainiai;Jonava;Gaižiūnai;Vilnius;Bastūnai;Lyda;Naujajelnia;Baranovičiai;Hancavičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Šepetivka;Berdyčivas;Koziatynas;Vinnycia;Žmerynka;Vapniarka;Podilskas;Rozdilna;Odesa
+61/62 *: 6:58 7:20/7:22 7:42/7:46 8:17/8:23 9:10/9:17 9:36/9:38 10:32/10:36 11:09/11:11 11:22/11:43 13:25/14:05 15:05/15:08 15:30/15:49 16:32/16:37 17:30/17:53 18:54/19:03 20:09/20:23 22:06/22:12 23:50/23:56 0:12/0:23 1:45/1:55 4:00/4:04 4:34/4:50 5:50/5:56 6:44/6:58 8:30/8:33 10:31/10:41 12:30/12:33 13:32
+T Odesa – Vilnius – Šiauliai – Ryga|p. 103–106
+@ Odesa;Rozdilna;Podilskas;Vapniarka;Žmerynka;Vinnycia;Koziatynas;Berdyčivas;Šepetivka;Zdolbunivas;Rivnė;Sarny;Luninecas;Baranovičiai;Naujajelnia;Lyda;Vilnius;Jonava;Kėdainiai;Radviliškis;Šiauliai;Gubernija;Jelgava;Ryga
+62/61 *: 15:54 16:59/17:02 18:57/19:07 21:04/21:08 22:19/22:32 23:11/23:16 0:07/0:17 0:40/0:43 2:44/3:00 4:28/4:42 4:57/5:01 6:25/6:29 8:31/8:43 10:18/10:50 11:32/11:34 12:25/12:36 13:58/14:28 16:01/16:03 16:33/16:35 17:56/17:58 18:18/18:23 18:32/18:43 19:51/19:55 20:41
 S Baltic Railway staff timetable from 29 May 1983, <a href="https://www.railwaymuseum.lv/sites/muzejs.ldz.lv/files/Muzeja%20eksponati/1589.pdf">1983 (PDF)</a>, further stations <a href="https://railwayz.info/filez/by1983.djvu">1983 (DjVu)</a>
 T Maskva – Vilnius|p. 52–53
 @ Maskva;Viazma;Smolenskas;Orša;Minskas;Maladečina;Vilnius
