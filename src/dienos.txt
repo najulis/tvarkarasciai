@@ -966,3 +966,14 @@
 1896|~ord@16:55|antradieniais|x
 1896|~ord@09:00|sekmadieniais|x
 1896|~ord>Berlynas|trečiadieniais|x
+
+1951|*49/50|kas antrą dieną, iš Rygos nelyginėmis mėnesio dienomis; esant dviem gretimoms nelyginėms datoms – 29 ir 1 dienomis|every other day, from Riga on odd dates; at a month boundary with consecutive odd dates, on the 29th and 1st
+1951|*50/49|kas antrą dieną, iš Liepojos lyginėmis mėnesio dienomis; esant dviem gretimoms nelyginėms datoms – 30 ir 2 dienomis|every other day, from Liepaja on even dates; at a month boundary with consecutive odd dates, on the 30th and 2nd
+
+1952|*49/50|kas antrą dieną, iš Rygos nelyginėmis mėnesio dienomis; esant dviem gretimoms nelyginėms datoms – 29 ir 1 dienomis|every other day, from Riga on odd dates; at a month boundary with consecutive odd dates, on the 29th and 1st
+1952|*50/49|kas antrą dieną, iš Liepojos lyginėmis mėnesio dienomis; esant dviem gretimoms nelyginėms datoms – 30 ir 2 dienomis|every other day, from Liepaja on even dates; at a month boundary with consecutive odd dates, on the 30th and 2nd
+
+1951|*73|kas antrą dieną: iš Rygos lyginėmis dienomis|every other day, from Riga on even dates
+1951|*74|kas antrą dieną: iš Karaliaučiaus nelyginėmis dienomis|every other day, from Kaliningrad on odd dates
+1952|*73|kas antrą dieną: iš Rygos lyginėmis dienomis|every other day, from Riga on even dates
+1952|*74|kas antrą dieną: iš Karaliaučiaus nelyginėmis dienomis|every other day, from Kaliningrad on odd dates
