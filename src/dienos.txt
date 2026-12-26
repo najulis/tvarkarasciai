@@ -567,3 +567,51 @@
 2027|631 637 640 646 680|nevažiuoja gruodžio 25 ir sausio 1 d.|x
 2027|638 655 989|nevažiuoja gruodžio 24 ir 31 d.|x
 2027|662/884 668/886 883/669 885/915|nuo 2026 m. gruodžio 26 d.|x
+1981|*37/193/58 622/112/38 6334/180 179/6333 23/6333 30/13 196/29 196/187 188/13 28/184 189/27 75/55 556/193 182/187 652/181|tiesioginis vagonas|x
+1981|*112/38 350/157 158/349 58/111 58/651 652/57|vasarą, tiesioginis vagonas|x
+1982|*37/193/58 622/112/38 6334/180 179/6333 23/6333 30/13 196/29 196/187 188/13 28/184 189/27 182/187 652/181|tiesioginis vagonas|x
+1982|*112/38 350/157 158/349 58/179 58/651 652/57|vasarą, tiesioginis vagonas|x
+1984|*37/193/57 622/112/38 6334/180 179/6333 23/6333 30/13 196/29 196/187 188/13 28/184 189/27 556/193 181/187 652/182|tiesioginis vagonas|x
+1984|*112/38 350/158 157/349 57/179 57/651 652/58|vasarą, tiesioginis vagonas|x
+1987|*145/193/138 622/212/146 188/49 102/114 113/101 260/193 182/187 138/79|tiesioginis vagonas|x
+1987|*350/257 258/349|vasarą, tiesioginis vagonas|x
+1988|*145/193/137 622/212/146 6334/80 79/6333 23/6333 30/13 188/49 102/114 113/101 260/193 181/187 652/182|tiesioginis vagonas|x
+1988|*350/257 258/349 137/79 137/651|vasarą, tiesioginis vagonas|x
+1981|*37/193|tiesioginis vagonas; iki Karaliaučiaus tik vasarą|x
+1982|*37/193|tiesioginis vagonas; iki Karaliaučiaus tik vasarą|x
+1984|*37/193|tiesioginis vagonas; iki Karaliaučiaus tik vasarą|x
+1987|*145/193|tiesioginis vagonas; iki Karaliaučiaus tik vasarą|x
+1988|*145/193|tiesioginis vagonas; iki Karaliaučiaus tik vasarą|x
+1990|*669 670|tik atskiru nurodymu|by special order only
+1978|*349|kasdien gegužės 30 d. – rugsėjo 1 d., lapkričio 5–14 d., gruodžio 24 d. – sausio 11 d., kovo 24 d. – balandžio 1 d. ir balandžio 28 d. – gegužės 8 d.|x
+1978|*350|kasdien gegužės 28 d. – rugpjūčio 30 d., lapkričio 3–12 d., gruodžio 22 d. – sausio 9 d., kovo 22–30 d. ir balandžio 24 d. – gegužės 6 d.|x
+1978|*541|kasdien birželio 20 d. – rugpjūčio 29 d., dar lapkričio 5, 7 ir gruodžio 31 d.|x
+1978|*542|kasdien birželio 18 d. – rugpjūčio 27 d., dar lapkričio 3, 5 ir gruodžio 29 d.|x
+1978|*23 24|nelyginėmis dienomis|x
+1978|*179 180|kasdien gegužės 27 d. – rugsėjo 1 d., kitu laiku antradieniais, trečiadieniais, penktadieniais ir sekmadieniais|x
+1978|*55|vasarą kasdien nuo birželio 11 d.|x
+1978|*56|kasdien birželio 12 d. – rugsėjo 2 d.|x
+1978|*189|kasdien balandžio 24 d. – rugsėjo 25 d., lapkričio 1–11 d., gruodžio 27 d. – sausio 13 d., kovo 23 d. – balandžio 1 d. ir balandžio 27 d. – gegužės 11 d., kitu laiku pirmadieniais, ketvirtadieniais ir šeštadieniais|x
+1978|*190|kasdien balandžio 25 d. – rugsėjo 26 d., lapkričio 2–12 d., gruodžio 28 d. – sausio 14 d., kovo 24 d. – balandžio 2 d. ir balandžio 28 d. – gegužės 12 d., kitu laiku antradieniais, penktadieniais ir sekmadieniais|x
+1978|*591 592|kasdien liepos 21 d. – rugpjūčio 31 d.|x
+1978|*555|nuo birželio 27 d. nelyginėmis dienomis, rugpjūčio 1 d. – rugsėjo 3 d. kasdien|x
+1978|*556|nuo birželio 24 d. lyginėmis dienomis, liepos 27 d. – rugpjūčio 31 d. kasdien|x
+1978|*58|į Sočį birželio 3 d. – rugsėjo 29 d. nelyginėmis dienomis, į Charkivą liepos 2 d. – rugpjūčio 26 d. lyginėmis dienomis|x
+1978|*57|kasdien birželio 7 d. – spalio 3 d.|x
+1978|*345|birželio 21 d. – rugpjūčio 31 d. nelyginėmis dienomis|x
+1978|*346|birželio 23 d. – rugpjūčio 31 d. nelyginėmis dienomis|x
+1976|*57|vasarą, iš Rygos: į Adlerį nelyginėmis dienomis, į Charkivą lyginėmis|x
+1976|*58|vasarą|x
+1976|*155 156|kasdien, atskiru nurodymu|x
+1976|*147 148|atskiru nurodymu|x
+1976|*273|iš Rygos nelyginėmis dienomis|x
+1976|*274|į Rygą atvyksta nelyginėmis dienomis|x
+1976|*283|iš Rygos lyginėmis dienomis|x
+1976|*284|į Rygą atvyksta lyginėmis dienomis|x
+1979|*57|vasarą, iš Rygos: į Sočį nelyginėmis dienomis, į Charkivą lyginėmis|x
+1979|*58 555 556|vasarą|x
+1979|*194/555 556/193|vasarą, tiesioginis vagonas|x
+1979|*345 346|atskiru nurodymu|x
+1979|*673|iš Rygos nelyginėmis dienomis|x
+1979|*683|iš Rygos lyginėmis dienomis|x
+1979|*674 684|kas antrą dieną|x

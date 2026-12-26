@@ -315,3 +315,50 @@ T Panevėžys – Biržai|p. 289, 291
 T Biržai – Panevėžys|p. 289, 291
 @ Biržai;Pasvalys;Joniškėlis;Medikoniai;Panevėžys
 953: 17:08 18:20/18:21 18:59/19:20 20:04/20:05 20:50
+S USSR passenger timetable 1987–88, <a href="https://scbist.com/scb/uploaded/4574_1987_szd.djvu">1987–88 (DjVu)</a>
+T Vilnius – Druskininkai|p. 297
+@ Vilnius;Porečjė;Druskininkai
+6331: 7:30 10:18 10:40
+6335: 12:23 15:24 15:46
+6337: 16:08 19:02 19:24
+T Druskininkai – Vilnius|p. 297
+@ Druskininkai;Porečjė;Vilnius
+6330: 5:55 6:30 9:10
+6332: 11:00 11:34 14:20
+6336: 16:18 16:52 19:39
+T Kislovodskas – Minskas – Vilnius|p. 12, 308, 205
+@ Kislovodskas;Minskas;Maladečina;Vilnius
+145/193 *: 23:10 +10:48/11:26 12:42/12:46 15:09
+T Kislovodskas – Minskas – Vilnius – Karaliaučius|p. 12, 308, 205
+@ Kislovodskas;Minskas;Maladečina;Vilnius;Kaišiadorys;Kaunas;Kazlų Rūda;Kybartai;Černiachovskas;Karaliaučius
+145/193 *: 23:10 +10:48/11:26 12:42/12:46 15:09/15:30 16:28/16:30 17:10/17:16 17:50/17:52 18:45/18:47 20:03/20:08 21:33
+T Kislovodskas – Minskas – Vilnius – Ryga|p. 13, 308, 205
+@ Kislovodskas;Minskas;Maladečina;Vilnius;Jonava;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+145/193/138 *: 23:10 +10:48/11:26 12:42/12:46 15:09/16:35 17:58/18:00 19:30/19:33 19:53/19:58 20:31/20:32 21:10/21:18 21:57
+T Ryga – Vilnius – Minskas – Kislovodskas|p. 15, 208, 308
+@ Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Jonava;Kaunas;Kaišiadorys;Lentvaris;Vilnius;Maladečina;Minskas;Kislovodskas
+622/212/146 *: 23:58 0:42/0:45 1:28/1:29 2:05/2:17 2:37/2:41 4:20/4:22 5:16/5:38 6:16/6:18 7:12/7:18 7:45/15:50 18:10/18:18 19:45/23:45 +12:15
+T Talinas – Ryga – Vilnius – Minskas – Brestas|p. 16, 247
+@ Talinas;Tapa;Tamsalu;Tartu;Elva;Valga;Valmiera;Sigulda;Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Jonava;Kaišiadorys;Vilnius;Maladečina;Minskas;Brestas
+188/49 *: 6:32 7:42/7:47 8:03/8:05 9:37/9:44 10:10/10:11 11:18/11:28 12:06/12:09 13:12/13:17 14:04/14:22 15:00/15:03 15:42/15:43 16:19/16:28 16:48/16:51 18:22/18:24 19:06/19:08 20:13/20:33 22:38/22:45 23:57/5:55 9:45
+T Karaliaučius – Vilnius – Lvivas|p. 12
+@ Karaliaučius;Černiachovskas;Kybartai;Kazlų Rūda;Kaunas;Kaišiadorys;Vilnius;Lyda;Baranovičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Lvivas
+350/257 *: 19:10 20:37/20:42 21:56/21:58 22:45/22:46 23:19/23:24 0:03/0:04 1:10/3:23 5:09/5:20 7:11/7:23 9:37/9:52 11:36/11:41 13:05/13:12 13:28/13:40 16:39
+T Lvivas – Vilnius – Karaliaučius|p. 13
+@ Lvivas;Zdolbunivas;Rivnė;Sarny;Luninecas;Baranovičiai;Lyda;Vilnius;Kaišiadorys;Kaunas;Kazlų Rūda;Kybartai;Černiachovskas;Karaliaučius
+258/349 *: 19:28 22:27/22:37 22:52/22:59 0:44/0:52 2:38/2:53 5:22/5:37 7:42/7:52 9:42/12:52 13:52/13:53 14:30/14:40 15:14/15:16 16:10/16:12 17:19/17:24 18:48
+T Klaipėda – Daugpilis – Sankt Peterburgas|p. 13
+@ Klaipėda;Kretinga;Telšiai;Šiauliai;Radviliškis;Subačius;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+102/114 *: 21:55 22:20/22:23 23:49/0:08 1:10/1:19 1:39/1:54 3:16/3:17 5:20/14:15 15:45/15:50 18:46/18:56 0:25
+T Sankt Peterburgas – Daugpilis – Klaipėda|p. 13
+@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Subačius;Radviliškis;Šiauliai;Telšiai;Kretinga;Klaipėda
+113/101 *: 13:05 17:17/17:29 20:15/20:20 21:50/23:50 1:45/1:46 3:16/3:31 3:51/4:01 5:01/5:08 6:21/6:32 6:55
+T Simferopolis – Vilnius – Karaliaučius|p. 16
+@ Simferopolis;Sarny;Luninecas;Baranovičiai;Lyda;Vilnius;Kaišiadorys;Kaunas;Kazlų Rūda;Kybartai;Černiachovskas;Karaliaučius
+260/193 *: 21:09 +23:35/23:46 1:44/2:00 4:00/4:14 6:08/6:37 8:59/15:30 16:28/16:30 17:10/17:16 17:50/17:52 18:45/18:47 20:03/20:08 21:33
+T Simferopolis – Vilnius – Ryga – Talinas|p. 16
+@ Simferopolis;Gomelis;Minskas;Maladečina;Vilnius;Kaišiadorys;Jonava;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga;Sigulda;Valmiera;Valga;Elva;Tartu;Tamsalu;Tapa;Talinas
+182/187 *: 18:46 +18:59/19:21 0:47/1:04 2:13/2:19 4:14/10:00 10:59/11:01 11:28/11:30 13:04/13:06 13:26/13:35 14:08/14:09 14:48/14:52 15:30/15:50 16:42/16:44 17:48/17:51 18:35/18:45 19:46/19:48 20:17/20:25 21:55/21:57 22:13/22:19 23:26
+T Charkivas – Vilnius – Karaliaučius|p. 17
+@ Charkivas;Gomelis;Minskas;Maladečina;Vilnius;Kaunas;Kazlų Rūda;Kybartai;Černiachovskas;Karaliaučius
+138/79 *: 22:11 8:09/8:23 13:13/13:23 14:32/14:36 16:15/5:25 7:00/7:06 7:40/7:42 8:38/8:40 9:48/9:53 11:15

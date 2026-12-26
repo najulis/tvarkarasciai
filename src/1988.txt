@@ -910,3 +910,61 @@ T Anykščiai – Panevėžys|p. 293
 T Anykščiai – Panevėžys|p. 293
 @ Anykščiai;Panevėžys
 970: 17:15 19:30
+S USSR passenger timetable 1988–89, <a href="https://scbist.com/scb/uploaded/4574_1988_szd.djvu">1988–89 (DjVu)</a>
+T Kislovodskas – Minskas – Vilnius|p. 12, 312, 207
+@ Kislovodskas;Minskas;Maladečina;Vilnius
+145/193 *: 23:10 +10:48/11:27 12:42/12:46 15:11
+T Kislovodskas – Minskas – Vilnius – Karaliaučius|p. 12, 312, 207
+@ Kislovodskas;Minskas;Maladečina;Vilnius;Kaišiadorys;Kaunas;Kazlų Rūda;Kybartai;Černiachovskas;Karaliaučius
+145/193 *: 23:10 +10:48/11:27 12:42/12:46 15:11/15:33 16:35/16:37 17:14/17:20 17:57/17:59 18:52/18:54 20:05/20:10 21:33
+T Kislovodskas – Minskas – Vilnius – Ryga|p. 13, 312, 207
+@ Kislovodskas;Minskas;Maladečina;Vilnius;Jonava;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
+145/193/137 *: 23:10 +10:48/11:27 12:42/12:46 15:11/16:37 18:02/18:03 19:31/19:33 19:55/19:58 20:31/20:32 21:13/21:19 21:57
+T Ryga – Vilnius – Minskas – Kislovodskas|p. 15, 210, 312
+@ Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Jonava;Kaunas;Kaišiadorys;Lentvaris;Vilnius;Maladečina;Minskas;Kislovodskas
+622/212/146 *: 23:55 0:36/0:40 1:24/1:25 2:04/2:16 2:36/2:41 4:20/4:22 5:16/5:38 6:16/6:18 7:12/7:18 7:45/15:52 18:09/18:16 19:44/23:40 +12:16
+T Druskininkai – Vilnius – Sankt Peterburgas|p. 12
+@ Druskininkai;Porečjė;Lichačiai;Senovė;Kabeliai;Marcinkonys;Zervynos;Varėna;Matuizos;Pamerkiai;Valkininkai;Rūdiškės;Senieji Trakai;Lentvaris;Paneriai;Vilnius;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+6334/80 *: 14:13 15:00 15:13 15:21 15:28 15:46 15:58 16:18 16:32 16:40 16:48 17:12 17:27 17:40 17:50 18:03/22:33 1:00/1:20 2:40/2:45 6:05/6:15 10:55
+T Sankt Peterburgas – Vilnius – Druskininkai|p. 13
+@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Vilnius;Paneriai;Lentvaris;Senieji Trakai;Rūdiškės;Valkininkai;Pamerkiai;Matuizos;Varėna;Zervynos;Marcinkonys;Kabeliai;Senovė;Porečjė;Druskininkai
+79/6333 *: 14:45 20:30/20:42 23:57/0:02 1:35/1:55 4:57/9:20 9:34 9:48 9:59 10:15 10:34 10:42 10:49 11:12 11:24 11:35 11:51 11:57 12:33 12:56
+T Maskva – Vilnius – Druskininkai|p. 14
+@ Maskva;Smolenskas;Minskas;Maladečina;Vilnius;Paneriai;Lentvaris;Senieji Trakai;Rūdiškės;Valkininkai;Pamerkiai;Matuizos;Varėna;Zervynos;Marcinkonys;Kabeliai;Senovė;Porečjė;Druskininkai
+23/6333 *: 16:57 22:10/22:14 2:15/2:29 3:35/3:39 5:32/9:20 9:34 9:48 9:59 10:15 10:34 10:42 10:49 11:12 11:24 11:35 11:51 11:57 12:33 12:56
+T Karaliaučius – Vilnius – Minskas – Brestas|p. 12, 249
+@ Karaliaučius;Černiachovskas;Kybartai;Kaunas;Vilnius;Minskas;Brestas
+30/13 *: 18:20 19:32/19:36 20:34/20:36 21:46/21:51 23:24/23:34 2:21/3:46 7:10
+T Talinas – Ryga – Vilnius – Minskas – Brestas|p. 16, 249
+@ Talinas;Tapa;Tamsalu;Tartu;Elva;Valga;Valmiera;Sigulda;Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Jonava;Kaišiadorys;Vilnius;Maladečina;Minskas;Brestas
+188/49 *: 6:32 7:42/7:47 8:03/8:05 9:37/9:44 10:10/10:11 11:18/11:25 12:07/12:10 13:11/13:17 14:04/14:22 15:00/15:04 15:41/15:42 16:20/16:28 16:48/16:51 18:21/18:23 19:06/19:08 20:08/20:26 22:33/22:39 23:50/5:55 9:55
+T Karaliaučius – Vilnius – Lvivas|p. 12
+@ Karaliaučius;Černiachovskas;Kybartai;Kazlų Rūda;Kaunas;Kaišiadorys;Vilnius;Lyda;Baranovičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Lvivas
+350/257 *: 19:10 20:37/20:42 21:51/21:53 22:41/22:43 23:18/23:23 0:05/0:07 1:06/3:23 5:09/5:19 7:09/7:21 9:36/9:52 11:36/11:41 13:04/13:11 13:27/13:40 16:39
+T Lvivas – Vilnius – Karaliaučius|p. 13
+@ Lvivas;Zdolbunivas;Rivnė;Sarny;Luninecas;Baranovičiai;Lyda;Vilnius;Kaišiadorys;Kaunas;Kazlų Rūda;Kybartai;Černiachovskas;Karaliaučius
+258/349 *: 19:25 22:23/22:34 22:49/22:56 0:44/0:52 2:36/2:51 5:16/5:37 7:42/7:52 9:42/12:54 13:55/13:56 14:33/14:40 15:17/15:19 16:10/16:12 17:19/17:24 18:48
+T Klaipėda – Daugpilis – Sankt Peterburgas|p. 13
+@ Klaipėda;Kretinga;Telšiai;Šiauliai;Radviliškis;Subačius;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
+102/114 *: 21:56 22:21/22:27 23:58/0:05 1:05/1:19 1:39/1:54 3:18/3:19 5:20/14:15 15:45/15:50 19:12/19:22 0:25
+T Sankt Peterburgas – Daugpilis – Klaipėda|p. 13
+@ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Subačius;Radviliškis;Šiauliai;Telšiai;Kretinga;Klaipėda
+113/101 *: 13:05 17:15/17:27 20:15/20:20 21:50/23:50 1:51/1:52 3:18/3:33 3:54/3:59 5:02/5:07 6:24/6:33 6:55
+T Simferopolis – Vilnius – Karaliaučius|p. 16
+@ Simferopolis;Sarny;Luninecas;Baranovičiai;Lyda;Vilnius;Kaišiadorys;Kaunas;Kazlų Rūda;Kybartai;Černiachovskas;Karaliaučius
+260/193 *: 21:10 +23:45 1:44/1:59 4:01/4:15 6:06/6:30 8:50/15:33 16:35/16:37 17:14/17:20 17:57/17:59 18:52/18:54 20:05/20:10 21:33
+T Simferopolis – Vilnius – Ryga – Talinas|p. 16
+@ Simferopolis;Gomelis;Minskas;Maladečina;Vilnius;Kaišiadorys;Jonava;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga;Sigulda;Valmiera;Valga;Elva;Tartu;Tamsalu;Tapa;Talinas
+181/187 *: 17:30 +18:59/19:21 0:54/1:13 2:18/2:24 4:19/10:04 11:03/11:05 11:34/11:36 13:05/13:07 13:29/13:37 14:10/14:11 14:48/14:52 15:30/15:50 16:41/16:44 17:45/17:49 18:35/18:41 19:43/19:44 20:13/20:21 21:53/21:55 22:11/22:17 23:24
+T Talinas – Ryga – Vilnius – Simferopolis|p. 16, 295, 296
+@ Talinas;Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Jonava;Kaišiadorys;Vilnius;Maladečina;Minskas;Gomelis;Simferopolis
+652/182 *: 22:15 7:15/16:31 17:10/17:14 17:59/18:03 18:42/18:53 19:13/19:20 20:53/20:55 21:26/21:28 22:31/22:58 0:51/0:59 2:43/3:13 8:58/9:16 +10:35
+T Adleris – Vilnius – Karaliaučius|p. 16
+@ Adleris;Gomelis;Minskas;Maladečina;Vilnius;Kaunas;Kazlų Rūda;Kybartai;Černiachovskas;Karaliaučius
+137/79 *: 0:04 +8:13/8:23 13:14/13:24 14:34/14:37 16:17/5:23 6:57/7:06 7:41/7:43 8:38/8:40 9:48/9:53 11:15
+T Adleris – Vilnius – Ryga – Talinas|p. 16, 296, 295
+@ Adleris;Gomelis;Minskas;Maladečina;Vilnius;Jonava;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga;Talinas
+137/651 *: 0:04 +8:13/8:23 13:14/13:24 14:34/14:37 16:17/16:37 18:02/18:03 19:31/19:33 19:55/19:58 20:31/20:32 21:13/21:19 21:57/23:40 8:10
+T Charkivas – Vilnius – Karaliaučius|p. 17
+@ Charkivas;Gomelis;Minskas;Maladečina;Vilnius;Kaunas;Kazlų Rūda;Kybartai;Černiachovskas;Karaliaučius
+137/79 *: 22:11 8:13/8:23 13:14/13:24 14:34/14:37 16:17/5:23 6:57/7:06 7:41/7:43 8:38/8:40 9:48/9:53 11:15

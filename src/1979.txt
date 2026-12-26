@@ -1,11 +1,11 @@
 Y 1979
 S <a href="https://rail-club.ru/forum/viewtopic.php?f=7&t=16269">Latvijos traukinių tvarkaraštis nuo 1979-05-27|Latvian train timetable from 27 May 1979</a>
 T Ryga – Šiauliai – Vilnius – Sočis|p. 18
-@ Ryga;Jelgava;Šiauliai;Radviliškis;Jonava;Vilnius;Maladečina;Minskas;Žlobinas;Gomelis;Charkivas;Rostovas;Krasnodaras;Tuapsė;Sočis
-57 *: 17:33 18:13/18:22 19:40/19:50 20:18/20:20 21:53/21:55 23:29/23:59 01:43/01:48 02:52/03:05 06:21/06:31 08:02/08:17 19:52/20:14 05:01/05:13 11:35/11:56 15:58/16:08 20:11
+@ Ryga;Jelgava;Šiauliai;Radviliškis;Jonava;Vilnius;Maladečina;Minskas;Žlobinas;Gomelis;Snovskas;Konotopas;Vorožba;Charkivas;Ilovaiskas;Taganrogas;Rostovas;Krasnodaras;Tuapsė;Sočis
+57 *: 17:33 18:13/18:22 19:40/19:50 20:18/20:20 21:53/21:55 23:29/23:59 01:43/01:48 02:52/03:05 06:21/06:31 08:02/08:17 10:30/10:34 13:00/13:10 14:32/14:48 19:52/20:14 2:10/2:25 3:56/3:59 05:01/05:13 11:35/11:56 15:58/16:08 20:11
 T Sočis – Vilnius – Šiauliai – Ryga|p. 18
-@ Sočis;Tuapsė;Krasnodaras;Rostovas;Charkivas;Gomelis;Žlobinas;Minskas;Maladečina;Vilnius;Jonava;Radviliškis;Šiauliai;Jelgava;Ryga
-58 *: 23:45 01:52/02:04 06:13/06:28 12:49/12:59 21:56/22:11 07:58/08:08 09:28/09:38 12:53/13:08 14:18/14:23 16:05/16:20 17:43/18:10 19:34/19:36 19:58/20:03 21:13/21:15 21:53
+@ Sočis;Tuapsė;Krasnodaras;Rostovas;Taganrogas;Ilovaiskas;Charkivas;Vorožba;Konotopas;Snovskas;Gomelis;Žlobinas;Minskas;Maladečina;Vilnius;Jonava;Radviliškis;Šiauliai;Jelgava;Ryga
+58 *: 23:45 01:52/02:04 06:13/06:28 12:49/12:59 14:11/14:13 15:50/16:05 21:56/22:11 2:24/2:34 3:37/3:47 5:42/5:53 07:58/08:08 09:28/09:38 12:53/13:08 14:18/14:23 16:05/16:20 17:43/18:10 19:34/19:36 19:58/20:03 21:13/21:15 21:53
 T Talinas – Šiauliai – Vilnius – Minskas|p. 19
 @ Talinas;Tapa;Tamsalu;Jõgeva;Tartu;Elva;Valga;Strenči;Valmiera;Cėsis;Sigulda;Ryga;Jelgava;Meitenė;Joniškis;Šiauliai;Radviliškis;Baisogala;Dotnuva;Kėdainiai;Jonava;Kaišiadorys;Vilnius;Maladečina;Minskas
 187: 06:32 07:44/07:50 08:05/08:10 08:47/08:53 09:32/09:48 10:10/10:12 11:07/11:17 11:41/11:42 12:00/12:03 12:30/12:33 13:11/13:14 14:06/14:22 15:01/15:04 15:28/15:29 15:47/15:48 16:23/16:31 16:56/16:58 17:21/17:22 17:43/17:44 17:56/17:58 18:25/18:27 19:01/19:03 20:05/20:20 22:24/22:28 23:36
