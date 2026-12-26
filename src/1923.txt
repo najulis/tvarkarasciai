@@ -1,11 +1,5 @@
 Y 1923
 S <a href="https://commons.wikimedia.org/wiki/File:LT_train_timetables_1923-06-01.pdf">Lietuvos geležinkelių tarnybinis tvarkaraštis nuo 1923-06-01|Lithuanian Railways staff timetable from 1 June 1923</a>
-T Meitenė – Šiauliai – Kaunas – Eitkūnai|p. 2
-@ Meitenė;Joniškis;Šiauliai;Radviliškis;Kėdainiai;Kaunas;Virbalis;Eitkūnai
-1: 10:35 10:15/10:55 12:20/12:35 13:04/13:09 14:40/14:55 16:55/17:10 18:55/19:40 19:45
-T Virbalis – Kaunas – Šiauliai – Meitenė|p. 3
-@ Virbalis;Kaunas;Kėdainiai;Radviliškis;Šiauliai;Joniškis;Meitenė
-2: 10:20 11:55/12:10 14:02/14:11 15:33/15:35 16:03/16:13 17:30/18:00 19:40
 T Mažeikiai – Šiauliai – Kaunas – Virbalis|p. 4
 @ Mažeikiai;Viekšniai;Dabikinė;Papilė;Kuršėnai;Kužiai;Šiauliai;Šilėnai;Radviliškis;Linkaičiai;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Slikiai;Žeimiai;Jonava;Gaižiūnai;Kalnėnai;Kaunas;Mauručiai;Jūrė;Kazlų Rūda;Pilviškiai;Vilkaviškis;Virbalis
 3: 1:20 1:42/1:45 2:08/2:11 2:27/2:30 2:58/3:08 3:27/3:29 3:55/4:10 4:24/4:25 4:41/5:01 5:11/5:12 5:38/5:40 5:58/6:00 6:21/6:24 6:43/6:58 7:15/7:16 7:30/7:32 7:47/7:52 8:07/8:08 8:33/8:34 9:10/9:35 10:07/10:09 10:24/10:25 10:34/10:39 11:02/11:04 11:21/11:26 11:50
@@ -30,12 +24,6 @@ T Mažeikiai – Klaipėda|p. 10
 T Klaipėda – Mažeikiai|p. 11
 @ Klaipėda;Giruliai;Kalotė;Kopūstai;Kretingalė;Bajorai;Kretinga;Darbėnai;Skuodas;Priekulė (Latvija);Vaiņode;Lūšė;Venta;Mažeikiai
 10: 18:00 18:14/18:15 18:22/18:23 18:31/18:32 18:40/18:41 18:53/19:05 19:12/19:14 19:41/19:44 20:47/21:17 23:05/23:20 23:57/23:58 23:20/23:30 23:50/23:53 0:10
-T Meitenė – Šiauliai – Kaunas – Eitkūnai|p. 12, 38
-@ Meitenė;Joniškis;Mekiai;Meškuičiai;Šiauliai;Radviliškis;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Žeimiai;Jonava;Gaižiūnai;Kaunas;Mauručiai;Jūrė;Kazlų Rūda;Pilviškiai;Vilkaviškis;Virbalis;Eitkūnai
-11: 2:30 2:15/3:30 4:10/4:20 4:38/4:48 5:40/6:15 6:44/6:50 7:26/7:28 7:46/7:48 8:09/8:11 8:30/8:45 9:17/9:19 9:34/9:37 9:53/9:54 10:55/11:15 11:47/11:49 12:04/12:05 12:14/12:19 12:42/12:44 13:01/13:06 13:30/14:35 14:40
-T Virbalis – Kaunas – Šiauliai – Meitenė|p. 13, 38
-@ Virbalis;Vilkaviškis;Pilviškiai;Kazlų Rūda;Jūrė;Mauručiai;Kaunas;Gaižiūnai;Jonava;Žeimiai;Kėdainiai;Dotnuva;Gudžiūnai;Baisogala;Radviliškis;Šiauliai;Meškuičiai;Mekiai;Joniškis;Meitenė
-12: 16:10 16:33/16:38 16:55/16:57 17:23/17:28 17:38/17:39 17:57/17:59 18:25/18:45 19:48/19:49 20:04/20:07 20:22/20:24 20:55/21:07 21:26/21:28 21:49/21:51 22:09/22:12 22:49/22:55 23:25/23:55 0:44/0:54 1:11/1:21 2:00/3:10 4:55
 T Radviliškis – Gryva|p. 14
 @ Radviliškis;Linkaičiai;Šeduva;Laba;Gustonys;Panevėžys;Bygailiai;Subačius;Kupiškis;Skapiškis;Panemunėlis;Rokiškis;Obeliai;Eglainė;Gryva
 13: 21:50 22:02/22:03 22:24/22:34 22:54/22:56 23:22/23:23 23:46/0:06 0:43/0:44 0:56/1:06 1:42/1:44 2:10/2:12 2:37/2:47 3:18/3:20 3:45/4:40 6:25/7:05 8:00
@@ -234,3 +222,42 @@ T Radviliškis – Šiauliai|p. 32
 T Šiauliai – Radviliškis|p. 32
 @ Šiauliai;Šilėnai;Radviliškis
 39 6: 14:20 14:39/14:40 15:00
+S <a href="https://commons.wikimedia.org/wiki/File:LT_train_timetables_1923-06-01.pdf">Lietuvos geležinkelių tarnybinis tvarkaraštis nuo 1923-06-01|Lithuanian Railways staff timetable from 1 June 1923</a>; Rygos, Jelgavos ir Berlyno laikai: <a href="https://periodika.lv/viewerOpener?id=50989752&isArticle=true">„Valdības Vēstnesis“, 1923 m. birželio 13 d.|Valdības Vēstnesis, 13 June 1923</a>
+T Ryga – Šiauliai – Kaunas – Berlynas|p. 2
+@ Ryga;Jelgava;Meitenė;Joniškis;Šiauliai;Radviliškis;Kėdainiai;Kaunas;Virbalis;Eitkūnai;Berlynas
+1: 8:00 9:03/9:13 9:59/10:35 10:15/10:55 12:20/12:35 13:04/13:09 14:40/14:55 16:55/17:10 18:55/19:40 19:45 11:55
+T Berlynas – Kaunas – Šiauliai – Ryga|p. 3
+@ Berlynas;Virbalis;Kaunas;Kėdainiai;Radviliškis;Šiauliai;Joniškis;Meitenė;Jelgava;Ryga
+2: 18:15 9:35/10:20 11:55/12:10 14:02/14:11 15:33/15:35 16:03/16:13 17:30/18:00 19:40/20:10 20:50/21:00 22:00
+S <a href="https://commons.wikimedia.org/wiki/File:LT_train_timetables_1923-06-01.pdf">Lietuvos geležinkelių tarnybinis tvarkaraštis nuo 1923-06-01|Lithuanian Railways staff timetable from 1 June 1923</a>; Rygos ir Jelgavos laikai: <a href="https://periodika.lv/viewerOpener?id=58328380&isArticle=true">„Rigasche Rundschau“, 1923 m. gegužės 31 d.|Rigasche Rundschau, 31 May 1923</a>
+T Ryga – Šiauliai – Kaunas – Eitkūnai|p. 12, 38
+@ Ryga;Jelgava;Meitenė;Joniškis;Mekiai;Meškuičiai;Šiauliai;Radviliškis;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Žeimiai;Jonava;Gaižiūnai;Kaunas;Mauručiai;Jūrė;Kazlų Rūda;Pilviškiai;Vilkaviškis;Virbalis;Eitkūnai
+11: 23:30 0:54 2:30 2:15/3:30 4:10/4:20 4:38/4:48 5:40/6:15 6:44/6:50 7:26/7:28 7:46/7:48 8:09/8:11 8:30/8:45 9:17/9:19 9:34/9:37 9:53/9:54 10:55/11:15 11:47/11:49 12:04/12:05 12:14/12:19 12:42/12:44 13:01/13:06 13:30/14:35 14:40
+T Virbalis – Kaunas – Šiauliai – Ryga|p. 13, 38
+@ Virbalis;Vilkaviškis;Pilviškiai;Kazlų Rūda;Jūrė;Mauručiai;Kaunas;Gaižiūnai;Jonava;Žeimiai;Kėdainiai;Dotnuva;Gudžiūnai;Baisogala;Radviliškis;Šiauliai;Meškuičiai;Mekiai;Joniškis;Meitenė;Jelgava;Ryga
+12: 16:10 16:33/16:38 16:55/16:57 17:23/17:28 17:38/17:39 17:57/17:59 18:25/18:45 19:48/19:49 20:04/20:07 20:22/20:24 20:55/21:07 21:26/21:28 21:49/21:51 22:09/22:12 22:49/22:55 23:25/23:55 0:44/0:54 1:11/1:21 2:00/3:10 4:55/5:35 6:35 7:45
+S <a href="https://periodika.lv/viewerOpener?id=58328380&isArticle=true">„Rigasche Rundschau“, 1923 m. gegužės 31 d.: Latvijos traukiniai nuo birželio 1 d.|Rigasche Rundschau, 31 May 1923: Latvian trains from 1 June</a>
+T Ryga – Mažeikiai – Liepoja|p. 10
+@ Ryga;Jelgava;Mažeikiai;Liepoja
+–: 22:30 23:50 ? 6:45
+–: 10:40 11:57/12:17 ? 18:45
+T Liepoja – Mažeikiai – Ryga|p. 10
+@ Liepoja;Mažeikiai;Jelgava;Ryga
+–: 21:50 ? 5:15 6:20
+–: 9:50 ? 16:55 18:10
+T Ryga – Daugpilis – Zemgalė|p. 10
+@ Ryga;Daugpilis;Zemgalė
+–: 18:20 1:30 2:30
+–: 9:55 17:00 17:55
+T Zemgalė – Daugpilis – Ryga|p. 10
+@ Zemgalė;Daugpilis;Ryga
+–: 3:10 4:25 11:10
+–: 14:50 15:58 21:55
+T Ryga – Valga – Talinas|p. 10
+@ Ryga;Valga;Talinas
+–: 22:35 3:30 10:30
+–: 8:40 14:20 7:10
+T Talinas – Valga – Ryga|p. 10
+@ Talinas;Valga;Ryga
+–: 18:00 2:55 7:10
+–: 23:45 15:40 20:55

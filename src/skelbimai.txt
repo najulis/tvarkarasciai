@@ -345,3 +345,26 @@ Y 2001
 S https://rail-club.ru/forum/viewtopic.php?f=7&t=16269|Latvijos traukinių tvarkaraštis nuo 2001 m. birželio 14 d., p. 43–44. Knygoje tik Latvijos stočių laikai|Latvian train timetable from 14 June 2001, p. 43–44|n2001
 221: Ryga -/22:36; Jelgava 23:17/-; Šiauliai -/-; Vilnius -/-
 222: Vilnius -/-; Šiauliai -/-; Jelgava -/5:43; Ryga 6:22/-
+Y 1919
+S https://periodika.lv/viewerOpener?id=60852600&isArticle=true|„Rigasche Zeitung“, 1919 m. birželio 11 d.; Vokietijos kariuomenės valdomi geležinkeliai|Rigasche Zeitung, 11 June 1919|n1919r
+6026: Ryga -/12:01; Jelgava 14:42/15:00; Šiauliai -/-; Sovietskas -/-
+6025: Sovietskas -/0:50; Šiauliai -/-; Jelgava -/16:20; Ryga 19:01/-
+6007: Ryga -/15:53; Jelgava 18:42/-; Mažeikiai -/-; Liepoja -/-
+6006: Liepoja -/-; Mažeikiai -/-; Jelgava -/9:00; Ryga 11:43/-
+Y 1920
+S https://periodika.lv/viewerOpener?id=77171636&isArticle=true|„Rigasche Rundschau“, 1920 m. vasario 21 d.: nuo vasario 24 d. antradieniais, penktadieniais ir sekmadieniais|Rigasche Rundschau, 21 February 1920|n1920m
+–*: Ryga -/9:00; Jelgava 10:30/11:30; Meitenė 12:50/-
+–*: Meitenė -/13:50; Jelgava 15:05/16:00; Ryga 17:30/-
+S https://periodika.lv/viewerOpener?id=56644683&isArticle=true|„Libausche Zeitung“, 1920 m. spalio 7 d.: žiemos tvarkaraštis|Libausche Zeitung, 7 October 1920|n1920l
+–: Liepoja -/21:40; Mažeikiai -/-; Ryga 7:05/8:50; Valga 14:50/-
+Y 1921
+S https://periodika.lv/viewerOpener?id=73050109&isArticle=true|„Rigasche Rundschau“, 1921 m. vasario 24 d.: Rygos–Liepojos traukinys, Mažeikiuose persėdimas į Klaipėdą|Rigasche Rundschau, 24 February 1921|n1921m
+–: Ryga -/23:30; Liepoja -/-
+–: Liepoja -/-; Ryga 7:05/-
+Y 1923
+S https://periodika.lv/viewerOpener?id=50989752&isArticle=true|„Valdības Vēstnesis“, 1923 m. birželio 13 d.|Valdības Vēstnesis, 13 June 1923|n1923v
+S https://periodika.lv/viewerOpener?id=58328380&isArticle=true|„Rigasche Rundschau“, 1923 m. gegužės 31 d.: traukiniai Ryga–Liepoja; Mažeikių laikas nenurodytas|Rigasche Rundschau, 31 May 1923|n1923r
+–: Ryga -/22:30; Jelgava -/23:50; Mažeikiai -/-
+–: Ryga -/10:40; Jelgava 11:57/12:17; Mažeikiai -/-
+–: Mažeikiai -/-; Jelgava -/5:15; Ryga 6:20/-
+–: Mažeikiai -/-; Jelgava -/16:55; Ryga 18:10/-

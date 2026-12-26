@@ -37,3 +37,10 @@ T Virbalis – Kaunas – Šiauliai – Mažeikiai|p. 1
 T Mažeikiai – Šiauliai – Kaunas – Virbalis|p. 1
 @ Mažeikiai;Papilė;Kuršėnai;Amaliai;Šiauliai;Šilėnai;Radviliškis;Linkaičiai;Baisogala;Gudžiūnai;Dotnuva;Kėdainiai;Slikiai;Žeimiai;Jonava;Gaižiūnai;Kalnėnai;Palemonas;Kaunas;Mauručiai;Jūrė;Kazlų Rūda;Pilviškiai;Vilkaviškis;Virbalis
 7: 7:40 9:10/9:15 9:50/10:25 10:40/10:45 11:15/12:00 12:16/12:17 12:35/12:55 13:05/13:06 13:36/13:41 14:01/14:03 14:26/14:28 14:48/15:08 15:27/15:28 15:44/15:46 16:01/16:11 16:27/16:29 16:55/16:56 17:20/17:21 17:35/18:15 ? ? ? ? 20:36/20:46 21:15
+S <a href="https://periodika.lv/viewerOpener?id=73050109&isArticle=true">„Rigasche Rundschau“, 1921 m. vasario 24 d.: Rygos–Liepojos traukinys, Mažeikiuose persėdimas į Klaipėdą|Rigasche Rundschau, 24 February 1921: change at Mažeikiai for Klaipėda</a>
+T Ryga – Mažeikiai|p. 6
+@ Ryga;Mažeikiai
+–: 23:30 4:50
+T Mažeikiai – Ryga|p. 6
+@ Mažeikiai;Ryga
+–: 1:33 7:05
