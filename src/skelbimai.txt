@@ -159,6 +159,8 @@ S https://www.epaveldas.lt/preview?id=C150000432418-1959-Nr.48|„Raudonoji žva
 –S: Radviliškis -/16:59; Pavenčiai -/-
 –S: Pavenčiai -/-; Radviliškis 19:56/-
 Y 1960
+S https://periodika.lv/viewerOpener?id=71654861&isArticle=true|„Zemgales Komunists“ (Jelgava), 1960 m. gegužės 27 d., vasaros tvarkaraštis nuo gegužės 29 d.; važiavo nelyginėmis dienomis; tik Jelgavos laikas|„Zemgales Komunists“ (Jelgava), 1960 m. gegužės 27 d., vasaros tvarkaraštis nuo gegužės 29 d.; važiavo nelyginėmis dienomis; tik Jelgavos laikas|n1960v
+–*: Ryga -/-; Jelgava -/0:58; Mažeikiai -/-; Liepoja -/-
 S https://periodika.lv/viewerOpener?id=72081798&isArticle=true|„Zemgales Komunists“ (Jelgava), 1960 m. gruodžio 21 d., žiemos tvarkaraštis; tik Jelgavos laikai|„Zemgales Komunists“ (Jelgava), 1960 m. gruodžio 21 d., žiemos tvarkaraštis; tik Jelgavos laikai|n1960
 –: Ryga -/-; Jelgava -/21:32; Mažeikiai -/-
 –: Mažeikiai -/-; Jelgava 7:25/7:30; Ryga -/-
