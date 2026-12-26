@@ -94,3 +94,10 @@ T Rivnė – Vilnius|p. 66
 @ Rivnė;Luninecas;Baranovičiai;Vilnius
 –: 7:00 12:08 14:45/15:07 20:00
 –: 3:45 9:50 13:20/14:25 21:00
+S <a href="https://periodika.lv/viewerOpener?id=52956773&isArticle=true">„Düna Zeitung“ (Ryga), 1896 m. spalio 12 d., žiemos tvarkaraštis: be persėdimo važiuojantys vagonai; Sankt Peterburgo laikas; kitų tarpinių laikų laikraštyje nėra|Düna Zeitung (Riga), 12 October 1896, winter timetable: through carriages; St Petersburg time; no other intermediate times</a>
+T Ryga – Mažeikiai – Kaišiadorys – Kybartai|p. 1
+@ Ryga;Jelgava;Mažeikiai;Kaišiadorys;Kybartai
+–!: 23:00 0:03/0:20 3:03/4:25 11:30 16:32
+T Ryga – Mažeikiai – Liepoja|p. 1
+@ Ryga;Jelgava;Mažeikiai;Liepoja
+–!: 23:00 0:03/0:20 3:03/5:20 7:55

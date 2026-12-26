@@ -114,6 +114,7 @@ def cuts(y,st,r):
         if r[0]=='140/32': o.append('Mockava')
     return [s for s in U if s in o]
 def split2(y,st,r):
+    if r[0]=='–!': r[0]='–';return [r]  # the source says the carriages ran through
     out=[];CUT_=cuts(y,st,r)
     for s in CUT_:
         k=st.index(s);w=r[2];A=w[k].split('/')
