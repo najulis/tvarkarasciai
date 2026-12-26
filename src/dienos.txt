@@ -615,3 +615,92 @@
 1979|*673|iš Rygos nelyginėmis dienomis|x
 1979|*683|iš Rygos lyginėmis dienomis|x
 1979|*674 684|kas antrą dieną|x
+# 2026-12-26: days read from the pages of the books
+1950|*41|kas antrą dieną: iš Maskvos lyginėmis dienomis|x
+1950|*42|kas antrą dieną: iš Vilniaus nelyginėmis dienomis|x
+1950|*43/44|kas antrą dieną: iš Rygos lyginėmis dienomis|x
+1950|*44/43|kas antrą dieną: iš Lvivo nelyginėmis dienomis|x
+1950|*49/50|kas antrą dieną: iš Rygos nelyginėmis dienomis|x
+1950|*50/49|kas antrą dieną: iš Liepojos lyginėmis dienomis|x
+1950|*53/54|kas antrą dieną: iš Rygos nelyginėmis dienomis|x
+1950|*54/53|kas antrą dieną: iš Vilniaus lyginėmis dienomis|x
+1950|*71>Druskininkai|kas antrą dieną: iš Vilniaus nelyginėmis dienomis|x
+1950|*71>Gardinas|kas antrą dieną: iš Vilniaus lyginėmis dienomis|x
+1950|*72<Druskininkai|kas antrą dieną: iš Druskininkų lyginėmis dienomis|x
+1950|*72<Gardinas|kas antrą dieną: iš Gardino nelyginėmis dienomis|x
+1950|*73|kas antrą dieną: iš Rygos lyginėmis dienomis|x
+1950|*74|kas antrą dieną: iš Karaliaučiaus nelyginėmis dienomis|x
+1950|*77|kas antrą dieną: iš Daugpilio lyginėmis dienomis|x
+1950|*78|kas antrą dieną: iš Klaipėdos nelyginėmis dienomis|x
+1950|*81<Polockas|kas antrą dieną: iš Polocko nelyginėmis dienomis|x
+1950|*82>Polockas|kas antrą dieną: iš Vilniaus nelyginėmis dienomis|x
+1950|*45|kas antrą dieną: iš Vilniaus nelyginėmis dienomis|x
+1950|*46|kas antrą dieną: iš Karaliaučiaus lyginėmis dienomis|x
+1950|*63|kas antrą dieną: iš Vilniaus nelyginėmis dienomis|x
+1950|*64|kas antrą dieną: iš Klaipėdos lyginėmis dienomis|x
+1964|*141 142 143/144 144/143 80 147/148 148/147|tik vasarą|x
+1964|*283|kas antrą dieną: iš Rygos nelyginėmis dienomis|x
+1964|*284|kas antrą dieną: iš Karaliaučiaus lyginėmis dienomis|x
+1967|*106/105|tik vasarą|x
+1969|*91 92|tik vasarą|x
+1969|*967 968|sekmadieniais|x
+1971|*113 114|kasdien iki rugsėjo 25 d.|x
+1971|*116|iki Vilniaus birželio 30, liepos 3, 4, 10, 11, 17, 18, 24, 25, 31, rugpjūčio 1, 7, 8, 14, 15, 21, 22 ir 28–31 d., kitomis dienomis tik iki Gardino|x
+1971|*115|iš Vilniaus vasarą savaitgaliais ir pirmadieniais, iki rugsėjo 1 d., kitomis dienomis tik iš Gardino|x
+1971|*57>Adleris|kas antrą dieną: iš Rygos nelyginėmis dienomis. Lyginėmis dienomis tik iki Charkivo|x
+1971|*57>Charkivas|kas antrą dieną: iš Rygos lyginėmis dienomis. Nelyginėmis dienomis važiavo iki Adlerio|x
+1971|*58<Adleris|kas antrą dieną: iš Charkivo lyginėmis dienomis. Nelyginėmis dienomis važiavo tik iš Charkivo|x
+1971|*58<Charkivas|kas antrą dieną: iš Charkivo nelyginėmis dienomis. Lyginėmis dienomis važiavo iš Adlerio|x
+1972|*115 116|birželio 20 d. – rugsėjo 3 d.|x
+1973|*31 32|birželio 20 d. – rugsėjo 3 d.|x
+1973|*28|kasdien iki rugsėjo 29 d.|x
+1974|*149 150 143/144 144/143 91 92 27 28 31 32|tik vasarą|x
+1974|*57/58|vasarą kas antrą dieną: iš Rygos nelyginėmis dienomis. Lyginėmis dienomis tik iki Charkivo|x
+1974|*58/57|vasarą kas antrą dieną, nelyginėmis dienomis. Lyginėmis dienomis tik iš Charkivo|x
+1974|*147/148|vasarą kas antrą dieną: iš Rygos lyginėmis dienomis|x
+1974|*148/147|vasarą kas antrą dieną: į Rygą atvyksta lyginėmis dienomis|x
+1975|*27|kasdien iki rugsėjo 27 d.|x
+1975|*28 31 32|kasdien iki rugsėjo 28 d.|x
+1976|*32|kasdien iki rugsėjo 25 d.|x
+1976|*31|kasdien iki rugsėjo 25 d., dar spalio 25 – lapkričio 7, gruodžio 20 – sausio 15 ir balandžio 15–22 d.|x
+1978|*6607 6619 6608 6620|tik atskiru nurodymu|x
+1981|*6602 6603 6604 6605|tik atskiru nurodymu|x
+1985|*6578 6579|tik atskiru nurodymu|x
+1986|*189/111 112/184 189/76 86/184|tiesioginis vagonas|x
+1991|*121 122 259 260|kas antrą dieną|x
+1991|*113 114|tik vasarą|x
+1991|*113/101 102/114|tiesioginis vagonas vasarą|x
+1991|*81/15 16/82|tiesioginis vagonas žiemą|x
+1992|*628 639 6813 6812|tik atskiru nurodymu|x
+1992|*6590|atskiru nurodymu, kai daug keleivių|x
+1993|*101 102|1994 m. važiavo tik atskiru nurodymu|x
+1994|*101 102 135 136|tik atskiru nurodymu|x
+1994|*625 626|kai nevažiuoja traukinys Nr. 101/102|x
+1994|*627 628|kai važiuoja traukinys Nr. 101/102|x
+1994|*99011 99012 99013 99014 99015 99016|kasdien, išskyrus gruodžio 24, 25, 26, 31, sausio 1 ir balandžio 15–17 d.|x
+1996|*30/182 181/29|tiesioginis vagonas|x
+1998|*–>Talinas|kas antrą dieną: iš Šeštokų nelyginėmis dienomis|x
+1998|*–<Talinas|kas antrą dieną: iš Talino lyginėmis dienomis|x
+2001|*349 350|2002 m. važiavo tik atskiru nurodymu|x
+2001|*27|2002 m. iš Vilniaus važiavo kas antrą dieną, lyginėmis dienomis|x
+2001|*28|2002 m. iš Varšuvos važiavo kas antrą dieną, nelyginėmis dienomis|x
+2001|*191|2002 m. iš Sankt Peterburgo važiavo kas antrą dieną, nelyginėmis dienomis|x
+2005|*419 420|tik atskiru nurodymu|x
+2006|*147|2007 m. važiavo kasdien vasarą, vėliau kas antrą dieną: iš Maskvos nelyginėmis dienomis|x
+2006|*148|2007 m. važiavo kasdien vasarą, vėliau kas antrą dieną: iš Karaliaučiaus lyginėmis dienomis|x
+2006|*385|2005 ir 2007 m. važiavo kas antrą dieną: iš Gomelio lyginėmis dienomis|x
+2006|*386|2005 ir 2007 m. važiavo kas antrą dieną: iš Karaliaučiaus nelyginėmis dienomis|x
+2006|*311|2005 ir 2007 m. važiavo kas antrą dieną: iš Charkivo nelyginėmis dienomis|x
+2013|*519 520|tik atskiru nurodymu|x
+1974|*273|kas antrą dieną: iš Rygos nelyginėmis dienomis|x
+1974|*274|kas antrą dieną: iš Karaliaučiaus lyginėmis dienomis|x
+1974|*283|kas antrą dieną: iš Rygos lyginėmis dienomis|x
+1974|*284|kas antrą dieną: iš Karaliaučiaus nelyginėmis dienomis|x
+2016|*859 860|nuo gegužės 1 d. iki rugpjūčio 31 d.|x
+2017|*859 860|nuo gegužės 1 d. iki rugpjūčio 31 d.|x
+2018|*859 860|nuo gegužės 1 d. iki rugpjūčio 31 d.|x
+2019|*859 860|nuo gegužės 1 d. iki rugpjūčio 31 d.|x
+2015|*859 860|2016 m. važiavo nuo gegužės 1 d. iki rugpjūčio 31 d.|x
+2019|*787|penktadieniais nuo gegužės 31 d. iki rugpjūčio 23 d., dar spalio 31 d.|x
+2019|*785|šeštadieniais nuo birželio 1 d. iki rugpjūčio 24 d., dar lapkričio 1 d.|x
+2019|*784|sekmadieniais nuo birželio 2 d. iki rugpjūčio 25 d. (išskyrus birželio 23 d.), dar birželio 24 d. ir lapkričio 3 d.|x

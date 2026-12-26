@@ -48,7 +48,7 @@ T Simferopolis – Vilnius – Šiauliai – Ryga|p. 115–118, 223, 214, 363
 T Lvivas – Vilnius – Šiauliai – Ryga|p. 115–118, 224, 223
 @ Lvivas;Zdolbunivas;Rivnė;Sarny;Luninecas;Baranovičiai;Lyda;Stasylos;Vilnius;Kaišiadorys;Gaižiūnai;Jonava;Radviliškis;Šiauliai;Joniškis;Jelgava;Ryga
 157: 19:31 22:27/22:38 22:53/23:00 0:45/0:53 2:38/2:53 5:19/5:38 7:42/7:54 9:00/9:01 9:42/10:12 11:15/11:20 11:41/11:42 11:52/11:54 13:41/13:43 14:05/14:13 14:47/14:48 15:33/15:37 16:16
-T Sankt Peterburgas – Vilnius – Kaunas – Karaliaučius|p. 115–118, 105, 296, 118, 199
+T Sankt Peterburgas – Vilnius – Kaunas – Karaliaučius|p. 115–118, 296, 118, 199
 @ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Turmantas;Dūkštas;Švenčionėliai;Pabradė;Vilnius;Kaišiadorys;Kaunas;Kazlų Rūda;Kybartai;Černiachovskas;Karaliaučius
 179: 13:10 17:41/17:53 22:05/22:12 23:45/0:09 0:41/0:44 1:14/1:17 2:01/2:08 2:31/2:34 3:24/3:57 4:57/4:59 5:33/5:48 6:19/6:22 7:16/7:19 8:27/8:37 10:15
 T Minskas – Vilnius – Šiauliai – Talinas|p. 115–118, 223, 199, 295
@@ -117,7 +117,7 @@ T Karaliaučius – Kaunas – Vilnius – Charkivas|p. 119–122, 215–216, 21
 T Ryga – Šiauliai – Vilnius – Lvivas|p. 119–122, 222, 224
 @ Ryga;Jelgava;Joniškis;Šiauliai;Radviliškis;Jonava;Kaišiadorys;Vilnius;Lyda;Baranovičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Lvivas
 158: 21:11 21:49/21:53 22:32/22:33 23:09/23:19 23:43/23:48 1:15/1:17 1:50/1:52 2:58/3:30 5:11/5:21 7:09/7:23 9:38/9:50 11:35/11:41 13:05/13:12 13:28/13:40 16:40
-T Karaliaučius – Kaunas – Vilnius – Sankt Peterburgas|p. 119–122, 119, 105, 296, 199
+T Karaliaučius – Kaunas – Vilnius – Sankt Peterburgas|p. 119–122, 119, 296, 199
 @ Karaliaučius;Černiachovskas;Kybartai;Kazlų Rūda;Kaunas;Kaišiadorys;Vilnius;Pabradė;Švenčionėliai;Dūkštas;Turmantas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
 180: 15:35 17:15/17:23 18:41/18:43 19:33/19:35 20:08/20:23 21:00/21:02 22:06/22:40 23:26/23:29 23:54/23:59 0:50/0:54 1:22/1:26 1:55/2:20 3:50/4:20 7:48/8:08 13:25
 T Ryga – Šiauliai – Vilnius – Simferopolis|p. 119–122, 222, 215, 360
@@ -156,40 +156,40 @@ T Odesa – Vilnius – Šiauliai – Ryga|p. 224, 223, 359
 T Vilnius – Šiauliai – Joniškis|p. 223
 @ Vilnius;Lentvaris;Kaišiadorys;Gaižiūnai;Jonava;Radviliškis;Šiauliai;Joniškis
 623: 8:02 8:23/8:24 9:10/9:11 9:31/9:32 9:40/9:41 11:28/11:38 12:03/12:25 12:58
-T Sankt Peterburgas – Vilnius|p. 105, 296, 199
+T Sankt Peterburgas – Vilnius|p. 296, 199
 @ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Turmantas;Dūkštas;Švenčionėliai;Pabradė;Vilnius
 591 *: 20:50 2:01/2:11 5:30/5:40 7:20/7:50 8:16/8:25 8:55/8:57 9:42/9:44 10:07/10:09 10:57
-T Sankt Peterburgas – Vilnius – Lvivas|p. 105, 296, 224, 199
+T Sankt Peterburgas – Vilnius – Lvivas|p. 296, 224, 199
 @ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Turmantas;Dūkštas;Švenčionėliai;Pabradė;Vilnius;Lyda;Baranovičiai;Luninecas;Sarny;Rivnė;Lvivas
 189: 11:30 16:16/16:30 20:20/20:25 21:50/22:15 22:41/22:43 23:14/23:17 0:04/0:08 0:31/0:34 1:30/1:50 3:44/3:51 5:31/5:45 7:47/8:00 10:01/10:05 11:30/11:41 17:19
-T Sankt Peterburgas – Vilnius – Lvivas|p. 105, 296, 224, 199
+T Sankt Peterburgas – Vilnius – Lvivas|p. 296, 224, 199
 @ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Turmantas;Dūkštas;Švenčionėliai;Pabradė;Vilnius;Stasylos;Lyda;Baranovičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Lvivas
 183: 23:55 5:32/5:50 9:15/9:25 11:10/11:35 12:09/12:11 12:41/12:43 13:28/13:31 13:55/13:57 14:45/15:10 16:08/16:09 17:14/17:24 19:42/19:59 22:15/22:30 0:09/0:13 1:32/1:37 1:53/2:04 4:52
-T Sankt Peterburgas – Vilnius – Truskavecas|p. 105, 296, 224, 199, 348
+T Sankt Peterburgas – Vilnius – Truskavecas|p. 296, 224, 199, 348
 @ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Turmantas;Dūkštas;Švenčionėliai;Pabradė;Vilnius;Stasylos;Lyda;Baranovičiai;Luninecas;Sarny;Rivnė;Zdolbunivas;Lvivas;Truskavecas
 55 *: 10:07 14:58/15:08 17:50/18:00 19:30/20:05 20:43/20:48 21:18/21:20 22:06/22:08 22:31/22:33 23:25/23:40 0:25/0:31 1:27/1:36 3:11/3:26 5:48/6:03 8:15/8:22 10:05/10:20 10:38/10:50 13:25 16:36
-T Sankt Peterburgas – Vilnius – Berlynas|p. 105, 296, 199, 34, 283
+T Sankt Peterburgas – Vilnius – Berlynas|p. 296, 199, 34, 283
 @ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Turmantas;Dūkštas;Švenčionėliai;Pabradė;Vilnius;Gardinas;Balstogė;Varšuva;Poznanė;Berlynas
 25: 23:45 3:58/4:13 6:55/7:05 8:20/8:45 9:10/9:12 9:41/9:43 10:28/10:30 10:53/10:55 11:45/12:05 14:57/15:37 18:06/18:21 21:17/21:25 1:35/1:45 7:00
-T Sankt Peterburgas – Vilnius – Varšuva|p. 105, 296, 199, 34, 283
+T Sankt Peterburgas – Vilnius – Varšuva|p. 296, 199, 34, 283
 @ Sankt Peterburgas;Pskovas;Rėzeknė;Daugpilis;Turmantas;Dūkštas;Švenčionėliai;Vilnius;Gardinas;Balstogė;Varšuva
-21 *: 15:45 20:36/20:52 0:40/0:50 2:10/2:35 3:05/3:07 3:31/3:33 4:18/4:20 5:30/6:00 9:15/9:55 14:10/14:30 18:10
-T Varšuva – Vilnius – Sankt Peterburgas|p. 105, 296, 199, 34, 283
+21: 15:45 20:36/20:52 0:40/0:50 2:10/2:35 3:05/3:07 3:31/3:33 4:18/4:20 5:30/6:00 9:15/9:55 14:10/14:30 18:10
+T Varšuva – Vilnius – Sankt Peterburgas|p. 296, 199, 34, 283
 @ Varšuva;Balstogė;Gardinas;Porečjė;Vilnius;Švenčionėliai;Dūkštas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
-22 *: 0:55 3:50/4:05 12:07/12:47 13:25/13:27 15:39/16:03 17:13/17:15 18:02/18:04 18:50/19:30 21:10/21:20 0:43/1:05 6:30
-T Berlynas – Vilnius – Sankt Peterburgas|p. 105, 296, 199, 34, 283
+22: 0:55 3:50/4:05 12:07/12:47 13:25/13:27 15:39/16:03 17:13/17:15 18:02/18:04 18:50/19:30 21:10/21:20 0:43/1:05 6:30
+T Berlynas – Vilnius – Sankt Peterburgas|p. 296, 199, 34, 283
 @ Berlynas;Poznanė;Varšuva;Balstogė;Gardinas;Vilnius;Švenčionėliai;Dūkštas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
 26: 22:06 2:50/3:00 7:40/7:47 10:51/11:12 17:52/18:32 21:25/21:50 22:58/23:00 23:45/23:46 0:30/0:55 2:12/2:15 4:48/4:58 9:10
-T Truskavecas – Vilnius – Sankt Peterburgas|p. 224, 105, 296, 199, 365
+T Truskavecas – Vilnius – Sankt Peterburgas|p. 224, 296, 199, 365
 @ Truskavecas;Lvivas;Zdolbunivas;Rivnė;Sarny;Luninecas;Baranovičiai;Lyda;Vilnius;Pabradė;Švenčionėliai;Dūkštas;Turmantas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
 56 *: 19:00 21:40 0:31/0:42 0:57/1:03 2:25/2:29 4:04/4:19 6:24/6:38 8:30/8:36 10:23/10:40 11:27/11:30 11:57/12:03 12:51/12:53 13:20/13:23 13:50/14:15 15:45/15:50 19:08/19:20 0:30
-T Lvivas – Vilnius – Sankt Peterburgas|p. 224, 105, 296, 199
+T Lvivas – Vilnius – Sankt Peterburgas|p. 224, 296, 199
 @ Lvivas;Zdolbunivas;Rivnė;Sarny;Luninecas;Baranovičiai;Lyda;Vilnius;Pabradė;Švenčionėliai;Dūkštas;Turmantas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
 184: 16:30 19:18/19:30 19:45/19:54 21:11/21:15 23:00/23:20 1:28/1:45 3:38/3:49 5:20/5:48 6:34/6:36 7:04/7:07 7:53/7:56 8:24/8:28 9:05/9:30 11:10/11:20 14:30/14:45 19:45
-T Lvivas – Vilnius – Sankt Peterburgas|p. 224, 105, 296, 199
+T Lvivas – Vilnius – Sankt Peterburgas|p. 224, 296, 199
 @ Lvivas;Rivnė;Sarny;Luninecas;Baranovičiai;Lyda;Stasylos;Vilnius;Pabradė;Švenčionėliai;Dūkštas;Turmantas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
 190: 0:24 5:52/6:05 7:43/7:48 9:44/9:59 12:15/12:22 14:30/14:39 15:40/15:41 16:38/16:58 17:44/17:47 18:13/18:15 19:02/19:05 19:34/19:37 20:00/20:25 22:00/22:05 1:25/1:45 6:51
-T Vilnius – Sankt Peterburgas|p. 105, 296, 199
+T Vilnius – Sankt Peterburgas|p. 296, 199
 @ Vilnius;Pabradė;Švenčionėliai;Dūkštas;Turmantas;Daugpilis;Rėzeknė;Pskovas;Sankt Peterburgas
 592 *: 19:08 19:54/19:57 20:23/20:27 21:14/21:17 21:47/21:51 22:14/22:38 0:10/0:15 3:18/3:28 8:57
 T Ryga – Mažeikiai – Klaipėda|p. 250

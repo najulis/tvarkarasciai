@@ -250,9 +250,11 @@ used=set()
 for y in Y:
     for t in Y[y]:
         for r in t['tr']:
-            q=NT.get((y,re.sub(r'^[A-Z]*0*|\*$','',r[0])))
-            if not q: continue
-            used.add((y,re.sub(r'^[A-Z]*0*|\*$','',r[0])))
+            # "71>Druskininkai" / "72<Druskininkai": the note is for the train of this number to / from that station only
+            m_=re.sub(r'^[A-Z]*0*|\*$','',r[0])
+            k_=next((k for k in((y,m_+'>'+t['st'][-1]),(y,m_+'<'+t['st'][0]),(y,m_)) if k in NT),None)
+            if not k_: continue
+            q=NT[k_];used.add(k_)
             if q[2] and (r[1] or '1234567')=='1234567': r[1]='*'
             while len(r)<4: r.append([])
             r.append(q[:2])
