@@ -110,6 +110,9 @@ S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1952-Nr14|„Lietuvos ge
 –: Švenčionėliai -/5:24; Vilnius -/-
 S https://www.epaveldas.lt/preview?id=LIBIS000000939667-1952-Nr86|„Lietuvos geležinkelietis“, 1952 m. Nr. 86, liepa|Lietuvos geležinkelietis, 1952 No. 86, July|n1952b
 –: Vilnius -/19:30; Varėna -/-
+Y 1953
+S https://periodika.lv/viewerOpener?id=55347053&isArticle=true|„Padomju Jaunatne“ (Ryga), 1953 m. birželio 9 d.: vagonai Ryga–Sočis keturis kartus per savaitę per Vilnių ir Minską; laikai nenurodyti|Padomju Jaunatne, 9 June 1953|n1953
+–*: Ryga -/-; Vilnius -/-; Minskas -/-; Sočis -/-
 Y 1954
 S https://periodika.lv/viewerOpener?id=69133744&isArticle=true|„Zemgales Komunists“ (Jelgava), 1954 m. gruodžio 16 d., žiemos tvarkaraštis; tik Jelgavos laikai|„Zemgales Komunists“ (Jelgava), 1954 m. gruodžio 16 d., žiemos tvarkaraštis; tik Jelgavos laikai|n1954
 –: Ryga -/-; Jelgava -/1:55; Joniškis -/-
@@ -120,10 +123,13 @@ S https://periodika.lv/viewerOpener?id=35321102&isArticle=true|„Komunists“ (
 Y 1955
 S https://periodika.lv/viewerOpener?id=69476849&isArticle=true|„Zemgales Komunists“ (Jelgava), 1955 m. gegužės 29 d., vasaros tvarkaraštis; tik Jelgavos laikai|„Zemgales Komunists“ (Jelgava), 1955 m. gegužės 29 d., vasaros tvarkaraštis; tik Jelgavos laikai|n1955
 –: Joniškis -/-; Jelgava 7:02/7:07; Ryga -/-
+–: Vilnius -/-; Ryga -/-
 Y 1956
 S https://periodika.lv/viewerOpener?id=69852724&isArticle=true|„Zemgales Komunists“ (Jelgava), 1956 m. gegužės 15 d., vasaros tvarkaraštis; tik Jelgavos laikai|„Zemgales Komunists“ (Jelgava), 1956 m. gegužės 15 d., vasaros tvarkaraštis; tik Jelgavos laikai|n1956
 –: Ryga -/-; Jelgava -/23:11; Šiauliai -/-; Kaunas -/-
 –: Kaunas -/-; Šiauliai -/-; Jelgava 6:06/-; Ryga -/-
+S https://periodika.lv/viewerOpener?id=55842849&isArticle=true|„Cīņa“ (Ryga), 1956 m. gegužės 10 d.: vasaros tvarkaraštis nuo gegužės 16 d.; laikai nenurodyti|Cīņa, 10 May 1956|n1956c
+–: Ryga -/-; Vilnius -/-
 Y 1957
 S https://periodika.lv/viewerOpener?id=70249121&isArticle=true|„Zemgales Komunists“ (Jelgava), 1957 m. gegužės 18 d., vasaros tvarkaraštis; tik Jelgavos laikai|„Zemgales Komunists“ (Jelgava), 1957 m. gegužės 18 d., vasaros tvarkaraštis; tik Jelgavos laikai|n1957
 –*: Ryga -/-; Jelgava -/0:39; Mažeikiai -/-; Liepoja -/-
