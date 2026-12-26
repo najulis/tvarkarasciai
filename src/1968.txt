@@ -1,8 +1,11 @@
 Y 1968
-S <a href="https://www.epaveldas.lt/preview?id=LIBIS000000676568-1968-Nr1">„Vienybė“ (Akmenės rajonas), 1968 m. Nr. 1: naujas dyzelinis traukinys nuo 1967 m. gruodžio 25 d.|Vienybė, 1968 No. 1</a>
-T Mažeikiai – Vilnius|p. 1
+S <a href="https://www.epaveldas.lt/preview?id=LIBIS000000676568-1968-Nr60">„Vienybė“ (Akmenės rajonas), 1968 m. Nr. 60: vasaros tvarkaraštis|Vienybė, 1968 No. 60</a>
+T Mažeikiai – Vilnius|p. 4
 @ Mažeikiai;Viekšniai;Akmenė;Papilė;Vilnius
-–: 4:48 5:03 5:18 5:30 10:00
-T Vilnius – Mažeikiai|p. 1
+–: ? 4:48 5:04 5:15 9:46
+T Vilnius – Mažeikiai|p. 4
 @ Vilnius;Papilė;Akmenė;Viekšniai;Mažeikiai
-–: 16:15 20:29 20:39 20:55 ?
+–: 17:22 22:00 22:10 22:26 ?
+T Mažeikiai – Kaunas|p. 4
+@ Mažeikiai;Viekšniai;Akmenė;Papilė;Kaunas
+–: ? 5:43 5:59 6:11 11:09
