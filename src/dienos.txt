@@ -704,3 +704,265 @@
 2019|*787|penktadieniais nuo gegužės 31 d. iki rugpjūčio 23 d., dar spalio 31 d.|x
 2019|*785|šeštadieniais nuo birželio 1 d. iki rugpjūčio 24 d., dar lapkričio 1 d.|x
 2019|*784|sekmadieniais nuo birželio 2 d. iki rugpjūčio 25 d. (išskyrus birželio 23 d.), dar birželio 24 d. ir lapkričio 3 d.|x
+# iki 1950 m.; ~ = pastaba tik tiems šio numerio traukiniams, kurie lentelėje pažymėti kaip nekasdieniai
+1949|~57 53/54<Ryga 78<Klaipėda 63 73 47|nelyginėmis mėnesio dienomis|x
+1949|~58 53/54<Vilnius 77 64 49 50 48|lyginėmis mėnesio dienomis|x
+1949|~44/43<Lvivas|iš Lvivo nelyginėmis mėnesio dienomis|x
+1949|~43/44<Ryga|iš Rygos lyginėmis mėnesio dienomis|x
+1949|~52<Vilnius|nelyginėmis mėnesio dienomis|x
+1949|~41<Maskva|iš Maskvos nelyginėmis mėnesio dienomis|x
+1949|~42<Vilnius|iš Vilniaus lyginėmis mėnesio dienomis|x
+1949|~74|nelyginėmis mėnesio dienomis|x
+1948|~–@21:30|iš Rygos nelyginėmis mėnesio dienomis|x
+1948|~–@01:10|iš Vilniaus lyginėmis mėnesio dienomis|x
+1947|~45 63|iš Vilniaus nelyginėmis mėnesio dienomis|x
+1947|~46<Karaliaučius|iš Karaliaučiaus lyginėmis mėnesio dienomis|x
+1947|~53/54<Vilnius|iš Vilniaus lyginėmis mėnesio dienomis|x
+1947|~54/53<Ryga|iš Rygos nelyginėmis mėnesio dienomis|x
+1947|~64 77|lyginėmis mėnesio dienomis|x
+1947|~78 41 42 58|nelyginėmis mėnesio dienomis|x
+1947|~57 43 44|lyginėmis mėnesio dienomis|x
+1946|~29|iš Maskvos nelyginėmis mėnesio dienomis (lyginėmis tik iki Vilniaus)|x
+1946|~30|iš Karaliaučiaus lyginėmis mėnesio dienomis|x
+1946|~45|iš Vilniaus lyginėmis mėnesio dienomis|x
+1946|~46|iš Karaliaučiaus nelyginėmis mėnesio dienomis|x
+1946|~59 60 77|lyginėmis mėnesio dienomis|x
+1946|~78|nelyginėmis mėnesio dienomis|x
+1946|~53/54<Vilnius 51/52<Klaipėda|nelyginėmis mėnesio dienomis|x
+1946|~53/54<Ryga 51/52<Vilnius|lyginėmis mėnesio dienomis|x
+1946|~50<Liepoja|nelyginėmis mėnesio dienomis|x
+1946|~49<Ryga|lyginėmis mėnesio dienomis|x
+1946|~44 43|lyginėmis mėnesio dienomis|x
+1946|~58 57|nelyginėmis mėnesio dienomis|x
+1945|~42<Karaliaučius|iš Karaliaučiaus nelyginėmis mėnesio dienomis|x
+1945|~41<Maskva|iš Maskvos nelyginėmis mėnesio dienomis (lyginėmis tik iki Vilniaus)|x
+1941|~203>Pabradė 204<Pabradė|nuo gegužės 1 d.|x
+1941|~94<Giruliai|sekmadieniais ir šventadieniais iki rugpjūčio 31 d.|x
+1940|~55>Kretinga 56<Kretinga|iki rugpjūčio 31 d.|x
+1940|~195>Jašiūnai 197>Jašiūnai 196<Jašiūnai 198<Jašiūnai|birželio 1 – rugsėjo 1 d.|x
+1939|~81 82|kasdien gegužės 15 – rugpjūčio 31 d.|x
+1939|~83 87 88|sekmadieniais ir šventadieniais gegužės 15 – rugpjūčio 31 d.|x
+1939|~84|sekmadieniais ir šventadieniais birželio 15 – rugpjūčio 31 d.|x
+1939|~92 93 94 95 98 99|sekmadieniais ir šventadieniais birželio 4 – rugpjūčio 27 d.|x
+1939|~1621 1622|birželio 1 – rugsėjo 3 d. dienomis po švenčių|x
+1939|~335~1<Jašiūnai 336<Lyda|dienomis po švenčių ir gegužės 29 d.|x
+1939|~350<Jašiūnai|kasdien, išskyrus dienas po švenčių ir gegužės 29 d.|x
+1939|~1625 1626 1634 1635|nuo birželio 1 d. iki rugsėjo pradžios|x
+1938|~60 61|birželio 1 – rugpjūčio 31 d.|x
+1938|~86 87|birželio 1 – rugpjūčio 31 d.|x
+1938|~43 44 47 48|liepos 1 – rugpjūčio 31 d.|x
+1938|~2>Kulėšiai 4>Kulėšiai 6>Kulėšiai 1<Kulėšiai 3<Kulėšiai|darbo dienomis|x
+1938|~5<Kulėšiai|trečiadieniais|x
+1938|~7<Kulėšiai|darbo dienomis, išskyrus trečiadienius|x
+1938|~2728 2729|šventadieniais ir dienomis po švenčių|x
+1938|~745|kasdien, išskyrus darbo šeštadienius|x
+1938|~1621 1622|birželio 13 – rugsėjo 26 d. dienomis po švenčių|x
+1938|~1625 1626 1631 1632|birželio 1 – rugsėjo 30 d.|x
+1938|~1635 1636|mokslo dienomis, o birželio 1 – rugsėjo 30 d. kasdien|x
+1938|~350<Jašiūnai|kasdien, išskyrus dienas po švenčių|x
+1938|~335~1<Jašiūnai 336<Lyda|dienomis po švenčių, taip pat birželio 6 ir rugpjūčio 15 d.|x
+1937|~27>Klaipėda|šeštadieniais ir dienomis prieš šventes birželio 12 – rugpjūčio 14 d.|x
+1937|~28<Klaipėda|sekmadieniais ir šventadieniais birželio 13 – rugpjūčio 15 d.|x
+1937|~102 109 127 128 129 130 152 153|darbo dienomis|x
+1937|~102a 104a 109a 140|sekmadieniais ir šventadieniais|x
+1937|~143|darbo dienomis (sekmadieniais ir šventadieniais nuo Jonaitiškių tiesiai į Šiaulius)|x
+1937|~143a|sekmadieniais ir šventadieniais (darbo dienomis nuo Jonaitiškių per Radviliškį)|x
+1937|~164 165|darbo dienomis|x
+1937|~166 167|sekmadieniais ir šventadieniais birželio 6 – rugpjūčio 29 d.|x
+1937|~168 169|birželio 1 – rugpjūčio 31 d.|x
+1937|~170 171|trečiadieniais, šeštadieniais ir dienomis prieš šventes|x
+1937|~189 190|sekmadieniais, pirmadieniais ir ketvirtadieniais|x
+1937|~199 200|pirmadieniais, trečiadieniais ir penktadieniais|x
+1937|~219 220 222 252|darbo dienomis|x
+1937|~253@14:10 254@15:15|šeštadieniais ir dienomis prieš šventes|x
+1937|~253a@15:00 254a@16:15|darbo dienomis, išskyrus šeštadienius ir dienas prieš šventes|x
+1937|~1a<Saldutiškis 4>Saldutiškis 3<Saldutiškis 2a>Saldutiškis|ketvirtadieniais|x
+1937|~9>Saldutiškis 10<Saldutiškis|sekmadieniais ir šventadieniais gegužės 23 – rugpjūčio 29 d.|x
+1937|~10a>Plikiai|šventadieniais|x
+1937|~10>Plikiai|darbo dienomis|x
+1937|~5<Kulėšiai|kasdien, išskyrus trečiadienius|x
+1937|~5a<Kulėšiai|trečiadieniais|x
+1937|~749 750|nuo birželio 13 d.|x
+1937|~2725 2724|šventadieniais ir dienomis po švenčių|x
+1937|~1613 1614 1618 1619 1620|nuo birželio 13 d.|x
+1937|~1623 1624|nuo birželio 14 d. dienomis po švenčių|x
+1937|~333~1<Jašiūnai|dienomis po švenčių|x
+1937|~350<Jašiūnai|kasdien, išskyrus dienas po švenčių|x
+1937|~334<Lyda|dienomis po švenčių|x
+1936|~149 150|sekmadieniais, pirmadieniais ir ketvirtadieniais|x
+1936|~127 128 129 130|darbo dienomis|x
+1936|~3<Saldutiškis 1a<Saldutiškis 2a>Saldutiškis 4>Saldutiškis|ketvirtadieniais|x
+1936|~10a|šventadieniais|x
+1936|~10|darbo dienomis|x
+1936|~2a>Kulėšiai 1a<Kulėšiai|antradieniais|x
+1936|~2>Kulėšiai 1<Kulėšiai|kasdien, išskyrus antradienius|x
+1936|~6>Kulėšiai 5<Kulėšiai|darbo dienomis|x
+1936|~6a>Kulėšiai 5a<Kulėšiai|sekmadieniais ir šventadieniais|x
+1936|~347 348|kasdien, išskyrus dienas po švenčių|x
+1936|~333<Vilnius 334<Lyda|dienomis po švenčių|x
+1936|~1613 1614 1619 1620|birželio 13 – rugsėjo 30 d.|x
+1936|~151|darbo dienomis|x
+1936|~151a|sekmadieniais ir šventadieniais|x
+1935|~187 188|bandomasis, iki 1935 m. gruodžio 31 d.|x
+1935|~127 128|darbo dienomis|x
+1935|~3<Saldutiškis 1<Saldutiškis 2>Saldutiškis 4>Saldutiškis|ketvirtadieniais|x
+1935|~10a|šventadieniais|x
+1935|~10|darbo dienomis|x
+1935|~1<Kulėšiai|kasdien, išskyrus antradienius|x
+1935|~1a<Kulėšiai|antradieniais|x
+1935|~411 412|nuo birželio 15 d.|x
+1935|~213 214|nuo birželio 15 d.|x
+1935|~162 163 233 234 236 237 239 240|pirmadieniais, trečiadieniais ir penktadieniais|x
+1934|~27>Klaipėda|šeštadieniais ir dienomis prieš šventes birželio 16 – rugpjūčio 19 d.|x
+1934|~28<Klaipėda|sekmadieniais ir šventadieniais birželio 16 – rugpjūčio 19 d.|x
+1934|~71 72|nuo rugsėjo 1 d.|x
+1934|~135 136 137 138 139 140 131a 132a|pirmadieniais, trečiadieniais ir penktadieniais|x
+1934|~133a 134a|antradieniais, ketvirtadieniais, šeštadieniais ir sekmadieniais|x
+1934|~171 172|iki rugpjūčio 31 d.|x
+1934|~173 174|trečiadieniais, šeštadieniais, sekmadieniais ir šventadieniais|x
+1934|~175 176|darbo dienomis|x
+1934|~79 80|iki rugpjūčio 31 d.|x
+1934|~47 48|pirmą dieną po šventės, bet ne pirmadieniais|x
+1934|~92 93|nuo rugsėjo 1 d.|x
+1934|~63a 66a|sekmadieniais ir šventadieniais birželio 1 – rugpjūčio 31 d.|x
+1934|~66|kasdien birželio 1 – rugpjūčio 31 d.|x
+1934|~64|nuo gegužės 15 d. iki gegužės 31 d. ir nuo rugsėjo 1 d. iki gegužės 14 d.|x
+1934|~27<Utena 29<Utena 28>Utena 30>Utena|ketvirtadieniais|x
+1934|~25<Utena 26>Utena|kasdien, išskyrus ketvirtadienius|x
+1934|~10a|šventadieniais|x
+1934|~10|darbo dienomis|x
+1934|~2>Kulėšiai 4>Kulėšiai|šventadieniais|x
+1934|~2a 4a|darbo dienomis|x
+1934|~111 112|pirmadieniais ir ketvirtadieniais|x
+1934|~41 42 45 46|kasdien birželio 1 – rugsėjo 1 d.|x
+1934|~44|sekmadieniais ir šventadieniais birželio 3 – rugsėjo 2 d.|x
+1934|~43<Berčiūnai|sekmadieniais ir šventadieniais birželio 3 – rugsėjo 1 d.|x
+1934|~737|šeštadieniais, prieššventinėmis dienomis ir šventadieniais birželio 16 – rugpjūčio 19 d.|x
+1934|~738|šventadieniais ir dienomis po švenčių birželio 17 – rugpjūčio 20 d.|x
+1934|~736|iki birželio 16 d. ir nuo rugpjūčio 21 d.|x
+1934|~736A|birželio 17 – rugpjūčio 20 d.|x
+1934|~1421|darbo dienomis birželio 16 – rugpjūčio 19 d.|x
+1934|~411|birželio 15 – rugpjūčio 31 d.|x
+1934|~332|darbo dienomis, išskyrus šeštadienius, iki rugpjūčio 31 d., nuo rugsėjo 1 d. kasdien|x
+1934|~334|šeštadieniais ir šventadieniais iki rugpjūčio 31 d.|x
+1934|~412|birželio 15 – rugpjūčio 31 d.|x
+1934|~454|gegužės 15 – birželio 14 d. ir nuo rugsėjo 1 d.|x
+1934|~1737 1738|mokslo dienomis ir šventadieniais|x
+1933|~10a|šventadieniais|x
+1933|~10|darbo dienomis|x
+1933|~2a|šventadieniais|x
+1933|~2>Kulėšiai|darbo dienomis|x
+1933|~111 112|pirmadieniais ir ketvirtadieniais|x
+1933|~123 124|šeštadieniais ir dienomis prieš šventes|x
+1933|~142a 143a|pirmadieniais, trečiadieniais ir penktadieniais|x
+1933|~161 162|šeštadieniais|x
+1933|~163 164|kasdien, išskyrus šeštadienius|x
+1933|~171 172|pirmadieniais, antradieniais ir ketvirtadieniais|x
+1933|~181 182|pirmadieniais, trečiadieniais ir penktadieniais|x
+1933|~183 184|pirmadieniais, jei ne šventė|x
+1933|~5>Biržai|kasdien, išskyrus sekmadienius ir šventadienius|x
+1933|~6<Biržai|kasdien, išskyrus pirmadienius ir dienas po švenčių|x
+1933|~7>Biržai 8<Biržai|sekmadieniais ir šventadieniais, o kai šventės kelios iš eilės, tik paskutinę dieną|x
+1933|~25<Utena 26>Utena 29<Utena 30>Utena|ketvirtadieniais|x
+1933|~27<Utena 28>Utena|kasdien, išskyrus ketvirtadienius|x
+1933|~733~1|šeštadieniais ir šventadieniais birželio 15 – rugpjūčio 15 d.|x
+1933|~734>Varėna|šventadieniais ir dienomis po švenčių birželio 16 – rugpjūčio 16 d.|x
+1933|~756|iki birželio 30 d.|x
+1933|~1716 1717|darbo dienomis, išskyrus šeštadienius, birželio 16 – rugpjūčio 14 d.|x
+1933|~1715|darbo dienomis iki birželio 15 d. ir nuo rugpjūčio 15 d., vasarą tik šeštadieniais|x
+1933|~411 412|šeštadieniais ir šventadieniais iki rugpjūčio 31 d.|x
+1933|~755|iki birželio 29 d.|x
+1932|~179a|sekmadieniais ir šventadieniais|x
+1932|~161 162|šeštadieniais|x
+1932|~45 46|pirmadieniais, jei ne šventė|x
+1932|~123 124|šeštadieniais ir dienomis prieš šventes|x
+1932|~303 304 307a 308a|ketvirtadieniais|x
+1932|~305|pirmadieniais|x
+1932|~213 214|sekmadieniais ir šventadieniais, o kai šventės kelios iš eilės, tik paskutinę dieną|x
+1932|~10a|šventadieniais|x
+1932|~10|darbo dienomis|x
+1932|~71 72 181 182|pirmadieniais, trečiadieniais, penktadieniais ir turgaus dienomis|x
+1931|~10a|šventadieniais|x
+1931|~10|darbo dienomis|x
+1931|~41 42|pirmadieniais, jei ne šventė|x
+1931|~71 72 181 182|pirmadieniais, trečiadieniais ir penktadieniais, jei ne šventė|x
+1931|~123 124|šeštadieniais ir dienomis prieš šventes|x
+1931|~161 162|šeštadieniais|x
+1931|~179@20:00|sekmadieniais ir šventadieniais|x
+1931|~173 174|ketvirtadieniais nuo spalio 1 d. iki gegužės 15 d.|x
+1931|~331 332|tarp Pandėlio ir Suvainiškių tik trečiadieniais ir penktadieniais|x
+1931|~355@08:00|pirmadieniais|x
+1931|~357 358 359 360|ketvirtadieniais|x
+1931|~3357 3358|pagal poreikį, paskelbus atskirai|x
+1930|~47 48 41 42 173 174 357 358 359 360|ketvirtadieniais|x
+1930|~45 46 43 44|pirmadieniais|x
+1930|~355@07:30|pirmadieniais|x
+1930|~123 124|šeštadieniais ir dienomis prieš šventes|x
+1930|~177|spalio 1 – gegužės 15 d.|x
+1930|~71 72|pirmadieniais, trečiadieniais ir penktadieniais|x
+1930|~157 158|šeštadieniais|x
+1930|~381 382|pirmadieniais ir ketvirtadieniais|x
+1930|~331 332|tarp Pandėlio ir Suvainiškių tik trečiadieniais ir penktadieniais|x
+1930|~10a|šventadieniais|x
+1930|~10|darbo dienomis|x
+1930|~733 734|gegužės 15–31 d. darbo dienomis, birželio 1 – rugsėjo 30 d. kasdien|x
+1930|~324|mokslo dienomis gegužės 15 – birželio 30 d. ir nuo rugsėjo 1 d.|x
+1929|~175 176|gegužės 15 – spalio 1 d.|x
+1929|~177|gegužės 15 – spalio 1 d.; nuo spalio 1 d. išvyksta 18:05|x
+1929|~733 734|gegužės 15–31 d. darbo dienomis, nuo birželio 1 d. kasdien|x
+1929|~324|tik mokslo dienomis|x
+1928|~171 172|gegužės 15 – spalio 1 d.|x
+1928|~175 176|darbo dienomis|x
+1928|~57 58|šventadieniais|x
+1928|~59 60|nuo spalio 1 d. šventadieniais|x
+1928|~123 124|šeštadieniais ir dienomis prieš šventes|x
+1928|~125 126|darbo dienomis, išskyrus šeštadienius ir dienas prieš šventes|x
+1928|~10a|šventadieniais|x
+1928|~10>Plikiai|darbo dienomis|x
+1928|~1714|darbo dienomis, nuo rugsėjo 1 d. išskyrus šeštadienius|x
+1928|~1715|darbo dienomis, išskyrus šeštadienius|x
+1928|~1717|šeštadieniais, išskyrus šventinius (rugsėjo mėn.)|x
+1927|~51 54|gegužės 15 – rugsėjo 15 d.|x
+1927|~55 56|gegužės 15 – rugsėjo 15 d., jei yra poreikis|x
+1927|~3453 3454|pagal poreikį, atskiru skelbimu|x
+1926|~3351 3352|gegužės 15 – birželio 30 d. ir nuo rugsėjo 1 d. kasdien, liepos–rugpjūčio mėn. tik trečiadieniais|x
+1925|~3351 3352|birželio ir rugsėjo–gegužės mėn. kasdien, liepos–rugpjūčio mėn. tik trečiadieniais|x
+1925|~730|birželio 5 – rugsėjo 30 d. ir 1926 m. gegužės 1–14 d.|x
+1924|~15 16 99 100|iki 1925 m. sausio 15 d. (esant keleivių, ir toliau)|x
+1924|~21 22 25 26|nuo 1925 m. balandžio 16 d.|x
+1924|~705 706|pagal poreikį, atskiru skelbimu|x
+1923|~15bis 16bis|tik pagal atskirą paskyrimą|x
+1915|~13bis|iki 1914 m. rugsėjo 30 d. (senuoju kalendoriumi)|x
+1915|~28|1914 m. iki rugsėjo 14 d. šventadieniais, paskui kasdien (senuoju kalendoriumi)|x
+1915|~–@07:32|iki 1914 m. spalio 1 d. ketvirtadieniais ir sekmadieniais|x
+1915|~–@11:00|nuo 1914 m. spalio 1 d. kasdien, išskyrus šeštadienius|x
+1915|~–@12:08|nuo 1914 m. spalio 1 d. kasdien, išskyrus antradienius|x
+1914|~13bis|iki rugsėjo 30 d. (senuoju kalendoriumi)|x
+1914|~28|šventadieniais, nuo rugsėjo 15 d. kasdien (senuoju kalendoriumi)|x
+1914|~–@07:32|ketvirtadieniais ir sekmadieniais iki spalio 1 d.|x
+1914|~–@11:00|ketvirtadieniais ir sekmadieniais, nuo spalio kasdien, išskyrus šeštadienius|x
+1914|~–@12:08|nuo spalio 1 d. kasdien, išskyrus antradienius|x
+1913|~31 32|gegužės 1 – rugpjūčio 31 d.|x
+1913|~27 34|gegužės 1 – rugpjūčio 31 d. kasdien, išskyrus ketvirtadienius ir sekmadienius|x
+1913|~5bis|gegužės 20 – birželio 9 d. kas antrą dieną|x
+1913|~6bis|rugpjūčio 12–30 d. kas antrą dieną|x
+1913|~–@22:40 –@10:35|birželio 1 – rugpjūčio 31 d.|x
+1913|~–@21:45 –@18:28|gegužės 15 – rugpjūčio 15 d.|x
+1913|~–@11:00 –@07:32|ketvirtadieniais ir sekmadieniais|x
+1913|~104|šventadieniais, nuo rugsėjo 9 d. (senuoju kalendoriumi) kasdien|x
+1913|~104bis|darbo dienomis iki rugsėjo 7 d. (senuoju kalendoriumi)|x
+1912|~–@11:25 –@07:32|ketvirtadieniais ir sekmadieniais|x
+1907|~9м|dienomis prieš sekmadienius ir šventes|x
+1907|~10м|sekmadieniais ir šventadieniais|x
+1907|~–@11:20|ketvirtadieniais ir sekmadieniais|x
+1904|~–@20:50|dienomis prieš šventes|x
+1904|~–@09:15|šventadieniais|x
+1904|~5@18:00|trečiadieniais ir šeštadieniais|x
+1904|~6@21:35|sekmadieniais ir ketvirtadieniais|x
+1903|~–@20:50|dienomis prieš šventes|x
+1898|~–@10:58 –@08:05|ketvirtadieniais ir sekmadieniais|x
+1897|~–@11:00|ketvirtadieniais ir sekmadieniais|x
+1896|~ord@22:55|sekmadieniais|x
+1896|~ord@16:55|antradieniais|x
+1896|~ord@09:00|sekmadieniais|x
+1896|~ord>Berlynas|trečiadieniais|x

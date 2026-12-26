@@ -243,18 +243,20 @@ for k,t in T.items():
 NT={}
 for l in open('dienos.txt',encoding='utf8'):
     if l[0]=='#' or not l.strip(): continue
-    y_,n_,lt_,en_=l.rstrip('\n').split('|');sp_=n_[0]=='*'
+    y_,n_,lt_,en_=l.rstrip('\n').split('|');sp_=2 if n_[0]=='~' else n_[0]=='*'
     for y in y_.split():
-        for n in n_.strip('*').split(): NT[y,n]=[lt_,en_,sp_]
+        for n in n_.strip('*~').split(): NT[y,n]=[lt_,en_,sp_]
 used=set()
 for y in Y:
     for t in Y[y]:
         for r in t['tr']:
-            # "71>Druskininkai" / "72<Druskininkai": the note is for the train of this number to / from that station only
+            # "71>Druskininkai" / "72<Druskininkai": the note is for the train of this number to / from that station only; "355@07:30": leaving its first station at that time
             m_=re.sub(r'^[A-Z]*0*|\*$','',r[0])
-            k_=next((k for k in((y,m_+'>'+t['st'][-1]),(y,m_+'<'+t['st'][0]),(y,m_)) if k in NT),None)
+            k_=next((k for k in((y,m_+'@'+str(r[2][0] if r[2] else '')),(y,m_+'>'+t['st'][-1]),(y,m_+'<'+t['st'][0]),(y,m_)) if k in NT),None)
             if not k_: continue
-            q=NT[k_];used.add(k_)
+            q=NT[k_]
+            if q[2]==2 and not(r[1]=='*' or r[0][-1]=='*'): continue
+            used.add(k_)
             if q[2] and (r[1] or '1234567')=='1234567': r[1]='*'
             while len(r)<4: r.append([])
             r.append(q[:2])

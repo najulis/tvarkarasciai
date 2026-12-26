@@ -35,7 +35,7 @@ T Talinas – Varšuva|p. 280, 281, 303
 714: 23:30 15:00 19:32 20:07/20:30 19:35/19:53 20:17/20:20 20:46 21:06/21:10 21:27 21:36/21:38 21:54 22:11 22:27/22:28 22:40/22:55 23:17/23:18 23:39 0:21 0:41 1:05/1:13 1:42/1:50 3:24/3:45 6:45
 T Porečjė – Druskininkai|p. 282
 @ Porečjė;Druskininkai
-1611 *: 5:35 5:57
+1611: 5:35 5:57
 T Porečjė – Druskininkai|p. 282
 @ Porečjė;Druskininkai
 1613 *: 9:15 9:37
@@ -65,7 +65,7 @@ T Druskininkai – Porečjė|p. 282
 1616: 14:15 14:39
 T Druskininkai – Porečjė|p. 282
 @ Druskininkai;Porečjė
-1618 *: 16:40 17:05
+1618: 16:40 17:05
 T Druskininkai – Porečjė|p. 282
 @ Druskininkai;Porečjė
 1620 *: 19:00 19:25

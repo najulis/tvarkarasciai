@@ -224,11 +224,11 @@ T Gardinas – Augustavas – Suvalkai|p. 25
 @ Gardinas;Augustavas;Suvalkai
 25: 8:35 11:34/11:39 12:44
 29 15: 18:45 22:08/22:18 23:25
-T Ryga – Jelgava|p. 56
+T Ryga – Jelgava|p. 12
 @ Ryga;Olaine;Jelgava
 101: 7:30 8:10 8:35
 103: 18:52 19:30 19:55
-T Jelgava – Ryga|p. 56
+T Jelgava – Ryga|p. 12
 @ Jelgava;Olaine;Ryga
 102: 9:37 10:07 10:44
 104*: 13:00 13:27 14:02
