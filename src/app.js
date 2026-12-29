@@ -116,19 +116,21 @@ const WD=()=>'pr,an,tr,kt,pn,št,sk'.split(',');
 const dn=(d,sp)=>{if(sp)return 'tam tikromis dienomis';if(d.length==7)return 'kasdien';if(d=='12345')return 'darbo dienomis';if(d=='67')return 'savaitgaliais';const w=WD();if(d.length==6){const m='1234567'.split('').find(c=>!d.includes(c));return 'be '+(['pirmad.','antrad.','trečiad.','ketvirtad.','penktad.','šeštad.','sekmad.'][m-1])}
  return d.split('').map(c=>w[c-1]).join(', ')};
 const pl=(n,a,b,c)=>n%10==1&&n%100!=11?a:n%10>=2&&!(n%100>=11&&n%100<=19)?b:c;
-let a='Vilnius',b='Kaunas',y='2027',ALL=[];
-try{const q=JSON.parse(localStorage.getItem('lt-trains')||'[]');if(YRS.includes(q[2])){[a,b,y]=q;if([0,1,2].includes(q[3]))MX=q[3];if([15,30,60,90,120,180].includes(q[4]))MW=q[4]}}catch(e){}
+const LATEST=YRS.at(-1),TITLE='Lietuvos istoriniai geležinkelių tvarkaraščiai';
+let a='',b='',y=LATEST,ALL=[];
+const ready=()=>!!(a&&b);
+try{const q=JSON.parse(localStorage.getItem('lt-trains')||'[]');if([0,1,2].includes(q[3]))MX=q[3];if([15,30,60,90,120,180].includes(q[4]))MW=q[4]}catch(e){}
 const CC=[['Latvija','Latvia','Ryga,Daugpilis,Liepoja,Jelgava,Rėzeknė,Valmiera,Cėsis,Sigulda,Strenči,Gryva,Kurcums,Janiavartai,Salaspilis,Uogrė,Lielvardė,Aizkrauklė,Kuoknesė,Pliavinios,Krustpilis,Lyvanai,Jersika,Nycgalė,Vabuolė,Lyksna'],['Estija','Estonia','Talinas,Tartu,Valga,Elva,Tapa,Jõgeva,Tamsalu'],['Lenkija','Poland','Varšuva,Krokuva,Poznanė,Gdanskas,Ščecinas,Balstogė,Radomas,Kelcai,Žalioji Gura,Suvalkai,Stargardas,Augustavas,Sokulka,Kuźnica,Dambrava,Lapos,Šepetovas,Čyževas,Malkinia,Lochuvas,Tluščius,Volominas,Opočnas,Vloščova,Mechuvas,Piasečnas,Varka,Skaržyskas-Kamena,Suchedniovas,Jendžejuvas,Sendzišovas,Sochačevas,Lovičius,Kutnas,Kolas,Koninas,Slupca,Vžesnia,Svažendzas,Šamotulai,Vronkos,Kšyžas,Dobegnevas,Choščnas'],['Rusija','Russia','Maskva,Sankt Peterburgas,Čeliabinskas,Samara,Ufa,Orenburgas,Rostovas,Krasnodaras,Voronežas,Saratovas,Penza,Tula,Sočis,Kurskas,Brianskas,Smolenskas,Novorosijskas,Tambovas,Taganrogas,Kavkazskaja,Armavyras,Belorečenskaja,Pskovas,Adleris,Tuapsė,Dno,Kislovodskas,Mineralnyje Vody,Murmanskas,Petrozavodskas,Novgorodas,Anapa,Nižnij Novgorodas,Vladimiras,Viazma,Luga,Ostrovas,Suchiničiai'],['Karaliaučiaus sritis','Kaliningrad region','Karaliaučius,Sovietskas,Černiachovskas,Gusevas,Baltijskas,Gvardeiskas,Nemanas,Nesterovas,Poleskas,Znamenskas,Železnodorožnas,Eitkūnai,Malomožaiskas'],['Baltarusija','Belarus','Minskas,Gomelis,Mogiliovas,Vitebskas,Gardinas,Brestas,Babruiskas,Baranovičiai,Barysavas,Orša,Lyda,Maladečina,Polockas,Žlobinas,Kalinkavičiai,Asipovičiai,Luninecas,Postavai,Hlybokaje,Ašmena,Hancavičiai,Šumilina,Varanavas,Boguševka,Naujajelnia,Olechnovičiai,Radoškovičiai,Šarkovščina,Druja,Varapajeva,Novodruckas,Berezvečius,Krulevščizna,Lentupis,Gudagojis,Zalesė,Porečjė,Benekainys,Bastūnai,Kamaika,Prudai,Gūdai,Lichačiai,Rybnica,Kaplica,Razlogai,Maslenikai,Peskariškės'],['Ukraina','Ukraine','Kyjivas,Charkivas,Odesa,Dnipro,Lvivas,Zaporižia,Mykolajivas,Vinnycia,Simferopolis,Sevastopolis,Černihivas,Poltava,Chersonas,Čerkasai,Černivcai,Žytomyras,Sumai,Rivnė,Horlivka,Ivano-Frankivskas,Luckas,Bila Cerkva,Melitopolis,Kramatorskas,Slovjanskas,Konotopas,Oleksandrija,Drohobyčius,Berdyčivas,Nižynas,Smila,Korostenis,Pryluky,Fastivas,Šepetivka,Podilskas,Džankojus,Dubnas,Žmerynka,Sambiras,Sarny,Truskavecas,Romnai,Kremenčukas,Zdolbunivas,Brody,Koziatynas,Znamjanka,Dolynska,Bachmačas,Rozdilna,Ilovaiskas,Ovručius,Snovskas,Hrebinka,Myronivka,Čopas,Vorožba,Vapniarka'],['Austrija','Austria','Viena'],['Bulgarija','Bulgaria','Sofija'],['Čekija','Czechia','Praha,Olomoucas'],['Prancūzija','France','Paryžius'],['Rumunija','Romania','Bukareštas'],['Slovakija','Slovakia','Košicė'],['Vengrija','Hungary','Budapeštas,Debrecenas'],['Vokietija','Germany','Berlynas,Hanoveris']].map(c=>[c[0],c[1],c[2].split(',')]),FO=new Set(CC.flatMap(c=>c[2]));
 /* where a train, with changes if needed, ever went from station s; null = not known, so nothing is left out */
 const RS={},rs=s=>{if(s in RS)return RS[s];const i=PRE.S?PRE.S.indexOf(s):-1;if(i<0)return RS[s]=null;const v=atob(PRE.R[i]),S=new Set();PRE.S.forEach((q,j)=>{if(v.charCodeAt(j>>3)>>(j&7)&1)S.add(q)});for(const k in PN)for(const g of PN[k])for(const w of g.r){const l=w[2].map(q=>q[0]),n=l.indexOf(s);if(n>=0)l.slice(n+1).forEach(q=>S.add(q))}return RS[s]=S};
 let GR=[],bf='';
 /* arrival list: only stations reachable from a; the chosen one always stays */
-const optB=()=>{const S=rs(a),k=[a,b].join('|');if(k==bf)return;bf=k;$('sb').innerHTML=OG(GR.map(([l,v])=>[l,S?v.filter(s=>S.has(s)||s==b):v]))};
+const optB=()=>{const S=rs(a),k=[a,b].join('|');if(k==bf)return;bf=k;$('sb').innerHTML='<option value="">Pasirinkite atvykimo stotį</option>'+OG(GR.map(([l,v])=>[l,S?v.filter(s=>S.has(s)||s==b):v]))};
 const OG=g=>g.filter(q=>q[1].length).map(([l,v])=>`<optgroup label="${l}">${v.map(s=>`<option value="${s}">${N(s)}</option>`).join('')}</optgroup>`).join('');
 function opts(){const set=new Set();for(const k of YRS)for(const t of Y[k])t.st.forEach(s=>HIDE.has(s)||set.add(s));
  const c=new Intl.Collator('lt'),re=[...set].filter(s=>!FO.has(s)&&!BIG.includes(s)).sort(c.compare);
  GR=[['Miestai',BIG],...[...CC.slice(0,7),...CC.slice(7).sort((p,q)=>c.compare(p[0],q[0]))].map(q=>[q[0],q[2].filter(s=>set.has(s))]),['Kitos stotys',re]];
- $('sa').innerHTML=OG(GR);bf='';optB();ALL=[...BIG,...CC.flatMap(q=>q[2]).filter(s=>set.has(s)),...re];
+ $('sa').innerHTML='<option value="">Pasirinkite išvykimo stotį</option>'+OG(GR);bf='';optB();ALL=[...BIG,...CC.flatMap(q=>q[2]).filter(s=>set.has(s)),...re];
  const o=k=>`<option value="${k}">${k=='2027'?'2027 (dabar)':k}</option>`,r=[...YRS].reverse();
  $('sx').innerHTML=['Be persėdimų','Iki 1 persėdimo','Iki 2 persėdimų'].map((t,i)=>`<option value="${i}">${t}</option>`).join('');
  $('sw').innerHTML=[15,30,60,90,120,180].map(m=>`<option value="${m}">${'Iki '}${m==90?'1,5 val.':duE(m)}</option>`).join('');
@@ -147,7 +149,7 @@ const row=x=>{const l=x.l.at(-1),m=x.arr-x.dep,c=ch(x),dd=Math.floor((x.arr-o1(x
  const dl=x.d.length==7&&!x.sp,dy=DK(y)||x.d.length<7&&!x.sp||x.sp&&x.l.some(g=>g[0].nt)?dn(x.d,x.sp).replace('darbo dienomis','darbo d.').replace('savaitgaliais','savaitg.').replace('tam tikromis dienomis','ne kasdien'):'';
  return`<li${c.length?' class="pr"':''}><details><summary><span class="tm"><b>${at(o0(x),x.dep)}</b><span aria-hidden="true">→</span><b>${at(o1(x),x.arr)}</b>${dd>0?`<sup title="${'kitą dieną'}">+${dd}</sup>`:''}</span><span class="du">${duE(m)}</span><span class="de">${c.length?x.l.slice(1).filter(g=>!g[3]).map(g=>'<b>'+N(g[0].st[g[1]][0])+'</b>').join(', '):dy&&!dl?no(x.l[0]).replace(/^(Nr\.|No\.) /,''):no(x.l[0])}${dy&&!dl?(c.length||no(x.l[0])?', ':'')+dy:''}${x.l.some(g=>nt(Y[y][g[0].ti]))?', '+'laikai nesutampa':''}${x.l[0][0].st[x.l[0][1]][4]?', '+'iš Naujosios Vilnios':l[0].st[l[2]][4]?', '+'iki Naujosios Vilnios':''}</span></summary>${dl?dn2(x,dy):dn2(x,dy).replace(RegExp('class="dy">('+dy+')<','i'),'class="dy dd">$1<')}<div class="${c.length?'lg':''}">${stack(`<ol class="st">${legs}</ol>`)}</div>${orr(x)}</details></li>`};
 const cols=l=>`<ol class="tr">${l.map(row).join('')}</ol>`;
-function result(){const r=find(a,b,y),el=$('out'),has=s=>TR[y].some(t=>t.st.some(q=>q[0]==s));let h='',sm='';
+function result(){const el=$('out');if(!ready()){el.innerHTML='<p class="msg">'+(!a&&!b?'Pasirinkite išvykimo ir atvykimo stotis.':!a?'Pasirinkite išvykimo stotį.':'Pasirinkite atvykimo stotį.')+'</p>';$('sum').textContent='';$('ttl').textContent=TITLE;return}const r=find(a,b,y),has=s=>TR[y].some(t=>t.st.some(q=>q[0]==s));let h='',sm='';
  const med=l=>{const v=l.map(x=>x.arr-x.dep).sort((p,q)=>p-q);return v[v.length>>1]};
  if(a==b)h=`<p class="msg">${'Pasirinkite dvi skirtingas stotis.'}</p>`;
  else if(!r.D.length&&!r.C.length){const no=[a,b].filter(s=>!has(s));
@@ -167,7 +169,7 @@ function result(){const r=find(a,b,y),el=$('out'),has=s=>TR[y].some(t=>t.st.some
  el.innerHTML=h;$('sum').innerHTML=sm||(a==b||nts(a,b,y).length?'':`<span><b>0</b> ${'traukinių per dieną'}</span>`);$('ttl').textContent=`${N(a)} – ${N(b)}, ${yl(y)}`+' m.'}
 let YT=0;
 /* the year table is worked out in short slices, so the chosen year shows at once */
-function years(){clearTimeout(YT);const ks=[...YRS].reverse(),rs=[];let dn=0;const step=()=>{const t0=performance.now();while(rs.length<ks.length&&performance.now()-t0<30)rs.push(a==b?{D:[],C:[]}:find0(a,b,ks[rs.length]));
+function years(){clearTimeout(YT);$('p-y').hidden=!ready();if(!ready()){$('ys').innerHTML='';return}const ks=[...YRS].reverse(),rs=[];let dn=0;const step=()=>{const t0=performance.now();while(rs.length<ks.length&&performance.now()-t0<30)rs.push(a==b?{D:[],C:[]}:find0(a,b,ks[rs.length]));
  const nw=rs.slice(dn).map((r,i)=>({k:ks[dn+i],r})).filter(q=>q.r.D.length||q.r.C.length||a!=b&&nts(a,b,q.k).length).map(({k,r})=>{if(!r.D.length&&!r.C.length)return`<tr${k==y?' aria-current="true"':''}><th scope="row"><button data-y="${k}">${yl(k)}</button></th><td colspan="2"><small>${'tik laikraščio žinutė'}</small></td></tr>`;const d=r.D.length,c=d?r.cd:r.cc;return`<tr${k==y?' aria-current="true"':''}><th scope="row"><button data-y="${k}">${yl(k)}</button>${FULL.includes(k)?'':`<small> ${'dalis linijų'}</small>`}</th><td>${d?'':`<small>${'su persėdimu'}</small> `}${c.hi?rng(c):'—'}</td><td>${duE(r.fast)}</td></tr>`}).join('');dn?$('ys').insertAdjacentHTML('beforeend',nw):$('ys').innerHTML=nw;dn=rs.length;
  if(rs.length<ks.length)YT=setTimeout(step,0);else fuller(ks,rs)};step()}
 /* a thin year points to the nearest years with many more trains */
@@ -255,7 +257,7 @@ function map(){const S=new Set(TR[y].flatMap(t=>wy(t))),END=new Set(),GO=new Map
  for(const[x,g]of[...GO])for(const[e,n]of[...g]){const v=gate(x,e);if(v!=x){g.delete(e);GO.has(v)||GO.set(v,new Map());GO.get(v).set(e,(GO.get(v).get(e)||0)+n)}}
  served=[...S].filter(s=>XY[s]&&!HIDE.has(s));
  const net=new Set([...YE(y)].flatMap(atl)),way=new Set();
- const r=a==b?{D:[],C:[]}:find(a,b,y),l=r.D.length?r.D:r.C,f=l.length?l.reduce((p,q)=>q.arr-q.dep<p.arr-p.dep?q:p):null;
+ const r=!ready()||a==b?{D:[],C:[]}:find(a,b,y),l=r.D.length?r.D:r.C,f=l.length?l.reduce((p,q)=>q.arr-q.dep<p.arr-p.dep?q:p):null;
  if(f)for(const g of f.l){const v=wy(...g).filter(s=>XY[s]);v.forEach((s,i)=>{if(i&&s!=v[i-1])atl(ek(s,v[i-1])).forEach(e=>way.add(e))})}
  /* map hierarchy: chosen stations, then stops of the trip shown (k), then big towns (m), then the rest (q) */
  const stop=new Set(f?f.l.flatMap(g=>wy(...g)):[]),big3=s=>BL.includes(s)||s in ABR,tier=s=>stop.has(s)||(!way.size&&BL.includes(s))?'k':big3(s)||END.has(s)?'m':'q';
@@ -292,10 +294,10 @@ function map(){const S=new Set(TR[y].flatMap(t=>wy(t))),END=new Set(),GO=new Map
  $('mp').innerHTML=`<path class="o" d="${M.o}"/><path class="lt" d="${M.lt}"/><path class="n" d="${pth(net)}"/><path class="y" d="${pth(way)}"/>${far}${[...new Set([...['q','m','k'].flatMap(k=>served.filter(s=>tier(s)==k&&!top.includes(s))),...top])].map(s=>`<circle cx="${XY[s][0]}" cy="${XY[s][1]}" r="${(top.includes(s)?6.5:{k:4,m:3,q:2}[tier(s)])*F}" class="${top.includes(s)?'s':tier(s)+(END.has(s)?' z':'')}"><title>${N(s)}</title></circle>`).join('')}${lab.reverse().join('')}`;$('mp').classList.toggle('rt',way.size>0);
  $('mz').hidden=!uv&&(nx||!way.size);$('mz').textContent=zo||uv?'Visa Lietuva':'Priartinti maršrutą';
  $('mp').setAttribute('aria-label','Traukinių stočių žemėlapis, '+yl(y));
- const fr=FARS.filter(s=>S.has(s)&&!shown.has(s));$('mf').innerHTML=(nx?'Dabar pasirinkite atvykimo stotį.':'Spustelėkite išvykimo, tada atvykimo stotį.')+` <span class="zz">${'galutinė stotis.'}</span>`+(fr.length?` ${'Toliau: '}${fr.map(s=>`<button data-s="${s}">${N(s).replace(/ \(.*/,'')}</button>`).join(', ')}`:'')+` <small>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, Overture, Natural Earth</small>`}
-const choose=s=>{if(nx){if(s==a)return;b=s;nx=0;mz=true}else{if(s==b)b=a;a=s;nx=1}draw()};
+ const fr=FARS.filter(s=>S.has(s)&&!shown.has(s));$('mf').innerHTML=(!a&&b?'Dabar pasirinkite išvykimo stotį.':nx?'Dabar pasirinkite atvykimo stotį.':'Spustelėkite išvykimo, tada atvykimo stotį.')+` <span class="zz">${'galutinė stotis.'}</span>`+(fr.length?` ${'Toliau: '}${fr.map(s=>`<button data-s="${s}">${N(s).replace(/ \(.*/,'')}</button>`).join(', ')}`:'')+` <small>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, Overture, Natural Earth</small>`}
+const choose=s=>{if(!a){if(s==b)return;a=s;mz=true}else if(!b){if(s==a)return;b=s;mz=true}else{a=s;b='';mz=true}draw()};
 $('mp').addEventListener('click',e=>{if(drag){drag=0;return}const g=e.target.closest('[data-s]');if(g)return choose(g.dataset.s);const p=new DOMPoint(e.clientX,e.clientY).matrixTransform($('mp').getScreenCTM().inverse());let m=null,d=22/$('mp').getScreenCTM().a;for(const s of served){const q=Math.hypot(XY[s][0]-p.x,XY[s][1]-p.y);if(q<d){d=q;m=s}}if(m)choose(m)});
-$('mf').addEventListener('click',e=>{const q=e.target.closest('button');if(q){b=q.dataset.s;nx=0;draw()}});
+$('mf').addEventListener('click',e=>{const q=e.target.closest('button');if(q)choose(q.dataset.s)});
 const mat=(t,on)=>{const ia=t.st.indexOf(a),ib=t.st.indexOf(b),hit=t.tr.map(r=>on&&ia>=0&&ib>ia&&r[2][ia]&&r[2][ib]);
  const sd=DK(y);
  return`<div class="scroll" tabindex="0" role="region" aria-label="${t.t}"><table class="mx"><thead><tr><th>${'Stotis'}</th>${t.tr.map((r,i)=>`<th${hit[i]?' class="h"':''}>${r[0]}${sd?`<small>${dn(r[1].replace('*','')||'1234567',r[1].includes('*'))}</small>`:''}</th>`).join('')}</tr></thead><tbody>${t.st.map((s,i)=>`<tr${s==a||s==b?' class="me"':''}><th scope="row">${N(s)}${t.o&&t.o[i]?`<small>${t.o[i]}</small>`:''}</th>${t.tr.map((r,j)=>`<td${hit[j]?' class="h"':''}>${r[2][i]?r[2][i].replace('/','<br>'):'<span class="no">·</span>'}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${org(t)}`};
@@ -306,7 +308,7 @@ const join=v=>{let S=[],o=[];for(const t of v){let i=0;const n=[...S],m=[...o];f
  return{...v[0],st:S,o:o.some(Boolean)?o:0,tr,og:[...new Map(v.flatMap(t=>t.og).map(o=>[o[0],o])).values()]}};
 const same=(p,q)=>org({...p,og:[]})==org({...q,og:[]});
 const mats=(v,on)=>{const G=[];for(const t of v){const g=G.find(g=>same(g[0],t)&&join([...g,t]));g?g.push(t):G.push([t])}return G.map(g=>mat(g.length>1?join(g):g[0],on)).join('')};
-function matrix(){const T=Y[y],r=a==b?{D:[],C:[]}:find(a,b,y),use=[...new Set((r.D.length?r.D:r.C).flatMap(x=>x.l.map(g=>g[0].ti)))];
+function matrix(){const T=Y[y],r=!ready()||a==b?{D:[],C:[]}:find(a,b,y),use=[...new Set((r.D.length?r.D:r.C).flatMap(x=>x.l.map(g=>g[0].ti)))];
  const w=i=>T[i].tr.length;
  $('mt').textContent=`Visas ${yl(y)} m. tvarkaraštis`;
  const rest=T.map((t,i)=>i).filter(i=>!use.includes(i));
@@ -319,11 +321,11 @@ function matrix(){const T=Y[y],r=a==b?{D:[],C:[]}:find(a,b,y),use=[...new Set((r
  $('rx').innerHTML=G.map((g,k)=>g.length?(some?`<h3>${lb[k]}</h3>`:'')+list(g):'').join('')}
 const ttl=t=>t.replace('(vietiniai)','(vietiniai)').split(' – ').map(s=>N(s)).join(' – ');
 for(const k of['mx','rx'])$(k).addEventListener('toggle',e=>{const d=e.target;if(d.open&&!d.querySelector('.scroll'))d.insertAdjacentHTML('beforeend',mats(d.dataset.i.split(',').map(i=>Y[y][i]),k=='mx'))},true);
-function draw(){optB();$('sa').value=a;$('sb').value=b;$('ia').value=N(a);$('ib').value=N(b);$('sy').value=y;$('sx').value=MX;$('sw').value=MW;$('sw').disabled=!MX;$('sg').classList.toggle('on',MX!=2||MW!=180);result();years();matrix();map();try{localStorage.setItem('lt-trains',JSON.stringify([a,b,y,MX,MW]))}catch(e){}link()}
+function draw(){nx=!!a&&!b;optB();$('sa').value=a;$('sb').value=b;$('ia').value=N(a);$('ib').value=N(b);$('sy').value=y;$('sx').value=MX;$('sw').value=MW;$('sw').disabled=!MX;$('sg').classList.toggle('on',MX!=2||MW!=180);result();years();matrix();map();try{localStorage.setItem('lt-trains',JSON.stringify([a,b,y,MX,MW]))}catch(e){}link()}
 /* the search is in the address, so it can be sent or bookmarked, and Back returns to the one before */
-let lk='';const hsh=()=>'#'+[a,b,y].map(s=>encodeURIComponent(s.replace(/ /g,'_'))).join('/'),
- link=()=>{const h=hsh();document.title=N(a)+' – '+N(b)+', '+y+' m. | Lietuvos traukiniai';if(h==lk)return;try{history[lk&&location.hash!=h?'pushState':'replaceState'](null,'',h)}catch(e){}lk=h},
- read=()=>{let q;try{q=decodeURIComponent(location.hash.slice(1)).replace(/_/g,' ').split('/')}catch(e){return 0}if(q.length!=3||!YRS.includes(q[2])||!ALL.includes(q[0])||!ALL.includes(q[1]))return 0;[a,b,y]=q;return 1};
+let lk=null;const hsh=()=>!a&&!b&&y==LATEST?'':'#'+[a,b,y].map(s=>encodeURIComponent(s.replace(/ /g,'_'))).join('/'),
+ link=()=>{const h=hsh();document.title=TITLE;if(h==lk)return;try{history[lk!==null&&location.hash!=h?'pushState':'replaceState'](null,'',h||location.pathname+location.search)}catch(e){}lk=h},
+ read=()=>{if(!location.hash){a=b='';y=LATEST;return 1}let q;try{q=decodeURIComponent(location.hash.slice(1)).replace(/_/g,' ').split('/')}catch(e){return 0}if(q.length!=3||!YRS.includes(q[2])||q[0]&&!ALL.includes(q[0])||q[1]&&!ALL.includes(q[1]))return 0;[a,b,y]=q;return 1};
 addEventListener('popstate',()=>{if(location.hash!=lk&&read()){lk=hsh();draw()}});
 $('sa').addEventListener('change',e=>{nx=0;a=e.target.value;draw()});$('sb').addEventListener('change',e=>{nx=0;b=e.target.value;draw()});$('sy').addEventListener('change',e=>{y=e.target.value;draw()});$('sx').addEventListener('change',e=>{MX=+e.target.value;draw()});$('sw').addEventListener('change',e=>{MW=+e.target.value;draw()});
 // typing a station: suggestions ignore accents and know foreign names
@@ -338,7 +340,7 @@ for(const k of['a','b']){const I=$('i'+k),B=$('l'+k);let v=[],at=0;
  I.addEventListener('focus',()=>setTimeout(()=>document.activeElement==I&&I.select(),0));
  I.addEventListener('input',show);
  I.addEventListener('keydown',e=>{if(e.key=='Escape'){hide();I.value=N(k=='a'?a:b)}else if(e.key=='Enter'){if(!B.hidden&&v.length){e.preventDefault();set(v[at])}I.blur()}else if((e.key=='ArrowDown'||e.key=='ArrowUp')&&!B.hidden&&v.length){e.preventDefault();at=(at+(e.key=='ArrowDown'?1:v.length-1))%v.length;mark()}});
- I.addEventListener('blur',()=>setTimeout(()=>{if(document.activeElement==I)return;const x=ALL.find(s=>nr(N(s))==nr(I.value)&&(k=='a'||!rs(a)||rs(a).has(s))),c=k=='a'?a:b;hide();if(x&&x!=c)set(x);else I.value=N(c)},180));
+ I.addEventListener('blur',()=>setTimeout(()=>{if(document.activeElement==I)return;const x=ALL.find(s=>nr(N(s))==nr(I.value)&&(k=='a'||!rs(a)||rs(a).has(s))),c=k=='a'?a:b;hide();if(!I.value.trim()&&c)set('');else if(x&&x!=c)set(x);else I.value=N(c)},180));
  B.addEventListener('mousedown',e=>e.preventDefault());
  B.addEventListener('click',e=>{const d=e.target.closest('[data-i]');if(d){set(v[+d.dataset.i]);I.blur()}})}
 $('swap').addEventListener('click',()=>{[a,b]=[b,a];draw()});
