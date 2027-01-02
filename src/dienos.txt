@@ -404,10 +404,8 @@
 1998 1999 2000|*149 150|knygoje pažymėta tik „ne kasdien“. 1997 ir 2001 m. vasarą važiavo kasdien, kitu metu kas antrą dieną: iš Karaliaučiaus lyginėmis, iš Maskvos nelyginėmis dienomis|the book only marks it “not daily”. In 1997 and 2001 it ran daily in summer, otherwise every other day: from Kaliningrad on even dates, from Moscow on odd dates
 1998 1999 2000|*285 286|knygoje pažymėta tik „ne kasdien“. 1997 ir 2001 m. važiavo kas antrą dieną: iš Gomelio lyginėmis, iš Karaliaučiaus nelyginėmis dienomis|the book only marks it “not daily”. In 1997 and 2001 it ran every other day: from Gomel on even dates, from Kaliningrad on odd dates
 1998 1999 2000|*191 192|knygoje pažymėta tik „ne kasdien“. 1997 ir 2003 m. važiavo kas antrą dieną: iš Vilniaus lyginėmis, iš Sankt Peterburgo nelyginėmis dienomis|the book only marks it “not daily”. In 1997 and 2003 it ran every other day: from Vilnius on even dates, from St Petersburg on odd dates
-1999 2000|*183 184|knygoje pažymėta tik „ne kasdien“. 1997 m. važiavo kas antrą dieną: iš Sankt Peterburgo nelyginėmis dienomis|the book only marks it “not daily”. In 1997 it ran every other day: from St Petersburg on odd dates
 1998 1999 2000|*525 526|knygoje pažymėta tik „ne kasdien“. 2001 m. važiavo tik vasarą, tam tikromis dienomis|the book only marks it “not daily”. In 2001 it ran in summer only, on set dates
 1998 1999|*87 88|knygoje pažymėta tik „ne kasdien“. 1997 m. važiavo tik atskiru nurodymu|the book only marks it “not daily”. In 1997 it ran by special order only
-1999 2000|*211 212|knygoje pažymėta tik „ne kasdien“. 1997 ir 2001 m. važiavo kas antrą dieną|the book only marks it “not daily”. In 1997 and 2001 it ran every other day
 # 1993, 1995: the Russian books give no days, the 1994-1996 staff books do
 1993 1995|*285 286|1994–1996 m. tarnybinėse knygose: kas antrą dieną|in the 1994–1996 staff books: every other day
 1993 1995|*525 526|1994 m. važiavo vasarą kas antrą dieną, 1996 m. vasarą kartą per savaitę|in 1994 it ran every other day in summer, in 1996 once a week in summer
@@ -977,3 +975,8 @@
 1951|*74|kas antrą dieną: iš Karaliaučiaus nelyginėmis dienomis|every other day, from Kaliningrad on odd dates
 1952|*73|kas antrą dieną: iš Rygos lyginėmis dienomis|every other day, from Riga on even dates
 1952|*74|kas antrą dieną: iš Karaliaučiaus nelyginėmis dienomis|every other day, from Kaliningrad on odd dates
+1999|*183 184|vasarą kas antrą dieną: iš Sankt Peterburgo gegužės 26 – rugsėjo 2 d. lyginėmis, iš Lvivo gegužės 27 – rugsėjo 3 d. nelyginėmis dienomis|every other day in summer
+2000|*183 184|vasarą kas antrą dieną: iš Sankt Peterburgo gegužės 24 – rugsėjo 2 d. lyginėmis, iš Lvivo gegužės 25 – rugsėjo 3 d. nelyginėmis dienomis|every other day in summer
+1999 2000|*211 212|kas antrą dieną, lyginėmis dienomis ir iš Charkivo, ir iš Karaliaučiaus|every other day, on even dates from both ends
+1999|*259 260|vasarą kas antrą dieną, lyginėmis dienomis: iš Rygos birželio 2 – rugpjūčio 30 d., iš Simferopolio birželio 4 – rugpjūčio 30 d.|every other day in summer
+2000|*259 260|vasarą kas antrą dieną, lyginėmis dienomis: iš Rygos birželio 2 – rugsėjo 14 d., iš Simferopolio birželio 4 – rugsėjo 16 d.|every other day in summer
