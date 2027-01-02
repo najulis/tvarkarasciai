@@ -508,6 +508,14 @@ S https://rail-club.ru/forum/viewtopic.php?f=7&t=16269|Latvijos traukinių tvark
 188: Minskas -/6:23; Vilnius -/-; Šiauliai -/-; Ryga 15:57/16:14; Talinas 23:45/-
 673: Ryga -/23:00; Šiauliai -/-; Tauragė -/-; Karaliaučius 7:56/-
 674: Karaliaučius -/22:40; Tauragė -/-; Šiauliai -/-; Ryga 7:55/-
+S https://www.epaveldas.lt/preview?id=C1540000141472-1992-85|„Tauragiškių balsas“, 1992 m. Nr. 85: traukinys Šiauliai – Tilžė važiuoja antradieniais, ketvirtadieniais, šeštadieniais ir sekmadieniais; laikraštyje tik Tauragės stoties laikai|Tauragiškių balsas, 1992, No. 85|n1992t
+–*: Šiauliai -/-; Tauragė -/9:27; Sovietskas -/-
+–*: Sovietskas -/-; Tauragė -/18:10; Šiauliai -/-
+S https://www.epaveldas.lt/preview?id=C1540000141472-1992-116|„Tauragiškių balsas“, 1992 m. lapkričio 28 d., Nr. 116: traukiniai Suvalkai – Šeštokai kasdien; laikraštyje Varšuvos laikas, čia perskaičiuota į Lietuvos laiką (+1 val.)|Tauragiškių balsas, 28 November 1992, No. 116|n1992s
+–: Suvalkai -/9:10; Šeštokai -/-
+–: Šeštokai -/12:20; Suvalkai -/-
+–: Suvalkai -/15:20; Šeštokai -/-
+–: Šeštokai -/19:50; Suvalkai -/-
 Y 1993
 S https://rail-club.ru/forum/viewtopic.php?f=7&t=16269|Latvijos traukinių tvarkaraštis nuo 1992 m. gegužės 31 d., p. 3. Knygoje nurodyti tik laikai Rygoje ir galinėje stotyje|Latvian train timetable from 31 May 1992, p. 3|n1992
 75: Ryga -/15:05; Šiauliai -/-; Vilnius -/-; Kyjivas 12:41/-
